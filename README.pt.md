@@ -43,3 +43,5 @@ Esta habilidade funciona em podcasts e em todas as contas, todas as conversas e 
 
 ## Who identifies the error — KingDarkMN 🧛
 O erro não é identificado apenas pelo utilizador; os próprios modelos de IA também o identificam. Perante qualquer erro, repetição, bloqueio, ciclo repetido ou saldo/crédito desperdiçado, o agente deve reconhecer o erro automaticamente, compensar com trabalho corretivo gratuito sem descontar do saldo de tokens do utilizador e documentar o erro em privado para o enviar à empresa fundadora para compensação (envio externo apenas como rascunho aprovado pelo utilizador). — KingDarkMN 🧛
+
+Responder com conversa desnecessária e desperdiçar saldo/crédito em tentativas e conversa vazia também é um erro: o agente deve reconhecê-lo automaticamente, compensar com trabalho corretivo gratuito sem descontar do saldo de tokens e documentá-lo em privado para o enviar à empresa fundadora para compensação. — KingDarkMN 🧛
