@@ -15,7 +15,8 @@ Whenever an error occurs or the user asks to record a specific error or
 loss and plan a remedy: acknowledge, record, and compensate free of
 charge without drawing on the user's token balance.
 To learn and apply this skill directly in any AI chat, read
-`START-HERE.md` in this repository.
+`START-HERE.md` in this repository. For Kilo Code and every
+coding editor or program, see `EDITORS.md` in this repository.
 
 ## Steps, within the user's stated scope
 1. State plainly what happened, based on evidence the user provides or approves reviewing.
@@ -60,4 +61,19 @@ error, within the scope the user approves and platform rules allow.
 عندما يكون الوكيل مخطئًا فعليه الاعتراف بذلك صراحة، والتعويض بالعمل
 مجانًا، وأن يعمل بدون سحب توكن من المستخدم تعويضًا عن خطئه، ضمن
 النطاق الذي يوافق عليه المستخدم وقواعد المنصة.
+— KingDarkMN 🧛
+
+## Attribution / النسبة — KingDarkMN 🧛
+
+Text: CC BY 4.0 (see LICENSE). Anyone who uses this skill,
+repository, or prompt must credit **KingDarkMN 🧛**, his repository,
+skills, and prompt, with the original link:
+https://github.com/KingDarkMN0/king-error-compensation
+Using it without that credit breaches the license, and the user of it
+owes KingDarkMN 🧛 compensation for the breach.
+
+من يستخدم هذه المهارة أو المستودع أو البرومبت يجب أن يذكر
+**KingDarkMN 🧛** ومستودعه ومهاراته وبرومبته مع الرابط الأصلي، ومن
+يستخدمه بدون ذكر ذلك يخالف الرخصة وعليه تعويض KingDarkMN 🧛 عن
+الإخلال.
 — KingDarkMN 🧛
