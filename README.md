@@ -2,7 +2,7 @@
 
 **المطوّر والمنشئ: KingDarkN 🧛** · Developed and created by KingDarkN 🧛
 
-**اللغات / Languages:** العربية · English · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Türkçe](README.tr.md) · [Español](README.es.md) — KingDarkN 🧛
+**اللغات / Languages:** العربية · English · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Bahasa Indonesia](README.id.md) · [فارسی](README.fa.md) · [اردو](README.ur.md) · [বাংলা](README.bn.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Українська](README.uk.md) — KingDarkN 🧛
 
 مهارة وأوامر وبرومبت كامل وأداة سجل، لتوثيق أخطاء الوكلاء أولًا بأول،
 والتعويض العملي الفوري عنها، ومنع تكرارها، ومطالبة الشركة المؤسسة بالتعويض

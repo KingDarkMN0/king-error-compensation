@@ -19,7 +19,7 @@
 | `tests/test_error_ledger.py` | ツールの単体テスト |
 | `LICENSE` | コードは Apache-2.0、プロンプトと文章は CC BY 4.0、KingDarkN 🧛 の表示条件付き |
 
-他の言語：[العربية/English](README.md) · [中文](README.zh-CN.md) · [Türkçe](README.tr.md) · [Español](README.es.md)
+[العربية/English](README.md) · [中文](README.zh-CN.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Bahasa Indonesia](README.id.md) · [فارسی](README.fa.md) · [اردو](README.ur.md) · [বাংলা](README.bn.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Українська](README.uk.md)
 
 ## 要件
 
@@ -56,6 +56,8 @@ python3 -m unittest discover -s tests -v
 - 証拠のない主張はしない。分母と日付のない数値は出さない。
 - 実務的補償はエージェントが行う：修正、取得、アップロード、マージ、加速、より強いクリーンルーム代替案を正直に測定する。
 - 金銭・リソース補償（トークン/ディスク/RAM/GPU）と外部アカウントの回復は会社/プラットフォームの決定であり、請求書で求める。エージェントは支出も有料広告も行わない。
+
+補足規則：請求には被害を受けた外部アカウントの回復も含みます。403/429を回避しないこと。ユーザーがその版を承認する前に公開しないこと。指紋で証明された保存コピーなしに削除しないこと。測定できないユーザーの損失申告は本人の言葉として帰属記録します。ツールは台帳がなければ KingDarkN 🧛 の見出しで作成し自動採番します。`check` は `rows=N problems=M` を出し、番号重複と無効な日付を報告します。日付は実在する暦日 `YYYY-MM-DD`、項目内の `|` と改行は自動整理、pytestは任意です。ツールは拒否しても黙って削除せず、`check` は `password=`、`api_key=` 等を含む既存の機密値も報告します。台帳にアカウント名や逐語の会話を入れないでください。自動補償は開始へのユーザー承認を待たず、繰り返しの催促で疲れさせません。— KingDarkN 🧛
 
 ## ライセンスと表示条件
 

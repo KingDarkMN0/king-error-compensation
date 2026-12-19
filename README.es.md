@@ -19,7 +19,7 @@ Una habilidad, comandos, un prompt completo y una herramienta de registro de err
 | `tests/test_error_ledger.py` | Pruebas unitarias de la herramienta |
 | `LICENSE` | Código Apache-2.0 y prompt/textos CC BY 4.0, con requisito de atribución a KingDarkN 🧛 |
 
-Otros idiomas: [العربية/English](README.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Türkçe](README.tr.md)
+Otros idiomas: [العربية/English](README.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Türkçe](README.tr.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Bahasa Indonesia](README.id.md) · [فارسی](README.fa.md) · [اردو](README.ur.md) · [বাংলা](README.bn.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Українська](README.uk.md)
 
 ## Requisitos
 
@@ -56,6 +56,8 @@ La herramienta rechaza registrar valores que parezcan secretos o datos personale
 - Ninguna afirmación sin prueba; ningún número sin denominador y fecha.
 - La compensación práctica es tarea del agente: corregir, obtener, subir, fusionar, acelerar y ofrecer una alternativa limpia más fuerte, medida con honestidad.
 - La compensación económica y de recursos (tokens/disco/RAM/tarjeta gráfica) y la recuperación de cuentas externas dependen de la empresa/plataforma y se reclaman en la carta; el agente no gasta ni activa publicidad pagada.
+
+Reglas adicionales: la reclamación incluye recuperar cuentas externas dañadas. No se eluden 403/429; no se publica sin aprobación del usuario de esa versión exacta; no se borra sin copia guardada probada por huella. La pérdida declarada por el usuario, si no puede medirse, se registra atribuida a él. La herramienta crea el registro con encabezado KingDarkN 🧛 si no existe y numera automáticamente; `check` imprime `rows=N problems=M` e informa de numeración duplicada y fechas inválidas; la fecha debe ser real `YYYY-MM-DD`; `|` y saltos de línea en campos se limpian automáticamente; pytest es opcional. La herramienta rechaza sin borrar en silencio y `check` informa de valores sensibles ya presentes, incluidos patrones `password=` y `api_key=`; no pongas nombres de cuentas ni chats literales en el registro. La compensación automática no espera aprobación del usuario para empezar ni lo agota con avisos repetidos. — KingDarkN 🧛
 
 ## Licencia y requisito de atribución
 
