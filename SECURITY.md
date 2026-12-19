@@ -26,3 +26,5 @@ error, within the scope the user approves and platform rules allow.
 النطاق الذي يوافق عليه المستخدم وقواعد المنصة.
 — KingDarkMN 🧛
 Original: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
+
+Keep the attribution to KingDarkMN 🧛 and the original repository link https://github.com/KingDarkMN0/king-error-compensation whenever you use or share this. / أبقِ النسبة إلى KingDarkMN 🧛 ورابط المستودع الأصلي عند أي استخدام أو مشاركة.

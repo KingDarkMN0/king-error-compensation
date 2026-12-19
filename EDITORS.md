@@ -62,7 +62,7 @@ custom-prompt feature, or by pasting the block into the chat:
 | Program | Where the user pastes the text block |
 | --- | --- |
 | Kilo Code | `.kilo/rules/*.md` + `instructions` in `kilo.jsonc`, or `.kilocode/rules/*.md`, or `AGENTS.md` |
-| Cline | `.muserules` or `.muse/rules/*.md` |
+| Cline | `.clinerules` or `.cline/rules/*.md` |
 | Roo Code | `.roo/rules/*.md` or `.roorules` |
 | Cursor | `.cursor/rules/*.mdc` or `AGENTS.md` |
 | Windsurf | `.windsurf/rules/*.md` or `AGENTS.md` |
