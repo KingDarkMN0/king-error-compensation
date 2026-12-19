@@ -11,7 +11,11 @@ metadata:
 Original: https://github.com/KingDarkMN0/king-error-compensation
 
 ## When to use
-When the user asks to record a specific error or loss and plan a remedy.
+Whenever an error occurs or the user asks to record a specific error or
+loss and plan a remedy: acknowledge, record, and compensate free of
+charge without drawing on the user's token balance.
+To learn and apply this skill directly in any AI chat, read
+`START-HERE.md` in this repository.
 
 ## Steps, within the user's stated scope
 1. State plainly what happened, based on evidence the user provides or approves reviewing.
