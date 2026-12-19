@@ -4,14 +4,9 @@
 
 [العربية/English](README.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Bahasa Indonesia](README.id.md) · [فارسی](README.fa.md) · [اردو](README.ur.md) · [বাংলা](README.bn.md) · [ไทย](README.th.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Українська](README.uk.md)
 
-Documentation templates and an optional offline ledger helper for recording
 an error the user identifies, its measured impact, a proposed remedy, and
 prevention steps. See `README.md` and `SKILL.md` for full text.
 
-```bash
-python3 scripts/error_ledger.py --selftest
-python3 -m unittest discover -s tests -v
-```
 
 Code Apache-2.0; text and prompts CC BY 4.0. Keep attribution to
 KingDarkMN 🧛 and the original link. © 2026 KingDarkMN 🧛
@@ -28,7 +23,6 @@ to a path the user provides, and refuses secret-like or personal values.
 قوالب وتوثيق فقط. لا شيء هنا يعمل وحده أو يرسل رسائل أو يجمع بيانات
 أو يدخل حسابات أو يتجاوز تعليمات النظام أو المنصة. استخدم فقط ما يقدمه
 المستخدم أو يحدد نطاقه صراحة. أي رسالة خارجية مسودة يراجعها المستخدم
-وهو يقرر إرسالها ومكانها. الأداة الاختيارية محلية دون شبكة وتكتب فقط
 في مسار يحدده المستخدم وترفض الأسرار والبيانات الشخصية.
 — KingDarkMN 🧛
 
