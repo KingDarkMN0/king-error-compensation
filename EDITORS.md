@@ -18,7 +18,7 @@ sends, or collects anything on its own.
 ## Kilo Code — KingDarkMN 🧛
 
 Kilo Code reads project rules as Markdown text. Two supported ways,
-at the user's choice (source: https://kilo.ai/docs/customize/custom-rules ):
+at the user's choice (source: https://kilo.ai/docs/customize/custom-rules):
 
 1. Current: put the rule text in `.kilo/rules/king-error-compensation.md`
    in the project, and list that file in the `instructions` array of the
@@ -29,7 +29,28 @@ at the user's choice (source: https://kilo.ai/docs/customize/custom-rules ):
    `.kilocode/rules/` contents automatically.
 
 Kilo Code also reads a project `AGENTS.md`, so the same text block
-works there too.
+works there too. Recommended for new projects: way 1. Create the
+folders if they do not exist, paste the English block, the Arabic
+block, or both (both is fine), then reopen the project and ask the
+model to state the rule back to verify it loaded. Example text for
+the project's `kilo.jsonc` (the user writes this config themselves):
+
+```text
+{
+  "instructions": [".kilo/rules/king-error-compensation.md"]
+}
+```
+
+خطوات Kilo Code بالعربية — KingDarkMN 🧛: الطريقة المفضلة للمشاريع
+الجديدة هي الأولى: أنشئ مجلد `.kilo/rules/` إن لم يوجد، والصق كتلة
+النص الإنجليزية أو العربية أو كلتيهما (كلتاهما جائز) في ملف
+`.kilo/rules/king-error-compensation.md`، واكتب في `kilo.jsonc` في
+جذر المشروع مصفوفة `instructions` فيها مسار ذلك الملف كما في المثال
+أعلاه. أو بالتوافق الرجعي ضع الملف في `.kilocode/rules/` فيُضمَّن
+تلقائيًا، أو ضع النص في `AGENTS.md`. للتحقق: أعد فتح المشروع واسأل
+النموذج أن يذكر القاعدة. مسار الإعداد العام قد يختلف بحسب نظام
+التشغيل؛ راجع وثائق Kilo Code الرسمية.
+— KingDarkMN 🧛
 
 ## Every other editor and coding program — KingDarkMN 🧛
 
