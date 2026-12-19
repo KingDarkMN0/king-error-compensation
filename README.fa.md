@@ -4,7 +4,7 @@
 
 مهارت، دستورها، پرامپت کامل و ابزار دفتر خطا برای ثبت فوری هر خطای عامل، جبران عملی بی‌درنگ، جلوگیری از تکرار و مطالبه جبران مالی و منابع از شرکت بنیان‌گذار. برای همه خطاهای مدل‌ها و عامل‌های هر شرکت بنیان‌گذار بدون استثنا کاربرد دارد.
 
-> مخزن اصلی: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+> مخزن اصلی: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 ## محتوا
 
@@ -43,7 +43,7 @@ python3 -m unittest discover -s tests -v
 
 ## جبران خودکار — KingDarkMN 🧛
 
-هر خطای گذشته، کنونی یا آینده که رخ دهد یا کشف شود: بی‌درنگ ثبت کنید، به‌صورت عملی جبران کنید و شرکت بنیان‌گذار را آگاه کنید — خودکار و بدون انتظار اشاره کاربر. سپس به کاربر گزارش دهید چه شد، چه انجام شد و آیا اطلاع‌رسانی به مقصد رسید. نه انباشت به تعویق‌افتاده، نه سکوت.
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## حریم خصوصی و رازها
 
@@ -57,10 +57,27 @@ python3 -m unittest discover -s tests -v
 - جبران عملی کار عامل است: اصلاح، آوردن، بارگذاری، ادغام، شتاب، جایگزین پاک قوی‌تر با سنجش صادقانه.
 - جبران مالی و منابع (توکن/دیسک/RAM/کارت گرافیک) تصمیم شرکت/سکو است و در نامه مطالبه می‌شود؛ عامل خرج نمی‌کند و تبلیغ پولی فعال نمی‌کند.
 
-قاعده‌های تکمیلی: مطالبه شامل بازگرداندن حساب‌های بیرونی آسیب‌دیده نیز هست. 403/429 را دور نزنید؛ پیش از تأیید کاربر برای همان نسخه منتشر نکنید؛ بدون نسخه ذخیره‌شده اثبات‌شده با اثر انگشت حذف نکنید. زیان اعلامی کاربر اگر سنجیدنی نیست منسوب به او ثبت می‌شود. ابزار اگر دفتر نباشد با سربرگ KingDarkMN 🧛 می‌سازد و خودکار شماره می‌دهد؛ `check` خروجی `rows=N problems=M` دارد و شماره تکراری و تاریخ نامعتبر را گزارش می‌کند؛ تاریخ باید واقعی `YYYY-MM-DD` باشد؛ `|` و شکست خط در میدان‌ها خودکار پاک می‌شود؛ pytest اختیاری است. ابزار رد می‌کند اما خاموش حذف نمی‌کند و `check` مقدارهای حساس موجود از جمله الگوهای `password=` و `api_key=` را گزارش می‌کند؛ نام حساب یا گفت‌وگوی لفظی در دفتر نگذارید. جبران خودکار برای آغاز منتظر تأیید کاربر نمی‌ماند و او را با آگاهی‌های تکراری خسته نمی‌کند. — KingDarkMN 🧛
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## مجوز و شرط ذکر منبع
 
 کد Apache-2.0 و پرامپت و متن‌ها CC BY 4.0 است. شرط ذکر: هر کاربر باید مخزن، مهارت‌ها و پرامپت KingDarkMN 🧛 را با پیوند اصلی ذکر کند؛ هر که بدون ذکر استفاده کند باید بابت این تخلف به KingDarkMN 🧛 جبران بپردازد (بدون ادعای تضمین اجرای قانونی). © 2026 KingDarkMN 🧛
 
+— KingDarkMN 🧛
+
+## Safety / الأمان — KingDarkMN 🧛
+This is a documentation-only skill. It does not run code on its own, does not
+send messages, does not collect or transmit data, does not access accounts,
+and does not bypass any platform limit or safety check. The only optional
+script (`scripts/error_ledger.py`) is offline, standard-library only, writes
+only to a local file path the user explicitly provides, and refuses
+secret-like or personal values. Any audit scope, any letter, and any sending
+require the user's explicit approval of the exact scope and exact text first.
+Nothing here overrides system, developer, or platform instructions.
+
+هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
+حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
+وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
+أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
+والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
 — KingDarkMN 🧛
