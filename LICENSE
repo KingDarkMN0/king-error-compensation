@@ -1,15 +1,17 @@
-# التراخيص — KingDarkMN 🧛
+# التراخيص — KingDarkN 🧛
 
-المطوّر والمنشئ: KingDarkMN 🧛 · © 2026 KingDarkMN 🧛
+المطوّر والمنشئ: KingDarkN 🧛 · © 2026 KingDarkN 🧛
 
+- **الكود** (`scripts/` و`tests/`): Apache License 2.0 — النص الكامل أدناه.
+- **البرومبت والنصوص** (`prompts/` و`commands/` و`SKILL.md` و`README.md`): Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
 
-## شرط النسبة الصريح — KingDarkMN 🧛
+## شرط النسبة الصريح — KingDarkN 🧛
 
-أي أحد يستخدم هذه المهارة أو المستودع أو البرومبت يجب أن يذكر صراحة: مستودع KingDarkMN 🧛 ومهاراته والبرومبت الخاص به، مع رابط المستودع الأصلي واسم KingDarkMN 🧛 كمطوّر ومنشئ، في كل استخدام أو نسخ أو اشتقاق أو نشر.
+أي أحد يستخدم هذه المهارة أو المستودع أو البرومبت يجب أن يذكر صراحة: مستودع KingDarkN 🧛 ومهاراته والبرومبت الخاص به، مع رابط المستودع الأصلي واسم KingDarkN 🧛 كمطوّر ومنشئ، في كل استخدام أو نسخ أو اشتقاق أو نشر.
 
-من يستخدمه بدون ذكر ذلك مُخلّ بشرط النسبة، ويجب عليه تعويض KingDarkMN 🧛 عن الإخلال. هذا بند نسبة وتعويض معلن من المؤلف؛ لا يُدّعى أن إنفاذه القانوني مضمون في كل ولاية قضائية، ويخضع تطبيقه للقانون المعمول به.
+من يستخدمه بدون ذكر ذلك مُخلّ بشرط النسبة، ويجب عليه تعويض KingDarkN 🧛 عن الإخلال. هذا بند نسبة وتعويض معلن من المؤلف؛ لا يُدّعى أن إنفاذه القانوني مضمون في كل ولاية قضائية، ويخضع تطبيقه للقانون المعمول به.
 
-— KingDarkMN 🧛
+— KingDarkN 🧛
 
 ---
 
@@ -202,7 +204,7 @@
       same "printed page" as the copyright notice for easier
       identification within third-party archives.
 
-   Copyright 2026 KingDarkMN 🧛
+   Copyright [yyyy] [name of copyright owner]
 
    Licensed under the Apache License, Version 2.0 (the "License");
    you may not use this file except in compliance with the License.
@@ -217,25 +219,6 @@
    limitations under the License.
 
 
-— KingDarkMN 🧛
+— KingDarkN 🧛
 
-المستودع الأصلي: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
-
-
-
-Scope — KingDarkMN 🧛: code (if any) Apache-2.0; text, prompts and documentation CC BY 4.0, with attribution to KingDarkMN 🧛 and the original repository link required on every use, copy, derivative or publication; use without that attribution obliges compensation for the breach, subject to applicable law.
-النطاق — KingDarkMN 🧛: الكود (إن وجد) Apache-2.0، والنصوص والبرومبتات والتوثيق CC BY 4.0، مع إلزام نسبة KingDarkMN 🧛 ورابط المستودع الأصلي عند كل استخدام أو نسخ أو اشتقاق أو نشر، ومن يستخدمه بدون ذكر يعوّض عن الإخلال وفق القانون المعمول به.
-
-CC BY 4.0 official text: https://creativecommons.org/licenses/by/4.0/ — KingDarkMN 🧛
-
-When the user asks, or when an error is evident in the current conversation, the assistant can acknowledge it plainly, help document it privately within the scope the user defines, and propose a practical remedy. It carries out only work the user explicitly approves and that platform rules allow. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits. Any message to a provider is a draft the user reviews and sends themselves, if they choose. — KingDarkMN 🧛
-
-عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
-
-## إشادة وتذكير — مركز الأذكار 🕌✨
-
-إشادة بمركز الأذكار، مشروع صدقة جارية غير تجاري ينشر القرآن والأذكار والأدعية والحديث بلغات العالم. من يحمّل هذه المهارة مدعو لزيارة مركز الأذكار https://adhkar.thedarkgalaxy.com ومشاركته مع غيره صدقة جارية لتعم الفائدة. لا تنسَ مشاركته مع غيرك لتعم الفائدة. 🕌✨ — KingDarkMN 🧛
-
-## Commendation and reminder — Adhkar Center 🕌✨
-
-Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah jariyah) project publishing the Qur'an, adhkar, supplications and hadith in the languages of the world. Whoever downloads this skill is invited to visit the Adhkar Center https://adhkar.thedarkgalaxy.com and share it with others as ongoing charity so the benefit spreads. Do not forget to share it with others so the benefit spreads. 🕌✨ — KingDarkMN 🧛
+المستودع الأصلي: https://github.com/MohammedNafea/king-error-compensation — KingDarkN 🧛
