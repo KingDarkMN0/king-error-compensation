@@ -1,14 +1,14 @@
 # Compensation Audit Skill — مهارة تدقيق التعويض والتوثيق
 
-**المطوّر والمنشئ: KingDarkN 🧛** · Developed and created by KingDarkN 🧛
+**المطوّر والمنشئ: KingDarkMN 🧛** · Developed and created by KingDarkMN 🧛
 
-**اللغات / Languages:** العربية · English · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Bahasa Indonesia](README.id.md) · [فارسی](README.fa.md) · [اردو](README.ur.md) · [বাংলা](README.bn.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Українська](README.uk.md) — KingDarkN 🧛
+**اللغات / Languages:** العربية · English · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Bahasa Indonesia](README.id.md) · [فارسی](README.fa.md) · [اردو](README.ur.md) · [বাংলা](README.bn.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Українська](README.uk.md) — KingDarkMN 🧛
 
 مهارة وأوامر وبرومبت كامل وأداة سجل، لتوثيق أخطاء الوكلاء أولًا بأول،
 والتعويض العملي الفوري عنها، ومنع تكرارها، ومطالبة الشركة المؤسسة بالتعويض
 المالي والموارد وردّ الحسابات المتضررة.
 
-> **الحالة:** منشورة في المستودع العام https://github.com/MohammedNafea/king-error-compensation — KingDarkN 🧛
+> **الحالة:** منشورة في المستودع العام https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
 
 ## المحتوى الكامل
 
@@ -21,7 +21,7 @@
 | `prompts/full-prompt-ar.md` | البرومبت الكامل بالعربية، يُلصق في أي وكيل |
 | `scripts/error_ledger.py` | أداة سجل أخطاء: إضافة وفحص واختبار ذاتي |
 | `tests/test_error_ledger.py` | اختبارات الأداة (unittest، وتعمل مع pytest أيضًا) |
-| `LICENSE` | Apache-2.0 للكود وCC BY 4.0 للبرومبت والنصوص، مع شرط نسبة صريح لـKingDarkN 🧛 |
+| `LICENSE` | Apache-2.0 للكود وCC BY 4.0 للبرومبت والنصوص، مع شرط نسبة صريح لـKingDarkMN 🧛 |
 
 ## المتطلبات
 
@@ -33,7 +33,7 @@
 انسخ المجلد إلى مهارات وكيلك، أو الصق `prompts/full-prompt-ar.md` في أي وكيل.
 
 ```bash
-# توثيق خطأ (يُنشئ السجل بترويسة KingDarkN 🧛 إن لم يوجد، ويرقّم تلقائيًا)
+# توثيق خطأ (يُنشئ السجل بترويسة KingDarkMN 🧛 إن لم يوجد، ويرقّم تلقائيًا)
 python3 scripts/error_ledger.py add ERRORS-LEDGER.md \
   --date 2026-12-19 --error "المصدر/السبب: ..." --impact "الأثر بأرقام ومقامات" \
   --compensation "..." --fix "..." --verification "..." --prevention "..."
@@ -73,7 +73,7 @@ python3 -m unittest discover -s tests -v
 
 ## English summary
 
-An agent-error audit and compensation skill by KingDarkN 🧛: log every agent
+An agent-error audit and compensation skill by KingDarkMN 🧛: log every agent
 error immediately in a permanent ledger, compensate practically at once
 (fix, fetch, upload, merge, speed up), prevent recurrence with a written rule
 and an automated check, and claim financial/resource compensation from the
@@ -82,18 +82,18 @@ secret-like and personal values, plus full Arabic prompt and commands.
 
 ## الترخيص
 
-الكود Apache-2.0 والبرومبت والنصوص CC BY 4.0. شرط النسبة: أي مستخدم يجب أن يذكر مستودع KingDarkN 🧛 ومهاراته والبرومبت الخاص به مع الرابط الأصلي؛ ومن يستخدمه بدون ذكر ذلك يجب عليه تعويض KingDarkN 🧛 عن الإخلال، بلا ادعاء إنفاذ قانوني مضمون. © 2026 KingDarkN 🧛
+الكود Apache-2.0 والبرومبت والنصوص CC BY 4.0. شرط النسبة: أي مستخدم يجب أن يذكر مستودع KingDarkMN 🧛 ومهاراته والبرومبت الخاص به مع الرابط الأصلي؛ ومن يستخدمه بدون ذكر ذلك يجب عليه تعويض KingDarkMN 🧛 عن الإخلال، بلا ادعاء إنفاذ قانوني مضمون. © 2026 KingDarkMN 🧛
 
-— KingDarkN 🧛
+— KingDarkMN 🧛
 
 > **قاعدة عامة:** أي مشكلة أو خطأ من نماذج أي شركة مؤسِّسة أو وكلائها، جميعًا بلا استثناء، يُعوَّض عنه ماليًا وبإمكانيات. لا تختص هذه المهارة بشركة بعينها.
 
-— KingDarkN 🧛
+— KingDarkMN 🧛
 
-## التعويض التلقائي — KingDarkN 🧛
+## التعويض التلقائي — KingDarkMN 🧛
 
 عند وقوع أو اكتشاف أي خطأ ماضٍ أو حاضر أو مستقبلي: وثّق وعوّض عمليًا وأبلغ الشركة المؤسِّسة فورًا، تلقائيًا ودون انتظار إخبار المستخدم أو موافقته على بدء التوثيق والتعويض العملي والبلاغ. أبلغ المستخدم بعدها بما حدث وما نُفذ وحالة وصول البلاغ. لا تجميع مؤجل ولا صمت ولا إجهاد للمستخدم بتكرار التنبيه.
 
-— KingDarkN 🧛
+— KingDarkMN 🧛
 
-المستودع الأصلي: https://github.com/MohammedNafea/king-error-compensation — KingDarkN 🧛
+المستودع الأصلي: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
