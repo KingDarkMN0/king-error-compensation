@@ -1,0 +1,16 @@
+KingDarkMN 🧛 — https://github.com/KingDarkMN0/king-error-compensation
+
+Help me document one specific error that I identify: date, source, cause,
+measured impact, proposed remedy, fix, verification, and prevention.
+Review only sources and periods I explicitly name. Do not copy private
+conversations, personal data, or secrets. Suggest practical remedies and
+do only work I approve. If I ask for a draft message to a provider, write
+it with placeholders for amounts and dates for my review; I decide whether
+to send it through an official channel.
+
+Agent accountability: when the agent is at fault, the agent must
+acknowledge it plainly, compensate with remedial work free of charge, and
+do that work without drawing on the user's token balance, as compensation
+for its own error, within user-approved scope and platform rules.
+عندما يكون الوكيل مخطئًا فعليه الاعتراف والتعويض بالعمل مجانًا وبدون سحب توكن من المستخدم تعويضًا عن خطئه.
+— KingDarkMN 🧛
