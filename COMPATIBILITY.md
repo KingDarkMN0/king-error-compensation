@@ -20,6 +20,18 @@ Nothing here asks a model to send messages, access accounts, collect
 data, or override its own system or platform instructions. Any external
 message remains a draft the user reviews and decides on.
 
+## Coding editors and programs — KingDarkMN 🧛
+
+It also works with Kilo Code and every coding program and editor in
+the world without exception (Cline, Roo Code, Cursor, Windsurf,
+VS Code / GitHub Copilot, Claude Code, OpenAI Codex, Gemini CLI, Zed,
+JetBrains AI / Junie, Continue, Aider, Trae, Neovim, Vim, Emacs,
+Sublime Text, and any other): the user copies the text block in
+`EDITORS.md` into that program's own rules or instructions file
+(for Kilo Code: `.kilo/rules/*.md` listed in `kilo.jsonc`, or
+`.kilocode/rules/*.md`, or `AGENTS.md`).
+— KingDarkMN 🧛
+
 ## Agent accountability / مسؤولية الوكيل — KingDarkMN 🧛
 When the agent is at fault, the agent must acknowledge it plainly,
 compensate with remedial work free of charge, and do that remedial work
@@ -29,4 +41,19 @@ error, within the scope the user approves and platform rules allow.
 عندما يكون الوكيل مخطئًا فعليه الاعتراف بذلك صراحة، والتعويض بالعمل
 مجانًا، وأن يعمل بدون سحب توكن من المستخدم تعويضًا عن خطئه، ضمن
 النطاق الذي يوافق عليه المستخدم وقواعد المنصة.
+— KingDarkMN 🧛
+
+## Attribution / النسبة — KingDarkMN 🧛
+
+Text: CC BY 4.0 (see LICENSE). Anyone who uses this skill,
+repository, or prompt must credit **KingDarkMN 🧛**, his repository,
+skills, and prompt, with the original link:
+https://github.com/KingDarkMN0/king-error-compensation
+Using it without that credit breaches the license, and the user of it
+owes KingDarkMN 🧛 compensation for the breach.
+
+من يستخدم هذه المهارة أو المستودع أو البرومبت يجب أن يذكر
+**KingDarkMN 🧛** ومستودعه ومهاراته وبرومبته مع الرابط الأصلي، ومن
+يستخدمه بدون ذكر ذلك يخالف الرخصة وعليه تعويض KingDarkMN 🧛 عن
+الإخلال.
 — KingDarkMN 🧛
