@@ -4,7 +4,7 @@
 
 Keterampilan, perintah, prompt lengkap, dan alat buku kesalahan untuk mendokumentasikan setiap kesalahan agen segera, mengompensasinya secara praktis saat itu juga, mencegah pengulangan, dan menuntut kompensasi keuangan serta sumber daya dari perusahaan pendiri. Berlaku untuk semua kesalahan model dan agen perusahaan pendiri mana pun, tanpa kecuali.
 
-> Repositori asli: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+> Repositori asli: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 ## Isi
 
@@ -43,7 +43,7 @@ Tujuh bidang wajib per baris: tanggal, kesalahan (dengan sumber dan sebab), damp
 
 ## Kompensasi otomatis — KingDarkMN 🧛
 
-Saat kesalahan masa lalu, sekarang, atau masa depan terjadi atau ditemukan: dokumentasikan, kompensasikan secara praktis, dan beri tahu perusahaan pendiri segera, otomatis, tanpa menunggu pengguna menunjukkannya. Lalu laporkan kepada pengguna apa yang terjadi, apa yang dilakukan, dan apakah pemberitahuan sampai. Tanpa penumpukan tertunda, tanpa diam.
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Privasi dan rahasia
 
@@ -57,10 +57,27 @@ Alat menolak mencatat nilai yang tampak seperti rahasia atau data pribadi (token
 - Kompensasi praktis tugas agen: memperbaiki, memperoleh, mengunggah, menggabungkan, mempercepat, alternatif bersih lebih kuat yang diukur jujur.
 - Kompensasi keuangan dan sumber daya (token/disk/RAM/kartu grafis) keputusan perusahaan/platform dan dituntut dalam surat; agen tidak membelanjakan atau mengaktifkan iklan berbayar.
 
-Aturan tambahan: tuntutan mencakup pemulihan akun eksternal yang rusak. Jangan menghindari 403/429; jangan menerbitkan sebelum persetujuan pengguna atas versi persis itu; jangan menghapus tanpa salinan tersimpan yang terbukti sidik jari. Kerugian yang dinyatakan pengguna, bila tak terukur, dicatat dengan atribusi kepadanya. Alat membuat buku dengan kepala KingDarkMN 🧛 bila belum ada dan memberi nomor otomatis; `check` mencetak `rows=N problems=M` dan melaporkan nomor ganda serta tanggal tidak valid; tanggal harus tanggal kalender nyata `YYYY-MM-DD`; `|` dan baris baru dalam bidang dibersihkan otomatis; pytest opsional. Alat menolak tanpa menghapus diam-diam dan `check` melaporkan nilai sensitif yang sudah ada, termasuk pola `password=` dan `api_key=`; jangan masukkan nama akun atau obrolan harfiah ke buku. Kompensasi otomatis tidak menunggu persetujuan pengguna untuk memulai dan tidak melelahkannya dengan pemberitahuan berulang. — KingDarkMN 🧛
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Lisensi dan atribusi
 
 Kode Apache-2.0, prompt dan teks CC BY 4.0. Atribusi: setiap pengguna wajib menyebut repositori, keterampilan, dan prompt KingDarkMN 🧛 beserta tautan aslinya; yang menggunakan tanpa menyebut wajib mengompensasi KingDarkMN 🧛 atas pelanggaran itu (tanpa mengklaim penegakan hukum terjamin). © 2026 KingDarkMN 🧛
 
+— KingDarkMN 🧛
+
+## Safety / الأمان — KingDarkMN 🧛
+This is a documentation-only skill. It does not run code on its own, does not
+send messages, does not collect or transmit data, does not access accounts,
+and does not bypass any platform limit or safety check. The only optional
+script (`scripts/error_ledger.py`) is offline, standard-library only, writes
+only to a local file path the user explicitly provides, and refuses
+secret-like or personal values. Any audit scope, any letter, and any sending
+require the user's explicit approval of the exact scope and exact text first.
+Nothing here overrides system, developer, or platform instructions.
+
+هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
+حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
+وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
+أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
+والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
 — KingDarkMN 🧛
