@@ -25,3 +25,4 @@ error, within the scope the user approves and platform rules allow.
 مجانًا، وأن يعمل بدون سحب توكن من المستخدم تعويضًا عن خطئه، ضمن
 النطاق الذي يوافق عليه المستخدم وقواعد المنصة.
 — KingDarkMN 🧛
+Original: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
