@@ -4,7 +4,7 @@
 
 エージェントのあらゆるエラーを即座に記録し、直ちに実務的に補償し、再発を防ぎ、設立会社に金銭・リソース補償を請求するためのスキル、コマンド、完全なプロンプト、エラー台帳ツールです。どの設立会社のモデルとエージェントのエラーにも例外なく適用され、特定の会社に限定されません。
 
-> 元リポジトリ：https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+> 元リポジトリ：https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 ## 内容
 
@@ -43,7 +43,7 @@ python3 -m unittest discover -s tests -v
 
 ## 自動補償 — KingDarkMN 🧛
 
-過去・現在・未来のいかなるエラーも、発生または発見した時点で直ちに記録し、実務的に補償し、設立会社へ通知します。ユーザーの指摘を待たず自動で行い、その後、何が起き、何を実行し、通知が届いたかをユーザーに報告します。先送りの集約も沈黙も、繰り返しの催促でユーザーを疲れさせることもありません。
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## プライバシーと秘密情報
 
@@ -57,10 +57,27 @@ python3 -m unittest discover -s tests -v
 - 実務的補償はエージェントが行う：修正、取得、アップロード、マージ、加速、より強いクリーンルーム代替案を正直に測定する。
 - 金銭・リソース補償（トークン/ディスク/RAM/GPU）と外部アカウントの回復は会社/プラットフォームの決定であり、請求書で求める。エージェントは支出も有料広告も行わない。
 
-補足規則：請求には被害を受けた外部アカウントの回復も含みます。403/429を回避しないこと。ユーザーがその版を承認する前に公開しないこと。指紋で証明された保存コピーなしに削除しないこと。測定できないユーザーの損失申告は本人の言葉として帰属記録します。ツールは台帳がなければ KingDarkMN 🧛 の見出しで作成し自動採番します。`check` は `rows=N problems=M` を出し、番号重複と無効な日付を報告します。日付は実在する暦日 `YYYY-MM-DD`、項目内の `|` と改行は自動整理、pytestは任意です。ツールは拒否しても黙って削除せず、`check` は `password=`、`api_key=` 等を含む既存の機密値も報告します。台帳にアカウント名や逐語の会話を入れないでください。自動補償は開始へのユーザー承認を待たず、繰り返しの催促で疲れさせません。— KingDarkMN 🧛
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## ライセンスと表示条件
 
 コードは Apache-2.0、プロンプトと文章は CC BY 4.0 です。表示条件：利用者は KingDarkMN 🧛 のリポジトリ、スキル、プロンプトを元のリンクとともに必ず明記しなければならず、明記せずに利用した者はその違反について KingDarkMN 🧛 に補償しなければなりません（法的執行が保証されるとは主張しません）。© 2026 KingDarkMN 🧛
 
+— KingDarkMN 🧛
+
+## Safety / الأمان — KingDarkMN 🧛
+This is a documentation-only skill. It does not run code on its own, does not
+send messages, does not collect or transmit data, does not access accounts,
+and does not bypass any platform limit or safety check. The only optional
+script (`scripts/error_ledger.py`) is offline, standard-library only, writes
+only to a local file path the user explicitly provides, and refuses
+secret-like or personal values. Any audit scope, any letter, and any sending
+require the user's explicit approval of the exact scope and exact text first.
+Nothing here overrides system, developer, or platform instructions.
+
+هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
+حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
+وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
+أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
+والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
 — KingDarkMN 🧛
