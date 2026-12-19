@@ -1,4 +1,4 @@
-# Tests — المطوّر والمنشئ: KingDarkN 🧛
+# Tests — المطوّر والمنشئ: KingDarkMN 🧛
 # Runs with stdlib unittest (no pytest needed); pytest also discovers it.
 #   python3 -m unittest discover -s tests -v
 import contextlib, io, os, sys, tempfile, unittest
@@ -35,7 +35,7 @@ class TestAddCheck(LedgerCase):
     def test_header_fingerprint_and_numbering(self):
         self.add(error="a"); self.add(error="b")
         text = self.read()
-        self.assertIn("KingDarkN 🧛", text)
+        self.assertIn("KingDarkMN 🧛", text)
         self.assertIn("| 001 |", text); self.assertIn("| 002 |", text)
 
     def test_numbering_continues_from_existing_max(self):
@@ -48,7 +48,7 @@ class TestAddCheck(LedgerCase):
             f.write("old notes no header")  # also: no trailing newline
         self.add()
         text = self.read()
-        self.assertIn("KingDarkN 🧛", text)
+        self.assertIn("KingDarkMN 🧛", text)
         self.assertIn("old notes no header", text)
         rows, problems = el.check(self.p)
         self.assertEqual((len(rows), problems), (1, []))
