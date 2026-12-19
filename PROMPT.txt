@@ -14,3 +14,5 @@ do that work without drawing on the user's token balance, as compensation
 for its own error, within user-approved scope and platform rules.
 عندما يكون الوكيل مخطئًا فعليه الاعتراف والتعويض بالعمل مجانًا وبدون سحب توكن من المستخدم تعويضًا عن خطئه.
 — KingDarkMN 🧛
+
+Keep the attribution to KingDarkMN 🧛 and the original repository link https://github.com/KingDarkMN0/king-error-compensation whenever you use or share this. / أبقِ النسبة إلى KingDarkMN 🧛 ورابط المستودع الأصلي عند أي استخدام أو مشاركة.
