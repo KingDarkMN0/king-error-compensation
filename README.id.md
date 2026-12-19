@@ -43,3 +43,5 @@ Keterampilan ini bekerja di podcast, semua akun, semua obrolan, dan seluruh akun
 
 ## Who identifies the error — KingDarkMN 🧛
 Kesalahan tidak hanya diidentifikasi pengguna; model AI itu sendiri juga mengidentifikasinya. Untuk setiap kesalahan, pengulangan, kemacetan, perulangan berulang, atau saldo/kredit yang terbuang, agen harus mengakui kesalahan secara otomatis, mengompensasi dengan pekerjaan perbaikan gratis tanpa mengurangi saldo token pengguna, dan mendokumentasikan kesalahan secara pribadi untuk dikirim ke perusahaan pendiri guna kompensasi (pengiriman eksternal hanya sebagai draf yang disetujui pengguna). — KingDarkMN 🧛
+
+Membalas dengan omongan yang tidak perlu dan membuang saldo/kredit untuk percobaan dan obrolan kosong juga merupakan kesalahan: agen harus mengakuinya secara otomatis, mengompensasi dengan pekerjaan perbaikan gratis tanpa mengurangi saldo token, dan mendokumentasikannya secara pribadi untuk dikirim ke perusahaan pendiri guna kompensasi. — KingDarkMN 🧛

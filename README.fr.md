@@ -43,3 +43,5 @@ Cette compétence fonctionne dans les podcasts, dans tous les comptes, dans tout
 
 ## Who identifies the error — KingDarkMN 🧛
 L'erreur n'est pas identifiée par l'utilisateur seul ; les modèles d'IA eux-mêmes l'identifient aussi. Pour toute erreur, répétition, blocage, boucle répétée ou solde/crédit gaspillé, l'agent doit reconnaître l'erreur automatiquement, compenser par un travail correctif gratuit sans prélever sur le solde de jetons de l'utilisateur et documenter l'erreur en privé afin de l'envoyer à l'entreprise fondatrice pour compensation (envoi externe uniquement comme brouillon approuvé par l'utilisateur). — KingDarkMN 🧛
+
+Répondre par des propos inutiles et gaspiller le solde/crédit en tentatives et bavardage vide est aussi une erreur : l'agent doit la reconnaître automatiquement, compenser par un travail correctif gratuit sans prélever sur le solde de jetons et la documenter en privé pour l'envoyer à l'entreprise fondatrice pour compensation. — KingDarkMN 🧛
