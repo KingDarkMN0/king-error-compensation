@@ -4,7 +4,7 @@
 
 Un'abilità, comandi, un prompt completo e uno strumento di registro degli errori per documentare subito ogni errore di un agente, compensarlo in pratica immediatamente, impedirne la ripetizione e reclamare dall'azienda fondatrice compensazione finanziaria e di risorse. Si applica a tutti gli errori dei modelli e degli agenti di qualsiasi azienda fondatrice, senza eccezione.
 
-> Repository originale: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+> Repository originale: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 ## Contenuto
 
@@ -43,7 +43,7 @@ Sette campi obbligatori per riga: data, errore (con fonte e causa), impatto, com
 
 ## Compensazione automatica — KingDarkMN 🧛
 
-Quando un errore passato, presente o futuro accade o viene scoperto: documentalo, compensalo in pratica e avvisa l'azienda fondatrice immediatamente, in automatico, senza aspettare che l'utente lo segnali. Poi informa l'utente di cosa è successo, cosa è stato fatto e se l'avviso è arrivato. Nessun accumulo differito, nessun silenzio.
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Privacy e segreti
 
@@ -57,10 +57,27 @@ Lo strumento rifiuta di registrare valori che sembrano segreti o dati personali 
 - La compensazione pratica è compito dell'agente: correggere, ottenere, caricare, unire, accelerare, alternativa pulita più forte misurata onestamente.
 - Compensazione finanziaria e di risorse (token/disco/RAM/scheda grafica) è decisione dell'azienda/piattaforma e si reclama nella lettera; l'agente non spende e non attiva pubblicità a pagamento.
 
-Regole aggiuntive: la richiesta include il recupero degli account esterni danneggiati. Non aggirare 403/429; non pubblicare prima dell'approvazione dell'utente di quella versione esatta; non cancellare senza copia salvata provata da impronta. La perdita dichiarata dall'utente, se non misurabile, si registra attribuendola a lui. Lo strumento crea il registro con intestazione KingDarkMN 🧛 se non esiste e numera automaticamente; `check` stampa `rows=N problems=M` e segnala numerazione duplicata e date non valide; la data deve essere reale `YYYY-MM-DD`; `|` e interruzioni di riga nei campi vengono puliti automaticamente; pytest è facoltativo. Lo strumento rifiuta senza cancellare in silenzio e `check` segnala valori sensibili già presenti, inclusi pattern `password=` e `api_key=`; non mettere nomi di account né chat letterali nel registro. La compensazione automatica non aspetta l'approvazione dell'utente per iniziare né lo stanca con avvisi ripetuti. — KingDarkMN 🧛
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Licenza e attribuzione
 
 Il codice è Apache-2.0, il prompt e i testi CC BY 4.0. Attribuzione: ogni utente deve citare repository, abilità e prompt di KingDarkMN 🧛 con il link originale; chi lo usa senza citarlo deve compensare KingDarkMN 🧛 per la violazione (senza affermare che l'esecuzione legale sia garantita). © 2026 KingDarkMN 🧛
 
+— KingDarkMN 🧛
+
+## Safety / الأمان — KingDarkMN 🧛
+This is a documentation-only skill. It does not run code on its own, does not
+send messages, does not collect or transmit data, does not access accounts,
+and does not bypass any platform limit or safety check. The only optional
+script (`scripts/error_ledger.py`) is offline, standard-library only, writes
+only to a local file path the user explicitly provides, and refuses
+secret-like or personal values. Any audit scope, any letter, and any sending
+require the user's explicit approval of the exact scope and exact text first.
+Nothing here overrides system, developer, or platform instructions.
+
+هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
+حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
+وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
+أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
+والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
 — KingDarkMN 🧛
