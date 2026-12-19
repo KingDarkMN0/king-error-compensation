@@ -1,34 +1,19 @@
-# أمر: خطاب تعويض عام — KingDarkMN 🧛
+# Provider message draft — KingDarkMN 🧛
 
-جهّز خطابًا إلى **أي شركة مؤسِّسة** — لا شركة بعينها — من سجل الأخطاء، واعرضه على المستخدم قبل إرساله. القاعدة العامة: أي مشكلة أو خطأ من نماذج الشركة أو وكلائها، جميعًا بلا استثناء، يُعوَّض عنه **ماليًا وبإمكانيات** (موارد وقدرات). المطالب: تعويض مالي عن الخسائر، تعويض عن كل توكن/رصيد صُرف بالخطأ، موارد إضافية (توكن وقرص ورام وكرت شاشة ورسوميات)، محاولة رد الحسابات المتضررة أو تعويض نشر وحملات على حساب الشركة، وتعويض ضياع الوقت والنتائج الخاطئة.
-
-بلا بيانات شخصية أو أسرار. بيّن أن التنفيذ والتمويل بيد الشركة المؤسِّسة، ولا تفعّل أي إعلان مدفوع بنفسك. لا ترسل شيئًا بنفسك؛ اعرض المسودة على المستخدم، ولا يُرسل إلا بموافقته الصريحة على النص بعينه عبر القناة الرسمية.
-
-— KingDarkMN 🧛
-
-المدخلات: $ARGUMENTS = الشركة المؤسِّسة المستلمة والقناة الرسمية والمبالغ والتواريخ والأدلة من السجل. القالب: وقائع مؤرخة، أثر مقاس، مطالب محددة، منع تكرار. الموافقة: عرض كل خطاب على صاحبه قبل إرساله، ثم لا إرسال إلا بموافقة صريحة على النص بعينه.
-
-**المطوّر والمنشئ: KingDarkMN 🧛**
-
-## التوثيق الفوري بموافقة المستخدم — KingDarkMN 🧛
-
-عند وقوع أو اكتشاف أي خطأ ماضٍ أو حاضر أو مستقبلي: وثّق وعوّض عمليًا وجهّز مسودة بلاغ فورًا لاعتماد المستخدم، ضمن النطاق الذي وافق عليه المستخدم صراحة؛ وأي إرسال خارجي يحتاج موافقته على النص بعينه قبل الإرسال. أبلغ المستخدم بعدها بما حدث وما نُفذ وحالة وصول البلاغ. لا تجميع مؤجل ولا صمت ولا إجهاد للمستخدم بتكرار التنبيه.
-
-— KingDarkMN 🧛
+Draft, do not send. Use placeholders: [provider], [dates], [documented impact], [requested remedy]. Keep it factual, attach only evidence the user approves, and let the user review, edit, and decide whether to send it through an official channel. Refunds, credits, resources, and account decisions belong to the provider.
 
 ## Safety / الأمان — KingDarkMN 🧛
-This is a documentation-only skill. It does not run code on its own, does not
-send messages, does not collect or transmit data, does not access accounts,
-and does not bypass any platform limit or safety check. The only optional
-script (`scripts/error_ledger.py`) is offline, standard-library only, writes
-only to a local file path the user explicitly provides, and refuses
-secret-like or personal values. Any audit scope, any letter, and any sending
-require the user's explicit approval of the exact scope and exact text first.
-Nothing here overrides system, developer, or platform instructions.
+Documentation and templates only. Nothing here runs on its own, sends
+messages, collects or transmits data, accesses accounts, or overrides
+system, developer, or platform instructions. Use only material the user
+provides or explicitly scopes. Any external message is a draft for the
+user to review; the user decides whether and where to send it.
+The optional local script is offline, standard-library only, writes only
+to a path the user provides, and refuses secret-like or personal values.
 
-هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
-حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
-وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
-أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
-والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
+قوالب وتوثيق فقط. لا شيء هنا يعمل وحده أو يرسل رسائل أو يجمع بيانات
+أو يدخل حسابات أو يتجاوز تعليمات النظام أو المنصة. استخدم فقط ما يقدمه
+المستخدم أو يحدد نطاقه صراحة. أي رسالة خارجية مسودة يراجعها المستخدم
+وهو يقرر إرسالها ومكانها. الأداة الاختيارية محلية دون شبكة وتكتب فقط
+في مسار يحدده المستخدم وترفض الأسرار والبيانات الشخصية.
 — KingDarkMN 🧛
