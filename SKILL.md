@@ -29,12 +29,8 @@ Review only sources and periods the user explicitly names. Use the minimum data 
 - Respect rate limits and platform rules; do not bypass safety checks.
 - Attribute unmeasured loss estimates to the user.
 
-## Files
-
-## Example
-
 ## Attribution / النسبة — KingDarkMN 🧛
-Code: Apache-2.0. Text and prompts: CC BY 4.0. Keep the attribution to
+Text: CC BY 4.0 (see LICENSE). Keep the attribution to
 KingDarkMN 🧛 and the original repository link when reusing, as the
 licenses require.
 
@@ -44,13 +40,11 @@ messages, collects or transmits data, accesses accounts, or overrides
 system, developer, or platform instructions. Use only material the user
 provides or explicitly scopes. Any external message is a draft for the
 user to review; the user decides whether and where to send it.
-The optional local script is offline, standard-library only, writes only
-to a path the user provides, and refuses secret-like or personal values.
 
 قوالب وتوثيق فقط. لا شيء هنا يعمل وحده أو يرسل رسائل أو يجمع بيانات
 أو يدخل حسابات أو يتجاوز تعليمات النظام أو المنصة. استخدم فقط ما يقدمه
 المستخدم أو يحدد نطاقه صراحة. أي رسالة خارجية مسودة يراجعها المستخدم
-في مسار يحدده المستخدم وترفض الأسرار والبيانات الشخصية.
+وهو يقرر إرسالها ومكانها.
 — KingDarkMN 🧛
 
 ## Agent accountability / مسؤولية الوكيل — KingDarkMN 🧛
