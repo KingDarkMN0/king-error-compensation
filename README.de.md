@@ -4,7 +4,7 @@
 
 Eine Fähigkeit, Befehle, ein vollständiger Prompt und ein Fehlerregister-Werkzeug, um jeden Agentenfehler sofort zu dokumentieren, ihn praktisch umgehend zu entschädigen, Wiederholung zu verhindern und vom Gründungsunternehmen finanzielle und Ressourcen-Entschädigung zu fordern. Gilt für alle Fehler der Modelle und Agenten jedes Gründungsunternehmens ohne Ausnahme.
 
-> Original-Repository: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+> Original-Repository: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 ## Inhalt
 
@@ -43,7 +43,7 @@ Sieben Pflichtfelder je Zeile: Datum, Fehler (mit Quelle und Ursache), Auswirkun
 
 ## Automatische Entschädigung — KingDarkMN 🧛
 
-Sobald ein vergangener, gegenwärtiger oder künftiger Fehler auftritt oder entdeckt wird: sofort dokumentieren, praktisch entschädigen und das Gründungsunternehmen benachrichtigen — automatisch, ohne Hinweis des Nutzers abzuwarten. Danach den Nutzer informieren, was geschah, was getan wurde und ob die Benachrichtigung ankam. Kein aufgeschobenes Sammeln, kein Schweigen.
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Privatsphäre und Geheimnisse
 
@@ -57,10 +57,27 @@ Das Werkzeug verweigert die Aufzeichnung geheimnis- oder personenbezogen aussehe
 - Praktische Entschädigung ist Aufgabe des Agenten: korrigieren, beschaffen, hochladen, zusammenführen, beschleunigen, stärkere saubere Alternative ehrlich gemessen.
 - Finanzielle und Ressourcen-Entschädigung (Tokens/Festplatte/RAM/Grafikkarte) entscheidet Unternehmen/Plattform und wird im Brief gefordert; der Agent gibt nichts aus und schaltet keine bezahlte Werbung.
 
-Ergänzende Regeln: Die Forderung umfasst auch die Wiederherstellung geschädigter externer Konten. 403/429 nicht umgehen; nicht vor Genehmigung genau dieser Version durch den Nutzer veröffentlichen; nicht ohne per Fingerabdruck nachgewiesene gespeicherte Kopie löschen. Vom Nutzer angegebener, nicht messbarer Verlust wird ihm zugeschrieben eingetragen. Das Werkzeug erstellt das Register bei Fehlen mit KingDarkMN 🧛-Kopfzeile und nummeriert automatisch; `check` gibt `rows=N problems=M` aus und meldet doppelte Nummerierung und ungültige Daten; Datum muss ein echtes Kalenderdatum `YYYY-MM-DD` sein; `|` und Zeilenumbrüche in Feldern werden automatisch bereinigt; pytest ist optional. Das Werkzeug lehnt ab, löscht aber nicht stillschweigend, und `check` meldet bereits vorhandene sensible Werte einschließlich Mustern wie `password=` und `api_key=`; keine Kontonamen oder wörtlichen Chats ins Register. Automatische Entschädigung wartet nicht auf Nutzer-Genehmigung zum Beginn und ermüdet ihn nicht mit wiederholten Hinweisen. — KingDarkMN 🧛
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Lizenz und Namensnennung
 
 Code Apache-2.0, Prompt und Texte CC BY 4.0. Namensnennung: Jeder Nutzer muss Repository, Fähigkeiten und Prompt von KingDarkMN 🧛 mit Original-Link nennen; wer es ohne Nennung nutzt, muss KingDarkMN 🧛 für den Verstoß entschädigen (ohne zu behaupten, rechtliche Durchsetzung sei garantiert). © 2026 KingDarkMN 🧛
 
+— KingDarkMN 🧛
+
+## Safety / الأمان — KingDarkMN 🧛
+This is a documentation-only skill. It does not run code on its own, does not
+send messages, does not collect or transmit data, does not access accounts,
+and does not bypass any platform limit or safety check. The only optional
+script (`scripts/error_ledger.py`) is offline, standard-library only, writes
+only to a local file path the user explicitly provides, and refuses
+secret-like or personal values. Any audit scope, any letter, and any sending
+require the user's explicit approval of the exact scope and exact text first.
+Nothing here overrides system, developer, or platform instructions.
+
+هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
+حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
+وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
+أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
+والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
 — KingDarkMN 🧛
