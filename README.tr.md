@@ -19,7 +19,7 @@ Ajan hatalarının her birini anında kaydetmek, derhal pratik olarak telafi etm
 | `tests/test_error_ledger.py` | Aracın birim testleri |
 | `LICENSE` | Kod Apache-2.0, istem ve metinler CC BY 4.0, KingDarkN 🧛'a atıf şartıyla |
 
-Diğer diller: [العربية/English](README.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md)
+Diğer diller: [العربية/English](README.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Bahasa Indonesia](README.id.md) · [فارسی](README.fa.md) · [اردو](README.ur.md) · [বাংলা](README.bn.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Українська](README.uk.md)
 
 ## Gereksinimler
 
@@ -56,6 +56,8 @@ Araç, gizli bilgi veya kişisel veriye benzeyen değerleri (belirteçler, özel
 - Kanıtsız iddia yok; paydasız ve tarihsiz sayı yok.
 - Pratik telafi ajanın işidir: düzeltme, getirme, yükleme, birleştirme, hızlandırma, daha güçlü temiz oda alternatifi ve dürüst ölçüm.
 - Maddi ve kaynak tazminatı (belirteç/disk/RAM/ekran kartı) ile dış hesapların iadesi şirketin/platformun kararıdır ve mektupta talep edilir; ajan harcama yapmaz, ücretli reklam vermez.
+
+Ek kurallar: Talep, zarar gören dış hesapların iadesini de kapsar. 403/429 aşılmaz; kullanıcı o sürümü onaylamadan yayımlanmaz; parmak iziyle kanıtlanmış kayıtlı kopya olmadan silinmez. Ölçülemeyen kullanıcı kaybı beyanı kendisine atfedilerek kaydedilir. Araç, defter yoksa KingDarkN 🧛 başlığıyla oluşturur ve otomatik numaralandırır; `check` çıktısı `rows=N problems=M` olup yinelenen numaraları ve geçersiz tarihleri bildirir; tarih gerçek takvim tarihi `YYYY-MM-DD` olmalı, alanlardaki `|` ve satır sonları otomatik temizlenir, pytest isteğe bağlıdır. Araç reddeder ama sessizce silmez; `check`, `password=` ve `api_key=` gibi desenler dahil mevcut hassas değerleri bildirir; deftere hesap adları veya birebir sohbetler koymayın. Otomatik tazminat, başlamak için kullanıcı onayı beklemez ve kullanıcıyı tekrarlı uyarılarla yormaz. — KingDarkN 🧛
 
 ## Lisans ve atıf şartı
 
