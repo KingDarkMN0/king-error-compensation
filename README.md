@@ -2,7 +2,6 @@
 
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
 
-Documentation templates and an optional offline ledger helper for recording
 an agent error the user identifies, its measured impact, a proposed remedy,
 and prevention steps. Arabic example prompt included.
 
@@ -13,19 +12,9 @@ Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation �
 
 ## Contents
 - `SKILL.md` — template and limits
-- `commands/` — log one error, user-scoped review, provider-message draft
-- `prompts/full-prompt-ar.md` — Arabic example prompt
-- `scripts/error_ledger.py` — offline, standard-library-only helper
-- `tests/` — unit tests
 - `SECURITY.md`, `LICENSE`
 
 ## Usage
-```bash
-python3 scripts/error_ledger.py add ERRORS-LEDGER.md --date 2026-12-19 --error "source/cause: ..." --impact "..." --compensation "..." --fix "..." --verification "..." --prevention "..."
-python3 scripts/error_ledger.py check ERRORS-LEDGER.md
-python3 scripts/error_ledger.py --selftest
-python3 -m unittest discover -s tests -v
-```
 The helper refuses secret-like or personal values. Review a ledger yourself before sharing it anywhere.
 
 ## License and attribution — KingDarkMN 🧛
@@ -45,7 +34,6 @@ to a path the user provides, and refuses secret-like or personal values.
 قوالب وتوثيق فقط. لا شيء هنا يعمل وحده أو يرسل رسائل أو يجمع بيانات
 أو يدخل حسابات أو يتجاوز تعليمات النظام أو المنصة. استخدم فقط ما يقدمه
 المستخدم أو يحدد نطاقه صراحة. أي رسالة خارجية مسودة يراجعها المستخدم
-وهو يقرر إرسالها ومكانها. الأداة الاختيارية محلية دون شبكة وتكتب فقط
 في مسار يحدده المستخدم وترفض الأسرار والبيانات الشخصية.
 — KingDarkMN 🧛
 
