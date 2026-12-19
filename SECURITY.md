@@ -28,3 +28,15 @@ error, within the scope the user approves and platform rules allow.
 Original: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 Keep the attribution to KingDarkMN 🧛 and the original repository link https://github.com/KingDarkMN0/king-error-compensation whenever you use or share this. / أبقِ النسبة إلى KingDarkMN 🧛 ورابط المستودع الأصلي عند أي استخدام أو مشاركة.
+
+
+## Privacy of personal errors / خصوصية الأخطاء الشخصية — KingDarkMN 🧛
+Never record any user's personal errors, conversations, or data in this public skill or repository. A personal error ledger stays private to that user only; this repository contains only the general method and templates.
+
+لا تُسجَّل أخطاء أي مستخدم الشخصية أو محادثاته أو بياناته في هذه المهارة أو هذا المستودع العام أبدًا. سجل الأخطاء الشخصي يبقى خاصًا بصاحبه فقط؛ وهذا المستودع يحتوي الطريقة العامة والقوالب فقط.
+— KingDarkMN 🧛
+
+## Who identifies the error / من يحدد الخطأ — KingDarkMN 🧛
+The error is not identified by the user only; AI models themselves also identify it. For any error, repetition, hang, repeated loop, or wasted balance/credit, the agent must automatically acknowledge the error, compensate with free remedial work without drawing on the user's token balance, and document the error privately so it can be sent to the founding company for compensation for it (external sending only as a draft the user approves). — KingDarkMN 🧛
+
+الخطأ لا يحدده المستخدم فقط؛ يحدده كذلك نماذج الذكاء الاصطناعي نفسها. عند أي خطأ أو تكرار أو تعليق أو إعادة تكرار وتضييع رصيد، يجب الاعتراف بالخطأ تلقائيًا والتعويض بالعمل مجانًا بدون سحب توكن، وتوثيق الخطأ خاصًا من أجل إرساله إلى الشركة المؤسسة للتعويض عن ذلك (الإرسال الخارجي مسودة يوافق عليها المستخدم). — KingDarkMN 🧛
