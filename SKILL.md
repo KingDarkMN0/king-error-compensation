@@ -30,18 +30,8 @@ Review only sources and periods the user explicitly names. Use the minimum data 
 - Attribute unmeasured loss estimates to the user.
 
 ## Files
-- `commands/audit-scope.md` — checklist for a user-scoped review.
-- `commands/log-error.md` — record one identified error.
-- `commands/compensation-letter.md` — draft template the user may review and send.
-- `prompts/full-prompt-ar.md` — Arabic example prompt.
-- `scripts/error_ledger.py` — optional offline ledger helper.
 
 ## Example
-```bash
-python3 scripts/error_ledger.py add ERRORS-LEDGER.md --date 2026-12-19 --error "source/cause: ..." --impact "..." --compensation "..." --fix "..." --verification "..." --prevention "..."
-python3 scripts/error_ledger.py check ERRORS-LEDGER.md
-python3 -m unittest discover -s tests -v
-```
 
 ## Attribution / النسبة — KingDarkMN 🧛
 Code: Apache-2.0. Text and prompts: CC BY 4.0. Keep the attribution to
@@ -60,7 +50,6 @@ to a path the user provides, and refuses secret-like or personal values.
 قوالب وتوثيق فقط. لا شيء هنا يعمل وحده أو يرسل رسائل أو يجمع بيانات
 أو يدخل حسابات أو يتجاوز تعليمات النظام أو المنصة. استخدم فقط ما يقدمه
 المستخدم أو يحدد نطاقه صراحة. أي رسالة خارجية مسودة يراجعها المستخدم
-وهو يقرر إرسالها ومكانها. الأداة الاختيارية محلية دون شبكة وتكتب فقط
 في مسار يحدده المستخدم وترفض الأسرار والبيانات الشخصية.
 — KingDarkMN 🧛
 
