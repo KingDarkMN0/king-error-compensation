@@ -1,10 +1,10 @@
 # 보상 감사 스킬 — Compensation Audit Skill
 
-**개발자 및 제작자: KingDarkN 🧛**
+**개발자 및 제작자: KingDarkMN 🧛**
 
 에이전트의 모든 오류를 즉시 기록하고, 곧바로 실질적으로 보상하며, 재발을 방지하고, 설립 회사에 금전·자원 보상을 청구하기 위한 스킬, 명령, 완전한 프롬프트, 오류 대장 도구입니다. 어떤 설립 회사의 모델과 에이전트 오류에도 예외 없이 적용됩니다.
 
-> 원본 저장소: https://github.com/MohammedNafea/king-error-compensation — KingDarkN 🧛
+> 원본 저장소: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
 
 ## 내용
 
@@ -17,7 +17,7 @@
 | `prompts/full-prompt-ar.md` | 아랍어 완전 프롬프트, 어떤 에이전트에도 붙여넣기 가능 |
 | `scripts/error_ledger.py` | 오류 대장 도구: 추가, 검사, 자체 테스트 |
 | `tests/test_error_ledger.py` | 도구의 단위 테스트 |
-| `LICENSE` | 코드는 Apache-2.0, 프롬프트와 글은 CC BY 4.0, KingDarkN 🧛 표시 조건 포함 |
+| `LICENSE` | 코드는 Apache-2.0, 프롬프트와 글은 CC BY 4.0, KingDarkMN 🧛 표시 조건 포함 |
 
 다른 언어: [العربية/English](README.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Bahasa Indonesia](README.id.md) · [فارسی](README.fa.md) · [اردو](README.ur.md) · [বাংলা](README.bn.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Українська](README.uk.md)
 
@@ -41,7 +41,7 @@ python3 -m unittest discover -s tests -v
 
 행마다 필수 7개 항목: 날짜, 오류(출처와 원인 포함), 영향, 보상, 수정, 검증, 재발 방지.
 
-## 자동 보상 — KingDarkN 🧛
+## 자동 보상 — KingDarkMN 🧛
 
 과거·현재·미래의 어떤 오류든 발생하거나 발견되면 즉시 기록하고 실질적으로 보상하며 설립 회사에 알립니다. 사용자가 지적하기를 기다리지 않고 자동으로 수행한 뒤, 무슨 일이 있었고 무엇을 했으며 알림이 도착했는지 사용자에게 보고합니다. 미뤄 쌓지 않고, 침묵하지 않습니다.
 
@@ -57,10 +57,10 @@ python3 -m unittest discover -s tests -v
 - 실질 보상은 에이전트의 일: 수정, 확보, 업로드, 병합, 가속, 정직하게 측정한 더 강한 클린룸 대안.
 - 금전·자원 보상(토큰/디스크/RAM/그래픽 카드)과 외부 계정 복구는 회사/플랫폼의 결정이며 청구서로 요구합니다. 에이전트는 지출하거나 유료 광고를 켜지 않습니다.
 
-추가 규칙: 청구에는 손상된 외부 계정의 복구도 포함됩니다. 403/429를 우회하지 말고, 사용자가 그 버전을 승인하기 전에 게시하지 말며, 지문으로 증명된 저장 사본 없이 삭제하지 마세요. 측정할 수 없는 사용자 신고 손실은 본인에게 귀속시켜 기록합니다. 도구는 대장이 없으면 KingDarkN 🧛 머리글로 만들고 자동 번호를 매깁니다. `check`는 `rows=N problems=M`을 출력하고 중복 번호와 잘못된 날짜를 알립니다. 날짜는 실제 달력 날짜 `YYYY-MM-DD`여야 하고, 항목 안의 `|`와 줄바꿈은 자동 정리되며, pytest는 선택입니다. 도구는 거부하되 조용히 삭제하지 않고, `check`는 `password=`, `api_key=` 패턴을 포함해 이미 있는 민감한 값도 알립니다. 대장에 계정 이름이나 그대로 대화를 넣지 마세요. 자동 보상은 시작에 대한 사용자 승인을 기다리지 않고 반복 알림으로 지치게 하지 않습니다. — KingDarkN 🧛
+추가 규칙: 청구에는 손상된 외부 계정의 복구도 포함됩니다. 403/429를 우회하지 말고, 사용자가 그 버전을 승인하기 전에 게시하지 말며, 지문으로 증명된 저장 사본 없이 삭제하지 마세요. 측정할 수 없는 사용자 신고 손실은 본인에게 귀속시켜 기록합니다. 도구는 대장이 없으면 KingDarkMN 🧛 머리글로 만들고 자동 번호를 매깁니다. `check`는 `rows=N problems=M`을 출력하고 중복 번호와 잘못된 날짜를 알립니다. 날짜는 실제 달력 날짜 `YYYY-MM-DD`여야 하고, 항목 안의 `|`와 줄바꿈은 자동 정리되며, pytest는 선택입니다. 도구는 거부하되 조용히 삭제하지 않고, `check`는 `password=`, `api_key=` 패턴을 포함해 이미 있는 민감한 값도 알립니다. 대장에 계정 이름이나 그대로 대화를 넣지 마세요. 자동 보상은 시작에 대한 사용자 승인을 기다리지 않고 반복 알림으로 지치게 하지 않습니다. — KingDarkMN 🧛
 
 ## 라이선스와 표시 조건
 
-코드는 Apache-2.0, 프롬프트와 글은 CC BY 4.0입니다. 표시 조건: 모든 사용자는 KingDarkN 🧛의 저장소, 스킬, 프롬프트를 원본 링크와 함께 반드시 밝혀야 하며, 밝히지 않고 사용한 사람은 그 위반에 대해 KingDarkN 🧛에게 보상해야 합니다(법적 집행이 보장된다고 주장하지 않습니다). © 2026 KingDarkN 🧛
+코드는 Apache-2.0, 프롬프트와 글은 CC BY 4.0입니다. 표시 조건: 모든 사용자는 KingDarkMN 🧛의 저장소, 스킬, 프롬프트를 원본 링크와 함께 반드시 밝혀야 하며, 밝히지 않고 사용한 사람은 그 위반에 대해 KingDarkMN 🧛에게 보상해야 합니다(법적 집행이 보장된다고 주장하지 않습니다). © 2026 KingDarkMN 🧛
 
-— KingDarkN 🧛
+— KingDarkMN 🧛
