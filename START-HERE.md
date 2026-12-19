@@ -44,6 +44,10 @@ https://github.com/KingDarkMN0/king-error-compensation (ملف START-HERE.md).
 شخصية أو أسرارًا. احفظ نسبة العمل إلى KingDarkMN 🧛 ورابط المستودع الأصلي.
 ```
 
+For Kilo Code and every coding editor or program, see `EDITORS.md`:
+the user copies its text block into that program's rules file.
+— KingDarkMN 🧛
+
 ## Rules the model applies / القواعد — KingDarkMN 🧛
 
 1. **Acknowledge / الاعتراف:** When the agent is at fault, say so plainly,

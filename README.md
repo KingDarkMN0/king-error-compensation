@@ -10,9 +10,13 @@ identifies, its measured impact, a proposed remedy, and prevention steps.
 
 Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
+Languages / اللغات: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
+
 ## Contents
 - `START-HERE.md` — plain-text activation any AI model can learn and apply directly
 - `SKILL.md` — template and limits
+- `EDITORS.md` — Kilo Code and every coding editor/program, text only
+- `COMPATIBILITY.md`, `PROMPT.txt`
 - `SECURITY.md`, `LICENSE`
 
 ## Usage
@@ -48,4 +52,19 @@ error, within the scope the user approves and platform rules allow.
 عندما يكون الوكيل مخطئًا فعليه الاعتراف بذلك صراحة، والتعويض بالعمل
 مجانًا، وأن يعمل بدون سحب توكن من المستخدم تعويضًا عن خطئه، ضمن
 النطاق الذي يوافق عليه المستخدم وقواعد المنصة.
+— KingDarkMN 🧛
+
+## Attribution / النسبة — KingDarkMN 🧛
+
+Text: CC BY 4.0 (see LICENSE). Anyone who uses this skill,
+repository, or prompt must credit **KingDarkMN 🧛**, his repository,
+skills, and prompt, with the original link:
+https://github.com/KingDarkMN0/king-error-compensation
+Using it without that credit breaches the license, and the user of it
+owes KingDarkMN 🧛 compensation for the breach.
+
+من يستخدم هذه المهارة أو المستودع أو البرومبت يجب أن يذكر
+**KingDarkMN 🧛** ومستودعه ومهاراته وبرومبته مع الرابط الأصلي، ومن
+يستخدمه بدون ذكر ذلك يخالف الرخصة وعليه تعويض KingDarkMN 🧛 عن
+الإخلال.
 — KingDarkMN 🧛
