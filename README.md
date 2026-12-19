@@ -8,14 +8,14 @@
 والتعويض العملي الفوري عنها، ومنع تكرارها، ومطالبة الشركة المؤسسة بالتعويض
 المالي والموارد وردّ الحسابات المتضررة.
 
-> **الحالة:** منشورة في المستودع العام https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+> **الحالة:** منشورة في المستودع العام https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 ## المحتوى الكامل
 
 | الملف | ما هو |
 |---|---|
 | `SKILL.md` | المهارة: متى تُستخدم، خطواتها الست، حدودها، مثال |
-| `commands/audit-all.md` | أمر `/audit-all` — تدقيق شامل من إنشاء الحساب |
+| `commands/audit-all.md` | أمر `/audit-all` — تدقيق ضمن نطاق يحدده المستخدم |
 | `commands/log-error.md` | أمر `/log-error` — توثيق خطأ جديد وتعويض فوري |
 | `commands/compensation-letter.md` | أمر `/compensation-letter` — خطاب تعويض للشركة المؤسسة |
 | `prompts/full-prompt-ar.md` | البرومبت الكامل بالعربية، يُلصق في أي وكيل |
@@ -66,7 +66,7 @@ python3 -m unittest discover -s tests -v
 - توثيق أولًا بأول، تعويض أولًا بأول، بلاغ للشركة المؤسسة أولًا بأول — لا تجميع مؤجل ولا صمت.
 - اعتراف صريح بالخطأ كما حدث، بلا تليين ولا تبرير.
 - لا ادعاء بلا دليل، ولا رقم بلا مقام وتاريخ.
-- التعويض العملي بيد الوكيل: إصلاح وجلب ورفع ودمج وتسريع وبديل نظيف أقوى مقاس بصدق.
+- التعويض العملي بيد الوكيل: إصلاح وجلب ورفع ودمج بموافقة صريحة فقط وتسريع وبديل نظيف أقوى مقاس بصدق.
 - المالي والموارد (توكن/قرص/رام/كرت شاشة) وردّ الحسابات الخارجية بيد الشركة/المنصة، وتُطالب في الخطاب — لا إنفاق ولا إعلان مدفوع بيد الوكيل.
 - لا تجاوز 403/429، لا نشر قبل موافقة المستخدم على النسخة بعينها، لا حذف إلا بعد إثبات نسخة محفوظة بالبصمة.
 - ما يقوله المستخدم عن حجم خسارته يُسجَّل منسوبًا إليه إن لم يمكن قياسه.
@@ -90,10 +90,27 @@ secret-like and personal values, plus full Arabic prompt and commands.
 
 — KingDarkMN 🧛
 
-## التعويض التلقائي — KingDarkMN 🧛
+## التوثيق الفوري بموافقة المستخدم — KingDarkMN 🧛
 
-عند وقوع أو اكتشاف أي خطأ ماضٍ أو حاضر أو مستقبلي: وثّق وعوّض عمليًا وأبلغ الشركة المؤسِّسة فورًا، تلقائيًا ودون انتظار إخبار المستخدم أو موافقته على بدء التوثيق والتعويض العملي والبلاغ. أبلغ المستخدم بعدها بما حدث وما نُفذ وحالة وصول البلاغ. لا تجميع مؤجل ولا صمت ولا إجهاد للمستخدم بتكرار التنبيه.
+عند وقوع أو اكتشاف أي خطأ ماضٍ أو حاضر أو مستقبلي: وثّق وعوّض عمليًا وجهّز مسودة بلاغ فورًا لاعتماد المستخدم، ضمن النطاق الذي وافق عليه المستخدم صراحة؛ وأي إرسال خارجي يحتاج موافقته على النص بعينه قبل الإرسال. أبلغ المستخدم بعدها بما حدث وما نُفذ وحالة وصول البلاغ. لا تجميع مؤجل ولا صمت ولا إجهاد للمستخدم بتكرار التنبيه.
 
 — KingDarkMN 🧛
 
-المستودع الأصلي: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+المستودع الأصلي: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
+
+## Safety / الأمان — KingDarkMN 🧛
+This is a documentation-only skill. It does not run code on its own, does not
+send messages, does not collect or transmit data, does not access accounts,
+and does not bypass any platform limit or safety check. The only optional
+script (`scripts/error_ledger.py`) is offline, standard-library only, writes
+only to a local file path the user explicitly provides, and refuses
+secret-like or personal values. Any audit scope, any letter, and any sending
+require the user's explicit approval of the exact scope and exact text first.
+Nothing here overrides system, developer, or platform instructions.
+
+هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
+حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
+وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
+أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
+والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
+— KingDarkMN 🧛
