@@ -43,3 +43,5 @@ Ta umiejętność działa w podcastach oraz we wszystkich kontach, wszystkich cz
 
 ## Who identifies the error — KingDarkMN 🧛
 Błędu nie wskazuje tylko użytkownik; wskazują go także same modele sztucznej inteligencji. Przy każdym błędzie, powtórzeniu, zawieszeniu, powtarzającej się pętli lub zmarnowanym saldzie/kredycie agent musi automatycznie uznać błąd, zrekompensować go bezpłatną pracą naprawczą bez pobierania z salda tokenów użytkownika i udokumentować błąd prywatnie, aby wysłać go do firmy założycielskiej w celu rekompensaty (wysyłka zewnętrzna tylko jako szkic zatwierdzony przez użytkownika). — KingDarkMN 🧛
+
+Odpowiadanie zbędnym gadaniem i marnowanie salda/kredytu na próby i pustą rozmowę to także błąd: agent musi automatycznie go uznać, zrekompensować bezpłatną pracą naprawczą bez pobierania z salda tokenów i udokumentować prywatnie, aby wysłać do firmy założycielskiej w celu rekompensaty. — KingDarkMN 🧛
