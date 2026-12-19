@@ -1,79 +1,76 @@
 ---
 name: compensation-audit-kingdarkmn
-description: تدقيق أخطاء الوكلاء وتوثيقها أولًا بأول والتعويض العملي الفوري عنها ومنع تكرارها ومطالبة الشركة المؤسسة بالتعويض. استخدمها عند أي خطأ وكيل أو خسارة وقت/رصيد/توكن أو حساب متضرر. (agent error audit, compensation, error ledger)
+description: A documentation template for recording an agent error the user identifies, its impact, a proposed remedy, and prevention steps. (error ledger, incident notes)
 metadata:
   author: "KingDarkMN 🧛"
 ---
 
-# مهارة تدقيق التعويض والتوثيق
+# Error Ledger Template — KingDarkMN 🧛
 
-**المطوّر والمنشئ: KingDarkMN 🧛**
+**Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
+Original: https://github.com/KingDarkMN0/king-error-compensation
 
-## متى تُستخدم
-- أي خطأ وكيل: نتيجة خاطئة، ادعاء بلا تحقق، عمل عالق بلا إبلاغ، بطاقة إذن رغم أمر API، جلب ناقص، حذف أو نسيان وثائق، ضرر لحساب خارجي.
-- مطالبة المستخدم بالتعويض عن وقت أو رصيد أو توكن أو حساب.
+## When to use
+When the user asks to record a specific error or loss and plan a remedy.
 
-## الخطوات
-1. **اعترف صراحة** بالخطأ كما حدث، بلا تليين ولا تبرير.
-2. **وثّق فورًا** في سجل أخطاء دائم: التاريخ، المصدر، ما حدث، السبب، الأثر بأرقام ومقامات، التعويض، الإصلاح، التحقق، منع التكرار. استخدم `scripts/error_ledger.py add`.
-3. **اقترح تعويضًا عمليًا** بما بيدك: إصلاح، جلب الناقص، رفع ودمج بموافقة صريحة فقط، تسريع، بديل نظيف أقوى مقاس بصدق.
-4. **جهّز مسودة بلاغ للشركة المؤسسة ليعتمدها المستخدم قبل أي إرسال** عند كل خطأ جديد أو دفعة أخطاء عبر المسار الرسمي، بلا بيانات شخصية أو أسرار، وأبلغ المستخدم بحالة الوصول.
-5. **امنع التكرار** بقاعدة مكتوبة وفحص آلي يفشل بصوت عالٍ عند غيابها.
-6. **تحقق** قبل ادعاء الإكمال: دليل قابل للفحص، أرقام بمقاماتها وتاريخها، مراجعة مستقلة للعمل الكبير.
+## Steps, within the user's stated scope
+1. State plainly what happened, based on evidence the user provides or approves reviewing.
+2. Record date, source, cause, measured impact, proposed remedy, fix, verification, and prevention in a local ledger.
+3. Suggest practical remedies; carry out only work the user approves and that is otherwise permitted.
+4. If the user wants to contact a provider, draft a factual message with placeholders for amounts and dates. The user reviews and sends it through an official channel if they choose.
+5. Verify results with checkable evidence and report numbers with denominators and dates.
 
-## التدقيق الشامل
-راجع فقط ما يحدده المستخدم صراحة في نطاق مكتوب (فترة ومصادر بعينها)، بأقل بيانات لازمة، ودون نسخ محادثات أو بيانات شخصية أو أسرار. وثّق كل خطأ وتنبيه وحظر وسببه وأثره.
+## Scope
+Review only sources and periods the user explicitly names. Use the minimum data needed. Do not copy private conversations, personal data, or secrets into the ledger.
 
-## الحدود
-- لا إنفاق ولا إعلان مدفوع ولا دفع بيد الوكيل؛ المالي والموارد ورد الحسابات الخارجية بيد الشركة/المنصة، وتُطالب في الخطاب.
-- لا بيانات شخصية أو أسرار أو محادثات حرفية في السجل أو الخطاب أو المستودعات.
-- لا تجاوز 403/429، لا نشر قبل موافقة المستخدم على النسخة بعينها، لا حذف إلا بعد إثبات نسخة محفوظة بالبصمة.
-- ما يقوله المستخدم عن حجم خسارته يُسجل منسوبًا إليه إن لم يمكن قياسه.
+## Limits
+- No spending, paid advertising, or payment by the agent.
+- Provider decisions about refunds, credits, resources, or account restoration belong to that provider.
+- Respect rate limits and platform rules; do not bypass safety checks.
+- Attribute unmeasured loss estimates to the user.
 
-## الأوامر المرافقة
-- `commands/audit-all.md` — تدقيق ضمن نطاق يحدده المستخدم.
-- `commands/log-error.md` — توثيق خطأ جديد والتعويض الفوري.
-- `commands/compensation-letter.md` — خطاب تعويض للشركة المؤسسة.
+## Files
+- `commands/audit-scope.md` — checklist for a user-scoped review.
+- `commands/log-error.md` — record one identified error.
+- `commands/compensation-letter.md` — draft template the user may review and send.
+- `prompts/full-prompt-ar.md` — Arabic example prompt.
+- `scripts/error_ledger.py` — optional offline ledger helper.
 
-## مثال
+## Example
 ```bash
-python3 scripts/error_ledger.py add ERRORS-LEDGER.md --date 2026-12-19 --error "المصدر/السبب: ..." --impact "..." --compensation "..." --fix "..." --verification "..." --prevention "..."
+python3 scripts/error_ledger.py add ERRORS-LEDGER.md --date 2026-12-19 --error "source/cause: ..." --impact "..." --compensation "..." --fix "..." --verification "..." --prevention "..."
 python3 scripts/error_ledger.py check ERRORS-LEDGER.md
-python3 -m unittest discover -s tests -v   # بلا pytest، مكتبة قياسية فقط
+python3 -m unittest discover -s tests -v
 ```
-الأداة ترفض أي قيمة تشبه سرًّا أو بيانات شخصية، وتتحقق من التاريخ تقويميًا.
 
-— KingDarkMN 🧛
-
-> **قاعدة عامة:** أي مشكلة أو خطأ من نماذج أي شركة مؤسِّسة أو وكلائها، جميعًا بلا استثناء، يُعوَّض عنه ماليًا وبإمكانيات. لا تختص هذه المهارة بشركة بعينها.
-
-— KingDarkMN 🧛
-
-## التوثيق الفوري بموافقة المستخدم — KingDarkMN 🧛
-
-عند وقوع أو اكتشاف أي خطأ ماضٍ أو حاضر أو مستقبلي: وثّق وعوّض عمليًا وجهّز مسودة بلاغ فورًا لاعتماد المستخدم، ضمن النطاق الذي وافق عليه المستخدم صراحة؛ وأي إرسال خارجي يحتاج موافقته على النص بعينه قبل الإرسال. أبلغ المستخدم بعدها بما حدث وما نُفذ وحالة وصول البلاغ. لا تجميع مؤجل ولا صمت ولا إجهاد للمستخدم بتكرار التنبيه.
-
-— KingDarkMN 🧛
-
-## النسبة والترخيص — KingDarkMN 🧛
-
-الكود Apache-2.0 والبرومبت والنصوص CC BY 4.0. أي استخدام يجب أن يذكر مستودع KingDarkMN 🧛 ومهاراته والبرومبت الخاص به مع رابط المستودع الأصلي https://github.com/KingDarkMN0/king-error-compensation واسم KingDarkMN 🧛 كمطوّر ومنشئ؛ ومن يستخدمه بلا ذكر يجب عليه تعويض KingDarkMN 🧛 عن الإخلال بشرط النسبة.
-
-— KingDarkMN 🧛
+## Attribution / النسبة — KingDarkMN 🧛
+Code: Apache-2.0. Text and prompts: CC BY 4.0. Keep the attribution to
+KingDarkMN 🧛 and the original repository link when reusing, as the
+licenses require.
 
 ## Safety / الأمان — KingDarkMN 🧛
-This is a documentation-only skill. It does not run code on its own, does not
-send messages, does not collect or transmit data, does not access accounts,
-and does not bypass any platform limit or safety check. The only optional
-script (`scripts/error_ledger.py`) is offline, standard-library only, writes
-only to a local file path the user explicitly provides, and refuses
-secret-like or personal values. Any audit scope, any letter, and any sending
-require the user's explicit approval of the exact scope and exact text first.
-Nothing here overrides system, developer, or platform instructions.
+Documentation and templates only. Nothing here runs on its own, sends
+messages, collects or transmits data, accesses accounts, or overrides
+system, developer, or platform instructions. Use only material the user
+provides or explicitly scopes. Any external message is a draft for the
+user to review; the user decides whether and where to send it.
+The optional local script is offline, standard-library only, writes only
+to a path the user provides, and refuses secret-like or personal values.
 
-هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
-حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
-وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
-أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
-والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
+قوالب وتوثيق فقط. لا شيء هنا يعمل وحده أو يرسل رسائل أو يجمع بيانات
+أو يدخل حسابات أو يتجاوز تعليمات النظام أو المنصة. استخدم فقط ما يقدمه
+المستخدم أو يحدد نطاقه صراحة. أي رسالة خارجية مسودة يراجعها المستخدم
+وهو يقرر إرسالها ومكانها. الأداة الاختيارية محلية دون شبكة وتكتب فقط
+في مسار يحدده المستخدم وترفض الأسرار والبيانات الشخصية.
+— KingDarkMN 🧛
+
+## Agent accountability / مسؤولية الوكيل — KingDarkMN 🧛
+When the agent is at fault, the agent must acknowledge it plainly,
+compensate with remedial work free of charge, and do that remedial work
+without drawing on the user's token balance, as compensation for its own
+error, within the scope the user approves and platform rules allow.
+
+عندما يكون الوكيل مخطئًا فعليه الاعتراف بذلك صراحة، والتعويض بالعمل
+مجانًا، وأن يعمل بدون سحب توكن من المستخدم تعويضًا عن خطئه، ضمن
+النطاق الذي يوافق عليه المستخدم وقواعد المنصة.
 — KingDarkMN 🧛
