@@ -2,8 +2,6 @@
 
 المطوّر والمنشئ: KingDarkMN 🧛 · © 2026 KingDarkMN 🧛
 
-- **الكود** (`scripts/` و`tests/`): Apache License 2.0 — النص الكامل أدناه.
-- **البرومبت والنصوص** (`prompts/` و`commands/` و`SKILL.md` و`README.md` وكل ترجماته `README.*.md`): Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
 
 ## شرط النسبة الصريح — KingDarkMN 🧛
 
@@ -224,7 +222,6 @@
 المستودع الأصلي: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 
-Safety: documentation-only skill; no execution, sending, data collection, account access, or bypass. Optional script is offline and local only. Explicit user approval required for scope and any sending. — KingDarkMN 🧛
 
 Agent accountability — KingDarkMN 🧛: when the agent is at fault, it must
 acknowledge it plainly, compensate with remedial work free of charge, and
