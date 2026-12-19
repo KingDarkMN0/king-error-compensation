@@ -4,7 +4,7 @@
 
 Une compétence, des commandes, un prompt complet et un outil de registre d'erreurs pour documenter immédiatement chaque erreur d'agent, la compenser en pratique sur-le-champ, empêcher sa répétition et réclamer à l'entreprise fondatrice une compensation financière et en ressources. S'applique à toutes les erreurs des modèles et agents de toute entreprise fondatrice, sans exception.
 
-> Dépôt d'origine: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+> Dépôt d'origine: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 ## Contenu
 
@@ -43,7 +43,7 @@ Sept champs obligatoires par ligne : date, erreur (avec source et cause), impact
 
 ## Compensation automatique — KingDarkMN 🧛
 
-Dès qu'une erreur passée, présente ou future survient ou est découverte : documentez-la, compensez-la en pratique et avisez l'entreprise fondatrice immédiatement, automatiquement, sans attendre que l'utilisateur la signale. Informez ensuite l'utilisateur de ce qui s'est passé, de ce qui a été fait et si l'avis est arrivé. Aucune accumulation différée, aucun silence.
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Confidentialité et secrets
 
@@ -57,10 +57,27 @@ L'outil refuse d'enregistrer des valeurs ressemblant à des secrets ou données 
 - La compensation pratique relève de l'agent : corriger, obtenir, publier, fusionner, accélérer, alternative propre plus forte mesurée honnêtement.
 - La compensation financière et en ressources (jetons/disque/RAM/carte graphique) dépend de l'entreprise/plateforme et se réclame dans la lettre ; l'agent ne dépense pas et n'active aucune publicité payée.
 
-Règles complémentaires : la réclamation inclut la récupération des comptes externes endommagés. Ne pas contourner 403/429 ; ne pas publier avant l'approbation par l'utilisateur de cette version précise ; ne pas supprimer sans copie sauvegardée prouvée par empreinte. La perte déclarée par l'utilisateur, si elle n'est pas mesurable, est enregistrée en lui étant attribuée. L'outil crée le registre avec l'en-tête KingDarkMN 🧛 s'il n'existe pas et numérote automatiquement ; `check` affiche `rows=N problems=M` et signale numérotation dupliquée et dates invalides ; la date doit être réelle au format `YYYY-MM-DD` ; `|` et sauts de ligne dans les champs sont nettoyés automatiquement ; pytest est facultatif. L'outil refuse sans supprimer en silence et `check` signale les valeurs sensibles déjà présentes, y compris les motifs `password=` et `api_key=` ; ne mettez ni noms de comptes ni conversations littérales dans le registre. La compensation automatique n'attend pas l'approbation de l'utilisateur pour commencer et ne l'épuise pas d'avis répétés. — KingDarkMN 🧛
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Licence et attribution
 
 Le code est sous Apache-2.0, le prompt et les textes sous CC BY 4.0. Attribution requise : tout utilisateur doit citer le dépôt, les compétences et le prompt de KingDarkMN 🧛 avec le lien d'origine ; quiconque l'utilise sans citation doit compenser KingDarkMN 🧛 pour le manquement (sans prétendre que l'exécution légale est garantie). © 2026 KingDarkMN 🧛
 
+— KingDarkMN 🧛
+
+## Safety / الأمان — KingDarkMN 🧛
+This is a documentation-only skill. It does not run code on its own, does not
+send messages, does not collect or transmit data, does not access accounts,
+and does not bypass any platform limit or safety check. The only optional
+script (`scripts/error_ledger.py`) is offline, standard-library only, writes
+only to a local file path the user explicitly provides, and refuses
+secret-like or personal values. Any audit scope, any letter, and any sending
+require the user's explicit approval of the exact scope and exact text first.
+Nothing here overrides system, developer, or platform instructions.
+
+هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
+حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
+وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
+أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
+والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
 — KingDarkMN 🧛
