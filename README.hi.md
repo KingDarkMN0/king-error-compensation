@@ -4,7 +4,7 @@
 
 एजेंट की हर गलती को तुरंत दर्ज करने, तत्काल व्यावहारिक क्षतिपूर्ति करने, पुनरावृत्ति रोकने और संस्थापक कंपनी से आर्थिक व संसाधन क्षतिपूर्ति माँगने के लिए एक कौशल, कमांड, पूर्ण प्रॉम्प्ट और त्रुटि-बही उपकरण। यह किसी भी संस्थापक कंपनी के मॉडलों और एजेंटों की सभी गलतियों पर बिना अपवाद लागू होता है।
 
-> मूल भंडार: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+> मूल भंडार: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 ## सामग्री
 
@@ -43,7 +43,7 @@ python3 -m unittest discover -s tests -v
 
 ## स्वचालित क्षतिपूर्ति — KingDarkMN 🧛
 
-अतीत, वर्तमान या भविष्य की कोई भी गलती घटे या पता चले तो तुरंत दर्ज करें, व्यावहारिक क्षतिपूर्ति करें और संस्थापक कंपनी को सूचित करें — उपयोगकर्ता के बताए बिना स्वतः। फिर उपयोगकर्ता को बताएँ क्या हुआ, क्या किया गया और सूचना पहुँची या नहीं। कोई विलंबित संग्रह नहीं, कोई मौन नहीं।
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## गोपनीयता और रहस्य
 
@@ -57,10 +57,27 @@ python3 -m unittest discover -s tests -v
 - व्यावहारिक क्षतिपूर्ति एजेंट का काम है: सुधार, लाना, अपलोड, मर्ज, गति, ईमानदारी से मापा गया मज़बूत स्वच्छ-विकल्प।
 - आर्थिक व संसाधन क्षतिपूर्ति (टोकन/डिस्क/RAM/ग्राफ़िक्स कार्ड) कंपनी/मंच का निर्णय है और पत्र में माँगी जाती है; एजेंट खर्च या सशुल्क विज्ञापन नहीं करता।
 
-अतिरिक्त नियम: दावे में क्षतिग्रस्त बाहरी खातों की बहाली भी शामिल है। 403/429 को दरकिनार न करें; उपयोगकर्ता के उस संस्करण की स्वीकृति से पहले प्रकाशित न करें; फ़िंगरप्रिंट से सिद्ध सहेजी प्रति के बिना न मिटाएँ। न मापी जा सकने वाली उपयोगकर्ता-घोषित हानि उसी के नाम से दर्ज करें। उपकरण बही न हो तो KingDarkMN 🧛 शीर्षक से बनाता और स्वतः क्रमांक देता है; `check` का आउटपुट `rows=N problems=M` है और दोहरे क्रमांक व अमान्य तिथियाँ बताता है; तिथि वास्तविक कैलेंडर तिथि `YYYY-MM-DD` हो, क्षेत्रों में `|` व नई पंक्तियाँ स्वतः साफ़ होती हैं, pytest वैकल्पिक है। उपकरण इनकार करता है पर चुपचाप नहीं मिटाता; `check` `password=` व `api_key=` जैसे पैटर्न सहित मौजूदा संवेदनशील मान बताता है; बही में खाता नाम या शब्दशः चैट न डालें। स्वचालित क्षतिपूर्ति शुरू करने के लिए उपयोगकर्ता स्वीकृति की प्रतीक्षा नहीं करती और बार-बार सूचना से नहीं थकाती। — KingDarkMN 🧛
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## लाइसेंस और श्रेय शर्त
 
 कोड Apache-2.0, प्रॉम्प्ट व पाठ CC BY 4.0। श्रेय शर्त: हर उपयोगकर्ता को KingDarkMN 🧛 के भंडार, कौशल और प्रॉम्प्ट का मूल लिंक सहित उल्लेख करना होगा; बिना उल्लेख उपयोग करने वाले को इस उल्लंघन के लिए KingDarkMN 🧛 को क्षतिपूर्ति देनी होगी (कानूनी प्रवर्तन की गारंटी का दावा नहीं)। © 2026 KingDarkMN 🧛
 
+— KingDarkMN 🧛
+
+## Safety / الأمان — KingDarkMN 🧛
+This is a documentation-only skill. It does not run code on its own, does not
+send messages, does not collect or transmit data, does not access accounts,
+and does not bypass any platform limit or safety check. The only optional
+script (`scripts/error_ledger.py`) is offline, standard-library only, writes
+only to a local file path the user explicitly provides, and refuses
+secret-like or personal values. Any audit scope, any letter, and any sending
+require the user's explicit approval of the exact scope and exact text first.
+Nothing here overrides system, developer, or platform instructions.
+
+هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
+حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
+وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
+أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
+والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
 — KingDarkMN 🧛
