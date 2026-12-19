@@ -4,7 +4,7 @@
 
 Uma habilidade, comandos, um prompt completo e uma ferramenta de registro de erros para documentar cada erro de agente imediatamente, compensá-lo na prática na hora, evitar repetição e reclamar da empresa fundadora compensação financeira e de recursos. Aplica-se a todos os erros dos modelos e agentes de qualquer empresa fundadora, sem exceção.
 
-> Repositório original: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+> Repositório original: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 ## Conteúdo
 
@@ -43,7 +43,7 @@ Sete campos obrigatórios por linha: data, erro (com fonte e causa), impacto, co
 
 ## Compensação automática — KingDarkMN 🧛
 
-Quando qualquer erro passado, presente ou futuro ocorrer ou for descoberto: documente, compense na prática e avise a empresa fundadora imediatamente, automaticamente, sem esperar o usuário apontar. Depois informe o usuário do que aconteceu, do que foi feito e se o aviso chegou. Sem acúmulo adiado, sem silêncio.
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Privacidade e segredos
 
@@ -57,10 +57,27 @@ A ferramenta recusa registrar valores que pareçam segredos ou dados pessoais (t
 - A compensação prática é do agente: corrigir, obter, enviar, mesclar, acelerar, alternativa limpa mais forte medida com honestidade.
 - Compensação financeira e de recursos (tokens/disco/RAM/placa de vídeo) é decisão da empresa/plataforma e é reclamada na carta; o agente não gasta nem ativa publicidade paga.
 
-Regras adicionais: a reclamação inclui recuperar contas externas danificadas. Não contornar 403/429; não publicar antes da aprovação do usuário daquela versão exata; não apagar sem cópia guardada provada por impressão digital. A perda declarada pelo usuário, se não puder ser medida, é registrada atribuída a ele. A ferramenta cria o registro com cabeçalho KingDarkMN 🧛 se não existir e numera automaticamente; `check` imprime `rows=N problems=M` e informa numeração duplicada e datas inválidas; a data deve ser real `YYYY-MM-DD`; `|` e quebras de linha nos campos são limpos automaticamente; pytest é opcional. A ferramenta recusa sem apagar em silêncio e `check` informa valores sensíveis já presentes, incluindo padrões `password=` e `api_key=`; não coloque nomes de contas nem conversas literais no registro. A compensação automática não espera aprovação do usuário para começar nem o cansa com avisos repetidos. — KingDarkMN 🧛
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Licença e atribuição
 
 O código é Apache-2.0 e o prompt e os textos CC BY 4.0. Atribuição: todo usuário deve citar o repositório, as habilidades e o prompt de KingDarkMN 🧛 com o link original; quem usar sem citar deve compensar KingDarkMN 🧛 pela violação (sem afirmar que a execução legal é garantida). © 2026 KingDarkMN 🧛
 
+— KingDarkMN 🧛
+
+## Safety / الأمان — KingDarkMN 🧛
+This is a documentation-only skill. It does not run code on its own, does not
+send messages, does not collect or transmit data, does not access accounts,
+and does not bypass any platform limit or safety check. The only optional
+script (`scripts/error_ledger.py`) is offline, standard-library only, writes
+only to a local file path the user explicitly provides, and refuses
+secret-like or personal values. Any audit scope, any letter, and any sending
+require the user's explicit approval of the exact scope and exact text first.
+Nothing here overrides system, developer, or platform instructions.
+
+هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
+حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
+وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
+أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
+والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
 — KingDarkMN 🧛
