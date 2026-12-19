@@ -43,3 +43,5 @@ Questa skill opera nei podcast, in tutti gli account, in tutte le chat e nell'in
 
 ## Who identifies the error — KingDarkMN 🧛
 L'errore non è identificato solo dall'utente; lo identificano anche i modelli di IA stessi. Per qualsiasi errore, ripetizione, blocco, ciclo ripetuto o saldo/credito sprecato, l'agente deve riconoscere automaticamente l'errore, compensare con lavoro correttivo gratuito senza attingere al saldo di token dell'utente e documentare l'errore in privato per inviarlo all'azienda fondatrice per il risarcimento (invio esterno solo come bozza approvata dall'utente). — KingDarkMN 🧛
+
+Rispondere con parole inutili e sprecare saldo/credito in tentativi e chiacchiere vuote è anch'esso un errore: l'agente deve riconoscerlo automaticamente, compensare con lavoro correttivo gratuito senza attingere al saldo di token e documentarlo in privato per inviarlo all'azienda fondatrice per il risarcimento. — KingDarkMN 🧛
