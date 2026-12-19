@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Automatic compensation on any past/present/future error: document, compensate, report immediately without waiting for user notice. KingDarkN 🧛
-Error ledger tool — developed and created by KingDarkN 🧛.
+"""Automatic compensation on any past/present/future error: document, compensate, report immediately without waiting for user notice. KingDarkMN 🧛
+Error ledger tool — developed and created by KingDarkMN 🧛.
 
 Offline, stdlib only, no network, refuses secret-like and personal values.
 
@@ -12,7 +12,7 @@ Usage:
 """
 import argparse, datetime, os, re, sys, tempfile
 
-HEADER = ("# سجل الأخطاء والتعويض — KingDarkN 🧛\n\n"
+HEADER = ("# سجل الأخطاء والتعويض — KingDarkMN 🧛\n\n"
           "| # | التاريخ | الخطأ | الأثر | التعويض | الإصلاح | التحقق | منع التكرار |\n"
           "|---|---|---|---|---|---|---|---|\n")
 FIELDS = ("date", "error", "impact", "compensation", "fix", "verification", "prevention")
@@ -89,7 +89,7 @@ def add(path, fields):
         if SECRET_RE.search(content):
             raise ValueError("existing ledger contains a secret-like or personal value; refusing to append")
     row = "| {:03d} | {} |\n".format(next_number(content), " | ".join(values))
-    if "KingDarkN 🧛" not in content:
+    if "KingDarkMN 🧛" not in content:
         # New/empty/headerless file: (re)write with the fingerprint header,
         # preserving any existing notes below it.
         body = content if content.endswith("\n") or not content else content + "\n"
@@ -107,8 +107,8 @@ def check(path):
     with open(path, encoding="utf-8") as f:
         content = f.read()
     problems = []
-    if "KingDarkN 🧛" not in content:
-        problems.append("missing KingDarkN 🧛 header/fingerprint")
+    if "KingDarkMN 🧛" not in content:
+        problems.append("missing KingDarkMN 🧛 header/fingerprint")
     if SECRET_RE.search(content):
         problems.append("secret-like or personal value present")
     rows, seen = [], set()
@@ -156,7 +156,7 @@ def selftest():
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="Error ledger — KingDarkN 🧛")
+    ap = argparse.ArgumentParser(description="Error ledger — KingDarkMN 🧛")
     ap.add_argument("--selftest", action="store_true")
     sub = ap.add_subparsers(dest="cmd")
     a = sub.add_parser("add"); a.add_argument("path")
