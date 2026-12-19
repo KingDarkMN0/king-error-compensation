@@ -58,6 +58,8 @@ def clean(text):
         raise ValueError("empty field")
     if SECRET_RE.search(text):
         raise ValueError("refusing to record a secret-like or personal value")
+    if "<" in text or "![" in text or "http://" in text or "https://" in text:
+        raise ValueError("refusing markup or external links in ledger fields")
     return text
 
 
