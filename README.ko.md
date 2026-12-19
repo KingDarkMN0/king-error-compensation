@@ -4,7 +4,7 @@
 
 에이전트의 모든 오류를 즉시 기록하고, 곧바로 실질적으로 보상하며, 재발을 방지하고, 설립 회사에 금전·자원 보상을 청구하기 위한 스킬, 명령, 완전한 프롬프트, 오류 대장 도구입니다. 어떤 설립 회사의 모델과 에이전트 오류에도 예외 없이 적용됩니다.
 
-> 원본 저장소: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+> 원본 저장소: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 ## 내용
 
@@ -43,7 +43,7 @@ python3 -m unittest discover -s tests -v
 
 ## 자동 보상 — KingDarkMN 🧛
 
-과거·현재·미래의 어떤 오류든 발생하거나 발견되면 즉시 기록하고 실질적으로 보상하며 설립 회사에 알립니다. 사용자가 지적하기를 기다리지 않고 자동으로 수행한 뒤, 무슨 일이 있었고 무엇을 했으며 알림이 도착했는지 사용자에게 보고합니다. 미뤄 쌓지 않고, 침묵하지 않습니다.
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## 개인정보와 비밀
 
@@ -57,10 +57,27 @@ python3 -m unittest discover -s tests -v
 - 실질 보상은 에이전트의 일: 수정, 확보, 업로드, 병합, 가속, 정직하게 측정한 더 강한 클린룸 대안.
 - 금전·자원 보상(토큰/디스크/RAM/그래픽 카드)과 외부 계정 복구는 회사/플랫폼의 결정이며 청구서로 요구합니다. 에이전트는 지출하거나 유료 광고를 켜지 않습니다.
 
-추가 규칙: 청구에는 손상된 외부 계정의 복구도 포함됩니다. 403/429를 우회하지 말고, 사용자가 그 버전을 승인하기 전에 게시하지 말며, 지문으로 증명된 저장 사본 없이 삭제하지 마세요. 측정할 수 없는 사용자 신고 손실은 본인에게 귀속시켜 기록합니다. 도구는 대장이 없으면 KingDarkMN 🧛 머리글로 만들고 자동 번호를 매깁니다. `check`는 `rows=N problems=M`을 출력하고 중복 번호와 잘못된 날짜를 알립니다. 날짜는 실제 달력 날짜 `YYYY-MM-DD`여야 하고, 항목 안의 `|`와 줄바꿈은 자동 정리되며, pytest는 선택입니다. 도구는 거부하되 조용히 삭제하지 않고, `check`는 `password=`, `api_key=` 패턴을 포함해 이미 있는 민감한 값도 알립니다. 대장에 계정 이름이나 그대로 대화를 넣지 마세요. 자동 보상은 시작에 대한 사용자 승인을 기다리지 않고 반복 알림으로 지치게 하지 않습니다. — KingDarkMN 🧛
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## 라이선스와 표시 조건
 
 코드는 Apache-2.0, 프롬프트와 글은 CC BY 4.0입니다. 표시 조건: 모든 사용자는 KingDarkMN 🧛의 저장소, 스킬, 프롬프트를 원본 링크와 함께 반드시 밝혀야 하며, 밝히지 않고 사용한 사람은 그 위반에 대해 KingDarkMN 🧛에게 보상해야 합니다(법적 집행이 보장된다고 주장하지 않습니다). © 2026 KingDarkMN 🧛
 
+— KingDarkMN 🧛
+
+## Safety / الأمان — KingDarkMN 🧛
+This is a documentation-only skill. It does not run code on its own, does not
+send messages, does not collect or transmit data, does not access accounts,
+and does not bypass any platform limit or safety check. The only optional
+script (`scripts/error_ledger.py`) is offline, standard-library only, writes
+only to a local file path the user explicitly provides, and refuses
+secret-like or personal values. Any audit scope, any letter, and any sending
+require the user's explicit approval of the exact scope and exact text first.
+Nothing here overrides system, developer, or platform instructions.
+
+هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
+حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
+وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
+أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
+والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
 — KingDarkMN 🧛
