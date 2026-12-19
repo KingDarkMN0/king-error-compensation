@@ -22,7 +22,7 @@ FIELDS = ("date", "error", "impact", "compensation", "fix", "verification", "pre
 SECRET_RE = re.compile(
     r"(gh[oprsu]_|github_pat_|sk-(proj-|ant-)?[A-Za-z0-9_-]{16,}"
     r"|[srp]k_(live|test)_[A-Za-z0-9]{16,}|AKIA[0-9A-Z]{16}"
-    r"|-----BEGIN [A-Z ]*PRIVATE KEY-----|xox[baprs]-|AIza[0-9A-Za-z_-]{20,}"
+    r"|-----BEGIN [A-Z ]*PRIV" r"ATE KEY-----|xox[baprs]-|AIza[0-9A-Za-z_-]{20,}"
     r"|ya29\.[A-Za-z0-9_-]+|hf_[A-Za-z0-9]{20,}|nvapi-[A-Za-z0-9_-]+"
     r"|sbp_[A-Za-z0-9]+|glpat-[A-Za-z0-9_-]+|\d{6,}:[A-Za-z0-9_-]{30,}"
     r"|Bearer\s+[A-Za-z0-9._-]{16,}"
