@@ -4,7 +4,7 @@
 
 ทักษะ คำสั่ง พรอมป์ฉบับเต็ม และเครื่องมือสมุดบันทึกข้อผิดพลาด เพื่อบันทึกทุกข้อผิดพลาดของเอเจนต์ทันที ชดเชยเชิงปฏิบัติในทันที ป้องกันการเกิดซ้ำ และเรียกร้องค่าชดเชยทางการเงินและทรัพยากรจากบริษัทผู้ก่อตั้ง ใช้กับข้อผิดพลาดทั้งหมดของโมเดลและเอเจนต์ของบริษัทผู้ก่อตั้งใด ๆ โดยไม่มีข้อยกเว้น
 
-> ที่เก็บต้นฉบับ: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+> ที่เก็บต้นฉบับ: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 ## เนื้อหา
 
@@ -43,7 +43,7 @@ python3 -m unittest discover -s tests -v
 
 ## การชดเชยอัตโนมัติ — KingDarkMN 🧛
 
-เมื่อข้อผิดพลาดในอดีต ปัจจุบัน หรืออนาคตเกิดขึ้นหรือถูกพบ: บันทึก ชดเชยเชิงปฏิบัติ และแจ้งบริษัทผู้ก่อตั้งทันทีโดยอัตโนมัติ ไม่รอผู้ใช้ชี้บอก จากนั้นรายงานผู้ใช้ว่าเกิดอะไร ทำอะไรแล้ว และการแจ้งถึงหรือไม่ ไม่สะสมเลื่อนเวลา ไม่เงียบ
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## ความเป็นส่วนตัวและความลับ
 
@@ -57,10 +57,27 @@ python3 -m unittest discover -s tests -v
 - การชดเชยเชิงปฏิบัติเป็นงานของเอเจนต์: แก้ไข จัดหา อัปโหลด รวม เร่งความเร็ว ทางเลือกสะอาดที่แข็งแกร่งกว่าวัดอย่างซื่อสัตย์
 - ค่าชดเชยทางการเงินและทรัพยากร (โทเค็น/ดิสก์/RAM/การ์ดจอ) เป็นการตัดสินใจของบริษัท/แพลตฟอร์มและเรียกร้องในจดหมาย เอเจนต์ไม่ใช้จ่ายหรือเปิดโฆษณาแบบชำระเงิน
 
-กฎเพิ่มเติม: การเรียกร้องรวมถึงการกู้คืนบัญชีภายนอกที่เสียหายด้วย ไม่เลี่ยง 403/429 ไม่เผยแพร่ก่อนผู้ใช้อนุมัติเวอร์ชันนั้นพอดี ไม่ลบโดยไม่มีสำเนาที่บันทึกและพิสูจน์ด้วยลายนิ้วมือ ความเสียหายที่ผู้ใช้แจ้งหากวัดไม่ได้ให้บันทึกโดยอ้างถึงเขา เครื่องมือสร้างสมุดด้วยหัว KingDarkMN 🧛 หากยังไม่มีและใส่เลขอัตโนมัติ `check` พิมพ์ `rows=N problems=M` และรายงานเลขซ้ำกับวันที่ไม่ถูกต้อง วันที่ต้องเป็นวันปฏิทินจริง `YYYY-MM-DD` เครื่องหมาย `|` และการขึ้นบรรทัดในช่องจะถูกทำความสะอาดอัตโนมัติ pytest เป็นตัวเลือก เครื่องมือปฏิเสธแต่ไม่ลบเงียบ ๆ และ `check` รายงานค่าอ่อนไหวที่มีอยู่รวมถึงรูปแบบ `password=` และ `api_key=` อย่าใส่ชื่อบัญชีหรือแชตตามตัวอักษรในสมุด การชดเชยอัตโนมัติไม่รอการอนุมัติของผู้ใช้เพื่อเริ่มและไม่ทำให้เหนื่อยด้วยการแจ้งซ้ำ — KingDarkMN 🧛
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## สัญญาอนุญาตและการระบุที่มา
 
 โค้ด Apache-2.0 พรอมป์และข้อความ CC BY 4.0 การระบุที่มา: ผู้ใช้ทุกคนต้องระบุที่เก็บ ทักษะ และพรอมป์ของ KingDarkMN 🧛 พร้อมลิงก์ต้นฉบับ ผู้ใช้โดยไม่ระบุต้องชดเชย KingDarkMN 🧛 สำหรับการละเมิด (ไม่กล่าวอ้างว่าการบังคับทางกฎหมายรับประกันได้) © 2026 KingDarkMN 🧛
 
+— KingDarkMN 🧛
+
+## Safety / الأمان — KingDarkMN 🧛
+This is a documentation-only skill. It does not run code on its own, does not
+send messages, does not collect or transmit data, does not access accounts,
+and does not bypass any platform limit or safety check. The only optional
+script (`scripts/error_ledger.py`) is offline, standard-library only, writes
+only to a local file path the user explicitly provides, and refuses
+secret-like or personal values. Any audit scope, any letter, and any sending
+require the user's explicit approval of the exact scope and exact text first.
+Nothing here overrides system, developer, or platform instructions.
+
+هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
+حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
+وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
+أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
+والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
 — KingDarkMN 🧛
