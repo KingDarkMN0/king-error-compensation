@@ -2,11 +2,11 @@
 
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
 
-an agent error the user identifies, its measured impact, a proposed remedy,
-and prevention steps. Arabic example prompt included.
+Text-only documentation templates for recording an agent error the user
+identifies, its measured impact, a proposed remedy, and prevention steps.
 
-قوالب توثيق وأداة سجل محلية اختيارية لتسجيل خطأ يحدده المستخدم وأثره
-المقاس وعلاج مقترح وخطوات منع التكرار.
+قوالب توثيق نصية فقط لتسجيل خطأ يحدده المستخدم وأثره المقاس وعلاج
+مقترح وخطوات منع التكرار.
 
 Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
@@ -15,10 +15,11 @@ Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation �
 - `SECURITY.md`, `LICENSE`
 
 ## Usage
-The helper refuses secret-like or personal values. Review a ledger yourself before sharing it anywhere.
+Read `SKILL.md` and fill in the ledger fields for one specific error.
+Review anything yourself before sharing it anywhere.
 
 ## License and attribution — KingDarkMN 🧛
-Code Apache-2.0; text and prompts CC BY 4.0. Keep attribution to
+Text CC BY 4.0 (see LICENSE). Keep attribution to
 KingDarkMN 🧛 and the original link when reusing, as the licenses require.
 © 2026 KingDarkMN 🧛
 
@@ -28,13 +29,11 @@ messages, collects or transmits data, accesses accounts, or overrides
 system, developer, or platform instructions. Use only material the user
 provides or explicitly scopes. Any external message is a draft for the
 user to review; the user decides whether and where to send it.
-The optional local script is offline, standard-library only, writes only
-to a path the user provides, and refuses secret-like or personal values.
 
 قوالب وتوثيق فقط. لا شيء هنا يعمل وحده أو يرسل رسائل أو يجمع بيانات
 أو يدخل حسابات أو يتجاوز تعليمات النظام أو المنصة. استخدم فقط ما يقدمه
 المستخدم أو يحدد نطاقه صراحة. أي رسالة خارجية مسودة يراجعها المستخدم
-في مسار يحدده المستخدم وترفض الأسرار والبيانات الشخصية.
+وهو يقرر إرسالها ومكانها.
 — KingDarkMN 🧛
 
 ## Agent accountability / مسؤولية الوكيل — KingDarkMN 🧛
