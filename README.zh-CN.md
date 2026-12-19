@@ -19,7 +19,7 @@
 | `tests/test_error_ledger.py` | 工具的单元测试 |
 | `LICENSE` | 代码 Apache-2.0，提示词与文本 CC BY 4.0，附 KingDarkN 🧛 署名要求 |
 
-其他语言：[العربية/English](README.md) · [日本語](README.ja.md) · [Türkçe](README.tr.md) · [Español](README.es.md)
+[العربية/English](README.md) · [日本語](README.ja.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Bahasa Indonesia](README.id.md) · [فارسی](README.fa.md) · [اردو](README.ur.md) · [বাংলা](README.bn.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Українська](README.uk.md)
 
 ## 要求
 
@@ -56,6 +56,8 @@ python3 -m unittest discover -s tests -v
 - 无证据不宣称，无分母与日期不报数字。
 - 实际补偿由智能体执行：修复、获取、上传、合并、加速、更强的干净室替代方案并诚实测量。
 - 经济与资源补偿（令牌/磁盘/内存/显卡）及外部账户恢复由公司/平台决定，在赔偿信中索赔；智能体不支出、不投付费广告。
+
+补充规则：索赔包括恢复受损的外部账户。不得绕过 403/429；未经用户批准具体版本不得发布；没有指纹证明的保存副本不得删除。用户自述的损失若无法测量，按其原话归属记录。工具在账本不存在时以 KingDarkN 🧛 表头创建并自动编号；`check` 输出 `rows=N problems=M` 并报告编号重复与无效日期；日期须为真实日历日期 `YYYY-MM-DD`；字段中的 `|` 与换行自动清理；pytest 可选。工具拒绝记录但不静默删除，`check` 报告已有敏感值，包括 `password=`、`api_key=` 等模式；不要在账本中放入账户名或逐字聊天。自动补偿无需等待用户批准开始记录、补偿与通知，也不让用户因反复提醒而疲惫。— KingDarkN 🧛
 
 ## 许可与署名要求
 
