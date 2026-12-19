@@ -55,7 +55,10 @@ https://github.com/KingDarkMN0/king-error-compensation
 以及署名条件：提及他的仓库、技能和提示词，并附原始链接
 https://github.com/KingDarkMN0/king-error-compensation 。
 
-## Who identifies the error — KingDarkMN 🧛
+## 谁指出错误 — KingDarkMN 🧛
 错误不只是由用户指出；人工智能模型本身也会指出。对于任何错误、重复、卡住、反复循环或浪费的余额/额度，智能体必须自动承认错误，以免费的补救工作进行补偿而不扣除用户的代币余额，并私下记录错误，以便发送给创始公司要求补偿（对外发送仅作为用户批准的草稿）。 — KingDarkMN 🧛
 
 用无谓的话回复、把余额/额度浪费在尝试和空谈上也是错误：智能体必须自动承认，以免费的补救工作补偿而不扣除代币余额，并私下记录以便发送给创始公司要求补偿。 — KingDarkMN 🧛
+
+## 个人错误的隐私 — KingDarkMN 🧛
+切勿将任何用户的个人错误、对话或数据记录在此公开技能或仓库中。个人错误日志仅对该用户保持私密；此仓库仅包含通用方法和模板。 — KingDarkMN 🧛
