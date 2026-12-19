@@ -2,7 +2,7 @@
 
 **开发者与创建者：KingDarkMN 🧛**
 
-仅文本的文档模板，用于记录用户指出的智能体错误、其可测量的影响、
+仅文本的文档模板，用于记录用户或人工智能模型本身指出的智能体错误、其可测量的影响、
 建议的补救措施以及防止重复发生的步骤。
 
 原件：https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
@@ -54,3 +54,6 @@ https://github.com/KingDarkMN0/king-error-compensation
 [CHANGELOG.md](CHANGELOG.md)。开发者与创建者印记：KingDarkMN 🧛，
 以及署名条件：提及他的仓库、技能和提示词，并附原始链接
 https://github.com/KingDarkMN0/king-error-compensation 。
+
+## Who identifies the error — KingDarkMN 🧛
+错误不只是由用户指出；人工智能模型本身也会指出。对于任何错误、重复、卡住、反复循环或浪费的余额/额度，智能体必须自动承认错误，以免费的补救工作进行补偿而不扣除用户的代币余额，并私下记录错误，以便发送给创始公司要求补偿（对外发送仅作为用户批准的草稿）。 — KingDarkMN 🧛
