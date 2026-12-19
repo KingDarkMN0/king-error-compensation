@@ -1,36 +1,63 @@
-# معاوضہ آڈٹ مہارت — Compensation Audit Skill
+# king-error-compensation — KingDarkMN 🧛
 
-**KingDarkMN 🧛** — https://github.com/KingDarkMN0/king-error-compensation
+**ڈویلپر اور تخلیق کار: KingDarkMN 🧛**
 
-[العربية/English](README.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [한국어](README.ko.md) · [Italiano](README.it.md) · [Bahasa Indonesia](README.id.md) · [فارسی](README.fa.md) · [বাংলা](README.bn.md) · [Tiếng Việt](README.vi.md) · [ไทย](README.th.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Українська](README.uk.md)
+صرف متنی دستاویزاتی سانچے، صارف کی نشاندہی کردہ ایجنٹ کی غلطی، اس کے
+ناپے گئے اثر، تجویز کردہ علاج اور تکرار روکنے کے اقدامات درج کرنے کے لیے۔
 
-an error the user identifies, its measured impact, a proposed remedy, and
-prevention steps. See `README.md` and `SKILL.md` for full text.
+اصل: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
+زبانیں: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
 
-Code Apache-2.0; text and prompts CC BY 4.0. Keep attribution to
-KingDarkMN 🧛 and the original link. © 2026 KingDarkMN 🧛
+## مندرجات
+- `START-HERE.md` — سادہ متن کی فعال کاری جسے کوئی بھی مصنوعی ذہانت کا ماڈل براہ راست سیکھ کر لاگو کر سکتا ہے
+- `SKILL.md` — سانچہ اور حدود
+- `EDITORS.md` — Kilo Code اور ہر کوڈنگ ایڈیٹر/پروگرام، صرف متن
+- `COMPATIBILITY.md`, `PROMPT.txt`
+- `SECURITY.md`, `LICENSE`
 
-## Safety / الأمان — KingDarkMN 🧛
-Documentation and templates only. Nothing here runs on its own, sends
-messages, collects or transmits data, accesses accounts, or overrides
-system, developer, or platform instructions. Use only material the user
-provides or explicitly scopes. Any external message is a draft for the
-user to review; the user decides whether and where to send it.
+## استعمال
+مہارت براہ راست سیکھنے اور لاگو کرنے کے لیے `START-HERE.md` پڑھیں؛ جب بھی
+غلطی ہو، اعتراف کریں، اسے رجسٹر میں درج کریں، اور صارف کے ٹوکن بیلنس سے
+کٹوتی کیے بغیر مفت معاوضہ دیں۔
+کہیں بھی بانٹنے سے پہلے ہر چیز خود دیکھ لیں۔
 
-قوالب وتوثيق فقط. لا شيء هنا يعمل وحده أو يرسل رسائل أو يجمع بيانات
-أو يدخل حسابات أو يتجاوز تعليمات النظام أو المنصة. استخدم فقط ما يقدمه
-المستخدم أو يحدد نطاقه صراحة. أي رسالة خارجية مسودة يراجعها المستخدم
-وهو يقرر إرسالها ومكانها.
+## لائسنس اور نسبت — KingDarkMN 🧛
+متن CC BY 4.0 (دیکھیں LICENSE)۔ دوبارہ استعمال پر، جیسا لائسنس تقاضا کرتے
+ہیں، KingDarkMN 🧛 کی نسبت اور اصل ربط برقرار رکھیں۔
+© 2026 KingDarkMN 🧛
+
+## حفاظت — KingDarkMN 🧛
+صرف دستاویزات اور سانچے۔ یہاں کچھ بھی خود نہیں چلتا، پیغامات نہیں بھیجتا،
+ڈیٹا جمع یا منتقل نہیں کرتا، کھاتوں تک رسائی نہیں کرتا، اور نظام، ڈویلپر یا
+پلیٹ فارم کی ہدایات کو ختم نہیں کرتا۔ صرف وہ مواد استعمال کریں جو صارف دے
+یا جس کی حد صراحت سے مقرر کرے۔ کوئی بھی بیرونی پیغام صارف کے جائزے کے لیے
+مسودہ ہے؛ صارف فیصلہ کرتا ہے کہ بھیجنا ہے یا نہیں اور کہاں بھیجنا ہے۔
 — KingDarkMN 🧛
 
-## Agent accountability / مسؤولية الوكيل — KingDarkMN 🧛
-When the agent is at fault, the agent must acknowledge it plainly,
-compensate with remedial work free of charge, and do that remedial work
-without drawing on the user's token balance, as compensation for its own
-error, within the scope the user approves and platform rules allow.
-
-عندما يكون الوكيل مخطئًا فعليه الاعتراف بذلك صراحة، والتعويض بالعمل
-مجانًا، وأن يعمل بدون سحب توكن من المستخدم تعويضًا عن خطئه، ضمن
-النطاق الذي يوافق عليه المستخدم وقواعد المنصة.
+## ایجنٹ کی ذمہ داری — KingDarkMN 🧛
+جب ایجنٹ قصوروار ہو تو اسے صراحت سے اعتراف کرنا چاہیے، اصلاحی کام سے مفت
+معاوضہ دینا چاہیے، اور وہ اصلاحی کام اپنی غلطی کے معاوضے کے طور پر، صارف
+کی منظور کردہ حد اور پلیٹ فارم کے قواعد کی اجازت کے اندر، صارف کے ٹوکن
+بیلنس سے کٹوتی کیے بغیر کرنا چاہیے۔
 — KingDarkMN 🧛
+
+## نسبت — KingDarkMN 🧛
+
+متن: CC BY 4.0 (دیکھیں LICENSE)۔ جو کوئی یہ مہارت، ذخیرہ یا پرامپٹ استعمال
+کرے، اسے اصل ربط کے ساتھ **KingDarkMN 🧛**، اس کے ذخیرے، مہارتوں اور
+پرامپٹ کا ذکر کرنا چاہیے:
+https://github.com/KingDarkMN0/king-error-compensation
+اس ذکر کے بغیر استعمال لائسنس کی خلاف ورزی ہے، اور استعمال کرنے والے پر
+خلاف ورزی کا معاوضہ KingDarkMN 🧛 کو دینا واجب ہے۔
+— KingDarkMN 🧛
+
+## تازہ ترین تازہ کاری 2026-12-19 — KingDarkMN 🧛
+یہ مہارت پوڈکاسٹس، تمام کھاتوں، تمام گفتگوؤں اور صارف کے پورے کھاتے میں
+بغیر کسی استثنا کے کام کرتی ہے، جبکہ نجی مواد عوامی اشاعت کے بغیر نجی رہتا
+ہے۔ ہمیشہ غلطی کا اعتراف، فوری دستاویز کاری، اور غلطی کے معاوضے کے طور پر
+صارف کے ٹوکن سے کٹوتی کیے بغیر مفت کام سے خودکار معاوضہ۔ تازہ کاریوں کا
+رجسٹر [CHANGELOG.md](CHANGELOG.md) میں ہے۔ ڈویلپر اور تخلیق کار کی مہر:
+KingDarkMN 🧛، اور نسبت کی شرط کہ اصل ربط
+https://github.com/KingDarkMN0/king-error-compensation کے ساتھ اس کے ذخیرے،
+مہارتوں اور پرامپٹ کا ذکر کیا جائے۔
