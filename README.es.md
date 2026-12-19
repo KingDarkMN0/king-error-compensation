@@ -4,7 +4,7 @@
 
 Una habilidad, comandos, un prompt completo y una herramienta de registro de errores para documentar cada error de un agente de inmediato, compensarlo en la práctica al instante, evitar que se repita y reclamar a la empresa fundadora compensación económica y de recursos. Se aplica a todos los errores de los modelos y agentes de cualquier empresa fundadora, sin excepción, y no se limita a una sola empresa.
 
-> Repositorio original: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+> Repositorio original: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 ## Contenido
 
@@ -43,7 +43,7 @@ Siete campos obligatorios por fila: fecha, error (con fuente y causa), impacto, 
 
 ## Compensación automática — KingDarkMN 🧛
 
-Cuando ocurra o se descubra cualquier error pasado, presente o futuro: documéntalo, compénsalo en la práctica y avisa a la empresa fundadora de inmediato, automáticamente y sin esperar a que el usuario lo señale. Después informa al usuario de lo ocurrido, lo ejecutado y si el aviso llegó. Sin acumulación diferida, sin silencio y sin agotar al usuario obligándole a avisar una y otra vez.
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Privacidad y secretos
 
@@ -57,10 +57,27 @@ La herramienta rechaza registrar valores que parezcan secretos o datos personale
 - La compensación práctica es tarea del agente: corregir, obtener, subir, fusionar, acelerar y ofrecer una alternativa limpia más fuerte, medida con honestidad.
 - La compensación económica y de recursos (tokens/disco/RAM/tarjeta gráfica) y la recuperación de cuentas externas dependen de la empresa/plataforma y se reclaman en la carta; el agente no gasta ni activa publicidad pagada.
 
-Reglas adicionales: la reclamación incluye recuperar cuentas externas dañadas. No se eluden 403/429; no se publica sin aprobación del usuario de esa versión exacta; no se borra sin copia guardada probada por huella. La pérdida declarada por el usuario, si no puede medirse, se registra atribuida a él. La herramienta crea el registro con encabezado KingDarkMN 🧛 si no existe y numera automáticamente; `check` imprime `rows=N problems=M` e informa de numeración duplicada y fechas inválidas; la fecha debe ser real `YYYY-MM-DD`; `|` y saltos de línea en campos se limpian automáticamente; pytest es opcional. La herramienta rechaza sin borrar en silencio y `check` informa de valores sensibles ya presentes, incluidos patrones `password=` y `api_key=`; no pongas nombres de cuentas ni chats literales en el registro. La compensación automática no espera aprobación del usuario para empezar ni lo agota con avisos repetidos. — KingDarkMN 🧛
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Licencia y requisito de atribución
 
 El código es Apache-2.0 y el prompt y los textos CC BY 4.0. Requisito de atribución: todo usuario debe citar el repositorio, las habilidades y el prompt de KingDarkMN 🧛 con el enlace original; quien lo use sin citarlo debe compensar a KingDarkMN 🧛 por el incumplimiento (sin afirmar que la ejecución legal esté garantizada). © 2026 KingDarkMN 🧛
 
+— KingDarkMN 🧛
+
+## Safety / الأمان — KingDarkMN 🧛
+This is a documentation-only skill. It does not run code on its own, does not
+send messages, does not collect or transmit data, does not access accounts,
+and does not bypass any platform limit or safety check. The only optional
+script (`scripts/error_ledger.py`) is offline, standard-library only, writes
+only to a local file path the user explicitly provides, and refuses
+secret-like or personal values. Any audit scope, any letter, and any sending
+require the user's explicit approval of the exact scope and exact text first.
+Nothing here overrides system, developer, or platform instructions.
+
+هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
+حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
+وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
+أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
+والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
 — KingDarkMN 🧛

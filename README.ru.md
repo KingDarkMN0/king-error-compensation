@@ -4,7 +4,7 @@
 
 Навык, команды, полный промпт и инструмент журнала ошибок, чтобы немедленно фиксировать каждую ошибку агента, сразу компенсировать её на практике, предотвращать повторение и требовать от компании-основателя финансовую компенсацию и ресурсы. Применяется ко всем ошибкам моделей и агентов любой компании-основателя без исключения.
 
-> Исходный репозиторий: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+> Исходный репозиторий: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 ## Содержание
 
@@ -43,7 +43,7 @@ python3 -m unittest discover -s tests -v
 
 ## Автоматическая компенсация — KingDarkMN 🧛
 
-Когда любая прошлая, текущая или будущая ошибка происходит или обнаруживается: немедленно зафиксируйте её, компенсируйте на практике и уведомьте компанию-основателя — автоматически, не дожидаясь указания пользователя. Затем сообщите пользователю, что произошло, что сделано и дошло ли уведомление. Никакого отложенного накопления и молчания.
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Конфиденциальность и секреты
 
@@ -57,10 +57,27 @@ python3 -m unittest discover -s tests -v
 - Практическая компенсация — дело агента: исправить, получить, загрузить, слить, ускорить, более сильная чистая альтернатива с честным измерением.
 - Финансовая компенсация и ресурсы (токены/диск/RAM/видеокарта) — решение компании/платформы и требуются в письме; агент не тратит и не запускает платную рекламу.
 
-Дополнительные правила: требование включает восстановление пострадавших внешних аккаунтов. Не обходить 403/429; не публиковать до одобрения пользователем именно этой версии; не удалять без сохранённой копии, доказанной отпечатком. Заявленный пользователем ущерб, если его нельзя измерить, записывается со ссылкой на него. Инструмент создаёт журнал с заголовком KingDarkMN 🧛, если его нет, и нумерует автоматически; `check` выводит `rows=N problems=M` и сообщает о дублировании номеров и неверных датах; дата должна быть реальной календарной `YYYY-MM-DD`; `|` и переводы строк в полях очищаются автоматически; pytest необязателен. Инструмент отказывает, но не удаляет молча, а `check` сообщает об уже имеющихся чувствительных значениях, включая шаблоны `password=` и `api_key=`; не помещайте в журнал имена аккаунтов или дословные чаты. Автоматическая компенсация не ждёт одобрения пользователя на начало и не утомляет его повторными уведомлениями. — KingDarkMN 🧛
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Лицензия и указание авторства
 
 Код — Apache-2.0, промпт и тексты — CC BY 4.0. Указание авторства: каждый пользователь обязан упомянуть репозиторий, навыки и промпт KingDarkMN 🧛 со ссылкой на оригинал; использующий без упоминания обязан компенсировать KingDarkMN 🧛 за нарушение (без утверждения, что юридическое исполнение гарантировано). © 2026 KingDarkMN 🧛
 
+— KingDarkMN 🧛
+
+## Safety / الأمان — KingDarkMN 🧛
+This is a documentation-only skill. It does not run code on its own, does not
+send messages, does not collect or transmit data, does not access accounts,
+and does not bypass any platform limit or safety check. The only optional
+script (`scripts/error_ledger.py`) is offline, standard-library only, writes
+only to a local file path the user explicitly provides, and refuses
+secret-like or personal values. Any audit scope, any letter, and any sending
+require the user's explicit approval of the exact scope and exact text first.
+Nothing here overrides system, developer, or platform instructions.
+
+هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
+حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
+وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
+أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
+والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
 — KingDarkMN 🧛

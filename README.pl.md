@@ -4,7 +4,7 @@
 
 Umiejętność, polecenia, pełny prompt i narzędzie rejestru błędów, aby natychmiast dokumentować każdy błąd agenta, od razu praktycznie go rekompensować, zapobiegać powtórzeniu i żądać od firmy założycielskiej rekompensaty finansowej i zasobów. Dotyczy wszystkich błędów modeli i agentów każdej firmy założycielskiej bez wyjątku.
 
-> Oryginalne repozytorium: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+> Oryginalne repozytorium: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 ## Zawartość
 
@@ -43,7 +43,7 @@ Siedem obowiązkowych pól w wierszu: data, błąd (ze źródłem i przyczyną),
 
 ## Automatyczna rekompensata — KingDarkMN 🧛
 
-Gdy wystąpi lub zostanie wykryty dowolny błąd przeszły, obecny lub przyszły: udokumentuj, praktycznie zrekompensuj i powiadom firmę założycielską natychmiast, automatycznie, bez czekania na wskazanie użytkownika. Potem poinformuj użytkownika, co się stało, co zrobiono i czy powiadomienie dotarło. Bez odroczonego gromadzenia i milczenia.
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Prywatność i sekrety
 
@@ -57,10 +57,27 @@ Narzędzie odmawia zapisywania wartości przypominających sekrety lub dane osob
 - Praktyczna rekompensata to zadanie agenta: poprawić, pozyskać, wysłać, scalić, przyspieszyć, silniejsza czysta alternatywa uczciwie zmierzona.
 - Rekompensata finansowa i zasobów (tokeny/dysk/RAM/karta graficzna) zależy od firmy/platformy i jest żądana w liście; agent nie wydaje i nie włącza płatnej reklamy.
 
-Zasady dodatkowe: żądanie obejmuje też odzyskanie uszkodzonych kont zewnętrznych. Nie omijać 403/429; nie publikować przed zatwierdzeniem przez użytkownika dokładnie tej wersji; nie usuwać bez zapisanej kopii udowodnionej odciskiem. Stratę zgłoszoną przez użytkownika, jeśli nie da się jej zmierzyć, zapisuje się z przypisaniem jemu. Narzędzie tworzy rejestr z nagłówkiem KingDarkMN 🧛, jeśli nie istnieje, i numeruje automatycznie; `check` wypisuje `rows=N problems=M` i zgłasza dublowanie numeracji oraz nieprawidłowe daty; data musi być rzeczywistą datą kalendarzową `YYYY-MM-DD`; `|` i znaki nowej linii w polach są czyszczone automatycznie; pytest jest opcjonalny. Narzędzie odmawia, ale nie usuwa po cichu, a `check` zgłasza już obecne wartości wrażliwe, w tym wzorce `password=` i `api_key=`; nie wkładaj do rejestru nazw kont ani dosłownych czatów. Automatyczna rekompensata nie czeka na zatwierdzenie użytkownika, by zacząć, i nie męczy go powtarzanymi powiadomieniami. — KingDarkMN 🧛
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Licencja i uznanie autorstwa
 
 Kod Apache-2.0, prompt i teksty CC BY 4.0. Uznanie autorstwa: każdy użytkownik musi wymienić repozytorium, umiejętności i prompt KingDarkMN 🧛 z oryginalnym linkiem; kto używa bez wymienienia, musi zrekompensować KingDarkMN 🧛 za naruszenie (bez twierdzenia, że egzekucja prawna jest gwarantowana). © 2026 KingDarkMN 🧛
 
+— KingDarkMN 🧛
+
+## Safety / الأمان — KingDarkMN 🧛
+This is a documentation-only skill. It does not run code on its own, does not
+send messages, does not collect or transmit data, does not access accounts,
+and does not bypass any platform limit or safety check. The only optional
+script (`scripts/error_ledger.py`) is offline, standard-library only, writes
+only to a local file path the user explicitly provides, and refuses
+secret-like or personal values. Any audit scope, any letter, and any sending
+require the user's explicit approval of the exact scope and exact text first.
+Nothing here overrides system, developer, or platform instructions.
+
+هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
+حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
+وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
+أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
+والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
 — KingDarkMN 🧛

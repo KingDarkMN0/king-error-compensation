@@ -4,7 +4,7 @@
 
 Een vaardigheid, commando's, een volledige prompt en een foutenregister-tool om elke agentfout onmiddellijk vast te leggen, praktisch direct te compenseren, herhaling te voorkomen en financiële en middelencompensatie te eisen van het oprichtende bedrijf. Geldt voor alle fouten van modellen en agenten van elk oprichtend bedrijf, zonder uitzondering.
 
-> Originele repository: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+> Originele repository: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 ## Inhoud
 
@@ -43,7 +43,7 @@ Zeven verplichte velden per rij: datum, fout (met bron en oorzaak), impact, comp
 
 ## Automatische compensatie — KingDarkMN 🧛
 
-Zodra een fout uit verleden, heden of toekomst optreedt of wordt ontdekt: leg vast, compenseer praktisch en meld het oprichtende bedrijf onmiddellijk, automatisch, zonder te wachten tot de gebruiker het aanwijst. Meld daarna aan de gebruiker wat er gebeurde, wat is gedaan en of de melding aankwam. Geen uitgestelde ophoping, geen stilte.
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Privacy en geheimen
 
@@ -57,10 +57,27 @@ De tool weigert waarden vast te leggen die op geheimen of persoonsgegevens lijke
 - Praktische compensatie is taak van de agent: corrigeren, ophalen, uploaden, samenvoegen, versnellen, sterker schoon alternatief eerlijk gemeten.
 - Financiële en middelencompensatie (tokens/schijf/RAM/videokaart) beslist bedrijf/platform en wordt in de brief geëist; de agent geeft niets uit en zet geen betaalde reclame aan.
 
-Aanvullende regels: de eis omvat ook herstel van beschadigde externe accounts. Omzeil 403/429 niet; publiceer niet vóór goedkeuring door de gebruiker van precies die versie; verwijder niet zonder met vingerafdruk bewezen bewaarde kopie. Door de gebruiker opgegeven verlies dat niet meetbaar is, wordt aan hem toegeschreven vastgelegd. De tool maakt het register met KingDarkMN 🧛-kop als het niet bestaat en nummert automatisch; `check` drukt `rows=N problems=M` af en meldt dubbele nummering en ongeldige datums; datum moet een echte kalenderdatum `YYYY-MM-DD` zijn; `|` en regeleinden in velden worden automatisch opgeschoond; pytest is optioneel. De tool weigert zonder stil te verwijderen en `check` meldt reeds aanwezige gevoelige waarden, inclusief patronen `password=` en `api_key=`; zet geen accountnamen of letterlijke chats in het register. Automatische compensatie wacht niet op goedkeuring van de gebruiker om te beginnen en vermoeit hem niet met herhaalde meldingen. — KingDarkMN 🧛
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Licentie en naamsvermelding
 
 Code Apache-2.0, prompt en teksten CC BY 4.0. Naamsvermelding: elke gebruiker moet repository, vaardigheden en prompt van KingDarkMN 🧛 met originele link vermelden; wie het zonder vermelding gebruikt, moet KingDarkMN 🧛 voor de inbreuk compenseren (zonder te beweren dat juridische handhaving gegarandeerd is). © 2026 KingDarkMN 🧛
 
+— KingDarkMN 🧛
+
+## Safety / الأمان — KingDarkMN 🧛
+This is a documentation-only skill. It does not run code on its own, does not
+send messages, does not collect or transmit data, does not access accounts,
+and does not bypass any platform limit or safety check. The only optional
+script (`scripts/error_ledger.py`) is offline, standard-library only, writes
+only to a local file path the user explicitly provides, and refuses
+secret-like or personal values. Any audit scope, any letter, and any sending
+require the user's explicit approval of the exact scope and exact text first.
+Nothing here overrides system, developer, or platform instructions.
+
+هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
+حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
+وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
+أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
+والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
 — KingDarkMN 🧛
