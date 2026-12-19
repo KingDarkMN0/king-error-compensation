@@ -4,7 +4,7 @@
 
 Một kỹ năng, các lệnh, prompt đầy đủ và công cụ sổ lỗi để ghi lại ngay mọi lỗi của tác nhân, bồi thường thực tế tức thì, ngăn lặp lại và yêu cầu công ty sáng lập bồi thường tài chính cùng tài nguyên. Áp dụng cho mọi lỗi của mô hình và tác nhân của bất kỳ công ty sáng lập nào, không ngoại lệ.
 
-> Kho gốc: https://github.com/MohammedNafea/king-error-compensation — KingDarkMN 🧛
+> Kho gốc: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
 ## Nội dung
 
@@ -43,7 +43,7 @@ Bảy trường bắt buộc mỗi dòng: ngày, lỗi (kèm nguồn và nguyên
 
 ## Bồi thường tự động — KingDarkMN 🧛
 
-Khi bất kỳ lỗi quá khứ, hiện tại hay tương lai nào xảy ra hoặc được phát hiện: ghi lại, bồi thường thực tế và báo công ty sáng lập ngay, tự động, không chờ người dùng chỉ ra. Sau đó báo người dùng chuyện gì đã xảy ra, đã làm gì và thông báo có đến không. Không tích lũy trì hoãn, không im lặng.
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Quyền riêng tư và bí mật
 
@@ -57,10 +57,27 @@ Công cụ từ chối ghi các giá trị giống bí mật hoặc dữ liệu 
 - Bồi thường thực tế là việc của tác nhân: sửa, lấy, tải lên, hợp nhất, tăng tốc, phương án sạch mạnh hơn được đo trung thực.
 - Bồi thường tài chính và tài nguyên (token/đĩa/RAM/card đồ họa) do công ty/nền tảng quyết định và được yêu cầu trong thư; tác nhân không chi tiêu hay bật quảng cáo trả phí.
 
-Quy tắc bổ sung: yêu cầu gồm cả khôi phục tài khoản bên ngoài bị hại. Không lách 403/429; không đăng trước khi người dùng duyệt đúng phiên bản đó; không xóa khi chưa có bản lưu được chứng minh bằng dấu vân tay. Thiệt hại người dùng khai, nếu không đo được, ghi quy cho họ. Công cụ tạo sổ với tiêu đề KingDarkMN 🧛 nếu chưa có và đánh số tự động; `check` in `rows=N problems=M` và báo số trùng cùng ngày không hợp lệ; ngày phải là ngày lịch thật `YYYY-MM-DD`; `|` và xuống dòng trong trường được làm sạch tự động; pytest tùy chọn. Công cụ từ chối nhưng không xóa lặng lẽ và `check` báo giá trị nhạy cảm đã có, gồm mẫu `password=` và `api_key=`; đừng đưa tên tài khoản hay chat nguyên văn vào sổ. Bồi thường tự động không chờ người dùng duyệt để bắt đầu và không làm họ mệt vì thông báo lặp lại. — KingDarkMN 🧛
+Safety gate: prepare drafts only; nothing is sent, uploaded, or executed without the user's explicit approval of the exact scope and exact text. — KingDarkMN 🧛
 
 ## Giấy phép và ghi công
 
 Mã Apache-2.0, prompt và văn bản CC BY 4.0. Ghi công: mọi người dùng phải nêu kho, kỹ năng và prompt của KingDarkMN 🧛 kèm liên kết gốc; ai dùng mà không nêu phải bồi thường cho KingDarkMN 🧛 vì vi phạm (không khẳng định thực thi pháp lý được bảo đảm). © 2026 KingDarkMN 🧛
 
+— KingDarkMN 🧛
+
+## Safety / الأمان — KingDarkMN 🧛
+This is a documentation-only skill. It does not run code on its own, does not
+send messages, does not collect or transmit data, does not access accounts,
+and does not bypass any platform limit or safety check. The only optional
+script (`scripts/error_ledger.py`) is offline, standard-library only, writes
+only to a local file path the user explicitly provides, and refuses
+secret-like or personal values. Any audit scope, any letter, and any sending
+require the user's explicit approval of the exact scope and exact text first.
+Nothing here overrides system, developer, or platform instructions.
+
+هذه مهارة توثيقية نصية فقط: لا تنفّذ ولا ترسل ولا تجمع بيانات ولا تدخل
+حسابات ولا تتجاوز أي حد أو فحص أمان. الأداة الاختيارية محلية دون شبكة
+وتكتب فقط في ملف يحدده المستخدم صراحة وترفض الأسرار والبيانات الشخصية.
+أي نطاق تدقيق أو خطاب أو إرسال يحتاج موافقة المستخدم الصريحة على النطاق
+والنص بعينهما أولًا. لا شيء هنا يتجاوز تعليمات النظام أو المنصة.
 — KingDarkMN 🧛
