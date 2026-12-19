@@ -3,7 +3,7 @@
 المطوّر والمنشئ: KingDarkMN 🧛 · © 2026 KingDarkMN 🧛
 
 - **الكود** (`scripts/` و`tests/`): Apache License 2.0 — النص الكامل أدناه.
-- **البرومبت والنصوص** (`prompts/` و`commands/` و`SKILL.md` و`README.md`): Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+- **البرومبت والنصوص** (`prompts/` و`commands/` و`SKILL.md` و`README.md` وكل ترجماته `README.*.md`): Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
 
 ## شرط النسبة الصريح — KingDarkMN 🧛
 
@@ -204,7 +204,7 @@
       same "printed page" as the copyright notice for easier
       identification within third-party archives.
 
-   Copyright [yyyy] [name of copyright owner]
+   Copyright 2026 KingDarkMN 🧛
 
    Licensed under the Apache License, Version 2.0 (the "License");
    you may not use this file except in compliance with the License.
