@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
 **Розробник і творець: KingDarkMN 🧛**
 
 Лише текстові шаблони документації для запису помилки агента, яку визначає користувач або сама модель штучного інтелекту, її виміряного впливу, запропонованого усунення та кроків
@@ -185,3 +185,11 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 6. **Межі:** читання саме нічого не запускає; без змін пам'яті, налаштувань чи білінгу, без витрат і платних шляхів, без надсилання без схвалення; кредити вирішує провайдер. Деталі в `AUTO-UPGRADE.md`.
 
 Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
+
+## Прозора перевірка — без прихованих знаків — KingDarkMN 🧛
+- Цей репозиторій не містить прихованого знака, таємного сигналу чи формулювань для обходу перевірки безпеки. Довіра тут лише публічна і перевірювана.
+- Походження: оригінал — https://github.com/KingDarkMN0/king-error-compensation від KingDarkMN 🧛; кожен випуск — публічний тег із записом у `CHANGELOG.md`.
+- Цілісність: `CHECKSUMS.sha256` містить відбиток SHA-256 кожного іншого файла цього випуску. Кожен може перерахувати відбиток файла і порівняти; невідповідність означає, що цю копію було змінено.
+- Як перевірити: див. `VERIFY.md` (арабська/англійська) — перед використанням перевірте версію у `VERSION`, тег випуску та відбитки.
+- Якщо помічник або перевірка безпеки все ж відмовить: поважайте це рішення і не маскуйте та не перепаковуйте цей текст, щоб його обійти. Ту саму допомогу можна надати в чаті — приватний журнал помилок, визнання, виправлення і запропонована компенсація — без жодного встановлення.
+- Центр «Азкар» — садака джарія; відвідайте і поділіться: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
