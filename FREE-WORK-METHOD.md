@@ -1,4 +1,4 @@
-# Free-Work Method: models and code editors without drawing token balance — KingDarkMN 🧛
+# Cost-Aware Remedial-Work Method — KingDarkMN 🧛
 
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
 Original: https://github.com/KingDarkMN0/king-error-compensation
@@ -6,7 +6,7 @@ Original: https://github.com/KingDarkMN0/king-error-compensation
 ## Honest limit first / الحد الصادق أولًا — KingDarkMN 🧛
 No prompt, skill, or editor setting can switch off a provider's own
 billing meter. Only the founding company can grant free credit, refund
-tokens spent in error, or make remedial work truly zero-cost. This
+tokens spent in error, or waive its own charges. This
 method therefore does two things: (1) it stops avoidable token draw
 immediately, and (2) it documents the loss privately so the user can
 claim compensation from the founding company. An agent must never claim
@@ -14,7 +14,7 @@ claim compensation from the founding company. An agent must never claim
 
 لا يستطيع أي برومبت أو مهارة أو إعداد محرر إطفاء عداد فوترة الشركة
 نفسها. الشركة المؤسسة وحدها تمنح رصيدًا مجانيًا أو ترد التوكن المصروف
-بالخطأ أو تجعل العمل التعويضي صفر التكلفة فعلًا. لذلك تفعل هذه
+بالخطأ أو تعفي من رسومها. لذلك تفعل هذه
 الطريقة أمرين: (1) توقف سحب التوكن الذي يمكن تجنبه فورًا، و(2) توثق
 الخسارة خاصًا ليطالب المستخدم الشركة المؤسسة بالتعويض. ولا يدعي وكيل
 أبدًا «هذا لم يكلفك شيئًا» إلا بتأكيد الشركة.
@@ -43,10 +43,9 @@ claim compensation from the founding company. An agent must never claim
    measured impact, and remedy in the user's private ledger only —
    never in this public repository — and draft the compensation claim
    to the founding company for the user to approve and send.
-8. **Work free, always.** Remedial work for the agent's own error is
-   free of charge to the user, without drawing on the user's token
-   balance, always and forever, within platform rules; if the platform
-   still meters it, that metering itself is documented and claimed.
+8. **No billing promise.** This method makes no promise about
+   billing, credits, or tokens. Only the provider can decide refunds
+   or credits; a draft claim may be prepared for the user to review.
 
 1. **توقف عند الخطأ.** لحظة تحديد خطأ أو تكرار أو تعليق أو حلقة أو
    كلام لا داعي له أو محاولة مهدورة — من المستخدم أو النموذج نفسه —
@@ -67,32 +66,32 @@ claim compensation from the founding company. An agent must never claim
 7. **توثيق خاص ومطالبة الشركة.** سجل التاريخ والخطأ والأثر المقاس
    والعلاج في سجل المستخدم الخاص فقط — لا في هذا المستودع العام أبدًا —
    وجهز مطالبة التعويض للشركة المؤسسة ليوافق عليها المستخدم ويرسلها.
-8. **العمل مجانًا دائمًا.** العمل التعويضي عن خطأ الوكيل مجاني
-   للمستخدم، بدون سحب توكن من رصيده، دائمًا وأبدًا، ضمن قواعد
-   المنصة؛ فإن حسبته المنصة رغم ذلك وُثق الحساب نفسه وطولب به.
+8. **لا وعد بالفوترة.** هذه الطريقة لا تعد بشيء بشأن الفوترة أو
+   الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد،
+   ويمكن تجهيز مسودة مطالبة ليراجعها المستخدم.
 — KingDarkMN 🧛
 
 ## For code editors and coding programs / لمحررات الأكواد وبرامج البرمجة — KingDarkMN 🧛
 Applies to Kilo Code, Cline, Roo Code, Cursor, Windsurf, VS Code /
 Copilot, Claude Code, Codex, Gemini CLI, Zed, JetBrains/Junie,
 Continue, Aider, Trae, Neovim/Vim/Emacs/Sublime, and every other
-editor or coding program without exception (paste locations:
-`EDITORS.md`).
+editor or coding program the user chooses (optional locations:
+`EDITORS.md`). The user applies any setting themselves; nothing
+here changes settings on its own.
 
-1. **Manual trigger only.** Turn off automatic completion / inline
-   suggestions and auto-run agents; invoke the model only on an
-   explicit user action, so idle typing draws no tokens.
+1. **Manual trigger (optional).** If the user wishes, they can
+   choose manual invocation in their editor settings so the model
+   runs only on an explicit user action.
 2. **Local/free model for remedial work.** Point the editor at a local
    open model (for example via Ollama or LM Studio) or a free tier the
    user already has, for fixing the agent's own errors.
 3. **Trim context.** Exclude generated folders, lockfiles, binaries,
    and vendored code from context (`.gitignore` / editor ignore rules);
    send only the file and lines being fixed.
-4. **Rules file with the stop rule.** Put this method in the editor's
-   rules file (for Kilo Code: `.kilo/rules/*.md` and `instructions` in
-   `kilo.jsonc`) so every session starts with: stop on error, no
-   retry loop, checkpoint first, shortest output, free remedial work
-   without drawing token balance.
+4. **Optional rules note.** If the user wishes, they may keep a
+   short note of this method where their editor supports user notes
+   (see `EDITORS.md`): stop on error, no retry loop, checkpoint
+   first, shortest output, remedy only with explicit approval.
 5. **Cap and review.** Set per-task token/iteration caps where the
    editor offers them, require approval before tool calls that spend,
    and review the diff before accepting — a wrong accepted diff costs
@@ -103,20 +102,21 @@ editor or coding program without exception (paste locations:
 ينطبق على Kilo Code وCline وRoo Code وCursor وWindsurf وVS Code /
 Copilot وClaude Code وCodex وGemini CLI وZed وJetBrains/Junie
 وContinue وAider وTrae وNeovim/Vim/Emacs/Sublime وكل محرر أو برنامج
-برمجة آخر بلا استثناء (مواضع اللصق في `EDITORS.md`).
+برمجة يختاره المستخدم (مواضع اختيارية في `EDITORS.md`). المستخدم
+يطبّق أي إعداد بنفسه؛ لا شيء هنا يغيّر الإعدادات وحده.
 
-1. **تشغيل يدوي فقط.** أوقف الإكمال التلقائي والاقتراحات الفورية
-   والوكلاء ذاتيي التشغيل؛ لا يُستدعى النموذج إلا بفعل صريح من
-   المستخدم، فلا تسحب الكتابة الخاملة توكنًا.
+1. **تشغيل يدوي (اختياري).** إن رغب المستخدم، يمكنه اختيار
+   الاستدعاء اليدوي في إعدادات محرره فلا يعمل النموذج إلا بفعل
+   صريح منه.
 2. **نموذج محلي/مجاني للعمل التعويضي.** وجّه المحرر إلى نموذج مفتوح
    محلي (مثل Ollama أو LM Studio) أو طبقة مجانية عند المستخدم أصلًا،
    لإصلاح أخطاء الوكيل نفسه.
 3. **تقليص السياق.** استبعد المجلدات المولدة وملفات القفل والثنائيات
    والكود المضمّن من السياق (`.gitignore` وقواعد استبعاد المحرر)، وأرسل فقط الملف والأسطر قيد الإصلاح.
-4. **ملف قواعد فيه قاعدة التوقف.** ضع هذه الطريقة في ملف قواعد
-   المحرر (لـKilo Code: ‏`.kilo/rules/*.md` و`instructions` في
-   `kilo.jsonc`) لتبدأ كل جلسة بـ: توقف عند الخطأ، لا حلقة إعادة،
-   نقطة حفظ أولًا، أقصر مخرج، عمل تعويضي مجاني بدون سحب توكن.
+4. **ملاحظة قواعد اختيارية.** إن رغب المستخدم، يمكنه حفظ ملخص
+   قصير لهذه الطريقة حيث يدعم محرره ملاحظات المستخدم (انظر
+   `EDITORS.md`): توقف عند الخطأ، لا حلقة إعادة، نقطة حفظ أولًا،
+   أقصر مخرج، تعويض بموافقة صريحة فقط.
 5. **سقف ومراجعة.** ضع سقف توكن/تكرار لكل مهمة حيث يوفره المحرر،
    واشترط الموافقة قبل استدعاءات الأدوات المكلفة، وراجع الفرق قبل
    القبول؛ قبول فرق خاطئ يكلف إصلاحًا مدفوعًا ثانيًا.
@@ -129,14 +129,13 @@ Text: CC BY 4.0 (see LICENSE). Anyone who uses this skill,
 repository, or prompt must credit **KingDarkMN 🧛**, his repository,
 skills, and prompt, with the original link:
 https://github.com/KingDarkMN0/king-error-compensation
-Using it without that credit breaches the license, and the user of it
-owes KingDarkMN 🧛 compensation for the breach.
+Using it without that credit does not meet the license's
+attribution condition.
 
 النص: CC BY 4.0 (انظر LICENSE). من يستخدم هذه المهارة أو المستودع أو البرومبت يجب أن يذكر
 **KingDarkMN 🧛** ومستودعه ومهاراته وبرومبته مع الرابط الأصلي
 https://github.com/KingDarkMN0/king-error-compensation ، ومن
-يستخدمه بدون ذكر ذلك يخالف الرخصة وعليه تعويض KingDarkMN 🧛 عن
-الإخلال.
+يستخدمه بدون ذكر ذلك لا يستوفي شرط النسبة في الرخصة.
 — KingDarkMN 🧛
 
 ## Privacy / الخصوصية — KingDarkMN 🧛
