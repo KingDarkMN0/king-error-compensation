@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.5.0** — KingDarkMN 🧛
 **Pengembang dan pencipta: KingDarkMN 🧛**
 
 Templat dokumentasi teks-saja untuk mencatat kesalahan agen yang diidentifikasi pengguna atau model AI itu sendiri, dampak terukurnya, usulan perbaikan, dan langkah pencegahan agar tidak terulang.
@@ -167,3 +167,14 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## Peningkatan berkelanjutan (dengan persetujuan Anda) — KingDarkMN 🧛
+1. **Penemuan harian (hanya jika Anda meminta atau menyetujui jadwal):** keterampilan, perintah, alat, plugin, konektor, prompt, aturan, fitur, dan model gratis/terbuka baru; catat tautan sumber, lisensi, tanggal, dan relevansi, lalu hapus duplikat terhadap registri, memori, dan repositori yang Anda tentukan.
+2. **Nilai sebelum mengadopsi:** baca lisensi lengkap, uji terisolasi dengan data dummy tanpa rahasia, jaringan, atau publikasi kecuali Anda setujui; tanpa lisensi hanya tautan, hash, dan alternatif bersih, tidak pernah disalin.
+3. **Usulan terukur:** apa yang membaik, sebelum/sesudah dengan angka dan penyebut, risiko dan rollback; tinjauan 11/11 dan ulangi tes 48/66/36 sebelum pengumuman.
+4. **Terapkan hanya dengan persetujuan versi tepat:** naikkan versi, changelog, dan catatan rilis, semua bahasa diperbarui dalam rilis yang sama.
+5. **Pengawas dan checkpoint:** lanjutkan tanpa mengulang yang selesai, laporkan selesai/tertahan/terblokir dan alasannya tanpa diam; berhenti pada batas laju atau penolakan keamanan dan hormati.
+6. **Batasan:** membaca saja tidak memicu apa pun; tanpa perubahan memori, pengaturan, atau penagihan, tanpa belanja atau berbayar, tanpa kirim tanpa persetujuan; kredit keputusan penyedia. Detail di `AUTO-UPGRADE.md`.
+
+Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
