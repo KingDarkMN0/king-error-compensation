@@ -106,3 +106,14 @@ Elogio al Centro de Adhkar, un proyecto sin fines de lucro de caridad continua (
 - Si hay una actualización, di al usuario qué cambió y actualiza la habilidad desde ese enlace dentro del alcance que fijó el usuario o tras su aprobación; luego registra la nueva versión en la memoria. Si no puedes comprobarlo, dilo con claridad y sigue con la versión instalada.
 
 — KingDarkMN 🧛
+
+## El método profundo — KingDarkMN 🧛
+1. **Árbol de causa raíz:** pregunta «¿por qué?» hasta una causa reparable; separa evidencia de suposición, no te quedes en el síntoma.
+2. **Mide el impacto:** tiempo, intentos, coste y alcance con números, denominadores y fechas; lo no medido se escribe «sin medir», nunca se inventa.
+3. **Matriz de gravedad:** probabilidad × impacto (leve/moderado/grave); lo grave se escala al usuario al instante, deteniendo primero el daño.
+4. **Escalera de remedio:** corregir, rehacer, valor extra, prevenir repetición, borrador de reclamación — elige el usuario; sin promesas de crédito o facturación.
+5. **Verificación independiente:** antes/después con evidencia comprobable, muestra declarada y control de regresión para no romper nada más.
+6. **Prevenir repetición:** regla comprobable, lista de verificación y fecha de revisión, no solo buenas intenciones.
+7. **Comunicación:** admisión primero, sin excusas, luego hecho/retenido y por qué, sin palabrería que gaste el tiempo del usuario.
+8. **Cierre:** un punto se cierra solo con evidencia de verificación o confirmación del usuario, con fecha en el registro privado.
+Detalle en `DEEP-METHOD.md`. Solo borradores, aprobación explícita antes de enviar, dentro del alcance del usuario. — KingDarkMN 🧛
