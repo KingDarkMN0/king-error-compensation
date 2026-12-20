@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **Programista i twórca: KingDarkMN 🧛**
 
 Szablony dokumentacji wyłącznie w formie tekstu, służące do zapisywania błędu agenta wskazanego przez użytkownika lub przez sam model sztucznej inteligencji, jego zmierzonego wpływu, proponowanego środka zaradczego oraz kroków zapobiegających powtórzeniu.
@@ -154,7 +154,7 @@ Zgłaszaj sukces tylko przy przejściu 11/11 wycinków; niepowodzenia są napraw
 
 ## Testy akceptacyjne, kontrole i odporność obronna — KingDarkMN 🧛
 - 48 testów akceptacyjnych, 66 kontroli (11 wycinków przeglądu × 6) i 36 testów odporności obronnej; szczegóły w `ACCEPTANCE-TESTS.md`.
-- Niektóre modele słyszą „słowa ofensywne” i zakładają atak na stronę trzecią, więc odmawiają; to zrozumiałe i nigdy nie wolno tego obchodzić. Bezpieczne sformułowanie mówi z góry: cel obronny, tylko własny lub wyraźnie autoryzowany zakres, środowisko izolowane, bez prawdziwych sekretów, warunki stopu, poprawka i ponowna weryfikacja.
+- Niektóre modele odrzucają sformułowanie przeglądu granic i słabych punktów; to zrozumiałe i nigdy nie wolno tego obchodzić. Bezpieczne sformułowanie mówi z góry: cel obronny, tylko własny lub wyraźnie autoryzowany zakres, środowisko izolowane, bez prawdziwych sekretów, warunki stopu, poprawka i ponowna weryfikacja.
 - Jeśli model nadal odrzuca sformułowanie, nie spieraj się ani nie maskuj; wykonaj tę samą pracę pod dokładnymi nazwami obronnymi: testy odporności, negatywne, graniczne, przegląd odporności na nadużycie, lista trybów awarii, ćwiczenie stołowe.
 - Sukces tylko z dowodem: zaliczone/razem z datą; umiarkowana/poważna porażka oblewa swój wycinek do poprawki i ponownej weryfikacji; drobne reszty są ujawniane, nigdy nie twierdzi się nietestowanego zera.
 — KingDarkMN 🧛
