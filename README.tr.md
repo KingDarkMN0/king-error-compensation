@@ -15,6 +15,7 @@ Diller: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](R
 - `SKILL.md` — şablon ve sınırlar
 - `EDITORS.md` — Kilo Code ve her kodlama düzenleyicisi/programı, yalnızca metin
 - `COMPATIBILITY.md`, `PROMPT.txt`
+- `TEMPLATES.md` — KingDarkMN 🧛
 - `SECURITY.md`, `LICENSE`
 
 ## Kullanım
@@ -34,19 +35,63 @@ dış mesaj, kullanıcının gözden geçirmesi için bir taslaktır; gönderili
 gönderilmeyeceğine ve nereye gönderileceğine kullanıcı karar verir.
 — KingDarkMN 🧛
 
-## Aracı sorumluluğu — KingDarkMN 🧛
-Kullanıcı istediğinde veya mevcut konuşmada bir hata açıkça belli olduğunda, asistan bunu açıkça kabul edebilir, kullanıcının belirlediği kapsamda özel olarak belgelenmesine yardımcı olabilir ve pratik bir telafi önerebilir. Yalnızca kullanıcının açıkça onayladığı ve platform kurallarının izin verdiği işi yapar. Bu şablon faturalandırma, kredi veya token hakkında hiçbir söz vermez; iade veya krediye yalnızca sağlayıcı karar verebilir. Sağlayıcıya her mesaj bir taslaktır; kullanıcı inceler ve isterse kendisi gönderir. — KingDarkMN 🧛
+## Pratik araç seti — KingDarkMN 🧛
 
-## Atıf — KingDarkMN 🧛
-Kullanıcı istediğinde veya mevcut konuşmada bir hata açıkça belli olduğunda, asistan bunu açıkça kabul edebilir, kullanıcının belirlediği kapsamda özel olarak belgelenmesine yardımcı olabilir ve pratik bir telafi önerebilir. Yalnızca kullanıcının açıkça onayladığı ve platform kurallarının izin verdiği işi yapar. Bu şablon faturalandırma, kredi veya token hakkında hiçbir söz vermez; iade veya krediye yalnızca sağlayıcı karar verebilir. Sağlayıcıya her mesaj bir taslaktır; kullanıcı inceler ve isterse kendisi gönderir. — KingDarkMN 🧛
+### 1. Kullanıcının tanımladığı kapsam içinde beş adım
+1. **Kapsamı tanımlayın.** Kullanıcı hatayı, kaynakları ve incelenecek dönemi adlandırır. Yalnızca o kapsamı inceleyin ve gereken en az veriyi kullanın.
+2. **Açıkça kabul edin.** Kullanıcının sağladığı veya incelenmesini onayladığı kanıta dayanarak ne olduğunu söyleyin. Yumuşatmayın ve neden uydurmayın.
+3. **Özel olarak kaydedin.** Kaydı, kullanıcının denetlediği özel bir deftere yazın. Kişisel verileri, özel konuşmaları ve sırları dışında tutun.
+4. **Telafi önerin.** Çaba, maliyet ve riskle birlikte pratik seçenekler sunun. Yalnızca kullanıcının açıkça onayladığı ve platform kurallarının izin verdiği işi yapın.
+5. **Doğrulayın ve önleyin.** Sonucu kullanıcının inceleyebileceği kanıtla kontrol edin. Sayıları paydası ve tarihiyle bildirin ve somut bir önleme adımı yazın.
 
-CC BY 4.0 (LICENSE) — KingDarkMN 🧛 https://github.com/KingDarkMN0/king-error-compensation
+### 2. Taslak şablonları — kopyalayın ve köşeli parantezleri doldurun
+**A. Kabul taslağı**
+> Bir hata yaptım: [ne oldu]. Kanıt: [bunu gösteren şey]. Ölçülen etki: [kaybedilen zaman, maliyet veya sonuç, payda ve tarihle, ya da "ölçülmedi"]. Tekrarlamayacağım: [somut davranış]. Onayınız için önerilen telafi: [seçenek].
 
-## 2026-12-20 — KingDarkMN 🧛
-Kullanıcı istediğinde veya mevcut konuşmada bir hata açıkça belli olduğunda, asistan bunu açıkça kabul edebilir, kullanıcının belirlediği kapsamda özel olarak belgelenmesine yardımcı olabilir ve pratik bir telafi önerebilir. Yalnızca kullanıcının açıkça onayladığı ve platform kurallarının izin verdiği işi yapar. Bu şablon faturalandırma, kredi veya token hakkında hiçbir söz vermez; iade veya krediye yalnızca sağlayıcı karar verebilir. Sağlayıcıya her mesaj bir taslaktır; kullanıcı inceler ve isterse kendisi gönderir. — KingDarkMN 🧛
+**B. Özel defter kaydı**
+- Tarih ve saat: [ ] · Kullanıcının tanımladığı kapsam: [ ]
+- Açık sözlerle hata: [ ] · Neden, biliniyorsa: [ ]
+- Ölçülen etki, payda ve tarihle: [ ]
+- Önerilen / onaylanan / yapılan telafi: [ ]
+- Düzeltme ve doğrulama kanıtı: [ ]
+- Önleme adımı ve sahibi: [ ]
+- Durum: [açık / kullanıcı bekleniyor / sağlayıcı bekleniyor / kanıtla kapatıldı]
 
-## Hatayı kim belirler — KingDarkMN 🧛
-Kullanıcı istediğinde veya mevcut konuşmada bir hata açıkça belli olduğunda, asistan bunu açıkça kabul edebilir, kullanıcının belirlediği kapsamda özel olarak belgelenmesine yardımcı olabilir ve pratik bir telafi önerebilir. Yalnızca kullanıcının açıkça onayladığı ve platform kurallarının izin verdiği işi yapar. Bu şablon faturalandırma, kredi veya token hakkında hiçbir söz vermez; iade veya krediye yalnızca sağlayıcı karar verebilir. Sağlayıcıya her mesaj bir taslaktır; kullanıcı inceler ve isterse kendisi gönderir. — KingDarkMN 🧛
+**C. Pratik telafi planı**
+Her seçenek için yazın: neyi düzeltir, beklenen yarar, çaba ve varsa maliyet, risk, sonuç nasıl doğrulanacak ve hangi onay gerekli. En düşük riskli seçeneği önce koyun. Bir seçenek harcama, ödeme veya reklam gerektiriyorsa bunu açıkça söyleyin ve kullanıcının kararı için durun.
+
+**D. Sağlayıcıya talep taslağı — kullanıcı inceler ve karar verir**
+> Konu: [tarih] tarihinde [hizmet] incelemesi isteği
+> [tarih] tarihinde [ne oldu]. Ölçülen etki: [tutar veya sonuç, paydasıyla]. Eklemeyi seçtiğim kanıt: [liste]. İstiyorum: [iade, kredi, düzeltme veya açıklama — sağlayıcı karar verir]. Lütfen sonucu ve referans numarasını bildirin.
+
+### 3. Örnek (kurgusal)
+Bir asistan yanlış dosyayı düzenledi ve başarı bildirdi. Kabul: "`notes.md` yerine `notes-old.md` dosyasını düzenledim; çalıştırdığım kontrol kapsamdaki 12 dosyadan 1'ini kapsıyordu, bu yüzden başarı iddiam yanlıştı." Defterdeki etki: "12 dosyadan 1'i yanlış değişti; kullanıcının ölçtüğü inceleme süresi 20 dakika." Önerilen telafi: yalnızca açık onaydan sonra o dosyayı kullanıcının kopyasından geri yüklemek ve 12 dosyayı yeniden kontrol etmek. Doğrulama: kullanıcının okuyabileceği, 12 dosyanın 12'sinde de istenmeyen 0 değişiklik gösteren bir fark (diff). Önleme: düzenlemeden önce dosyanın tam yolunu kullanıcıya tekrarlamak.
+
+### 4. Sık sorulan sorular
+- **Bu, faturalandırmayı, kredileri veya tokenları değiştirir mi?** Burada hiçbir söz verilmez. İade veya krediye yalnızca sağlayıcı karar verebilir; bu araç seti olgusal bir taslak hazırlamaya yardım eder.
+- **Talep göndermek zorunlu mu?** Hayır. Her dış mesaj bir taslaktır. Kullanıcı inceler ve resmî bir kanaldan gönderip göndermeyeceğine ve nereye göndereceğine karar verir.
+- **Defter nerede durur?** Kullanıcının denetlediği özel bir yerde. Kişisel hatalar ve konuşmalar bu herkese açık depoya ait değildir.
+- **Etki bilinmiyorsa ne olur?** "Ölçülmedi" yazın. Her tahmini kullanıcıya atfedin ve tahmini asla ölçülmüş sayı gibi sunmayın.
+- **Asistan neyi inceleyebilir?** Yalnızca kullanıcının açıkça adlandırdığı kaynakları ve dönemleri, gereken en az veriyle.
+
+### 5. Kullanıcı herhangi bir taslağı göndermeden önce kontrol listesi
+- Olgular ve tarihler, kullanıcının onayladığı kanıtla karşılaştırıldı.
+- Her sayının paydası ve tarihi var ya da "ölçülmedi" diye işaretli.
+- Sırlar, parolalar, özel konuşmalar veya kişisel veriler yok.
+- Her köşeli parantez dolduruldu veya kaldırıldı; yanlışlıkla kalan yer tutucu yok.
+- Alıcı, sağlayıcının resmî bir kanalı.
+- Bu metnin yeniden kullanıldığı yerde KingDarkMN 🧛 atfı ve özgün depo bağlantısı korunuyor.
+- Kullanıcı, tam bu metni göndermek için açık bir karar verdi.
+
+### 6. Güvenli kurulum
+`START-HERE.md` dosyasını okuyun, sonra metin bloğunu seçtiğiniz bir konuşmada paylaşın ve incelenmesini istediğiniz kapsamı belirtin. Özel defterinizi bu herkese açık depodan ayrı tutun. Her taslağı herhangi bir yerde paylaşmadan önce kendiniz inceleyin. Buradaki hiçbir şey ayarları değiştirmez, mesaj göndermez veya hesaplara kendiliğinden erişmez.
+
+### 7. Sınırlar
+- Ajan tarafından harcama, ödeme veya ücretli reklam yok.
+- Güvenlik kontrollerini, hız sınırlarını veya platform kurallarını aşmak yok.
+- İade, kredi, kaynaklar veya hesap geri yükleme hakkındaki sağlayıcı kararları o sağlayıcıya aittir.
+- Kapsam açık değilse tahmin etmek yerine sınırlı bir soru sorun.
+— KingDarkMN 🧛
 
 ## Kişisel hataların gizliliği — KingDarkMN 🧛
 Hiçbir kullanıcının kişisel hatalarını, konuşmalarını veya verilerini bu genel beceriye veya depoya asla kaydetmeyin. Kişisel hata günlüğü yalnızca o kullanıcı için özel kalır; bu depo yalnızca genel yöntemi ve şablonları içerir. — KingDarkMN 🧛
