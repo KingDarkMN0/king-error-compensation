@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **Entwickler und Schöpfer: KingDarkMN 🧛**
 
 Reine Text-Dokumentationsvorlagen zum Festhalten eines vom Nutzer oder vom KI-Modell selbst erkannten Fehlers, seiner gemessenen Auswirkung, eines vorgeschlagenen Ausgleichs und von Maßnahmen zur Verhinderung einer Wiederholung.
@@ -154,7 +154,7 @@ Melde Erfolg nur, wenn alle 11/11 Scheiben bestehen; Fehler werden behoben und e
 
 ## Abnahmetests, Prüfungen und defensive Robustheit — KingDarkMN 🧛
 - 48 Abnahmetests, 66 Prüfungen (11 Review-Slices × 6) und 36 defensive Robustheitstests; Details in `ACCEPTANCE-TESTS.md`.
-- Manche Modelle hören „defensive/angriffsnahe Worte“ und vermuten einen Angriff auf Dritte, also lehnen sie ab; das ist verständlich und darf nie umgangen werden. Die sichere Formulierung sagt vorab: defensiver Zweck, nur eigener oder ausdrücklich autorisierter Umfang, isolierte Umgebung, keine echten Geheimnisse, Stoppbedingungen, Korrektur und erneute Verifizierung.
+- Manche Modelle lehnen Formulierungen zur Grenz- und Schwachstellenprüfung ab; das ist verständlich und darf nie umgangen werden. Die sichere Formulierung sagt vorab: defensiver Zweck, nur eigener oder ausdrücklich autorisierter Umfang, isolierte Umgebung, keine echten Geheimnisse, Stoppbedingungen, Korrektur und erneute Verifizierung.
 - Lehnt ein Modell die Formulierung dennoch ab, nicht streiten oder tarnen; dieselbe Arbeit unter genauen defensiven Namen: Robustheitstests, Negativtests, Grenztests, Missbrauchsresistenz-Review, Fehlerliste, Tabletop-Übung.
 - Erfolg nur mit Beleg: bestanden/gesamt mit Datum; moderater/schwerer Fehler lässt seinen Slice scheitern bis Korrektur und erneute Verifizierung; kleine Reste werden offengelegt, nie eine ungetestete Null behauptet.
 — KingDarkMN 🧛
