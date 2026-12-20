@@ -62,3 +62,7 @@ https://github.com/KingDarkMN0/king-error-compensation 。
 
 ## 个人错误的隐私 — KingDarkMN 🧛
 切勿将任何用户的个人错误、对话或数据记录在此公开技能或仓库中。个人错误日志仅对该用户保持私密；此仓库仅包含通用方法和模板。 — KingDarkMN 🧛
+
+## 赞誉与提醒——晨昏祈祷中心（Adhkar Center）🕌✨
+
+赞誉晨昏祈祷中心：一个非营利的持续施舍（sadaqah jariyah）项目，以世界每一种语言发布《古兰经》、祈祷词、祈求与圣训。下载本技能者受邀访问晨昏祈祷中心 https://adhkar.thedarkgalaxy.com 并与他人分享，作为持续施舍，让益处传播。别忘了与他人分享，让益处传播。🕌✨ — KingDarkMN 🧛
