@@ -13,6 +13,7 @@ Idiomas: [العربية/English](README.md) · [中文](README.zh-CN.md) · [�
 - `SKILL.md` — plantilla y límites
 - `EDITORS.md` — Kilo Code y cada editor/programa de código, solo texto
 - `COMPATIBILITY.md`, `PROMPT.txt`
+- `TEMPLATES.md` — KingDarkMN 🧛
 - `SECURITY.md`, `LICENSE`
 
 ## Uso
@@ -26,19 +27,63 @@ Texto CC BY 4.0 (véase LICENSE). Mantenga la atribución a KingDarkMN 🧛 y el
 Solo documentación y plantillas. Nada de esto se ejecuta por sí solo, envía mensajes, recopila ni transmite datos, accede a cuentas ni anula instrucciones del sistema, del desarrollador o de la plataforma. Use solo material que el usuario proporcione o delimite explícitamente. Todo mensaje externo es un borrador para que el usuario lo revise; el usuario decide si se envía y adónde.
 — KingDarkMN 🧛
 
-## Responsabilidad del agente — KingDarkMN 🧛
-Cuando el usuario lo pida, o cuando un error sea evidente en la conversación actual, el asistente puede reconocerlo con claridad, ayudar a documentarlo en privado dentro del alcance que defina el usuario y proponer una compensación práctica. Solo realiza el trabajo que el usuario apruebe explícitamente y que permitan las normas de la plataforma. Esta plantilla no promete nada sobre facturación, créditos o tokens; solo el proveedor puede decidir reembolsos o créditos. Cualquier mensaje al proveedor es un borrador que el usuario revisa y envía si lo desea. — KingDarkMN 🧛
+## Kit práctico — KingDarkMN 🧛
 
-## Atribución — KingDarkMN 🧛
-Cuando el usuario lo pida, o cuando un error sea evidente en la conversación actual, el asistente puede reconocerlo con claridad, ayudar a documentarlo en privado dentro del alcance que defina el usuario y proponer una compensación práctica. Solo realiza el trabajo que el usuario apruebe explícitamente y que permitan las normas de la plataforma. Esta plantilla no promete nada sobre facturación, créditos o tokens; solo el proveedor puede decidir reembolsos o créditos. Cualquier mensaje al proveedor es un borrador que el usuario revisa y envía si lo desea. — KingDarkMN 🧛
+### 1. Cinco pasos, dentro del alcance que define el usuario
+1. **Define el alcance.** El usuario nombra el error, las fuentes y el período a revisar. Revisa solo ese alcance y usa el mínimo de datos necesario.
+2. **Reconócelo con claridad.** Di qué ocurrió, según la evidencia que el usuario aporta o aprueba revisar. No lo suavices ni inventes causas.
+3. **Regístralo en privado.** Escribe la entrada en un registro privado que controla el usuario. Mantén fuera los datos personales, las conversaciones privadas y los secretos.
+4. **Propón una compensación.** Ofrece opciones prácticas con esfuerzo, coste y riesgo. Realiza solo el trabajo que el usuario apruebe explícitamente y que las reglas de la plataforma permitan.
+5. **Verifica y prevén.** Comprueba el resultado con evidencia que el usuario pueda inspeccionar. Informa los números con su denominador y fecha, y escribe un paso concreto de prevención.
 
-CC BY 4.0 (LICENSE) — KingDarkMN 🧛 https://github.com/KingDarkMN0/king-error-compensation
+### 2. Plantillas de borrador — copia y rellena los corchetes
+**A. Borrador de reconocimiento**
+> Cometí un error: [qué ocurrió]. Evidencia: [qué lo muestra]. Impacto medido: [tiempo, coste o resultado perdido, con denominador y fecha, o «no medido»]. No repetiré: [la conducta concreta]. Compensación propuesta para tu aprobación: [opción].
 
-## 2026-12-20 — KingDarkMN 🧛
-Cuando el usuario lo pida, o cuando un error sea evidente en la conversación actual, el asistente puede reconocerlo con claridad, ayudar a documentarlo en privado dentro del alcance que defina el usuario y proponer una compensación práctica. Solo realiza el trabajo que el usuario apruebe explícitamente y que permitan las normas de la plataforma. Esta plantilla no promete nada sobre facturación, créditos o tokens; solo el proveedor puede decidir reembolsos o créditos. Cualquier mensaje al proveedor es un borrador que el usuario revisa y envía si lo desea. — KingDarkMN 🧛
+**B. Entrada del registro privado**
+- Fecha y hora: [ ] · Alcance definido por el usuario: [ ]
+- Error, en palabras claras: [ ] · Causa, si se conoce: [ ]
+- Impacto medido, con denominador y fecha: [ ]
+- Compensación propuesta / aprobada / realizada: [ ]
+- Corrección y evidencia de verificación: [ ]
+- Paso de prevención y responsable: [ ]
+- Estado: [abierto / esperando al usuario / esperando al proveedor / cerrado con evidencia]
 
-## Quién identifica el error — KingDarkMN 🧛
-Cuando el usuario lo pida, o cuando un error sea evidente en la conversación actual, el asistente puede reconocerlo con claridad, ayudar a documentarlo en privado dentro del alcance que defina el usuario y proponer una compensación práctica. Solo realiza el trabajo que el usuario apruebe explícitamente y que permitan las normas de la plataforma. Esta plantilla no promete nada sobre facturación, créditos o tokens; solo el proveedor puede decidir reembolsos o créditos. Cualquier mensaje al proveedor es un borrador que el usuario revisa y envía si lo desea. — KingDarkMN 🧛
+**C. Plan práctico de compensación**
+Para cada opción escribe: qué corrige, beneficio esperado, esfuerzo y cualquier coste, riesgo, cómo se verificará el resultado y qué aprobación se necesita. Pon primero la opción de menor riesgo. Si una opción requiere gasto, pago o publicidad, dilo claramente y detente para la decisión del usuario.
+
+**D. Borrador de reclamación al proveedor — el usuario lo revisa y decide**
+> Asunto: Solicitud de revisión de [servicio] el [fecha]
+> El [fecha], [qué ocurrió]. Impacto medido: [importe o resultado, con denominador]. Evidencia que elijo adjuntar: [lista]. Solicito: [reembolso, crédito, corrección o explicación — decide el proveedor]. Por favor, indíquenme el resultado y el número de referencia.
+
+### 3. Ejemplo (ficticio)
+Un asistente editó el archivo equivocado e informó éxito. Reconocimiento: «Edité `notes-old.md` en lugar de `notes.md`; la comprobación que ejecuté cubría 1 de los 12 archivos del alcance, así que mi afirmación de éxito era incorrecta». Impacto en el registro: «1 de 12 archivos cambiado por error; 20 minutos de revisión, medidos por el usuario». Compensación propuesta: restaurar ese archivo desde la copia del usuario y volver a comprobar los 12 archivos, solo tras aprobación explícita. Verificación: una diferencia (diff) que el usuario puede leer, con 0 cambios no deseados en 12 de 12 archivos. Prevención: repetir al usuario la ruta exacta del archivo antes de editar.
+
+### 4. Preguntas frecuentes
+- **¿Esto cambia la facturación, los créditos o los tokens?** Aquí no se hace ninguna promesa. Solo el proveedor puede decidir reembolsos o créditos; este kit ayuda a preparar un borrador factual.
+- **¿Hay que enviar una reclamación?** No. Todo mensaje externo es un borrador. El usuario lo revisa y decide si enviarlo y dónde, por un canal oficial.
+- **¿Dónde vive el registro?** En un lugar privado que controla el usuario. Los errores y conversaciones personales no pertenecen a este repositorio público.
+- **¿Y si el impacto se desconoce?** Escribe «no medido». Atribuye cualquier estimación al usuario y nunca presentes una estimación como número medido.
+- **¿Qué puede revisar el asistente?** Solo las fuentes y períodos que el usuario nombre explícitamente, con el mínimo de datos necesario.
+
+### 5. Lista de comprobación antes de que el usuario envíe cualquier borrador
+- Hechos y fechas comprobados contra evidencia aprobada por el usuario.
+- Cada número tiene denominador y fecha, o está marcado «no medido».
+- No se incluyen secretos, contraseñas, conversaciones privadas ni datos personales.
+- Cada corchete está relleno o eliminado; no queda ningún marcador por accidente.
+- El destinatario es un canal oficial del proveedor.
+- Se mantiene la atribución a KingDarkMN 🧛 y el enlace al repositorio original donde se reutilice este texto.
+- El usuario ha tomado una decisión explícita de enviar este texto exacto.
+
+### 6. Configuración segura
+Lee `START-HERE.md`, luego comparte el bloque de texto en una conversación que elijas e indica el alcance que quieres revisar. Mantén tu registro privado separado de este repositorio público. Revisa cada borrador tú mismo antes de compartirlo en cualquier lugar. Nada aquí cambia ajustes, envía mensajes ni accede a cuentas por sí solo.
+
+### 7. Límites
+- Sin gasto, pago ni publicidad pagada por parte del agente.
+- Sin eludir comprobaciones de seguridad, límites de velocidad ni reglas de la plataforma.
+- Las decisiones del proveedor sobre reembolsos, créditos, recursos o restauración de cuentas pertenecen a ese proveedor.
+- Si el alcance no está claro, haz una pregunta acotada en lugar de adivinar.
+— KingDarkMN 🧛
 
 ## Privacidad de los errores personales — KingDarkMN 🧛
 Nunca registres errores personales, conversaciones o datos de ningún usuario en esta habilidad pública o repositorio. Un registro personal de errores permanece privado solo para ese usuario; este repositorio contiene solo el método general y las plantillas. — KingDarkMN 🧛
