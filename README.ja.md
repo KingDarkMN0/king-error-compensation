@@ -1,25 +1,27 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.1.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
 **開発者および作成者：KingDarkMN 🧛**
 
 ユーザーまたはAIモデル自身が特定したエージェントの誤り、その測定された影響、提案される是正策、および再発防止の手順を記録するための、テキストのみのドキュメントテンプレートです。
 
 原典：https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
-言語：[bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
+言語：[العربية/English](README.md) · [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
 
 ## 内容
 - `START-HERE.md` — KingDarkMN 🧛
 - `SKILL.md` — テンプレートと制限
 - `EDITORS.md` — Kilo Codeおよびあらゆるコーディングエディタ／プログラム、テキストのみ
 - `COMPATIBILITY.md`、`PROMPT.txt`
+- `TEMPLATES.md` — KingDarkMN 🧛
 - `FREE-WORK-METHOD.md` — free-work method / طريقة العمل المجاني
 - `DEEP-METHOD.md` — deep method / المنهج العميق
 - `CHANGELOG.md` — changelog / سجل التغييرات
 - `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
-- `TEMPLATES.md`, `SECURITY.md`、`LICENSE`
+- `DELIVERY-GATE.md` — delivery gate, watcher, model choice / بوابة التسليم والمراقب واختيار النماذج
+- `SECURITY.md`、`LICENSE`
 
 ## 使い方
 ユーザーが求めたとき、または現在の会話で誤りが明らかなとき、アシスタントはそれを率直に認め、ユーザーが定めた範囲で非公開に記録する手助けをし、実用的な補償を提案できます。実行するのは、ユーザーが明示的に承認し、プラットフォームの規則で許可された作業だけです。このテンプレートは請求、クレジット、トークンについて何も約束しません。返金やクレジットを決められるのは提供者だけです。提供者へのメッセージは下書きであり、ユーザーが確認して、希望すれば自分で送信します。— KingDarkMN 🧛
@@ -138,6 +140,14 @@
 11. **補償と予防:**発見ごとに修正、処理、提案する実務的補償、ガードレール
 発見ごとに：スライス、重大度（軽微/中程度/重大）、証拠、修正（原因を取り除く）、処理（影響に対処する）、重大度と測定された影響に比例しユーザーが承認する無料作業としての提案実務的補償、予防ルール；そして修正後の再検証。
 11/11スライスすべて合格した場合のみ成功を報告し、失敗は修正して再検証し、実際に実行したものとしていないものを正直に述べます。下書きのみ、送信前に明示的承認、クレジットや請求の約束なし。詳細は `REVIEW-AGENT.md`。 — KingDarkMN 🧛
+
+## 納品ゲート：すべての結果を検査し、王が選んだモデルで並行エージェント、見張り役——王の満足が第一 — KingDarkMN 🧛
+1. **ユーザーに渡す前にすべての結果を検査する：**コード（ロジック、テスト、ビルド、型、境界、端ケース）、結果と主張（証拠、分母と日付のある数値）、動画（実際に見る：冒頭・中間・末尾、フレーム、音声、字幕、画面文字、長さ）、画像（実際に見る：文字、切り取り、権利、歪み）、デザイン（モバイルとデスクトップ、RTL/LTR、アクセシビリティ、コントラスト、はみ出し）、文書とデータ。検査していないものは理由とともに未検査と明言し、未検査の結果を検査済みとして渡さない。
+2. **王が選んだモデルによる並行エージェント：**開始前に、実際に利用できるモデルと選択肢（名前、能力、速度、費用または無料枠、制限）をユーザーである王に示し、各作業をどのモデルが行うか選ばせる。選択を推測しない。すでに選んだ、または続行と言った場合はその選択で作業する。重複なく分割し、各エージェントにチェックポイントを持たせ、完了分を繰り返さず再開できるようにする。
+3. **各エージェントに見張り役を対にする：**進捗とチェックポイントを監視し、停止、遅延、進捗なし、同じ誤りの繰り返しを検出し、促し、チェックポイントから再開または交代して完了分を繰り返さず、沈黙せず即座にユーザーへ上げ、納品前に結果を監査する。
+4. **安全な敵対的監査：**独立したレビュアーが結果を検査・テストし、脆弱性と欠落を見つけるため破壊・侵入を試みる。ただしユーザーが所有するか明示的に許可した範囲のみ、実秘密なし・本番被害なしの隔離環境で行い、見つかったものはすべて修正・対処・再検証する。
+5. **納品ゲート：**強く正しい結果だけを納品する。既知の誤り、問題、警告、警報、欠落、脆弱性はゼロ、または残りを重大度・原因・必要な決定とともに開示する。未テストのゼロを主張しない。王の満足が最重要：プレビューと証拠を示し、王が望むところで承認を取り、王のフィードバックを王が承認する実務的補償案で扱う。
+6. 検査・見張り・監査の各指摘について：原因を取り除く修正、影響への対処、重大度と測定影響に比例しユーザーが承認する無料作業としての実務的補償案、検査可能な予防規則、再検証。下書きのみ、送信前に明示的承認、クレジットや請求の約束なし。詳細は `DELIVERY-GATE.md`。
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
