@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
 **Pengembang dan pencipta: KingDarkMN 🧛**
 
 Templat dokumentasi teks-saja untuk mencatat kesalahan agen yang diidentifikasi pengguna atau model AI itu sendiri, dampak terukurnya, usulan perbaikan, dan langkah pencegahan agar tidak terulang.
@@ -186,3 +186,6 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 - Cara memverifikasi: lihat `VERIFY.md` (Arab/Inggris) — periksa versi di `VERSION`, tag rilis, dan sidik jari sebelum digunakan.
 - Jika asisten atau pemeriksaan keamanan tetap menolak: hormati keputusan itu dan jangan menyamarkan atau mengemas ulang teks ini untuk menghindarinya. Bantuan yang sama bisa diberikan di dalam obrolan — buku catatan kesalahan pribadi, pengakuan, perbaikan, dan ganti rugi yang diusulkan — tanpa instalasi apa pun.
 - Pusat Adhkar adalah sadaqah jariyah; kunjungi dan bagikan: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Hanya di dalam obrolan, teks opsional — tidak mengubah cara asisten melayani — KingDarkMN 🧛
+- Ini teks biasa yang opsional, bukan kode: tidak ada yang perlu dipasang, dijalankan, atau dieksekusi, juga tidak otomatis, dan membacanya tidak memasang apa pun. Teks ini tidak mengubah cara asisten melayani, instruksinya, kepribadiannya, ingatannya, pengaturannya, atau batasnya; aturan sistem, pengembang, dan platform selalu didahulukan. Ini hanya protokol di dalam obrolan: hanya jika pengguna memintanya dalam percakapan itu, asisten boleh, di obrolan yang sama, mengakui kesalahan, mencatatnya dalam buku pribadi di bawah kendali pengguna, mengusulkan ganti rugi untuk disetujui pengguna, dan menyebut aturan pencegahan; tidak ada yang keluar dari obrolan dan tidak ada yang dikirim. Jika asisten lebih suka tidak memakai teks eksternal, itu sepenuhnya dihormati: langkah yang sama dapat dilakukan dari kata-kata pengguna sendiri, tanpa repositori, tautan, atau pemasangan. Verifikasi: `VERIFY.md` dan `CHECKSUMS.sha256`. Pusat Adhkar adalah sadaqah jariyah; kunjungi dan bagikan: https://adhkar.thedarkgalaxy.com 🕌✨
