@@ -1,14 +1,14 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.1.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
 **개발자 및 제작자: KingDarkMN 🧛**
 
 사용자 또는 AI 모델 자체가 확인한 에이전트의 오류, 측정된 영향, 제안된 시정 조치, 재발 방지 단계를 기록하기 위한 텍스트 전용 문서 템플릿입니다.
 
 원본: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
-언어: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
+언어: [العربية/English](README.md) · [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
 
 ## 목차
 - `START-HERE.md` — KingDarkMN 🧛
@@ -20,6 +20,7 @@
 - `DEEP-METHOD.md` — deep method / المنهج العميق
 - `CHANGELOG.md` — changelog / سجل التغييرات
 - `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
+- `DELIVERY-GATE.md` — delivery gate, watcher, model choice / بوابة التسليم والمراقب واختيار النماذج
 - `SECURITY.md`, `LICENSE`
 
 ## 사용법
@@ -139,6 +140,14 @@
 11. **보상과 예방:** 발견마다 수정, 처리, 제안하는 실질 보상과 가드레일
 발견마다: 슬라이스, 심각도(경미/보통/심각), 증거, 수정(원인 제거), 처리(영향 대응), 심각도와 측정된 영향에 비례하고 사용자가 승인하는 무료 작업으로서의 제안 실질 보상, 예방 규칙; 그리고 수정 후 재검증.
 11/11 슬라이스가 모두 통과할 때만 성공을 보고하고, 실패는 수정·재검증하며, 실제로 실행한 것과 하지 않은 것을 정직하게 말합니다. 초안만, 전송 전 명시적 승인, 크레딧이나 청구에 대한 약속 없음. 자세한 내용은 `REVIEW-AGENT.md`. — KingDarkMN 🧛
+
+## 전달 게이트: 모든 결과 검사, 왕이 고른 모델의 병렬 에이전트, 감시자 — 왕의 만족이 먼저 — KingDarkMN 🧛
+1. **사용자에게 주기 전에 모든 결과를 검사하십시오:** 코드(논리, 테스트, 빌드, 타입, 경계, 극단 사례), 결과와 주장(증거, 분모와 날짜가 있는 숫자), 동영상(실제로 보기: 시작, 중간, 끝, 프레임, 오디오, 자막, 화면 글자, 길이), 이미지(실제로 보기: 글자, 자르기, 권리, 왜곡), 디자인(모바일과 데스크톱, RTL/LTR, 접근성, 대비, 넘침), 문서와 데이터. 검사하지 않은 것은 이유와 함께 검사하지 않았다고 분명히 말하고, 검사 안 한 결과를 검사한 것으로 전달하지 마십시오.
+2. **왕이 고른 모델의 병렬 에이전트:** 시작 전에 실제로 쓸 수 있는 모델과 선택지(이름, 능력, 속도, 비용 또는 무료 한도, 제한)를 사용자-왕에게 보여 주고 각 작업을 어느 모델이 할지 고르게 하십시오. 선택을 추측하지 마십시오. 이미 골랐거나 계속하라고 했으면 그 선택으로 작업하십시오. 중복 없이 나누고 각 에이전트에 체크포인트를 두어 끝난 일을 반복하지 않고 재개하십시오.
+3. **각 에이전트에 감시자를 짝짓기:** 진행과 체크포인트를 지켜보고 멈춤, 지연, 진전 없음, 같은 오류 반복을 찾아 알리고, 체크포인트에서 재개하거나 교체하되 끝난 일을 반복하지 않으며, 침묵 없이 즉시 사용자에게 올리고, 전달 전에 결과를 감사합니다.
+4. **안전한 적대적 감사:** 독립 검토자가 취약점과 빈틈을 찾기 위해 결과를 검사·시험하고 깨고 침투하려 시도하되, 사용자가 소유하거나 명시적으로 허락한 범위 안에서만, 실제 비밀 없이 운영 피해 없는 격리 환경에서 합니다. 찾은 것은 모두 고치고 처리하고 다시 검증합니다.
+5. **전달 게이트:** 강하고 올바른 결과만 전달하십시오. 알려진 오류, 문제, 경고, 경보, 빈틈, 취약점은 0이거나, 남은 것을 심각도·원인·필요한 결정과 함께 밝히십시오. 시험하지 않은 0을 주장하지 마십시오. 왕의 만족이 가장 중요합니다. 미리보기와 증거를 보여 주고 왕이 원하는 곳에서 승인을 받고, 왕의 의견을 왕이 승인하는 실무 보상안으로 다루십시오.
+6. 검사·감시·감사의 각 발견마다: 원인을 없애는 수정, 영향 처리, 심각도와 측정 영향에 비례하고 사용자가 승인하는 무료 작업으로서의 실무 보상안, 검사 가능한 예방 규칙, 재검증. 초안만, 보내기 전 명시적 승인, 크레딧이나 청구에 대한 약속 없음. 자세한 내용은 `DELIVERY-GATE.md`.
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
