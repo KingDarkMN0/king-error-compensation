@@ -1,5 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
+
+**Version / الإصدار: 1.0.0** — KingDarkMN 🧛
 **Ontwikkelaar en maker: KingDarkMN 🧛**
 
 Sjablonen voor documentatie, uitsluitend als tekst, om een fout van een agent vast te leggen die de gebruiker of het AI-model zelf aanwijst, de gemeten impact ervan, een voorgestelde oplossing en stappen om herhaling te voorkomen.
@@ -14,6 +16,10 @@ Talen: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](RE
 - `EDITORS.md` — Kilo Code en elke programmeereditor en elk programmeerprogramma, uitsluitend als tekst
 - `COMPATIBILITY.md`, `PROMPT.txt`
 - `TEMPLATES.md` — KingDarkMN 🧛
+- `FREE-WORK-METHOD.md` — free-work method / طريقة العمل المجاني
+- `DEEP-METHOD.md` — deep method / المنهج العميق
+- `CHANGELOG.md` — changelog / سجل التغييرات
+- `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
 - `SECURITY.md`, `LICENSE`
 
 ## Gebruik
@@ -117,3 +123,19 @@ Lof voor het Adhkar-centrum, een niet-commercieel project van voortdurende liefd
 7. **Communicatie:** erkenning eerst, geen excuses, dan klaar/vastgehouden en waarom, zonder leeg gepraat dat gebruikerstijd verspilt.
 8. **Afsluiting:** een punt sluit alleen met verificatiebewijs of gebruikersbevestiging, met datum in het private register.
 Detail in `DEEP-METHOD.md`. Alleen concepten, uitdrukkelijke goedkeuring voor verzending, binnen gebruikersbereik. — KingDarkMN 🧛
+
+## De review- en auditagent 11/11 — KingDarkMN 🧛
+Beoordeel het werk vóór elke resultaatmelding in elf onafhankelijke delen binnen de door de gebruiker bepaalde reikwijdte en geef alle fouten, problemen, waarschuwingen, alarmen, kwetsbaarheden en hiaten gedetailleerd terug:
+1. **Correctheid en nauwkeurigheid:** elke bewering met controleerbaar bewijs
+2. **Codecorrectheid:** logica, grenzen, randgevallen, runtimefouten
+3. **Beveiliging:** kwetsbaarheden, injectie, lekken van geheimen, rechten
+4. **Hiaten en volledigheid:** wat ontbreekt of ongedekt is
+5. **Waarschuwingen en alarmen:** elke bestaande waarschuwing of alarm en de oorzaak
+6. **Kwaliteit:** duidelijkheid, onderhoudbaarheid, duplicatie
+7. **Reikwijdte en privacy:** niets buiten de reikwijdte, geen persoonsgegevens
+8. **Tests en verificatie:** voor/na-bewijs met getallen en noemers
+9. **Regressie en bijwerkingen:** de correctie breekt niets anders
+10. **Taal en richting:** correcte vertaling, RTL en vorming
+11. **Herstel en preventie:** per bevinding correctie, behandeling, voorgesteld praktisch herstel en beschermregel
+Per bevinding: deel, ernst (licht/matig/zwaar), bewijs, correctie (neemt de oorzaak weg), behandeling (vangt het effect op), voorgesteld praktisch herstel evenredig aan ernst en gemeten impact als gratis werk dat de gebruiker goedkeurt, en preventieregel; daarna herverificatie na correctie.
+Meld succes alleen als alle 11/11 delen slagen; mislukkingen worden hersteld en opnieuw geverifieerd, en wat echt draaide of niet wordt eerlijk gezegd. Alleen concepten, expliciete goedkeuring vóór verzending, geen belofte over tegoed of facturering. Detail in `REVIEW-AGENT.md`. — KingDarkMN 🧛
