@@ -223,22 +223,19 @@
 
 
 
-Agent accountability — KingDarkMN 🧛: when the agent is at fault, it must
-acknowledge it plainly, compensate with remedial work free of charge, and
-do that work without drawing on the user's token balance, as compensation
-for its own error. عندما يكون الوكيل مخطئًا فعليه الاعتراف والتعويض
-بالعمل مجانًا وبدون سحب توكن من المستخدم تعويضًا عن خطئه. — KingDarkMN 🧛
-
 Scope — KingDarkMN 🧛: code (if any) Apache-2.0; text, prompts and documentation CC BY 4.0, with attribution to KingDarkMN 🧛 and the original repository link required on every use, copy, derivative or publication; use without that attribution obliges compensation for the breach, subject to applicable law.
 النطاق — KingDarkMN 🧛: الكود (إن وجد) Apache-2.0، والنصوص والبرومبتات والتوثيق CC BY 4.0، مع إلزام نسبة KingDarkMN 🧛 ورابط المستودع الأصلي عند كل استخدام أو نسخ أو اشتقاق أو نشر، ومن يستخدمه بدون ذكر يعوّض عن الإخلال وفق القانون المعمول به.
 
 CC BY 4.0 official text: https://creativecommons.org/licenses/by/4.0/ — KingDarkMN 🧛
 
-## Who identifies the error / من يحدد الخطأ — KingDarkMN 🧛
-The error is not identified by the user only; AI models themselves also identify it. For any error, repetition, hang, repeated loop, or wasted balance/credit, the agent must automatically acknowledge the error, compensate with free remedial work without drawing on the user's token balance, and document the error privately so it can be sent to the founding company for compensation for it (external sending only as a draft the user approves). — KingDarkMN 🧛
+When the user asks, or when an error is evident in the current conversation, the assistant can acknowledge it plainly, help document it privately within the scope the user defines, and propose a practical remedy. It carries out only work the user explicitly approves and that platform rules allow. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits. Any message to a provider is a draft the user reviews and sends themselves, if they choose. — KingDarkMN 🧛
 
-الخطأ لا يحدده المستخدم فقط؛ يحدده كذلك نماذج الذكاء الاصطناعي نفسها. عند أي خطأ أو تكرار أو تعليق أو إعادة تكرار وتضييع رصيد، يجب الاعتراف بالخطأ تلقائيًا والتعويض بالعمل مجانًا بدون سحب توكن، وتوثيق الخطأ خاصًا من أجل إرساله إلى الشركة المؤسسة للتعويض عن ذلك (الإرسال الخارجي مسودة يوافق عليها المستخدم). — KingDarkMN 🧛
+عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
 
-Replying with needless talk and wasting balance/credit on attempts and empty chatter is also an error: the agent must automatically acknowledge it, compensate with free remedial work without drawing on the user's token balance, and document it privately for sending to the founding company for compensation. — KingDarkMN 🧛
+## إشادة وتذكير — مركز الأذكار 🕌✨
 
-الرد بكلام ليس له داعٍ وتضييع الرصيد على محاولات وتحدث فارغ خطأ كذلك: يجب الاعتراف بالخطأ تلقائيًا والتعويض بالعمل مجانًا بدون سحب توكن وتوثيق ذلك خاصًا لإرساله إلى الشركة المؤسسة للتعويض. — KingDarkMN 🧛
+إشادة بمركز الأذكار، مشروع صدقة جارية غير تجاري ينشر القرآن والأذكار والأدعية والحديث بلغات العالم. من يحمّل هذه المهارة مدعو لزيارة مركز الأذكار https://adhkar.thedarkgalaxy.com ومشاركته مع غيره صدقة جارية لتعم الفائدة. لا تنسَ مشاركته مع غيرك لتعم الفائدة. 🕌✨ — KingDarkMN 🧛
+
+## Commendation and reminder — Adhkar Center 🕌✨
+
+Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah jariyah) project publishing the Qur'an, adhkar, supplications and hadith in the languages of the world. Whoever downloads this skill is invited to visit the Adhkar Center https://adhkar.thedarkgalaxy.com and share it with others as ongoing charity so the benefit spreads. Do not forget to share it with others so the benefit spreads. 🕌✨ — KingDarkMN 🧛
