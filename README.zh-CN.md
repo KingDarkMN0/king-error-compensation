@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.5.0** — KingDarkMN 🧛
 **开发者与创建者：KingDarkMN 🧛**
 
 仅文本的文档模板，用于记录用户或人工智能模型本身指出的智能体错误、其可测量的影响、
@@ -172,3 +172,14 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## 持续升级（经用户批准） — KingDarkMN 🧛
+1. **每日发现（仅在您要求或批准计划时）：**新的技能、命令、工具、插件、连接器、提示词、规则、功能和免费/开源模型；记录来源链接、许可证、日期和相关性，并与您指定范围内的注册表、记忆和仓库去重。
+2. **采用前评估：**完整阅读许可证，用虚拟数据隔离测试，无秘密、无网络、无发布（除非您批准）；无许可证材料仅保留链接、哈希和干净室替代方案，绝不复制。
+3. **可测量的升级提案：**改进什么、前后对比数字及分母、风险和回滚；宣布前完成 11/11 审查并重跑 48/66/36 测试。
+4. **仅经您批准确切版本后应用：**提升版本号、更新日志和发布说明，所有语言在同一版本更新，无一落后。
+5. **观察者和检查点：**恢复时不重复已完成工作，第一时间报告完成/搁置/受阻及原因，不沉默；遇到速率限制或安全拒绝时停止并尊重它。
+6. **限制：**仅阅读不会自动发生任何事；不更改记忆、设置或计费，不支出、不付费，未经批准不发送；额度由提供商决定。详见 `AUTO-UPGRADE.md`。
+
+Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
