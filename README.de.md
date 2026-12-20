@@ -1,5 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
+
+**Version / الإصدار: 1.0.0** — KingDarkMN 🧛
 **Entwickler und Schöpfer: KingDarkMN 🧛**
 
 Reine Text-Dokumentationsvorlagen zum Festhalten eines vom Nutzer oder vom KI-Modell selbst erkannten Fehlers, seiner gemessenen Auswirkung, eines vorgeschlagenen Ausgleichs und von Maßnahmen zur Verhinderung einer Wiederholung.
@@ -14,6 +16,10 @@ Sprachen: [العربية/English](README.md) · [中文](README.zh-CN.md) · [�
 - `EDITORS.md` — Kilo Code und jeder Code-Editor/jedes Programm, nur Text
 - `COMPATIBILITY.md`, `PROMPT.txt`
 - `TEMPLATES.md` — KingDarkMN 🧛
+- `FREE-WORK-METHOD.md` — free-work method / طريقة العمل المجاني
+- `DEEP-METHOD.md` — deep method / المنهج العميق
+- `CHANGELOG.md` — changelog / سجل التغييرات
+- `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
 - `SECURITY.md`, `LICENSE`
 
 ## Verwendung
@@ -117,3 +123,19 @@ Lob für das Adhkar-Zentrum, ein nichtkommerzielles Projekt fortlaufender Wohlt�
 7. **Kommunikation:** Eingeständnis zuerst, keine Ausreden, dann erledigt/gehalten und warum, ohne leeres Gerede, das Nutzerzeit verschwendet.
 8. **Abschluss:** Ein Punkt schließt nur mit Prüfbeleg oder Nutzerbestätigung, mit Datum im privaten Register.
 Details in `DEEP-METHOD.md`. Nur Entwürfe, ausdrückliche Genehmigung vor Versand, im Nutzerrahmen. — KingDarkMN 🧛
+
+## Der Prüf- und Audit-Agent 11/11 — KingDarkMN 🧛
+Prüfe die Arbeit vor jeder Ergebnismeldung in elf unabhängigen Scheiben innerhalb des vom Nutzer festgelegten Umfangs und gib alle Fehler, Probleme, Warnungen, Alarme, Schwachstellen und Lücken im Detail zurück:
+1. **Korrektheit und Genauigkeit:** jede Behauptung mit prüfbarem Beleg
+2. **Code-Korrektheit:** Logik, Grenzen, Randfälle, Laufzeitfehler
+3. **Sicherheit:** Schwachstellen, Injection, Geheimnis-Leck, Berechtigungen
+4. **Lücken und Vollständigkeit:** was fehlt oder unabgedeckt ist
+5. **Warnungen und Alarme:** jede bestehende Warnung oder jeder Alarm und seine Ursache
+6. **Qualität:** Klarheit, Wartbarkeit, Duplikation
+7. **Umfang und Privatsphäre:** nichts über den Umfang hinaus, keine Personendaten
+8. **Tests und Verifizierung:** Vorher/Nachher-Belege mit Zahlen und Nennern
+9. **Regression und Nebenwirkungen:** die Korrektur bricht nichts anderes
+10. **Sprache und Richtung:** korrekte Übersetzung, RTL und Formung
+11. **Wiedergutmachung und Vorbeugung:** je Befund Korrektur, Behandlung, vorgeschlagene praktische Wiedergutmachung und Schutzregel
+Je Befund: Scheibe, Schwere (leicht/mittel/schwer), Beleg, Korrektur (beseitigt die Ursache), Behandlung (bewältigt die Wirkung), vorgeschlagene praktische Wiedergutmachung im Verhältnis zu Schwere und gemessener Wirkung als kostenlose Arbeit, die der Nutzer genehmigt, und Vorbeugungsregel; danach erneute Prüfung.
+Melde Erfolg nur, wenn alle 11/11 Scheiben bestehen; Fehler werden behoben und erneut geprüft, und was wirklich lief oder nicht, wird ehrlich gesagt. Nur Entwürfe, ausdrückliche Genehmigung vor dem Senden, keine Versprechen zu Guthaben oder Abrechnung. Detail in `REVIEW-AGENT.md`. — KingDarkMN 🧛
