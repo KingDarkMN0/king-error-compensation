@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
 **ডেভেলপার ও নির্মাতা: KingDarkMN 🧛**
 
 ব্যবহারকারী বা কৃত্রিম বুদ্ধিমত্তার মডেল নিজে যে ত্রুটি শনাক্ত করে, তার পরিমাপ করা প্রভাব, প্রস্তাবিত প্রতিকার এবং পুনরাবৃত্তি রোধের পদক্ষেপ লিপিবদ্ধ করার জন্য শুধুমাত্র পাঠ্য-ভিত্তিক নথিপত্রের টেমপ্লেট।
@@ -167,3 +167,14 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## ধারাবাহিক উন্নতি (আপনার অনুমোদনে) — KingDarkMN 🧛
+1. **দৈনিক আবিষ্কার (শুধু আপনি চাইলে বা সময়সূচি অনুমোদন করলে):** নতুন দক্ষতা, কমান্ড, সরঞ্জাম, প্লাগইন, সংযোগকারী, প্রম্পট, নিয়ম, বৈশিষ্ট্য ও বিনামূল্যে/খোলা মডেল; উৎস লিংক, লাইসেন্স, তারিখ ও প্রাসঙ্গিকতা লিখুন এবং আপনার নির্ধারিত রেজিস্ট্রি, স্মৃতি ও ভান্ডারের সঙ্গে পুনরাবৃত্তি বাদ দিন।
+2. **গ্রহণের আগে মূল্যায়ন:** সম্পূর্ণ লাইসেন্স পড়ুন, ভুয়া তথ্যে বিচ্ছিন্ন পরীক্ষা, অনুমোদন ছাড়া গোপন, নেটওয়ার্ক বা প্রকাশ নয়; লাইসেন্সহীন শুধু লিংক, হ্যাশ ও পরিষ্কার বিকল্প, কখনো অনুলিপি নয়।
+3. **পরিমাপিত প্রস্তাব:** কী উন্নত হয়, হরসহ আগে/পরের সংখ্যা, ঝুঁকি ও ফিরে যাওয়া; ঘোষণার আগে 11/11 পর্যালোচনা ও 48/66/36 পরীক্ষার পুনরাবৃত্তি।
+4. **শুধু সঠিক সংস্করণের অনুমোদনে প্রয়োগ:** সংস্করণ বাড়ানো, পরিবর্তন তালিকা ও প্রকাশ নোট, সব ভাষা একই প্রকাশে হালনাগাদ।
+5. **পর্যবেক্ষক ও চেকপয়েন্ট:** সম্পন্ন কাজ না দোহরিয়ে চালিয়ে যাওয়া, সম্পন্ন/আটকে/বাধাপ্রাপ্ত ও কারণ নীরবতা ছাড়া জানানো; হার সীমা বা নিরাপত্তা প্রত্যাখ্যানে থামা ও সম্মান।
+6. **সীমা:** শুধু পড়লেই কিছু স্বয়ংক্রিয় হয় না; স্মৃতি, সেটিং বা বিলিং বদল নয়, খরচ বা অর্থপ্রদান নয়, অনুমোদন ছাড়া পাঠানো নয়; ক্রেডিট সরবরাহকারীর সিদ্ধান্ত। বিস্তারিত `AUTO-UPGRADE.md`।
+
+Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
