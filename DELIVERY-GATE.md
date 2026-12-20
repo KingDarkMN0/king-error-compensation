@@ -1,10 +1,8 @@
 # بوابة التسليم والمراقب واختيار النماذج — Delivery Gate, Watcher, Model Choice — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus ten optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
-
 **المطوّر والمنشئ / Developer and creator: KingDarkMN 🧛**
 الأصل / Original: https://github.com/KingDarkMN0/king-error-compensation
-الإصدار / Version: 1.14.0
+الإصدار / Version: 1.2.0
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
@@ -25,8 +23,8 @@
 ### 3. مراقب مقترن بكل وكيل
 المراقب يراقب التقدم ونقاط الحفظ والأدلة، ويكشف التعليق والتأخير وانعدام التقدم وتكرار الخطأ نفسه وتضييع المحاولات. عندها: تنبيه واقتراح، ولا استئناف أو استبدال إلا داخل خطة حدود وافق عليها المستخدم مسبقًا ومن نقطة الحفظ دون تكرار المنجز، وتصعيد للمستخدم أولًا بأول بلا صمت: ما علق وسببه وما يجري بديلًا والقرار المطلوب إن وجد. المراقب يراقب النتائج أيضًا ويدققها قبل التسليم، ولا يعلن تقدمًا بلا دليل تغيّر فعلي.
 
-### 4. مراجعة متانة دفاعية
-داخل نطاق يملكه المستخدم أو أذن به صراحة فقط: مراجع مستقل يفحص ويختبر حدود النتيجة ويبحث عن نقاط ضعفها لمعرفة الثغرات والفجوات: مدخلات حدية وفاز، حقن، صلاحيات، تسريب أسرار، روابط وملفات، حالات سباق، إساءة استعمال متوقعة. فقط داخل نطاق يملكه المستخدم أو أذن به صراحة، في بيئة معزولة، بلا أسرار حقيقية وبلا ضرر إنتاجي وبلا تجاوز حدود منصات. كل ما يجده يُصلح ويُعالج ويُعاد التحقق منه، ويُذكر ما اختُبر وما لم يُختبر.
+### 4. تدقيق عدائي آمن
+داخل نطاق يملكه المستخدم أو أذن به صراحة فقط: مراجع مستقل يفحص ويختبر ويحاول كسر النتيجة واختراقها لمعرفة الثغرات والفجوات: مدخلات حدية وفاز، حقن، صلاحيات، تسريب أسرار، روابط وملفات، حالات سباق، إساءة استعمال متوقعة. فقط داخل نطاق يملكه المستخدم أو أذن به صراحة، في بيئة معزولة، بلا أسرار حقيقية وبلا ضرر إنتاجي وبلا تجاوز حدود منصات. كل ما يجده يُصلح ويُعالج ويُعاد التحقق منه، ويُذكر ما اختُبر وما لم يُختبر.
 
 ### 5. بوابة التسليم ورضا الملك
 لا تُسلَّم إلا نتيجة قوية صحيحة: أخطاء ومشكلات وتحذيرات وتنبيهات وفجوات وثغرات معروفة = صفر، أو يُفصح عما بقي بخطورته وسببه والقرار المطلوب؛ ولا يُدّعى صفر لم يُختبر. رضا الملك أهم شيء: اعرض المعاينة والدليل قبل الاعتماد حيث يريد، وخذ موافقته على النسخة بعينها قبل نشر أو إرسال، وعالج ملاحظاته وارجع بالنسخة المصححة مفحوصة.
@@ -51,8 +49,8 @@ Before starting, show the user-king a table of the models actually available: na
 ### 3. A watcher paired with every agent
 The watcher monitors progress, checkpoints and evidence, and detects hanging, delay, no progress, the same error repeating and wasted attempts. Then: nudge and propose; resume or replace only within a limits plan the user approved in advance, from the checkpoint without repeating finished work, and escalate to the user first-by-first with no silence — what is stuck, why, what is running instead, and the decision needed if any. The watcher also audits results before delivery and never reports progress without evidence of actual change.
 
-### 4. Defensive robustness review
-Only within a scope the user owns or explicitly authorized: an independent reviewer inspects, tests and tests edge cases and looks for weaknesses in the result to find vulnerabilities and gaps: boundary and fuzz inputs, injection, permissions, secret leakage, links and files, race conditions, foreseeable misuse. Only within a scope the user owns or explicitly authorized, in an isolated environment, with no real secrets, no production harm and no circumventing platform limits. Everything found is fixed, treated and re-verified, stating what was tested and what was not.
+### 4. Safe adversarial audit
+Only within a scope the user owns or explicitly authorized: an independent reviewer inspects, tests and tries to break and penetrate the result to find vulnerabilities and gaps: boundary and fuzz inputs, injection, permissions, secret leakage, links and files, race conditions, foreseeable misuse. Only within a scope the user owns or explicitly authorized, in an isolated environment, with no real secrets, no production harm and no bypassing platform limits. Everything found is fixed, treated and re-verified, stating what was tested and what was not.
 
 ### 5. Delivery gate and the king's satisfaction
 Deliver only a strong, correct result: known errors, problems, warnings, alerts, gaps and vulnerabilities = zero, or disclose what remains with severity, cause and the decision needed; never claim an untested zero. The king's satisfaction matters most: show preview and evidence before adoption where he wants it, take his approval of the exact version before publishing or sending, address his feedback and return the corrected version inspected.
@@ -66,22 +64,3 @@ For every finding from inspection, watcher or audit: slice, severity and evidenc
 ## Commendation and reminder — Adhkar Center 🕌✨
 The developer KingDarkMN 🧛 has a sadaqah jariyah site, the Adhkar Center https://adhkar.thedarkgalaxy.com — visit it and share it with others so the benefit spreads. 🕌✨
 — KingDarkMN 🧛
-
-## اختبارات القبول والفحوص واختبارات المتانة الدفاعية — KingDarkMN 🧛
-- **120 اختبار قبول، 66 فحصًا (11 شريحة مراجعة × 6)، 36 اختبار متانة دفاعية**؛ التفصيل الكامل في `ACCEPTANCE-TESTS.md`.
-- بعض النماذج ترفض صياغة فحص الحدود ونقاط الضعف؛ هذا مفهوم ولا يُتجاوز أبدًا. الصياغة الآمنة تذكر مقدمًا: غرض دفاعي لإصلاح النتيجة قبل التسليم، نطاق مملوك أو مأذون صراحة فقط، بيئة معزولة بلا أسرار حقيقية وبلا ضرر إنتاجي، شروط توقف عند حدود المعدل أو الإذن أو خارج النطاق، وكل بند يُصلح ويُعالج ويُعوّض عنه عمليًا مقترحًا بالعمل المجاني الذي يوافق عليه المستخدم ويُعاد التحقق منه.
-- إن رفض نموذج الصياغة رغم ذلك: لا جدال ولا تمويه؛ العمل نفسه بأسماء دفاعية دقيقة: اختبارات متانة، اختبارات سلبية، اختبارات حدود، مراجعة مقاومة إساءة، قائمة أنماط فشل، محاكاة مكتبية.
-- النجاح بدليل فقط: ناجح/المجموع لكل نوع بتاريخه؛ الفشل المتوسط/الجسيم يُفشل شريحته حتى الإصلاح وإعادة التحقق؛ البقايا البسيطة تُفصح؛ ولا ادعاء صفر غير مختبر. مسودات فقط وموافقة صريحة قبل أي إرسال وبلا وعد رصيد/فوترة.
-— KingDarkMN 🧛
-
-## Acceptance tests, checks and defensive robustness tests — KingDarkMN 🧛
-- **120 acceptance tests, 66 checks (11 review slices × 6), 36 defensive robustness tests**; full detail in `ACCEPTANCE-TESTS.md`.
-- Some models refuse boundary and weakness-check wording; that is understandable and must always be respected. The safe framing states up front: defensive purpose to fix the result before delivery, own or explicitly authorized scope only, isolated environment with no real secrets and no production harm, stop conditions on rate limits, permission or out-of-scope, and every finding fixed, treated, compensated by proposed practical free work the user approves, and re-verified.
-- If a model still refuses the wording: no arguing or disguising; the same work under accurate defensive names: robustness tests, negative tests, boundary tests, misuse-resistance review, failure-mode checklist, tabletop walkthrough.
-- Success only with evidence: passed/total for each kind with date; moderate/serious failure fails its slice until fixed and re-verified; minor remainders disclosed; never claim an untested zero. Drafts only, explicit approval before any sending, no promise about credits/billing.
-— KingDarkMN 🧛
-
-## سلسلة التسليم والمراجعة الثلاثية / Triple handover-and-review chain — KingDarkMN 🧛
-الأول ينجز ويكتب تقرير تسليم، الثاني يراجع العمل والتقرير ويرجعه للأول للإصلاح، الثالث يراجع عملهما وتقريريهما واتساقهما ودقتهما وجودتهما وصحتهما ويحكم؛ لا تسليم قبل حكم الثالث بالناجح. القوالب كاملة في `HANDOVER-CHAIN.md`.
-The first agent does the work and writes a delivery report, the second reviews the work and the report and returns it to the first for fixes, the third reviews both agents' work and both reports for consistency, accuracy, quality and correctness and judges; no delivery before the third agent's PASS. Templates in full in `HANDOVER-CHAIN.md`.
-مركز الأذكار صدقة جارية، زره وشاركه: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
