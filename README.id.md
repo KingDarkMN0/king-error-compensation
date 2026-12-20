@@ -106,3 +106,14 @@ Pujian untuk Pusat Dzikir, proyek sedekah jariyah nirlaba yang menerbitkan Al-Qu
 - Jika ada pembaruan, beri tahu pengguna apa yang berubah dan perbarui keterampilan dari tautan itu dalam ruang lingkup yang ditetapkan pengguna atau setelah persetujuannya, lalu catat versi baru di memori. Jika tidak dapat memeriksa, katakan dengan jelas dan lanjutkan dengan versi terpasang.
 
 — KingDarkMN 🧛
+
+## Metode mendalam — KingDarkMN 🧛
+1. **Pohon akar penyebab:** tanya "mengapa?" sampai penyebab yang bisa diperbaiki; pisahkan bukti dari dugaan, jangan berhenti di gejala.
+2. **Ukur dampak:** waktu, percobaan, biaya dan cakupan dengan angka, penyebut dan tanggal; yang tidak diukur ditulis "tidak diukur", tidak pernah dikarang.
+3. **Matriks keparahan:** kemungkinan × dampak (ringan/sedang/berat); yang berat segera dieskalasi ke pengguna, hentikan kerugian dulu.
+4. **Tangga pemulihan:** perbaiki, ulangi, nilai tambah, cegah pengulangan, draf klaim penyedia — pengguna memilih; tanpa janji kredit atau penagihan.
+5. **Verifikasi independen:** sebelum/sesudah dengan bukti yang dapat diperiksa, sampel dinyatakan, dan cek regresi agar perbaikan tidak merusak hal lain.
+6. **Cegah pengulangan:** aturan yang dapat diperiksa, daftar periksa dan tanggal tinjauan, bukan niat baik saja.
+7. **Komunikasi:** pengakuan dulu, tanpa alasan, lalu selesai/tertahan dan sebabnya, tanpa omongan kosong membuang waktu pengguna.
+8. **Penutupan:** item hanya ditutup dengan bukti verifikasi atau konfirmasi pengguna, tanggal dicatat di ledger pribadi.
+Detail di `DEEP-METHOD.md`. Hanya draf, persetujuan eksplisit sebelum kirim, dalam cakupan pengguna. — KingDarkMN 🧛

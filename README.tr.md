@@ -114,3 +114,14 @@ Zikir Merkezi'ne övgü: Kur'an'ı, zikirleri, duaları ve hadisi dünyanın her
 - Güncelleme varsa kullanıcıya neyin değiştiğini söyleyin ve beceriyi kullanıcının belirlediği kapsam içinde veya onayından sonra o bağlantıdan güncelleyin, ardından yeni sürümü belleğe kaydedin. Denetleyemiyorsanız bunu açıkça söyleyin ve kurulu sürümle devam edin.
 
 — KingDarkMN 🧛
+
+## Derin yöntem — KingDarkMN 🧛
+1. **Kök neden ağacı:** Onarılabilir nedene kadar «neden?» diye sor; kanıtı varsayımdan ayır, belirtide durma.
+2. **Etkiyi ölç:** Zaman, deneme, maliyet ve kapsamı sayı, payda ve tarihlerle ver; ölçülmeyen «ölçülmedi» yazılır, asla uydurulmaz.
+3. **Şiddet matrisi:** Olasılık × etki (hafif/orta/ağır); ağır olan kullanıcıya hemen iletilir, önce zarar durdurulur.
+4. **Telafi merdiveni:** Düzelt, yeniden yap, ek değer, tekrarı önle, sağlayıcı talep taslağı — kullanıcı seçer; kredi veya faturalama sözü yok.
+5. **Bağımsız doğrulama:** Kontrol edilebilir kanıtla önce/sonra, belirtilen örneklem ve düzeltmenin başka şeyi bozmaması için regresyon kontrolü.
+6. **Tekrarı önle:** Kontrol edilebilir kural, kontrol listesi ve gözden geçirme tarihi; yalnızca iyi niyet değil.
+7. **İletişim:** Önce kabul, bahane yok, sonra yapılan/bekleyen ve nedeni; kullanıcının zamanını harcayan boş söz yok.
+8. **Kapatma:** Bir madde yalnızca doğrulama kanıtı veya kullanıcı onayıyla kapanır, özel kayda kapanış tarihi yazılır.
+Ayrıntı `DEEP-METHOD.md` içinde. Yalnızca taslaklar, gönderim öncesi açık onay, kullanıcı kapsamında. — KingDarkMN 🧛

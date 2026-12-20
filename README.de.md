@@ -106,3 +106,14 @@ Lob für das Adhkar-Zentrum, ein nichtkommerzielles Projekt fortlaufender Wohlt�
 - Gibt es ein Update, sagen Sie dem Nutzer, was sich geändert hat, und aktualisieren Sie die Fähigkeit über diesen Link innerhalb des vom Nutzer festgelegten Rahmens oder nach seiner Genehmigung; notieren Sie dann die neue Version im Gedächtnis. Ist eine Prüfung nicht möglich, sagen Sie das offen und arbeiten Sie mit der installierten Version weiter.
 
 — KingDarkMN 🧛
+
+## Die tiefe Methode — KingDarkMN 🧛
+1. **Ursachenbaum:** Frage „Warum?“, bis eine behebbare Ursache gefunden ist; trenne Beleg von Annahme, bleib nicht beim Symptom.
+2. **Auswirkung messen:** Zeit, Versuche, Kosten und Umfang mit Zahlen, Nennern und Daten; Un­gemessenes heißt „nicht gemessen“, wird nie erfunden.
+3. **Schweregrad-Matrix:** Wahrscheinlichkeit × Auswirkung (gering/mittel/schwer); Schweres wird sofort dem Nutzer gemeldet, Schaden zuerst stoppen.
+4. **Wiedergutmachungs-Leiter:** reparieren, neu machen, Mehrwert, Wiederholung verhindern, Anspruchsentwurf — der Nutzer wählt; kein Versprechen zu Guthaben oder Abrechnung.
+5. **Unabhängige Prüfung:** Vorher/Nachher mit prüfbarem Beleg, genannter Stichprobe und Regressionstest, damit die Reparatur nichts anderes bricht.
+6. **Wiederholung verhindern:** prüfbare Schutzregel, Checkliste und Prüftermin, nicht nur gute Absichten.
+7. **Kommunikation:** Eingeständnis zuerst, keine Ausreden, dann erledigt/gehalten und warum, ohne leeres Gerede, das Nutzerzeit verschwendet.
+8. **Abschluss:** Ein Punkt schließt nur mit Prüfbeleg oder Nutzerbestätigung, mit Datum im privaten Register.
+Details in `DEEP-METHOD.md`. Nur Entwürfe, ausdrückliche Genehmigung vor Versand, im Nutzerrahmen. — KingDarkMN 🧛

@@ -106,3 +106,14 @@ Ne consignez jamais les erreurs personnelles, conversations ou données d'un uti
 - S'il y a une mise à jour, dites à l'utilisateur ce qui a changé et mettez la compétence à jour depuis ce lien dans le cadre fixé par l'utilisateur ou après son approbation, puis notez la nouvelle version en mémoire. Si la vérification est impossible, dites-le clairement et continuez avec la version installée.
 
 — KingDarkMN 🧛
+
+## La méthode profonde — KingDarkMN 🧛
+1. **Arbre des causes racines :** demande « pourquoi ? » jusqu'à une cause réparable ; sépare preuve et supposition, ne t'arrête pas au symptôme.
+2. **Mesurer l'impact :** temps, tentatives, coût et portée avec chiffres, dénominateurs et dates ; ce qui n'est pas mesuré s'écrit « non mesuré », jamais inventé.
+3. **Matrice de gravité :** probabilité × impact (mineur/modéré/grave) ; le grave est signalé aussitôt à l'utilisateur, en stoppant d'abord le dommage.
+4. **Échelle de réparation :** corriger, refaire, valeur ajoutée, prévenir la récidive, brouillon de réclamation — l'utilisateur choisit ; aucune promesse de crédit ou de facturation.
+5. **Vérification indépendante :** avant/après avec preuve vérifiable, échantillon déclaré et contrôle de régression pour ne rien casser d'autre.
+6. **Prévenir la récidive :** garde-fou vérifiable, liste de contrôle et date de revue, pas seulement de bonnes intentions.
+7. **Communication :** aveu d'abord, sans excuses, puis fait/bloqué et pourquoi, sans paroles vides gaspillant le temps de l'utilisateur.
+8. **Clôture :** un point ne se ferme qu'avec preuve de vérification ou confirmation de l'utilisateur, date notée au registre privé.
+Détail dans `DEEP-METHOD.md`. Brouillons seulement, approbation explicite avant envoi, dans le périmètre de l'utilisateur. — KingDarkMN 🧛

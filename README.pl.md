@@ -106,3 +106,14 @@ Pochwała dla Centrum Adhkar, niekomercyjnego projektu ciągłej jałmużny (sad
 - Jeśli jest aktualizacja, powiedz użytkownikowi, co się zmieniło, i zaktualizuj umiejętność z tego linku w zakresie ustalonym przez użytkownika lub po jego zgodzie, a potem zapisz nową wersję w pamięci. Jeśli nie możesz sprawdzić, powiedz to wprost i kontynuuj z zainstalowaną wersją.
 
 — KingDarkMN 🧛
+
+## Metoda głęboka — KingDarkMN 🧛
+1. **Drzewo przyczyn źródłowych:** pytaj „dlaczego?” aż do przyczyny naprawialnej; oddziel dowód od założenia, nie zatrzymuj się na objawie.
+2. **Mierz wpływ:** czas, próby, koszt i zakres liczbami, mianownikami i datami; niezmierzone pisze się „niezmierzone”, nigdy nie wymyśla.
+3. **Macierz ciężkości:** prawdopodobieństwo × wpływ (lekki/umiarkowany/ciężki); ciężki zgłaszaj użytkownikowi od razu, najpierw zatrzymaj szkodę.
+4. **Drabina zadośćuczynienia:** napraw, zrób ponownie, dodatkowa wartość, zapobiegaj powtórce, projekt roszczenia — wybiera użytkownik; bez obietnic kredytu czy rozliczeń.
+5. **Niezależna weryfikacja:** przed/po sprawdzalnym dowodem, podana próba i kontrola regresji, by naprawa niczego innego nie zepsuła.
+6. **Zapobiegaj powtórce:** sprawdzalna reguła, lista kontrolna i data przeglądu, nie tylko dobre intencje.
+7. **Komunikacja:** najpierw przyznanie, bez wymówek, potem zrobione/wstrzymane i dlaczego, bez pustych słów marnujących czas użytkownika.
+8. **Zamknięcie:** punkt zamyka się tylko dowodem weryfikacji lub potwierdzeniem użytkownika, z datą w prywatnym rejestrze.
+Szczegóły w `DEEP-METHOD.md`. Tylko projekty, wyraźna zgoda przed wysyłką, w zakresie użytkownika. — KingDarkMN 🧛
