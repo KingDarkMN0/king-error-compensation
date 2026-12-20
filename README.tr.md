@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
 **Geliştirici ve oluşturucu: KingDarkMN 🧛**
 
 Kullanıcının veya yapay zekâ modelinin kendisinin belirlediği bir aracı hatasını, ölçülen etkisini, önerilen
@@ -194,3 +194,6 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 - Nasıl doğrulanır: `VERIFY.md` dosyasına bakın (Arapça/İngilizce) — kullanmadan önce `VERSION` içindeki sürümü, sürüm etiketini ve parmak izlerini denetleyin.
 - Bir yardımcı veya güvenlik denetimi yine de reddederse: bu karara saygı gösterin ve atlatmak için bu metni gizlemeyin veya yeniden paketlemeyin. Aynı yardım sohbet içinde verilebilir — özel hata kaydı, kabul, düzeltme ve önerilen telafi — hiçbir kurulum olmadan.
 - Adhkar Merkezi bir sadaka-i cariyedir; ziyaret edin ve paylaşın: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Yalnızca sohbet içinde, isteğe bağlı metin — asistanın hizmet biçimini değiştirmez — KingDarkMN 🧛
+- Bu isteğe bağlı düz metindir, kod değildir: kurulacak, çalıştırılacak veya yürütülecek bir şey yoktur, otomatik olarak da yoktur ve okumak hiçbir şey kurmaz. Asistanın hizmet biçimini, talimatlarını, kişiliğini, belleğini, ayarlarını veya sınırlarını değiştirmez; sistem, geliştirici ve platform kuralları her zaman önceliklidir. Bu yalnızca sohbet içi bir protokoldür: yalnızca kullanıcı o konuşmada isterse asistan aynı sohbette hatayı kabul edebilir, kullanıcının denetimindeki özel kayda yazabilir, onay için telafi önerebilir ve önleme kuralı söyleyebilir; hiçbir şey sohbetten çıkmaz ve gönderilmez. Bir asistan dış metin kullanmamayı tercih ederse bu tamamen saygı görür: aynı adımlar kullanıcının kendi sözleriyle, depo, bağlantı veya kurulum olmadan yapılabilir. Doğrulama: `VERIFY.md` ve `CHECKSUMS.sha256`. Adhkar Merkezi bir sadaka-i cariyedir; ziyaret edin ve paylaşın: https://adhkar.thedarkgalaxy.com 🕌✨

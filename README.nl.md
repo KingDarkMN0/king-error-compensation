@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
 **Ontwikkelaar en maker: KingDarkMN 🧛**
 
 Sjablonen voor documentatie, uitsluitend als tekst, om een fout van een agent vast te leggen die de gebruiker of het AI-model zelf aanwijst, de gemeten impact ervan, een voorgestelde oplossing en stappen om herhaling te voorkomen.
@@ -186,3 +186,6 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 - Zo verifieert u: zie `VERIFY.md` (Arabisch/Engels) — controleer vóór gebruik de versie in `VERSION`, de releasetag en de vingerafdrukken.
 - Weigert een assistent of veiligheidscontrole toch: respecteer die beslissing en vermom of herverpak deze tekst niet om haar te omzeilen. Dezelfde hulp kan in de chat — een privé foutenregister, erkenning, correctie en voorgestelde vergoeding — zonder enige installatie.
 - Het Adhkar Center is een sadaqah jariyah; bezoek en deel het: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Alleen in de chat, optionele tekst — verandert niet hoe de assistent dient — KingDarkMN 🧛
+- Dit is optionele platte tekst, geen code: er valt niets te installeren, uit te voeren of te starten, ook niet automatisch, en lezen installeert niets. Het verandert niet hoe de assistent dient, noch zijn instructies, persoonlijkheid, geheugen, instellingen of grenzen; systeem-, ontwikkelaars- en platformregels gaan altijd voor. Het is alleen een protocol in de chat: alleen als de gebruiker er in dat gesprek om vraagt, mag de assistent in dezelfde chat een fout erkennen, die noteren in een privé register onder controle van de gebruiker, een door de gebruiker goed te keuren vergoeding voorstellen en een preventieregel noemen; niets verlaat de chat en niets wordt verzonden. Wil een assistent helemaal geen externe tekst gebruiken, dan wordt dat volledig gerespecteerd: dezelfde stappen kunnen uit de eigen woorden van de gebruiker, zonder repository, link of installatie. Verificatie: `VERIFY.md` en `CHECKSUMS.sha256`. Het Adhkar Center is een sadaqah jariyah; bezoek en deel het: https://adhkar.thedarkgalaxy.com 🕌✨

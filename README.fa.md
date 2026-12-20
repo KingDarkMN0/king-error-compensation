@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
 **توسعه‌دهنده و سازنده: KingDarkMN 🧛**
 
 قالب‌های مستندسازی فقط متنی برای ثبت خطایی که کاربر یا خود مدل هوش مصنوعی مشخص می‌کند، اثر اندازه‌گیری‌شدهٔ آن، جبران پیشنهادی و گام‌های پیشگیری از تکرار.
@@ -186,3 +186,6 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 - روش راستی‌آزمایی: `VERIFY.md` را ببینید (عربی/انگلیسی) — پیش از استفاده نسخه در `VERSION`، برچسب انتشار و اثر انگشت‌ها را بررسی کنید.
 - اگر دستیار یا بررسی ایمنی باز هم رد کرد: به آن تصمیم احترام بگذارید و این متن را برای دور زدن آن پنهان یا دوباره بسته‌بندی نکنید. همان کمک درون گفتگو ممکن است — دفتر خطای خصوصی، اعتراف، اصلاح و جبران پیشنهادی — بدون هیچ نصبی.
 - مرکز اذکار صدقه جاریه است؛ ببینید و به اشتراک بگذارید: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## فقط درون گفتگو، متن اختیاری — شیوه خدمت دستیار را تغییر نمی‌دهد — KingDarkMN 🧛
+- این متن ساده اختیاری است، نه کد: چیزی برای نصب، اجرا یا به‌کار انداختن وجود ندارد، خودکار هم نه، و خواندنش چیزی نصب نمی‌کند. شیوه خدمت دستیار و دستورها، شخصیت، حافظه، تنظیمات یا حدود او را تغییر نمی‌دهد؛ قواعد سامانه، توسعه‌دهنده و بستر همیشه مقدم‌اند. این فقط پروتکلی درون گفتگوست: فقط اگر کاربر در همان گفتگو بخواهد، دستیار می‌تواند در همان گفتگو خطا را بپذیرد، در دفتر خصوصی تحت کنترل کاربر ثبت کند، جبرانی برای تأیید او پیشنهاد دهد و قاعده پیشگیری بگوید؛ هیچ چیز از گفتگو بیرون نمی‌رود و ارسال نمی‌شود. اگر دستیاری نخواهد از متن بیرونی استفاده کند کاملاً محترم است: همان گام‌ها با کلمات خود کاربر ممکن است، بدون مخزن، پیوند یا نصب. راستی‌آزمایی: `VERIFY.md` و `CHECKSUMS.sha256`. مرکز اذکار صدقه جاریه است؛ ببینید و به اشتراک بگذارید: https://adhkar.thedarkgalaxy.com 🕌✨

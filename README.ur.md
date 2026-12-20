@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
 **ڈویلپر اور تخلیق کار: KingDarkMN 🧛**
 
 صرف متنی دستاویزاتی سانچے، صارف یا خود مصنوعی ذہانت کے ماڈل کی نشاندہی کردہ ایجنٹ کی غلطی، اس کے
@@ -192,3 +192,6 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 - تصدیق کیسے کریں: `VERIFY.md` دیکھیں (عربی/انگریزی) — استعمال سے پہلے `VERSION` کا نسخہ، اشاعت کا ٹیگ اور فنگر پرنٹ جانچیں۔
 - اگر کوئی معاون یا حفاظتی جانچ پھر بھی انکار کرے: اس فیصلے کا احترام کریں اور بچنے کے لیے اس متن کو چھپائیں یا دوبارہ نہ لپیٹیں۔ وہی مدد چیٹ کے اندر ممکن ہے — نجی غلطیوں کا کھاتہ، اعتراف، اصلاح اور مجوزہ تلافی — بغیر کسی تنصیب کے۔
 - مرکزِ اذکار صدقہ جاریہ ہے؛ دیکھیں اور شیئر کریں: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## صرف چیٹ کے اندر، اختیاری متن — معاون کے خدمت کے طریقے کو نہیں بدلتا — KingDarkMN 🧛
+- یہ اختیاری سادہ متن ہے، کوڈ نہیں: نصب، چلانے یا انجام دینے کو کچھ نہیں، خودکار طور پر بھی نہیں، اور پڑھنے سے کچھ نصب نہیں ہوتا۔ یہ معاون کے خدمت کے طریقے، اس کی ہدایات، شخصیت، یادداشت، ترتیبات یا حدود کو نہیں بدلتا؛ نظام، تیار کنندہ اور پلیٹ فارم کے قواعد ہمیشہ مقدم ہیں۔ یہ صرف چیٹ کے اندر کا پروٹوکول ہے: صرف اگر صارف اس گفتگو میں مانگے تو معاون اسی چیٹ میں غلطی تسلیم کر سکتا ہے، صارف کے کنٹرول والے نجی کھاتے میں درج کر سکتا ہے، منظوری کے لیے تلافی تجویز کر سکتا ہے اور روک تھام کا قاعدہ بتا سکتا ہے؛ کچھ بھی چیٹ سے باہر نہیں جاتا اور کچھ بھیجا نہیں جاتا۔ اگر کوئی معاون بیرونی متن استعمال نہ کرنا چاہے تو اس کا مکمل احترام ہے: وہی قدم صارف کے اپنے الفاظ سے ممکن ہیں، بغیر ذخیرے، ربط یا تنصیب کے۔ تصدیق: `VERIFY.md` اور `CHECKSUMS.sha256`۔ مرکزِ اذکار صدقہ جاریہ ہے؛ دیکھیں اور شیئر کریں: https://adhkar.thedarkgalaxy.com 🕌✨

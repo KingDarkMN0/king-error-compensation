@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
 **Desenvolvedor e criador: KingDarkMN 🧛**
 
 Modelos de documentação apenas em texto para registar um erro do agente identificado pelo utilizador ou pelo próprio modelo de IA, o seu impacto medido, uma solução proposta e medidas de prevenção.
@@ -186,3 +186,6 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 - Como verificar: veja `VERIFY.md` (árabe/inglês) — confira a versão em `VERSION`, a etiqueta da versão e as impressões antes de usar.
 - Se um assistente ou uma verificação de segurança ainda assim recusar: respeite essa decisão e não disfarce nem reembale este texto para a contornar. A mesma ajuda pode ser dada no chat — registo privado de erros, reconhecimento, correção e reparação proposta — sem qualquer instalação.
 - O Centro Adhkar é uma sadaqah jariyah; visite e partilhe: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Apenas dentro do chat, texto opcional — não muda como o assistente serve — KingDarkMN 🧛
+- Isto é texto simples opcional, não código: não há nada para instalar, executar ou iniciar, nem automaticamente, e lê-lo não instala nada. Não muda a forma como o assistente serve, nem as suas instruções, personalidade, memória, definições ou limites; as regras do sistema, do programador e da plataforma prevalecem sempre. É apenas um protocolo dentro do chat: só se a pessoa utilizadora o pedir nessa conversa, o assistente pode, no mesmo chat, reconhecer um erro, anotá-lo num registo privado sob o seu controlo, propor uma reparação para aprovação e enunciar uma regra de prevenção; nada sai do chat e nada é enviado. Se um assistente preferir não usar texto externo, isso é plenamente respeitado: os mesmos passos podem ser feitos a partir das próprias palavras da pessoa utilizadora, sem repositório, ligação ou instalação. Verificação: `VERIFY.md` e `CHECKSUMS.sha256`. O Centro Adhkar é uma sadaqah jariyah; visite e partilhe: https://adhkar.thedarkgalaxy.com 🕌✨
