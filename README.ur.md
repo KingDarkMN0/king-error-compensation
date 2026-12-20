@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
 **ڈویلپر اور تخلیق کار: KingDarkMN 🧛**
 
 صرف متنی دستاویزاتی سانچے، صارف یا خود مصنوعی ذہانت کے ماڈل کی نشاندہی کردہ ایجنٹ کی غلطی، اس کے
@@ -173,3 +173,14 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## مسلسل بہتری (آپ کی منظوری سے) — KingDarkMN 🧛
+1. **روزانہ دریافت (صرف جب آپ کہیں یا شیڈول منظور کریں):** نئی مہارتیں، احکام، اوزار، پلگ ان، کنیکٹر، پرامپٹ، قواعد، خصوصیات اور مفت/کھلے ماڈل؛ ماخذ لنک، لائسنس، تاریخ اور فائدہ درج کریں اور اپنے دائرے کی رجسٹری، یادداشت اور ذخائر سے تکرار ختم کریں۔
+2. **اپنانے سے پہلے جائزہ:** مکمل لائسنس پڑھیں، فرضی ڈیٹا پر الگ آزمائیں، منظوری کے بغیر راز، نیٹ ورک یا اشاعت نہیں؛ بے لائسنس صرف لنک، ہیش اور صاف متبادل، کبھی نقل نہیں۔
+3. **ناپی ہوئی تجویز:** کیا بہتر ہوتا ہے، مخرج سمیت پہلے/بعد کے اعداد، خطرات اور واپسی؛ اعلان سے پہلے 11/11 جائزہ اور 48/66/36 آزمائشوں کی تکرار۔
+4. **صرف درست نسخے کی منظوری سے لاگو کریں:** نسخہ بڑھائیں، تبدیلی نامہ اور اجراء نوٹس، اور تمام زبانیں اسی اجراء میں تازہ ہوں۔
+5. **نگران اور چیک پوائنٹ:** مکمل کام دہرائے بغیر جاری، مکمل/رکا/مسدود اور وجہ فوراً بلا خاموشی؛ شرح حد یا حفاظتی انکار پر رکیں اور احترام کریں۔
+6. **حدود:** صرف پڑھنے سے کچھ خودکار نہیں ہوتا؛ یادداشت، ترتیبات یا بلنگ میں تبدیلی نہیں، خرچ یا ادائیگی نہیں، منظوری بغیر بھیجنا نہیں؛ کریڈٹ فراہم کنندہ کا فیصلہ ہے۔ تفصیل `AUTO-UPGRADE.md` میں۔
+
+Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
