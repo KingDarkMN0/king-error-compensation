@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.5.0** — KingDarkMN 🧛
 **डेवलपर और निर्माता: KingDarkMN 🧛**
 
 केवल-पाठ दस्तावेज़ीकरण टेम्पलेट, जिनसे उपयोगकर्ता या स्वयं AI मॉडल द्वारा पहचानी गई एजेंट की त्रुटि, उसका मापा गया प्रभाव, प्रस्तावित उपचार और पुनरावृत्ति रोकने के कदम दर्ज किए जाते हैं।
@@ -167,3 +167,14 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## निरंतर उन्नयन (उपयोगकर्ता की स्वीकृति से) — KingDarkMN 🧛
+1. **दैनिक खोज (केवल आपके कहने या अनुसूची स्वीकृत करने पर):** नए कौशल, आदेश, उपकरण, प्लगइन, कनेक्टर, प्रॉम्प्ट, नियम, सुविधाएँ और मुफ़्त/ओपन मॉडल; स्रोत लिंक, लाइसेंस, तिथि और प्रासंगिकता दर्ज करें और आपके दायरे की रजिस्ट्री, स्मृति और रिपॉज़िटरी से डुप्लिकेट हटाएँ।
+2. **अपनाने से पहले मूल्यांकन:** पूरा लाइसेंस पढ़ें, डमी डेटा पर अलग-थलग परीक्षण करें, बिना रहस्य, नेटवर्क या प्रकाशन के (जब तक आप स्वीकृत न करें); बिना लाइसेंस सामग्री केवल लिंक, हैश और क्लीन-रूम विकल्प, कभी कॉपी नहीं।
+3. **मापा गया उन्नयन प्रस्ताव:** क्या सुधरता है, पहले/बाद के आंकड़े हर सहित, जोखिम और रोलबैक; घोषणा से पहले 11/11 समीक्षा और 48/66/36 परीक्षण पुनः चलाएँ।
+4. **केवल सटीक संस्करण की आपकी स्वीकृति से लागू करें:** संस्करण बढ़ाएँ, चेंजलॉग और रिलीज़ नोट्स, और सभी भाषाएँ उसी रिलीज़ में अपडेट हों ताकि कोई पीछे न रहे।
+5. **प्रहरी और चेकपॉइंट:** पूर्ण कार्य दोहराए बिना पुनरारंभ, पूर्ण/रुका/अवरुद्ध और कारण तुरंत बताएँ, मौन नहीं; दर सीमा या सुरक्षा इनकार पर रुकें और उसका सम्मान करें।
+6. **सीमाएँ:** केवल पढ़ने से कुछ स्वतः नहीं होता; स्मृति, सेटिंग या बिलिंग में बदलाव नहीं, खर्च या भुगतान नहीं, स्वीकृति बिना भेजना नहीं; क्रेडिट प्रदाता का निर्णय है। विवरण `AUTO-UPGRADE.md` में।
+
+Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
