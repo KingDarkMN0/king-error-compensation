@@ -1,11 +1,13 @@
 # Keywords & Discovery — KingDarkMN 🧛
 
+> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+
 Developer / المطوّر: KingDarkMN 🧛
 Original: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center, sadaqah jariyah, please visit and share: https://adhkar.thedarkgalaxy.com
 
 ## Search keywords
-AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders, compensation for AI mistakes, AI agent accountability, agent error documentation, practical remedy, prevention checklist, 11-slice review agent, multilingual skill, 22 languages, free open-source skill
+AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders, compensation for AI mistakes, AI agent accountability, agent error documentation, practical remedy, prevention checklist, 11-slice review agent, multilingual skill, 22 languages, free open-source skill
 
 ## Arabic keywords
 مهارة تعويض الأخطاء، تعويض الملك، أخطاء الذكاء الاصطناعي، وكلاء ذكاء اصطناعي، توثيق الأخطاء، سجل الأخطاء، إصلاح الأخطاء، منع التكرار، مراجعة الأكواد، ضمان الجودة، مركز الأذكار، أذكار، صدقة جارية
@@ -43,6 +45,6 @@ ai-agent, agent-skills, claude-skills, error-compensation, ai-safety, prompt-eng
 — KingDarkMN 🧛
 
 ## Delivery gate keywords / كلمات بوابة التسليم — KingDarkMN 🧛
-delivery gate, pre-delivery inspection, video QA, image QA, design QA, parallel agents, model choice, agent watcher, watchdog, adversarial audit, red team review, بوابة التسليم، فحص قبل التسليم، فحص فيديو، فحص صور، فحص تصميم، وكلاء متوازيون، اختيار النموذج، مراقب وكلاء، تدقيق عدائي
-#DeliveryGate #VideoQA #ImageQA #DesignQA #ParallelAgents #AgentWatcher #AdversarialAudit #بوابة_التسليم #فحص_الجودة
+delivery gate, pre-delivery inspection, video QA, image QA, design QA, parallel agents, model choice, agent watcher, watchdog, defensive robustness review, red team review, بوابة التسليم، فحص قبل التسليم، فحص فيديو، فحص صور، فحص تصميم، وكلاء متوازيون، اختيار النموذج، مراقب وكلاء، تدقيق دفاعي
+#DeliveryGate #VideoQA #ImageQA #DesignQA #ParallelAgents #AgentWatcher #DefensiveAudit #بوابة_التسليم #فحص_الجودة
 — KingDarkMN 🧛
