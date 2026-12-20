@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.5.0** — KingDarkMN 🧛
 **Ontwikkelaar en maker: KingDarkMN 🧛**
 
 Sjablonen voor documentatie, uitsluitend als tekst, om een fout van een agent vast te leggen die de gebruiker of het AI-model zelf aanwijst, de gemeten impact ervan, een voorgestelde oplossing en stappen om herhaling te voorkomen.
@@ -167,3 +167,14 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## Voortdurende verbetering (met uw goedkeuring) — KingDarkMN 🧛
+1. **Dagelijkse ontdekking (alleen als u erom vraagt of een schema goedkeurt):** nieuwe vaardigheden, opdrachten, hulpmiddelen, plugins, connectoren, prompts, regels, functies en gratis/open modellen; noteer bronlink, licentie, datum en relevantie en dedupliceer tegen register, geheugen en repositories die u bepaalt.
+2. **Beoordeel vóór overname:** lees de volledige licentie, test geïsoleerd met dummygegevens zonder geheimen, netwerk of publicatie tenzij u goedkeurt; ongelicenseerd blijft link, hash en schoon alternatief, nooit kopie.
+3. **Gemeten voorstel:** wat verbetert, voor/na met cijfers en noemers, risico's en terugval; 11/11-controle en herhaling van 48/66/36-tests vóór aankondiging.
+4. **Pas alleen toe met goedkeuring van de exacte versie:** versie verhogen, wijzigingslog en releasenotities, alle talen in dezelfde release bijgewerkt.
+5. **Wachter en controlepunt:** hervat zonder voltooid werk te herhalen, meld klaar/vastgehouden/geblokkeerd en waarom zonder stilte; stop bij snelheidslimiet of veiligheidsweigering en respecteer die.
+6. **Grenzen:** lezen alleen start niets; geen wijziging van geheugen, instellingen of facturering, geen uitgave of betaling, geen verzending zonder goedkeuring; tegoed beslist de aanbieder. Detail in `AUTO-UPGRADE.md`.
+
+Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
