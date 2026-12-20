@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **ڈویلپر اور تخلیق کار: KingDarkMN 🧛**
 
 صرف متنی دستاویزاتی سانچے، صارف یا خود مصنوعی ذہانت کے ماڈل کی نشاندہی کردہ ایجنٹ کی غلطی، اس کے
@@ -160,7 +160,7 @@
 
 ## قبولیت ٹیسٹ، جانچ اور دفاعی مضبوطی — KingDarkMN 🧛
 - 48 قبولیت ٹیسٹ، 66 جانچیں (11 جائزہ حصے × 6) اور 36 دفاعی مضبوطی ٹیسٹ؛ تفصیل `ACCEPTANCE-TESTS.md` میں۔
-- بعض ماڈل “مخالفانہ/داخل ہونا/توڑنا” سن کر تیسرے فریق پر حملہ سمجھ کر انکار کرتے ہیں؛ یہ قابلِ فہم ہے اور کبھی اس سے بچا نہ جائے۔ محفوظ عبارت پہلے کہتی ہے: دفاعی مقصد، صرف اپنا یا صراحتاً مجاز دائرہ، الگ ماحول، اصل راز نہیں، رکنے کی شرائط، اصلاح اور دوبارہ تصدیق۔
+- بعض ماڈل حد اور کمزوری جانچ کی عبارت رد کرتے ہیں؛ یہ قابلِ فہم ہے اور کبھی اس سے بچا نہ جائے۔ محفوظ عبارت پہلے کہتی ہے: دفاعی مقصد، صرف اپنا یا صراحتاً مجاز دائرہ، الگ ماحول، اصل راز نہیں، رکنے کی شرائط، اصلاح اور دوبارہ تصدیق۔
 - اگر ماڈل پھر بھی عبارت رد کرے تو بحث یا چھپاؤ نہ کرو؛ وہی کام درست دفاعی ناموں سے کرو: مضبوطی ٹیسٹ، منفی ٹیسٹ، حد ٹیسٹ، غلط استعمال مزاحمت جائزہ، ناکامی فہرست، میز مشق۔
 - کامیابی صرف ثبوت سے: پاس/کل تاریخ کے ساتھ؛ درمیانی/سنگین ناکامی اصلاح و دوبارہ تصدیق تک اپنے حصے کو ناکام کرتی ہے؛ چھوٹے باقیات ظاہر کیے جاتے ہیں، بے جانچ صفر کا دعویٰ نہیں۔
 — KingDarkMN 🧛
