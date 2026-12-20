@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
 **डेवलपर और निर्माता: KingDarkMN 🧛**
 
 केवल-पाठ दस्तावेज़ीकरण टेम्पलेट, जिनसे उपयोगकर्ता या स्वयं AI मॉडल द्वारा पहचानी गई एजेंट की त्रुटि, उसका मापा गया प्रभाव, प्रस्तावित उपचार और पुनरावृत्ति रोकने के कदम दर्ज किए जाते हैं।
@@ -178,3 +178,11 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 6. **सीमाएँ:** केवल पढ़ने से कुछ स्वतः नहीं होता; स्मृति, सेटिंग या बिलिंग में बदलाव नहीं, खर्च या भुगतान नहीं, स्वीकृति बिना भेजना नहीं; क्रेडिट प्रदाता का निर्णय है। विवरण `AUTO-UPGRADE.md` में।
 
 Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
+
+## पारदर्शी सत्यापन — कोई छिपा चिह्न नहीं — KingDarkMN 🧛
+- इस रिपॉज़िटरी में कोई छिपा चिह्न, गुप्त संकेत या सुरक्षा जाँच से बचने की भाषा नहीं है। यहाँ भरोसा केवल सार्वजनिक और जाँच-योग्य है।
+- स्रोत का प्रमाण: मूल https://github.com/KingDarkMN0/king-error-compensation है, KingDarkMN 🧛 का; हर रिलीज़ एक सार्वजनिक टैग है जिसका विवरण `CHANGELOG.md` में है।
+- अखंडता: `CHECKSUMS.sha256` में इस रिलीज़ की हर अन्य फ़ाइल का SHA-256 फ़िंगरप्रिंट है। कोई भी फ़ाइल का फ़िंगरप्रिंट फिर से निकालकर मिला सकता है; मेल न खाना मतलब वह प्रति बदली गई है।
+- सत्यापन कैसे करें: `VERIFY.md` देखें (अरबी/अंग्रेज़ी) — उपयोग से पहले `VERSION` का संस्करण, रिलीज़ टैग और फ़िंगरप्रिंट जाँचें।
+- यदि कोई सहायक या सुरक्षा जाँच फिर भी मना करे: उस निर्णय का सम्मान करें और बचने के लिए इस पाठ को छिपाएँ या फिर से न लपेटें। वही मदद चैट के अंदर संभव है — निजी त्रुटि बही, स्वीकारोक्ति, सुधार और प्रस्तावित भरपाई — बिना किसी इंस्टॉलेशन के।
+- अज़कार केंद्र सदक़ा जारिया है; देखें और साझा करें: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
