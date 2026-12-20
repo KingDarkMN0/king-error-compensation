@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.5.0** — KingDarkMN 🧛
 **開発者および作成者：KingDarkMN 🧛**
 
 ユーザーまたはAIモデル自身が特定したエージェントの誤り、その測定された影響、提案される是正策、および再発防止の手順を記録するための、テキストのみのドキュメントテンプレートです。
@@ -167,3 +167,14 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## 継続的改善（あなたの承認により） — KingDarkMN 🧛
+1. **毎日の発見（あなたが求めるか予定を承認した場合のみ）：**新しいスキル、コマンド、ツール、プラグイン、コネクタ、プロンプト、ルール、機能、無料/オープンなモデル。出典リンク、ライセンス、日付、関連性を記録し、あなたが定めた範囲のレジストリ、記憶、リポジトリと重複を除く。
+2. **採用前の評価：**ライセンス全文を読み、ダミーデータで隔離テストし、秘密・ネットワーク・公開は承認なしに行わない。無ライセンスはリンク、ハッシュ、クリーンルーム代替のみで、決してコピーしない。
+3. **測定された提案：**何が改善するか、前後の数字と分母、リスクとロールバック。発表前に11/11レビューと48/66/36テストの再実行。
+4. **正確なバージョンへの承認でのみ適用：**バージョン上げ、変更履歴、リリースノート、全言語を同じリリースで更新し遅れを残さない。
+5. **監視役とチェックポイント：**完了分を繰り返さず再開し、完了/保留/阻害と理由を沈黙なく即報告。レート制限や安全上の拒否では止まり尊重する。
+6. **限界：**読むだけで自動には何も起きない。記憶・設定・請求の変更なし、支出・有料なし、承認なしの送信なし。クレジットは提供者の決定。詳細は `AUTO-UPGRADE.md`。
+
+Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
