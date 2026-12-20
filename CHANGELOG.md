@@ -7,6 +7,15 @@
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
+## v1.6.0 — 2026-12-20 — تحقق شفاف: بصمات علنية وملف تحقق / Transparent verification: public fingerprints and a verify file
+- ملف جديد `VERIFY.md` (عربي/إنجليزي): إثبات مصدر، شرح أمان واضح، وخطوات تحقق علنية؛ وقسم تحقق شفاف مترجم بكل اللغات الـ22 في 21/21 README وSKILL.md.
+- ملف جديد `CHECKSUMS.sha256`: بصمة SHA-256 علنية لكل ملف آخر في الإصدار، يعيد أي شخص حسابها ومقارنتها.
+- لا علامة مخفية ولا إشارة سرية ولا تجاوز لأي فحص أمان؛ إن رفض مساعد أو فحص رغم ذلك يُحترم الرفض وتُقدَّم المساعدة داخل المحادثة بلا تثبيت.
+- New `VERIFY.md` (Arabic/English): provenance, clear safety explanation, public verification steps; transparent-verification section translated in all 22 languages across 21/21 READMEs and SKILL.md.
+- New `CHECKSUMS.sha256`: a public SHA-256 fingerprint for every other file in the release, recomputable and comparable by anyone.
+- No hidden mark, secret signal, or safety-check avoidance; if an assistant or check still declines, the refusal is respected and the same help is given inside the chat with no installation.
+— KingDarkMN 🧛
+
 ## v1.5.1 — 2026-12-20 — أقسام الترقية بكل اللغات ودمج الآليتين / Upgrade sections in all languages, mechanisms merged
 - قسم الترقية المستمرة بموافقة المستخدم في 21/21 README (22 لغة) وSKILL.md، ودمج آلية التنفيذ اليومي (افتراضي إيقاف للعامة، جرد دلتا بالبصمات، سقف حمل ومراقب، فرع وطلب سحب فقط، شروط توقف) داخل `AUTO-UPGRADE.md` دون حذف أي محتوى من v1.5.0.
 - Continuous-upgrade section in 21/21 READMEs (22 languages) and SKILL.md; daily execution mechanism merged into `AUTO-UPGRADE.md` with nothing from v1.5.0 removed.
