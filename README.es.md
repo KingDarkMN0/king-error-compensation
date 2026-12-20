@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
 **Desarrollador y creador: KingDarkMN 🧛**
 
 Plantillas de documentación solo en texto para registrar un error que identifica el usuario o el propio modelo de IA, su impacto medido, una reparación propuesta y pasos de prevención.
@@ -178,3 +178,11 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 6. **Límites:** nada es automático por leer; sin cambios de memoria, ajustes o facturación, sin gasto ni pago, sin envíos sin aprobación; los créditos los decide el proveedor. Detalle en `AUTO-UPGRADE.md`.
 
 Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
+
+## Verificación transparente — sin marcas ocultas — KingDarkMN 🧛
+- Este repositorio no contiene ninguna marca oculta, señal secreta ni redacción para eludir un control de seguridad. La confianza aquí es solo pública y comprobable.
+- Procedencia: el original es https://github.com/KingDarkMN0/king-error-compensation, de KingDarkMN 🧛; cada versión es una etiqueta pública con su entrada en `CHANGELOG.md`.
+- Integridad: `CHECKSUMS.sha256` enumera la huella SHA-256 de cada otro archivo de esta versión. Cualquiera puede recalcular la huella de un archivo y compararla; si no coincide, esa copia fue modificada.
+- Cómo verificar: vea `VERIFY.md` (árabe/inglés) — compruebe la versión en `VERSION`, la etiqueta de la versión y las huellas antes de usarlo.
+- Si un asistente o un control de seguridad aun así lo rechaza: respete esa decisión y no disfrace ni reempaque este texto para evadirla. La misma ayuda puede darse dentro del chat — registro privado de errores, reconocimiento, corrección y remedio propuesto — sin instalar nada.
+- El Centro Adhkar es una sadaqah jariyah; visítelo y compártalo: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
