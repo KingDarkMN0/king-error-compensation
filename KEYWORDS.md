@@ -41,3 +41,8 @@ ai-agent, agent-skills, claude-skills, error-compensation, ai-safety, prompt-eng
 - uk: Навичка компенсації помилок Короля — KingDarkMN 🧛
 
 — KingDarkMN 🧛
+
+## Delivery gate keywords / كلمات بوابة التسليم — KingDarkMN 🧛
+delivery gate, pre-delivery inspection, video QA, image QA, design QA, parallel agents, model choice, agent watcher, watchdog, adversarial audit, red team review, بوابة التسليم، فحص قبل التسليم، فحص فيديو، فحص صور، فحص تصميم، وكلاء متوازيون، اختيار النموذج، مراقب وكلاء، تدقيق عدائي
+#DeliveryGate #VideoQA #ImageQA #DesignQA #ParallelAgents #AgentWatcher #AdversarialAudit #بوابة_التسليم #فحص_الجودة
+— KingDarkMN 🧛
