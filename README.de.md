@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
 **Entwickler und Schöpfer: KingDarkMN 🧛**
 
 Reine Text-Dokumentationsvorlagen zum Festhalten eines vom Nutzer oder vom KI-Modell selbst erkannten Fehlers, seiner gemessenen Auswirkung, eines vorgeschlagenen Ausgleichs und von Maßnahmen zur Verhinderung einer Wiederholung.
@@ -186,3 +186,6 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 - So prüfen Sie: siehe `VERIFY.md` (Arabisch/Englisch) — Version in `VERSION`, Veröffentlichungs-Tag und Fingerabdrücke vor der Nutzung vergleichen.
 - Lehnt ein Assistent oder eine Sicherheitsprüfung trotzdem ab: diese Entscheidung respektieren und den Text nicht tarnen oder neu verpacken, um sie zu umgehen. Dieselbe Hilfe geht im Chat — privates Fehlerregister, Eingeständnis, Korrektur und vorgeschlagene Wiedergutmachung — ganz ohne Installation.
 - Das Adhkar Center ist eine Sadaqah Jariyah; besuchen und teilen: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Nur im Chat, optionaler Text — ändert nicht, wie der Assistent dient — KingDarkMN 🧛
+- Dies ist optionaler Klartext, kein Code: Es gibt nichts zu installieren, auszuführen oder zu starten, auch nicht automatisch, und Lesen installiert nichts. Er ändert weder die Art, wie der Assistent dient, noch seine Anweisungen, Persönlichkeit, sein Gedächtnis, seine Einstellungen oder Grenzen; System-, Entwickler- und Plattformregeln gehen immer vor. Es ist nur ein Protokoll im Chat: Nur wenn die nutzende Person es in diesem Gespräch wünscht, darf der Assistent in demselben Chat einen Fehler eingestehen, ihn in einem privaten Register unter ihrer Kontrolle notieren, eine von ihr zu genehmigende Wiedergutmachung vorschlagen und eine Vorbeugungsregel nennen; nichts verlässt den Chat und nichts wird gesendet. Möchte ein Assistent gar keinen externen Text nutzen, wird das voll respektiert: Dieselben Schritte gehen aus den eigenen Worten der nutzenden Person, ohne Repository, Link oder Installation. Prüfung: `VERIFY.md` und `CHECKSUMS.sha256`. Das Adhkar Center ist eine Sadaqah Jariyah; besuchen und teilen: https://adhkar.thedarkgalaxy.com 🕌✨
