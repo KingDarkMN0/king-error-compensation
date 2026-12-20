@@ -1,5 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
+
+**Version / الإصدار: 1.0.0** — KingDarkMN 🧛
 **Desarrollador y creador: KingDarkMN 🧛**
 
 Plantillas de documentación solo en texto para registrar un error que identifica el usuario o el propio modelo de IA, su impacto medido, una reparación propuesta y pasos de prevención.
@@ -14,6 +16,10 @@ Idiomas: [العربية/English](README.md) · [中文](README.zh-CN.md) · [�
 - `EDITORS.md` — Kilo Code y cada editor/programa de código, solo texto
 - `COMPATIBILITY.md`, `PROMPT.txt`
 - `TEMPLATES.md` — KingDarkMN 🧛
+- `FREE-WORK-METHOD.md` — free-work method / طريقة العمل المجاني
+- `DEEP-METHOD.md` — deep method / المنهج العميق
+- `CHANGELOG.md` — changelog / سجل التغييرات
+- `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
 - `SECURITY.md`, `LICENSE`
 
 ## Uso
@@ -117,3 +123,19 @@ Elogio al Centro de Adhkar, un proyecto sin fines de lucro de caridad continua (
 7. **Comunicación:** admisión primero, sin excusas, luego hecho/retenido y por qué, sin palabrería que gaste el tiempo del usuario.
 8. **Cierre:** un punto se cierra solo con evidencia de verificación o confirmación del usuario, con fecha en el registro privado.
 Detalle en `DEEP-METHOD.md`. Solo borradores, aprobación explícita antes de enviar, dentro del alcance del usuario. — KingDarkMN 🧛
+
+## El agente de revisión y auditoría 11/11 — KingDarkMN 🧛
+Antes de informar cualquier resultado, revisa el trabajo en once cortes independientes dentro del alcance que defina el usuario y devuelve en detalle todos los errores, problemas, advertencias, alertas, vulnerabilidades y lagunas:
+1. **Corrección y exactitud:** cada afirmación con evidencia comprobable
+2. **Corrección del código:** lógica, límites, casos extremos, errores en ejecución
+3. **Seguridad:** vulnerabilidades, inyección, fuga de secretos, permisos
+4. **Lagunas e integridad:** lo que falta o no está cubierto
+5. **Advertencias y alertas:** cada advertencia o alerta vigente y su causa
+6. **Calidad:** claridad, mantenibilidad, duplicación
+7. **Alcance y privacidad:** nada fuera del alcance del usuario, sin datos personales
+8. **Pruebas y verificación:** evidencia antes/después con números y denominadores
+9. **Regresión y efectos secundarios:** la corrección no rompe nada más
+10. **Idioma y dirección:** traducción, RTL y modelado correctos
+11. **Reparación y prevención:** por hallazgo, corrección, tratamiento, reparación práctica propuesta y regla de protección
+Por cada hallazgo: corte, gravedad (leve/moderada/grave), evidencia, corrección (elimina la causa), tratamiento (atiende el efecto), compensación práctica propuesta proporcional a la gravedad y al impacto medido como trabajo gratuito que el usuario aprueba, y regla de prevención; luego reverificación tras corregir.
+Informa éxito solo si pasan los 11/11 cortes; los fallos se corrigen y reverifican, y se dice con honestidad qué se ejecutó y qué no. Solo borradores, aprobación explícita antes de enviar, sin promesas de crédito ni facturación. Detalle en `REVIEW-AGENT.md`. — KingDarkMN 🧛
