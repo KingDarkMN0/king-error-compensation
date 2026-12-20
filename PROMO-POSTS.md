@@ -5,133 +5,133 @@
 Adhkar Center is sadaqah jariyah; please share it. مركز الأذكار صدقة جارية، شاركه لتعم الفائدة 🕌✨
 
 ## ar — مهارة تعويض الملك عن الأخطاء
-مهارة تعويض الملك عن الأخطاء KingDarkMN 🧛 v1.4.1
+مهارة تعويض الملك عن الأخطاء KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## en — King Error Compensation Skill
-King Error Compensation Skill KingDarkMN 🧛 v1.4.1
+King Error Compensation Skill KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## zh-CN — 国王错误补偿技能
-国王错误补偿技能 KingDarkMN 🧛 v1.4.1
+国王错误补偿技能 KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## hi — राजा त्रुटि मुआवज़ा कौशल
-राजा त्रुटि मुआवज़ा कौशल KingDarkMN 🧛 v1.4.1
+राजा त्रुटि मुआवज़ा कौशल KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## es — Habilidad de compensación de errores del Rey
-Habilidad de compensación de errores del Rey KingDarkMN 🧛 v1.4.1
+Habilidad de compensación de errores del Rey KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## fr — Compétence de compensation des erreurs du Roi
-Compétence de compensation des erreurs du Roi KingDarkMN 🧛 v1.4.1
+Compétence de compensation des erreurs du Roi KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## ru — Навык компенсации ошибок Короля
-Навык компенсации ошибок Короля KingDarkMN 🧛 v1.4.1
+Навык компенсации ошибок Короля KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## pt — Habilidade de compensação de erros do Rei
-Habilidade de compensação de erros do Rei KingDarkMN 🧛 v1.4.1
+Habilidade de compensação de erros do Rei KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## de — König-Fehlerkompensations-Skill
-König-Fehlerkompensations-Skill KingDarkMN 🧛 v1.4.1
+König-Fehlerkompensations-Skill KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## ja — 王のエラー補償スキル
-王のエラー補償スキル KingDarkMN 🧛 v1.4.1
+王のエラー補償スキル KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## ko — 왕의 오류 보상 스킬
-왕의 오류 보상 스킬 KingDarkMN 🧛 v1.4.1
+왕의 오류 보상 스킬 KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## it — Abilità di compensazione degli errori del Re
-Abilità di compensazione degli errori del Re KingDarkMN 🧛 v1.4.1
+Abilità di compensazione degli errori del Re KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## tr — Kral Hata Telafisi Becerisi
-Kral Hata Telafisi Becerisi KingDarkMN 🧛 v1.4.1
+Kral Hata Telafisi Becerisi KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## id — Keterampilan Kompensasi Kesalahan Raja
-Keterampilan Kompensasi Kesalahan Raja KingDarkMN 🧛 v1.4.1
+Keterampilan Kompensasi Kesalahan Raja KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## fa — مهارت جبران خطای پادشاه
-مهارت جبران خطای پادشاه KingDarkMN 🧛 v1.4.1
+مهارت جبران خطای پادشاه KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## ur — بادشاہ کی غلطی کے ازالے کی مہارت
-بادشاہ کی غلطی کے ازالے کی مہارت KingDarkMN 🧛 v1.4.1
+بادشاہ کی غلطی کے ازالے کی مہارت KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## bn — রাজার ত্রুটি ক্ষতিপূরণ দক্ষতা
-রাজার ত্রুটি ক্ষতিপূরণ দক্ষতা KingDarkMN 🧛 v1.4.1
+রাজার ত্রুটি ক্ষতিপূরণ দক্ষতা KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## vi — Kỹ năng bồi thường lỗi của Nhà vua
-Kỹ năng bồi thường lỗi của Nhà vua KingDarkMN 🧛 v1.4.1
+Kỹ năng bồi thường lỗi của Nhà vua KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## th — ทักษะชดเชยข้อผิดพลาดของกษัตริย์
-ทักษะชดเชยข้อผิดพลาดของกษัตริย์ KingDarkMN 🧛 v1.4.1
+ทักษะชดเชยข้อผิดพลาดของกษัตริย์ KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## nl — Koning Foutcompensatie-vaardigheid
-Koning Foutcompensatie-vaardigheid KingDarkMN 🧛 v1.4.1
+Koning Foutcompensatie-vaardigheid KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## pl — Umiejętność rekompensaty błędów Króla
-Umiejętność rekompensaty błędów Króla KingDarkMN 🧛 v1.4.1
+Umiejętność rekompensaty błędów Króla KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
 ## uk — Навичка компенсації помилок Короля
-Навичка компенсації помилок Короля KingDarkMN 🧛 v1.4.1
+Навичка компенсації помилок Короля KingDarkMN 🧛 v1.5.0
 https://github.com/KingDarkMN0/king-error-compensation
 https://adhkar.thedarkgalaxy.com
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
