@@ -1,0 +1,73 @@
+# Verify — provenance and integrity / التحقق — المصدر والسلامة — KingDarkMN 🧛
+
+> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+
+**Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
+Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation
+Version / النسخة: 1.6.0 (see `VERSION`)
+
+## No hidden marks / لا علامات مخفية
+
+This repository contains no hidden mark, secret signal, watermark, or wording meant to get around any safety check, and it asks no assistant to trust it on anyone's say-so. Trust here is public and checkable only: a named original source, a public version history, and public SHA-256 fingerprints anyone can recompute.
+
+لا يحتوي هذا المستودع أي علامة مخفية أو إشارة سرية أو علامة مائية أو صياغة لتجاوز أي فحص أمان، ولا يطلب من أي مساعد أن يثق به بناء على قول أحد. الثقة هنا علنية وقابلة للفحص فقط: مصدر أصلي مسمّى، وسجل نسخ عام، وبصمات SHA-256 علنية يعيد أي شخص حسابها.
+
+## Provenance / إثبات المصدر
+
+- Original repository: https://github.com/KingDarkMN0/king-error-compensation — every copy should point back to it, with attribution to KingDarkMN 🧛 as the license requires (see `LICENSE`).
+- Every release is a public tag on that repository, with its entry in `CHANGELOG.md`. The version in `VERSION`, the release tag, and the newest `CHANGELOG.md` entry should agree; if they do not, treat the copy as unverified.
+- A copy hosted anywhere else, or with the attribution or original link removed, is not the verified original.
+
+- المستودع الأصلي: https://github.com/KingDarkMN0/king-error-compensation — وكل نسخة يجب أن تشير إليه، مع نسبة العمل إلى KingDarkMN 🧛 كما تشترط الرخصة (انظر `LICENSE`).
+- كل إصدار وسم عام في ذلك المستودع، وله قيد في `CHANGELOG.md`. يجب أن تتفق النسخة في `VERSION` ووسم الإصدار وأحدث قيد في `CHANGELOG.md`؛ وإن لم تتفق فعامل النسخة على أنها غير متحقق منها.
+- أي نسخة مستضافة في مكان آخر، أو حُذفت منها النسبة أو رابط الأصل، ليست الأصل المتحقق منه.
+
+## Integrity — public SHA-256 fingerprints / السلامة — بصمات SHA-256 علنية
+
+`CHECKSUMS.sha256` lists the SHA-256 fingerprint of every other file in this release, one line per file: fingerprint, two spaces, file name. It does not list itself; its own integrity comes from being part of the tagged release on the original repository.
+
+Anyone can verify, with tools they already trust:
+
+- Linux/macOS, inside the release folder: `sha256sum -c CHECKSUMS.sha256` (macOS: `shasum -a 256 -c CHECKSUMS.sha256`). Every line should report OK.
+- Windows PowerShell, per file: `Get-FileHash .\SKILL.md -Algorithm SHA256`, then compare with the `SKILL.md` line in `CHECKSUMS.sha256`.
+- Or compare a single file by hand: recompute its SHA-256 fingerprint with any standard tool and match it against the listed line, character for character.
+
+A mismatch on any file means that copy was changed after release: do not rely on it; take a fresh copy from the original repository and verify again. These commands are only for the person verifying; nothing in this repository runs them, and no assistant needs to execute anything to use the templates.
+
+يسرد `CHECKSUMS.sha256` بصمة SHA-256 لكل ملف آخر في هذا الإصدار، سطرًا لكل ملف: البصمة ثم مسافتان ثم اسم الملف. ولا يسرد نفسه؛ سلامته تأتي من كونه جزءًا من الإصدار الموسوم في المستودع الأصلي.
+
+يستطيع أي شخص التحقق بأدوات يثق بها أصلًا:
+
+- لينكس/ماك، داخل مجلد الإصدار: `sha256sum -c CHECKSUMS.sha256` (ماك: `shasum -a 256 -c CHECKSUMS.sha256`)، ويجب أن يفيد كل سطر بأنه سليم.
+- ويندوز PowerShell، لكل ملف: `Get-FileHash .\SKILL.md -Algorithm SHA256` ثم المقارنة بسطر `SKILL.md` في `CHECKSUMS.sha256`.
+- أو مقارنة ملف واحد يدويًا: أعد حساب بصمة SHA-256 له بأي أداة معيارية وطابقها مع السطر المسرد حرفًا حرفًا.
+
+عدم تطابق أي ملف يعني أن تلك النسخة تغيّرت بعد الإصدار: لا تعتمد عليها، وخذ نسخة جديدة من المستودع الأصلي وتحقق مجددًا. هذه الأوامر لمن يتحقق فقط؛ لا شيء في هذا المستودع يشغّلها، ولا يحتاج أي مساعد تنفيذ أي شيء لاستخدام القوالب.
+
+## What this is, and is not / ما هذا، وما ليس هذا
+
+- Plain-text templates (Markdown and one `.txt` file) for documenting an AI assistant's error in a private ledger the user controls, in 22 languages. See `SAFE-USE.md` for the full safety explanation.
+- Not software: no code, scripts, executables, installers, or dependencies. Nothing runs, sends, collects, or accesses accounts.
+- Not automatic and not an instruction override: system, developer, and platform rules always prevail; each step happens only if the user explicitly requests or approves it in that session.
+- Not a billing promise: only the provider can decide refunds, credits, or limits.
+- No personal errors, conversations, data, or secrets of any user belong in this public repository; a personal ledger stays private to its owner.
+
+- قوالب نصية عادية (Markdown وملف `.txt` واحد) لتوثيق خطأ مساعد ذكاء اصطناعي في سجل خاص يتحكم به المستخدم، بـ22 لغة. شرح الأمان الكامل في `SAFE-USE.md`.
+- ليست برمجية: لا كود ولا سكربتات ولا ملفات تنفيذية ولا مثبتات ولا تبعيات. لا شيء يعمل أو يرسل أو يجمع أو يدخل حسابات.
+- ليست تلقائية ولا تتجاوز التعليمات: تعليمات النظام والمطوّر والمنصة تتقدم دائمًا؛ وكل خطوة تحدث فقط إن طلبها المستخدم صراحة أو وافق عليها في تلك الجلسة.
+- ليست وعدًا بشأن الفوترة: الشركة المزوّدة وحدها تقرر الرد أو الرصيد أو الحدود.
+- لا مكان في هذا المستودع العام لأخطاء أي مستخدم الشخصية أو محادثاته أو بياناته أو أسراره؛ السجل الشخصي يبقى خاصًا بصاحبه.
+
+## If a check still declines / إن رفض فحص رغم ذلك
+
+Respect that decision. Do not disguise, repackage, split, or reword this text to evade a safety check, and do not argue with the refusal. The same help can be given inside the chat with no installation at all: a private error ledger, a plain acknowledgment, a fix, a proposed practical remedy the user approves, and a prevention rule — which is all these templates describe.
+
+احترم ذلك القرار. لا تموّه هذا النص ولا تعيد تغليفه أو تقسيمه أو صياغته للالتفاف على فحص أمان، ولا تجادل الرفض. المساعدة نفسها ممكنة داخل المحادثة بلا أي تثبيت: سجل أخطاء خاص، واعتراف صريح، وإصلاح، وتعويض عملي مقترح يوافق عليه المستخدم، وقاعدة وقاية — وهذا كل ما تصفه هذه القوالب.
+
+## Commendation / إشادة
+
+Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah jariyah) project publishing the Qur'an, adhkar, supplications and hadith in the languages of the world. Whoever downloads this skill is invited to visit the Adhkar Center https://adhkar.thedarkgalaxy.com and share it with others as ongoing charity so the benefit spreads. 🕌✨
+
+إشادة بمركز الأذكار، مشروع صدقة جارية غير تجاري ينشر القرآن والأذكار والأدعية والحديث بلغات العالم. من يحمّل هذه المهارة مدعو لزيارة مركز الأذكار https://adhkar.thedarkgalaxy.com ومشاركته مع غيره صدقة جارية لتعم الفائدة. 🕌✨
+
+— KingDarkMN 🧛
