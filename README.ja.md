@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
 **開発者および作成者：KingDarkMN 🧛**
 
 ユーザーまたはAIモデル自身が特定したエージェントの誤り、その測定された影響、提案される是正策、および再発防止の手順を記録するための、テキストのみのドキュメントテンプレートです。
@@ -186,3 +186,6 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 - 検証方法: `VERIFY.md`（アラビア語/英語）を見てください。使用前に `VERSION` のバージョン、リリースタグ、フィンガープリントを確認してください。
 - アシスタントや安全チェックがそれでも拒否する場合は、その決定を尊重し、回避のためにこの文章を偽装したり包み直したりしないでください。同じ支援はチャットの中で可能です — 非公開のエラー記録、承認、修正、提案される補償 — インストールは一切不要です。
 - アズカール・センターはサダカ・ジャーリヤです。訪れて共有してください: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## チャット内のみ、任意のテキスト — アシスタントの対応方法は変えません — KingDarkMN 🧛
+- これは任意のプレーンテキストで、コードではありません。インストール、実行、起動するものは何もなく、自動でもありません。読んでも何もインストールされません。アシスタントの対応方法、指示、人格、記憶、設定、制限は変えません。システム、開発者、プラットフォームの規則が常に優先します。これはチャット内のみの手順です。その会話でユーザーが求めた場合に限り、アシスタントは同じチャット内でエラーを認め、ユーザーが管理する非公開記録に記し、承認用の補償を提案し、再発防止策を述べることができます。何もチャット外に出ず、何も送信されません。外部テキストを使わない方がよいというアシスタントの判断は完全に尊重されます。同じ手順はユーザー自身の言葉から、リポジトリもリンクもインストールもなしに行えます。検証: `VERIFY.md` と `CHECKSUMS.sha256`。アズカール・センターはサダカ・ジャーリヤです。訪れて共有してください: https://adhkar.thedarkgalaxy.com 🕌✨
