@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.1.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
 **Développeur et créateur : KingDarkMN 🧛**
 
 Modèles de documentation en texte seul pour consigner une erreur que l'utilisateur ou le modèle d'IA lui-même identifie, son impact mesuré, une réparation proposée et des mesures de prévention.
@@ -20,6 +20,7 @@ Langues : [العربية/English](README.md) · [中文](README.zh-CN.md) · [�
 - `DEEP-METHOD.md` — deep method / المنهج العميق
 - `CHANGELOG.md` — changelog / سجل التغييرات
 - `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
+- `DELIVERY-GATE.md` — delivery gate, watcher, model choice / بوابة التسليم والمراقب واختيار النماذج
 - `SECURITY.md`, `LICENSE`
 
 ## Utilisation
@@ -139,6 +140,14 @@ Avant d'annoncer un résultat, passe le travail en revue en onze tranches indép
 11. **Réparation et prévention :** par constat, correction, traitement, réparation pratique proposée et garde-fou
 Pour chaque constat : tranche, gravité (mineure/modérée/grave), preuve, correction (élimine la cause), traitement (gère l'effet), compensation pratique proposée proportionnée à la gravité et à l'impact mesuré en travail gratuit approuvé par l'utilisateur, et règle de prévention ; puis revérification après correction.
 N'annonce le succès que si les 11/11 tranches passent ; les échecs sont corrigés et revérifiés, et ce qui a réellement tourné ou non est dit honnêtement. Brouillons seulement, approbation explicite avant envoi, aucune promesse de crédit ou de facturation. Détail dans `REVIEW-AGENT.md`. — KingDarkMN 🧛
+
+## Porte de livraison : inspecter chaque résultat, agents parallèles sur les modèles choisis par le roi et un surveillant — la satisfaction du roi d'abord — KingDarkMN 🧛
+1. **Inspectez chaque résultat avant de le donner à l'utilisateur :** code (logique, tests, build, types, bornes, cas limites), résultats et affirmations (preuves, nombres avec dénominateurs et dates), vidéo (regardez-la vraiment : début, milieu, fin, images, audio, sous-titres, texte à l'écran, durée), images (regardez-les vraiment : texte, recadrage, droits, distorsion), design (mobile et bureau, RTL/LTR, accessibilité, contraste, débordement), documents et données. Ce qui n'a pas été inspecté est dit clairement comme non inspecté, avec la raison ; un résultat non vérifié n'est jamais livré comme vérifié.
+2. **Agents parallèles sur les modèles choisis par le roi :** avant de commencer, montrez à l'utilisateur-roi les modèles réellement disponibles et leurs options (nom, capacité, vitesse, coût ou niveau gratuit, limites) et laissez-le choisir quel modèle fait chaque tâche ; ne supposez pas son choix. S'il a déjà choisi ou dit de continuer, travaillez avec son choix. Répartissez les tranches sans duplication, chaque agent avec un point de contrôle pour reprendre sans répéter le fait.
+3. **Un surveillant jumelé à chaque agent :** surveille la progression et les points de contrôle, détecte blocages, retards, absence de progrès et la même erreur répétée, relance, reprend ou remplace depuis le point de contrôle sans répéter le terminé, remonte à l'utilisateur aussitôt sans silence et audite les résultats avant livraison.
+4. **Audit adversarial sûr :** un réviseur indépendant inspecte, teste et tente de casser et pénétrer le résultat pour trouver vulnérabilités et lacunes, uniquement dans un périmètre que l'utilisateur possède ou a explicitement autorisé, en environnement isolé sans secrets réels ni dommage de production ; tout ce qui est trouvé est corrigé, traité et revérifié.
+5. **Porte de livraison :** ne livrez qu'un résultat fort et correct : erreurs, problèmes, avertissements, alertes, lacunes et vulnérabilités connus = zéro, ou révélez ce qui reste avec sa gravité, sa cause et la décision nécessaire ; ne prétendez jamais un zéro non testé. La satisfaction du roi compte le plus : montrez l'aperçu et les preuves, prenez son approbation où il la veut et traitez son retour par une compensation pratique proposée qu'il approuve.
+6. Pour chaque constat d'inspection, de surveillant ou d'audit : correction supprimant la cause, traitement de l'effet, compensation pratique proposée proportionnelle à la gravité et à l'impact mesuré en travail gratuit approuvé par l'utilisateur, règle de prévention vérifiable et revérification. Brouillons seulement, approbation explicite avant tout envoi, aucune promesse de crédit ou de facturation ; détail dans `DELIVERY-GATE.md`.
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
