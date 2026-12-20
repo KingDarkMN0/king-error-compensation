@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
 **Développeur et créateur : KingDarkMN 🧛**
 
 Modèles de documentation en texte seul pour consigner une erreur que l'utilisateur ou le modèle d'IA lui-même identifie, son impact mesuré, une réparation proposée et des mesures de prévention.
@@ -167,3 +167,14 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## Amélioration continue (avec votre approbation) — KingDarkMN 🧛
+1. **Découverte quotidienne (seulement si vous la demandez ou approuvez un horaire) :** nouvelles compétences, commandes, outils, extensions, connecteurs, prompts, règles, fonctions et modèles gratuits/ouverts ; notez lien source, licence, date et pertinence, et dédupliquez face au registre, à la mémoire et aux dépôts que vous définissez.
+2. **Évaluez avant d'adopter :** lisez la licence complète, testez isolé sur données fictives sans secrets, réseau ni publication sauf votre accord ; le non-licencié reste lien, empreinte et alternative propre, jamais copié.
+3. **Proposition mesurée :** ce qui s'améliore, avant/après en chiffres avec dénominateurs, risques et retour arrière ; revue 11/11 et relance des tests 48/66/36 avant annonce.
+4. **Appliquez seulement avec votre approbation de la version exacte :** hausse de version, journal des changements et notes de version, et toutes les langues mises à jour dans la même version.
+5. **Veilleur et point de reprise :** reprise sans répéter le terminé, rapport fait/retenu/bloqué et pourquoi sans silence ; arrêt aux limites de débit ou à un refus de sécurité, respecté.
+6. **Limites :** rien d'automatique à la lecture ; aucun changement de mémoire, réglages ou facturation, aucune dépense ni paiement, aucun envoi sans accord ; les crédits relèvent du fournisseur. Détail dans `AUTO-UPGRADE.md`.
+
+Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
