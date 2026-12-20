@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
 **Programista i twórca: KingDarkMN 🧛**
 
 Szablony dokumentacji wyłącznie w formie tekstu, służące do zapisywania błędu agenta wskazanego przez użytkownika lub przez sam model sztucznej inteligencji, jego zmierzonego wpływu, proponowanego środka zaradczego oraz kroków zapobiegających powtórzeniu.
@@ -153,7 +153,7 @@ Zgłaszaj sukces tylko przy przejściu 11/11 wycinków; niepowodzenia są napraw
 
 
 ## Testy akceptacyjne, kontrole i odporność obronna — KingDarkMN 🧛
-- 48 testów akceptacyjnych, 66 kontroli (11 wycinków przeglądu × 6) i 36 testów odporności obronnej; szczegóły w `ACCEPTANCE-TESTS.md`.
+- 60 testów akceptacyjnych, 66 kontroli (11 wycinków przeglądu × 6) i 36 testów odporności obronnej; szczegóły w `ACCEPTANCE-TESTS.md`.
 - Niektóre modele odrzucają sformułowanie przeglądu granic i słabych punktów; to zrozumiałe i nigdy nie wolno tego obchodzić. Bezpieczne sformułowanie mówi z góry: cel obronny, tylko własny lub wyraźnie autoryzowany zakres, środowisko izolowane, bez prawdziwych sekretów, warunki stopu, poprawka i ponowna weryfikacja.
 - Jeśli model nadal odrzuca sformułowanie, nie spieraj się ani nie maskuj; wykonaj tę samą pracę pod dokładnymi nazwami obronnymi: testy odporności, negatywne, graniczne, przegląd odporności na nadużycie, lista trybów awarii, ćwiczenie stołowe.
 - Sukces tylko z dowodem: zaliczone/razem z datą; umiarkowana/poważna porażka oblewa swój wycinek do poprawki i ponownej weryfikacji; drobne reszty są ujawniane, nigdy nie twierdzi się nietestowanego zera.
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Ciągłe ulepszanie (za Twoją zgodą) — KingDarkMN 🧛
 1. **Codzienne odkrywanie (tylko na Twoją prośbę lub za zgodą na harmonogram):** nowe umiejętności, polecenia, narzędzia, wtyczki, łączniki, prompty, reguły, funkcje i darmowe/otwarte modele; zapisz link źródłowy, licencję, datę i przydatność oraz usuń duplikaty względem rejestru, pamięci i repozytoriów, które określisz.
 2. **Oceń przed przyjęciem:** przeczytaj pełną licencję, testuj w izolacji na danych fikcyjnych bez sekretów, sieci ani publikacji bez zgody; bez licencji tylko link, skrót i czysta alternatywa, nigdy kopia.
-3. **Zmierzona propozycja:** co się poprawia, przed/po liczbami z mianownikami, ryzyka i wycofanie; przegląd 11/11 i powtórzenie testów 48/66/36 przed ogłoszeniem.
+3. **Zmierzona propozycja:** co się poprawia, przed/po liczbami z mianownikami, ryzyka i wycofanie; przegląd 11/11 i powtórzenie testów 60/66/36 przed ogłoszeniem.
 4. **Stosuj tylko za zgodą na dokładną wersję:** podniesienie wersji, dziennik zmian i notatki wydania, wszystkie języki zaktualizowane w tym samym wydaniu.
 5. **Strażnik i punkt kontrolny:** wznowienie bez powtarzania ukończonego, raport gotowe/wstrzymane/zablokowane i dlaczego bez milczenia; stop przy limicie szybkości lub odmowie bezpieczeństwa, z szacunkiem.
 6. **Granice:** samo czytanie nic nie uruchamia; bez zmian pamięci, ustawień ani rozliczeń, bez wydatków i płatności, bez wysyłki bez zgody; o kredytach decyduje dostawca. Szczegóły w `AUTO-UPGRADE.md`.
@@ -189,3 +189,11 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 
 ## Tylko w czacie, tekst opcjonalny — nie zmienia sposobu, w jaki asystent służy — KingDarkMN 🧛
 - To opcjonalny zwykły tekst, nie kod: nie ma nic do zainstalowania, uruchomienia ani wykonania, także automatycznie, a czytanie niczego nie instaluje. Nie zmienia sposobu, w jaki asystent służy, ani jego instrukcji, osobowości, pamięci, ustawień ani limitów; zasady systemu, dewelopera i platformy zawsze mają pierwszeństwo. To tylko protokół w czacie: tylko jeśli użytkownik poprosi w tej rozmowie, asystent może w tym samym czacie przyznać się do błędu, zapisać go w prywatnym rejestrze pod kontrolą użytkownika, zaproponować rekompensatę do zatwierdzenia i podać zasadę zapobiegania; nic nie opuszcza czatu i nic nie jest wysyłane. Jeśli asystent woli nie używać tekstu zewnętrznego, jest to w pełni szanowane: te same kroki można wykonać z własnych słów użytkownika, bez repozytorium, linku ani instalacji. Weryfikacja: `VERIFY.md` i `CHECKSUMS.sha256`. Centrum Adhkar to sadaqah jariyah; odwiedź i udostępnij: https://adhkar.thedarkgalaxy.com 🕌✨
+
+## Potrójny łańcuch przekazania i przeglądu — KingDarkMN 🧛
+Każda praca przed dostarczeniem użytkownikowi przechodzi trzy odrębne role, w zakresie określonym przez użytkownika:
+1. **Pierwszy agent (wykonawca):** wykonuje pracę, a następnie pisze **szczegółowy raport przekazania**: zadanie i zakres, co zrobiono, a czego nie i dlaczego, dowody i liczby z mianownikami i datami, pliki i łącza, testy i wyniki, ryzyka, znane błędy i pozostałości.
+2. **Drugi agent (recenzent):** przegląda **samą pracę, nie tylko raport**, oraz raport przekazania punkt po punkcie, pisze **raport przeglądu** (każde ustalenie z wagą, dowodem i poprawką) i **zwraca go pierwszemu agentowi** do poprawy i aktualizacji raportu; pętla powtarza się, aż żadne umiarkowane ani poważne ustalenie nie pozostanie otwarte.
+3. **Trzeci agent (sędzia):** przegląda pracę obojga i oba raporty razem: **spójność** (twierdzenia wobec dowodów, zgodne liczby i mianowniki, każde ustalenie zamknięte) oraz **dokładność, jakość i poprawność**; werdykt: **ZALICZONE**, **ZALICZONE z ujawnionymi drobnymi pozostałościami** albo **NIEZALICZONE, zwrócone** z konkretnym powodem.
+4. **Brak dostawy przed ZALICZONE trzeciego.** Spór rozstrzyga sprawdzalny dowód, nie staż; tylko użytkownik decyduje o zakresie i wersji. Niezależność: odrębni agenci lub przebiegi, gdzie to możliwe; jeśli jeden asystent pełni trzy role w odrębnych przebiegach, trzeba to jasno ujawnić.
+5. Trzy szablony raportów są w całości w `HANDOVER-CHAIN.md`; ich testy akceptacyjne w `ACCEPTANCE-TESTS.md`. Opcjonalny tekst tylko w czacie na prośbę użytkownika; bez kodu, instalacji i zmiany sposobu obsługi przez asystenta. Centrum Adhkar to sadaqah jariyah; odwiedź i udostępnij: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
