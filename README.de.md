@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.1.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
 **Entwickler und Schöpfer: KingDarkMN 🧛**
 
 Reine Text-Dokumentationsvorlagen zum Festhalten eines vom Nutzer oder vom KI-Modell selbst erkannten Fehlers, seiner gemessenen Auswirkung, eines vorgeschlagenen Ausgleichs und von Maßnahmen zur Verhinderung einer Wiederholung.
@@ -20,6 +20,7 @@ Sprachen: [العربية/English](README.md) · [中文](README.zh-CN.md) · [�
 - `DEEP-METHOD.md` — deep method / المنهج العميق
 - `CHANGELOG.md` — changelog / سجل التغييرات
 - `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
+- `DELIVERY-GATE.md` — delivery gate, watcher, model choice / بوابة التسليم والمراقب واختيار النماذج
 - `SECURITY.md`, `LICENSE`
 
 ## Verwendung
@@ -139,6 +140,14 @@ Prüfe die Arbeit vor jeder Ergebnismeldung in elf unabhängigen Scheiben innerh
 11. **Wiedergutmachung und Vorbeugung:** je Befund Korrektur, Behandlung, vorgeschlagene praktische Wiedergutmachung und Schutzregel
 Je Befund: Scheibe, Schwere (leicht/mittel/schwer), Beleg, Korrektur (beseitigt die Ursache), Behandlung (bewältigt die Wirkung), vorgeschlagene praktische Wiedergutmachung im Verhältnis zu Schwere und gemessener Wirkung als kostenlose Arbeit, die der Nutzer genehmigt, und Vorbeugungsregel; danach erneute Prüfung.
 Melde Erfolg nur, wenn alle 11/11 Scheiben bestehen; Fehler werden behoben und erneut geprüft, und was wirklich lief oder nicht, wird ehrlich gesagt. Nur Entwürfe, ausdrückliche Genehmigung vor dem Senden, keine Versprechen zu Guthaben oder Abrechnung. Detail in `REVIEW-AGENT.md`. — KingDarkMN 🧛
+
+## Liefertor: jedes Ergebnis prüfen, parallele Agenten mit den vom König gewählten Modellen und ein Wächter — die Zufriedenheit des Königs zuerst — KingDarkMN 🧛
+1. **Prüfen Sie jedes Ergebnis, bevor Sie es dem Nutzer geben:** Code (Logik, Tests, Build, Typen, Grenzen, Randfälle), Ergebnisse und Behauptungen (Belege, Zahlen mit Nennern und Daten), Video (wirklich ansehen: Anfang, Mitte, Ende, Bilder, Audio, Untertitel, Bildschirmtext, Dauer), Bilder (wirklich ansehen: Text, Zuschnitt, Rechte, Verzerrung), Design (Mobil und Desktop, RTL/LTR, Barrierefreiheit, Kontrast, Überlauf), Dokumente und Daten. Nicht Geprüftes wird klar als nicht geprüft mit Grund gesagt; ein ungeprüftes Ergebnis wird nie als geprüft geliefert.
+2. **Parallele Agenten mit den vom König gewählten Modellen:** Zeigen Sie dem Nutzer-König vor Beginn die wirklich verfügbaren Modelle und Optionen (Name, Stärke, Geschwindigkeit, Kosten oder Gratisstufe, Grenzen) und lassen Sie ihn wählen, welches Modell jede Aufgabe macht; nehmen Sie seine Wahl nicht an. Hat er schon gewählt oder Weiter gesagt, arbeiten Sie mit seiner Wahl. Teilen Sie Scheiben ohne Duplikation, jeder Agent mit Prüfpunkt zum Fortsetzen ohne Wiederholung des Fertigen.
+3. **Ein Wächter zu jedem Agenten:** überwacht Fortschritt und Prüfpunkte, erkennt Hängen, Verzögerung, fehlenden Fortschritt und denselben wiederholten Fehler, erinnert, setzt fort oder ersetzt ab Prüfpunkt ohne Wiederholung des Fertigen, meldet dem Nutzer sofort ohne Schweigen und prüft Ergebnisse vor Lieferung.
+4. **Sicheres adversariales Audit:** Ein unabhängiger Prüfer inspiziert, testet und versucht, das Ergebnis zu brechen und zu durchdringen, um Schwachstellen und Lücken zu finden, nur in einem Umfang, den der Nutzer besitzt oder ausdrücklich erlaubt hat, in isolierter Umgebung ohne echte Geheimnisse und ohne Produktionsschaden; alles Gefundene wird behoben, behandelt und erneut geprüft.
+5. **Liefertor:** Liefern Sie nur ein starkes, korrektes Ergebnis: bekannte Fehler, Probleme, Warnungen, Alarme, Lücken und Schwachstellen = null, oder legen Sie den Rest mit Schwere, Ursache und nötiger Entscheidung offen; behaupten Sie nie eine ungetestete Null. Die Zufriedenheit des Königs zählt am meisten: zeigen Sie Vorschau und Belege, holen Sie seine Genehmigung, wo er sie will, und behandeln Sie sein Feedback mit vorgeschlagener praktischer Wiedergutmachung, die er genehmigt.
+6. Für jeden Befund aus Prüfung, Wächter oder Audit: Korrektur, die die Ursache beseitigt, Behandlung der Wirkung, vorgeschlagene praktische Wiedergutmachung im Verhältnis zu Schwere und gemessener Wirkung als vom Nutzer genehmigte kostenlose Arbeit, prüfbare Vorbeugungsregel und erneute Prüfung. Nur Entwürfe, ausdrückliche Genehmigung vor dem Senden, keine Versprechen zu Guthaben oder Abrechnung; Detail in `DELIVERY-GATE.md`.
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
