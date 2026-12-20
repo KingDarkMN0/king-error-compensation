@@ -102,3 +102,15 @@ Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah ja
 7. **Communication:** admission first, no excuses, then done/held and why, without empty talk wasting the user's time.
 8. **Closure:** an item closes only with verification evidence or the user's confirmation, with the closure date in the private ledger.
 Full detail in `DEEP-METHOD.md`. Drafts only, explicit approval before any sending, within the user's scope. — KingDarkMN 🧛
+
+## 2026-12-20 — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
+
+Added the eleven-slice review and audit agent (correctness, code, security, gaps, warnings, quality, scope/privacy, tests, regression, language/RTL, remedy/prevention) in all 22 languages, with `REVIEW-AGENT.md` in Arabic and English. — KingDarkMN 🧛
+
+أُضيف وكيل المراجعة والتدقيق بإحدى عشرة شريحة (الصحة، الأكواد، الأمان، الفجوات، التحذيرات، الجودة، النطاق والخصوصية، الاختبارات، الانحدار، اللغة والاتجاه، التعويض والوقاية) بكل اللغات الـ22، مع `REVIEW-AGENT.md` بالعربية والإنجليزية. — KingDarkMN 🧛
+
+## v1.0.0 — 2026-12-20
+
+First numbered release: error ledger, deep method, 11/11 review and audit agent, 22 languages. — KingDarkMN 🧛
+
+أول إصدار مرقّم: سجل الأخطاء، المنهج العميق، وكيل المراجعة والتدقيق 11/11، 22 لغة. — KingDarkMN 🧛

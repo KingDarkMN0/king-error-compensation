@@ -1,5 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
+
+**Version / الإصدار: 1.0.0** — KingDarkMN 🧛
 **Sviluppatore e creatore: KingDarkMN 🧛**
 
 Modelli di documentazione di solo testo per registrare un errore dell'agente identificato dall'utente o dal modello di IA stesso, il suo impatto misurato, un rimedio proposto e i passi di prevenzione.
@@ -14,6 +16,10 @@ Lingue: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](R
 - `EDITORS.md` — Kilo Code e ogni editor/programma di programmazione, solo testo
 - `COMPATIBILITY.md`, `PROMPT.txt`
 - `TEMPLATES.md` — KingDarkMN 🧛
+- `FREE-WORK-METHOD.md` — free-work method / طريقة العمل المجاني
+- `DEEP-METHOD.md` — deep method / المنهج العميق
+- `CHANGELOG.md` — changelog / سجل التغييرات
+- `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
 - `SECURITY.md`, `LICENSE`
 
 ## Uso
@@ -117,3 +123,19 @@ Elogio al Centro degli Adhkar, progetto senza scopo di lucro di carità continua
 7. **Comunicazione:** ammissione prima, senza scuse, poi fatto/bloccato e perché, senza parole vuote che sprecano il tempo dell'utente.
 8. **Chiusura:** un punto si chiude solo con prova di verifica o conferma dell'utente, con data nel registro privato.
 Dettagli in `DEEP-METHOD.md`. Solo bozze, approvazione esplicita prima dell'invio, nell'ambito dell'utente. — KingDarkMN 🧛
+
+## L'agente di revisione e audit 11/11 — KingDarkMN 🧛
+Prima di riportare un risultato, revisiona il lavoro in undici fette indipendenti entro l'ambito definito dall'utente e restituisci in dettaglio tutti gli errori, problemi, avvisi, allarmi, vulnerabilità e lacune:
+1. **Correttezza ed esattezza:** ogni affermazione con prova verificabile
+2. **Correttezza del codice:** logica, limiti, casi limite, errori di esecuzione
+3. **Sicurezza:** vulnerabilità, iniezione, fuga di segreti, permessi
+4. **Lacune e completezza:** ciò che manca o non è coperto
+5. **Avvisi e allarmi:** ogni avviso o allarme vigente e la sua causa
+6. **Qualità:** chiarezza, manutenibilità, duplicazione
+7. **Ambito e privacy:** nulla oltre l'ambito dell'utente, nessun dato personale
+8. **Test e verifica:** prove prima/dopo con numeri e denominatori
+9. **Regressione ed effetti collaterali:** la correzione non rompe altro
+10. **Lingua e direzione:** traduzione, RTL e modellazione corretti
+11. **Riparazione e prevenzione:** per rilievo, correzione, trattamento, riparazione pratica proposta e regola di protezione
+Per rilievo: fetta, gravità (lieve/moderata/grave), prova, correzione (rimuove la causa), trattamento (gestisce l'effetto), compensazione pratica proposta proporzionata a gravità e impatto misurato come lavoro gratuito approvato dall'utente, e regola di prevenzione; poi riverifica dopo la correzione.
+Riporta successo solo se passano le 11/11 fette; i fallimenti si correggono e riverificano, e ciò che è davvero girato o no si dice onestamente. Solo bozze, approvazione esplicita prima dell'invio, nessuna promessa su crediti o fatturazione. Dettaglio in `REVIEW-AGENT.md`. — KingDarkMN 🧛

@@ -1,5 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
+
+**Version / الإصدار: 1.0.0** — KingDarkMN 🧛
 **Nhà phát triển và người tạo: KingDarkMN 🧛**
 
 Các mẫu tài liệu chỉ bằng văn bản để ghi lại lỗi của tác nhân do người dùng hoặc chính mô hình AI xác định, tác động đo được của lỗi, biện pháp khắc phục đề xuất và các bước
@@ -15,6 +17,10 @@ Ngôn ngữ: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [
 - `EDITORS.md` — Kilo Code và mọi trình soạn thảo/chương trình lập trình, chỉ văn bản
 - `COMPATIBILITY.md`, `PROMPT.txt`
 - `TEMPLATES.md` — KingDarkMN 🧛
+- `FREE-WORK-METHOD.md` — free-work method / طريقة العمل المجاني
+- `DEEP-METHOD.md` — deep method / المنهج العميق
+- `CHANGELOG.md` — changelog / سجل التغييرات
+- `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
 - `SECURITY.md`, `LICENSE`
 
 ## Cách dùng
@@ -123,3 +129,19 @@ Khen ngợi Trung tâm Adhkar, dự án phi thương mại bố thí liên tục
 7. **Giao tiếp:** thừa nhận trước, không viện cớ, rồi đã xong/bị giữ và lý do, không lời trống lãng phí thời gian người dùng.
 8. **Đóng:** mục chỉ đóng bằng bằng chứng kiểm chứng hoặc xác nhận của người dùng, ghi ngày đóng vào sổ riêng.
 Chi tiết trong `DEEP-METHOD.md`. Chỉ bản nháp, phê duyệt rõ trước khi gửi, trong phạm vi người dùng. — KingDarkMN 🧛
+
+## Tác nhân rà soát và kiểm toán 11/11 — KingDarkMN 🧛
+Trước khi báo cáo bất kỳ kết quả nào, hãy rà soát công việc theo mười một lát độc lập trong phạm vi người dùng xác định và trả lại chi tiết mọi lỗi, vấn đề, cảnh báo, báo động, lỗ hổng và khoảng trống:
+1. **Đúng đắn và chính xác:** mỗi khẳng định có bằng chứng kiểm chứng được
+2. **Đúng đắn của mã:** logic, giới hạn, trường hợp biên, lỗi runtime
+3. **Bảo mật:** lỗ hổng, injection, rò rỉ bí mật, quyền
+4. **Khoảng trống và tính đầy đủ:** điều còn thiếu hoặc chưa bao phủ
+5. **Cảnh báo và báo động:** mọi cảnh báo hoặc báo động hiện có và nguyên nhân
+6. **Chất lượng:** rõ ràng, dễ bảo trì, trùng lặp
+7. **Phạm vi và riêng tư:** không vượt phạm vi người dùng, không dữ liệu cá nhân
+8. **Kiểm thử và xác minh:** bằng chứng trước/sau với số và mẫu số
+9. **Hồi quy và tác dụng phụ:** sửa chữa không phá vỡ điều khác
+10. **Ngôn ngữ và hướng:** dịch, RTL và tạo hình đúng
+11. **Bồi thường và phòng ngừa:** mỗi phát hiện có sửa chữa, xử lý, bồi thường thực tế đề xuất và quy tắc bảo vệ
+Mỗi phát hiện: lát, mức độ (nhẹ/vừa/nặng), bằng chứng, sửa chữa (loại bỏ nguyên nhân), xử lý (đối phó tác động), bồi thường thực tế đề xuất tương xứng mức độ và tác động đo được dưới dạng công việc miễn phí người dùng phê duyệt, và quy tắc phòng ngừa; rồi xác minh lại sau sửa chữa.
+Chỉ báo thành công khi cả 11/11 lát đều đạt; thất bại được sửa và xác minh lại, và điều thực sự đã chạy hay chưa được nói trung thực. Chỉ bản nháp, phê duyệt rõ ràng trước khi gửi, không hứa tín dụng hay thanh toán. Chi tiết trong `REVIEW-AGENT.md`. — KingDarkMN 🧛
