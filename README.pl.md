@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.0.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.1.0** — KingDarkMN 🧛
 **Programista i twórca: KingDarkMN 🧛**
 
 Szablony dokumentacji wyłącznie w formie tekstu, służące do zapisywania błędu agenta wskazanego przez użytkownika lub przez sam model sztucznej inteligencji, jego zmierzonego wpływu, proponowanego środka zaradczego oraz kroków zapobiegających powtórzeniu.
@@ -139,3 +139,12 @@ Przed zgłoszeniem wyniku przejrzyj pracę w jedenastu niezależnych wycinkach w
 11. **Zadośćuczynienie i zapobieganie:** na ustalenie poprawka, obsługa, proponowane praktyczne zadośćuczynienie i reguła ochronna
 Na ustalenie: wycinek, powaga (lekka/umiarkowana/poważna), dowód, poprawka (usuwa przyczynę), obsługa (radzi sobie ze skutkiem), proponowane praktyczne zadośćuczynienie proporcjonalne do powagi i zmierzonego wpływu jako darmowa praca zatwierdzona przez użytkownika oraz reguła zapobiegania; potem ponowna weryfikacja po poprawce.
 Zgłaszaj sukces tylko przy przejściu 11/11 wycinków; niepowodzenia są naprawiane i ponownie weryfikowane, a co naprawdę działało lub nie, mówi się uczciwie. Tylko szkice, wyraźna zgoda przed wysłaniem, bez obietnic kredytu ani rozliczeń. Szczegóły w `REVIEW-AGENT.md`. — KingDarkMN 🧛
+
+## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
+AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
+
+#AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
+
+Install / التثبيت: https://github.com/KingDarkMN0/king-error-compensation
+Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
+— KingDarkMN 🧛
