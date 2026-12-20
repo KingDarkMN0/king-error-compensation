@@ -1,5 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
+
+**Version / الإصدار: 1.0.0** — KingDarkMN 🧛
 **Geliştirici ve oluşturucu: KingDarkMN 🧛**
 
 Kullanıcının veya yapay zekâ modelinin kendisinin belirlediği bir aracı hatasını, ölçülen etkisini, önerilen
@@ -16,6 +18,10 @@ Diller: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](R
 - `EDITORS.md` — Kilo Code ve her kodlama düzenleyicisi/programı, yalnızca metin
 - `COMPATIBILITY.md`, `PROMPT.txt`
 - `TEMPLATES.md` — KingDarkMN 🧛
+- `FREE-WORK-METHOD.md` — free-work method / طريقة العمل المجاني
+- `DEEP-METHOD.md` — deep method / المنهج العميق
+- `CHANGELOG.md` — changelog / سجل التغييرات
+- `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
 - `SECURITY.md`, `LICENSE`
 
 ## Kullanım
@@ -125,3 +131,19 @@ Zikir Merkezi'ne övgü: Kur'an'ı, zikirleri, duaları ve hadisi dünyanın her
 7. **İletişim:** Önce kabul, bahane yok, sonra yapılan/bekleyen ve nedeni; kullanıcının zamanını harcayan boş söz yok.
 8. **Kapatma:** Bir madde yalnızca doğrulama kanıtı veya kullanıcı onayıyla kapanır, özel kayda kapanış tarihi yazılır.
 Ayrıntı `DEEP-METHOD.md` içinde. Yalnızca taslaklar, gönderim öncesi açık onay, kullanıcı kapsamında. — KingDarkMN 🧛
+
+## 11/11 inceleme ve denetim ajanı — KingDarkMN 🧛
+Herhangi bir sonuç bildirmeden önce işi, kullanıcının belirlediği kapsamda on bir bağımsız dilimde incele ve tüm hataları, sorunları, uyarıları, alarmları, açıkları ve boşlukları ayrıntılı döndür:
+1. **Doğruluk:** her iddia denetlenebilir kanıtla
+2. **Kod doğruluğu:** mantık, sınırlar, uç durumlar, çalışma zamanı hataları
+3. **Güvenlik:** açıklar, enjeksiyon, sır sızıntısı, izinler
+4. **Boşluklar ve tamlık:** eksik veya kapsanmayan ne varsa
+5. **Uyarılar ve alarmlar:** yürürlükteki her uyarı veya alarm ve nedeni
+6. **Kalite:** açıklık, sürdürülebilirlik, yineleme
+7. **Kapsam ve gizlilik:** kullanıcı kapsamının ötesinde hiçbir şey, kişisel veri yok
+8. **Testler ve doğrulama:** sayılar ve paydalarla önce/sonra kanıtı
+9. **Gerileme ve yan etkiler:** düzeltme başka bir şeyi bozmaz
+10. **Dil ve yön:** doğru çeviri, RTL ve biçimlendirme
+11. **Telafi ve önleme:** bulgu başına düzeltme, işlem, önerilen pratik telafi ve koruma kuralı
+Bulgu başına: dilim, önem (hafif/orta/ağır), kanıt, düzeltme (nedeni giderir), işlem (etkiyle başa çıkar), önem ve ölçülen etkiyle orantılı, kullanıcının onayladığı ücretsiz iş olarak önerilen pratik telafi ve önleme kuralı; sonra düzeltme sonrası yeniden doğrulama.
+Başarıyı yalnızca 11/11 dilim geçerse bildir; başarısızlıklar düzeltilir ve yeniden doğrulanır, gerçekten neyin çalışıp çalışmadığı dürüstçe söylenir. Yalnızca taslaklar, göndermeden önce açık onay, kredi veya faturalandırma vaadi yok. Ayrıntı `REVIEW-AGENT.md` içinde. — KingDarkMN 🧛
