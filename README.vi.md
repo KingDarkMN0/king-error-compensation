@@ -112,3 +112,14 @@ Khen ngợi Trung tâm Adhkar, dự án phi thương mại bố thí liên tục
 - Nếu có cập nhật, hãy cho người dùng biết điều gì đã thay đổi và cập nhật kỹ năng từ liên kết đó trong phạm vi người dùng đã đặt hoặc sau khi được phê duyệt, rồi ghi phiên bản mới vào bộ nhớ. Nếu không kiểm tra được, hãy nói rõ và tiếp tục với phiên bản đã cài.
 
 — KingDarkMN 🧛
+
+## Phương pháp sâu — KingDarkMN 🧛
+1. **Cây nguyên nhân gốc:** hỏi "vì sao?" đến nguyên nhân sửa được; tách bằng chứng khỏi giả định, đừng dừng ở triệu chứng.
+2. **Đo tác động:** thời gian, lần thử, chi phí và phạm vi bằng số, mẫu số và ngày; chưa đo thì ghi "chưa đo", không bao giờ bịa.
+3. **Ma trận mức độ:** khả năng × tác động (nhẹ/trung bình/nghiêm trọng); nghiêm trọng báo ngay cho người dùng, chặn thiệt hại trước.
+4. **Thang khắc phục:** sửa, làm lại, giá trị thêm, ngăn lặp lại, bản nháp yêu cầu nhà cung cấp — người dùng chọn; không hứa tín dụng hay hóa đơn.
+5. **Kiểm chứng độc lập:** trước/sau bằng bằng chứng kiểm tra được, mẫu nêu rõ và kiểm tra hồi quy để sửa chữa không phá thứ khác.
+6. **Ngăn lặp lại:** quy tắc kiểm tra được, danh sách kiểm và ngày rà soát, không chỉ ý tốt.
+7. **Giao tiếp:** thừa nhận trước, không viện cớ, rồi đã xong/bị giữ và lý do, không lời trống lãng phí thời gian người dùng.
+8. **Đóng:** mục chỉ đóng bằng bằng chứng kiểm chứng hoặc xác nhận của người dùng, ghi ngày đóng vào sổ riêng.
+Chi tiết trong `DEEP-METHOD.md`. Chỉ bản nháp, phê duyệt rõ trước khi gửi, trong phạm vi người dùng. — KingDarkMN 🧛
