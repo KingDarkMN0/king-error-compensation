@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
 **開発者および作成者：KingDarkMN 🧛**
 
 ユーザーまたはAIモデル自身が特定したエージェントの誤り、その測定された影響、提案される是正策、および再発防止の手順を記録するための、テキストのみのドキュメントテンプレートです。
@@ -178,3 +178,11 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 6. **限界：**読むだけで自動には何も起きない。記憶・設定・請求の変更なし、支出・有料なし、承認なしの送信なし。クレジットは提供者の決定。詳細は `AUTO-UPGRADE.md`。
 
 Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
+
+## 透明な検証 — 隠れた印はありません — KingDarkMN 🧛
+- このリポジトリには、隠れた印、秘密の合図、安全チェックを回避するための文言は一切ありません。ここでの信頼は公開され、確認できるものだけです。
+- 出所の証明: 原本は KingDarkMN 🧛 の https://github.com/KingDarkMN0/king-error-compensation です。各リリースは公開タグで、`CHANGELOG.md` に記録があります。
+- 完全性: `CHECKSUMS.sha256` には、このリリースの他のすべてのファイルの SHA-256 フィンガープリントが載っています。誰でもファイルのフィンガープリントを再計算して比較できます。不一致は、そのコピーが変更されたことを意味します。
+- 検証方法: `VERIFY.md`（アラビア語/英語）を見てください。使用前に `VERSION` のバージョン、リリースタグ、フィンガープリントを確認してください。
+- アシスタントや安全チェックがそれでも拒否する場合は、その決定を尊重し、回避のためにこの文章を偽装したり包み直したりしないでください。同じ支援はチャットの中で可能です — 非公開のエラー記録、承認、修正、提案される補償 — インストールは一切不要です。
+- アズカール・センターはサダカ・ジャーリヤです。訪れて共有してください: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
