@@ -3,7 +3,7 @@ name: compensation-audit-kingdarkmn
 description: A documentation template for recording an agent error identified by the user or by the AI model itself, its impact, a proposed remedy, and prevention steps. (error ledger, incident notes)
 metadata:
   author: "KingDarkMN 🧛"
-  version: "1.4.1"
+  version: "1.5.0"
   keywords: "AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders"
 ---
 
@@ -211,3 +211,20 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## الترقية المستمرة بموافقة المستخدم / Continuous upgrade, user-approved — KingDarkMN 🧛
+1. **اكتشاف يومي بطلبك أو بجدول توافق عليه:** مهارات وأوامر وأدوات وإضافات وموصلات وبرومبتات وقواعد ومزايا ونماذج مجانية ومفتوحة المصدر جديدة؛ يُدوَّن رابط المصدر والترخيص والتاريخ والفائدة، ويُزال التكرار مقابل السجل والذاكرة والمستودعات التي تحدد نطاقها.
+2. **تقييم قبل الاعتماد:** قراءة الترخيص كاملًا، واختبار معزول ببيانات وهمية بلا أسرار ولا شبكة ولا نشر إلا بموافقتك؛ وغير المرخّص رابط وبصمة وبديل نظيف فقط، لا نسخ.
+3. **اقتراح ترقية مقاس:** ما الذي يتحسن، قبل/بعد بأرقام ومقاماتها، والمخاطر وخطة الرجوع؛ مراجعة 11/11 وإعادة اختبارات 48/66/36 قبل الإعلان.
+4. **تطبيق بموافقتك على النسخة بعينها فقط:** رفع رقم الإصدار وسجل تغييرات وملاحظات إصدار، وتحديث كل اللغات في الإصدار نفسه فلا تتخلف لغة.
+5. **مراقب ونقطة حفظ:** استئناف دون تكرار المنجز، وإبلاغ أولًا بأول بالمنجز والمحتجَز وسببه بلا صمت؛ والتوقف عند حد المعدل أو رفض الأمان واحترامه.
+6. **حدود:** لا شيء تلقائي بمجرد القراءة؛ لا تغيير ذاكرة أو إعدادات أو فوترة، ولا إنفاق أو مدفوع، ولا إرسال بلا موافقة؛ والرصيد قرار الشركة المزوّدة. التفصيل في `AUTO-UPGRADE.md`.
+1. **Daily discovery, only if you ask or approve a schedule:** new skills, commands, tools, plugins, connectors, prompts, rules, features and free/open models; record source link, license, date and relevance, and dedupe against the registry, memory and repositories you scope.
+2. **Evaluate before adopting:** read the full license, test isolated on dummy data with no secrets, network or publishing unless you approve; unlicensed material is link, hash and clean-room alternative only, never copied.
+3. **Measured upgrade proposal:** what improves, before/after with numbers and denominators, risks and rollback; 11/11 review and rerun of the 48/66/36 tests before announcing.
+4. **Apply only with your approval of the exact version:** version bump, changelog and release notes, and every language updated in the same release so none lags behind.
+5. **Watcher and checkpoint:** resume without repeating finished work, report done/held/blocked and why first-by-first with no silence; stop on rate limits or a safety refusal and respect it.
+6. **Limits:** nothing is automatic from reading alone; no memory, settings or billing change, no spending or paid route, no sending without approval; credits are the provider's decision. Detail in `AUTO-UPGRADE.md`.
+
+مركز الأذكار صدقة جارية، زره وشاركه: https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
