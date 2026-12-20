@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
 **Nhà phát triển và người tạo: KingDarkMN 🧛**
 
 Các mẫu tài liệu chỉ bằng văn bản để ghi lại lỗi của tác nhân do người dùng hoặc chính mô hình AI xác định, tác động đo được của lỗi, biện pháp khắc phục đề xuất và các bước
@@ -154,6 +154,14 @@ Chỉ báo thành công khi cả 11/11 lát đều đạt; thất bại được
 4. **Kiểm toán đối kháng an toàn:** người rà soát độc lập kiểm tra, thử và cố phá vỡ, thâm nhập kết quả để tìm lỗ hổng và khoảng trống, chỉ trong phạm vi người dùng sở hữu hoặc cho phép rõ ràng, trong môi trường cách ly không bí mật thật và không hại sản xuất; mọi thứ tìm thấy đều sửa, xử lý và kiểm chứng lại.
 5. **Cổng bàn giao:** chỉ giao kết quả mạnh và đúng: lỗi, vấn đề, cảnh báo, báo động, khoảng trống và lỗ hổng đã biết = không, hoặc tiết lộ phần còn lại với mức độ, nguyên nhân và quyết định cần thiết; không bao giờ khẳng định số không chưa thử. Sự hài lòng của vua quan trọng nhất: cho xem bản xem trước và bằng chứng, lấy phê duyệt nơi vua muốn, và xử lý phản hồi của vua bằng bồi thường thực tế đề xuất mà vua phê duyệt.
 6. Với mỗi phát hiện của kiểm tra, giám sát hay kiểm toán: sửa chữa loại bỏ nguyên nhân, xử lý tác động, bồi thường thực tế đề xuất tương xứng mức độ và tác động đo được dưới dạng việc miễn phí người dùng phê duyệt, quy tắc phòng ngừa kiểm tra được, và kiểm chứng lại. Chỉ bản nháp, phê duyệt rõ ràng trước khi gửi, không hứa tín dụng hay thanh toán; chi tiết trong `DELIVERY-GATE.md`.
+
+
+## Kiểm thử chấp nhận, kiểm tra và độ bền phòng thủ — KingDarkMN 🧛
+- 48 kiểm thử chấp nhận, 66 kiểm tra (11 lát rà soát × 6) và 36 kiểm thử độ bền phòng thủ; chi tiết trong `ACCEPTANCE-TESTS.md`.
+- Một số mô hình nghe “đối kháng/xâm nhập/phá” và cho là tấn công bên thứ ba nên từ chối; điều đó dễ hiểu và không bao giờ được lách. Cách diễn đạt an toàn nói trước: mục đích phòng thủ, chỉ phạm vi của mình hoặc được phép rõ ràng, môi trường cách ly, không bí mật thật, điều kiện dừng, sửa và kiểm chứng lại.
+- Nếu mô hình vẫn từ chối cách diễn đạt, đừng tranh cãi hay ngụy trang; làm cùng việc với tên phòng thủ chính xác: kiểm thử độ bền, kiểm thử âm, kiểm thử biên, rà soát chống lạm dụng, danh sách chế độ lỗi, diễn tập bàn.
+- Thành công chỉ bằng bằng chứng: đạt/tổng kèm ngày; lỗi vừa/nghiêm trọng làm lát của nó trượt đến khi sửa và kiểm chứng lại; phần còn nhỏ được công bố, không khẳng định số 0 chưa kiểm.
+— KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
