@@ -1,5 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
+
+**Version / الإصدار: 1.0.0** — KingDarkMN 🧛
 **Desenvolvedor e criador: KingDarkMN 🧛**
 
 Modelos de documentação apenas em texto para registar um erro do agente identificado pelo utilizador ou pelo próprio modelo de IA, o seu impacto medido, uma solução proposta e medidas de prevenção.
@@ -14,6 +16,10 @@ Idiomas: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](
 - `EDITORS.md` — Kilo Code e todos os editores e programas de programação, apenas em texto
 - `COMPATIBILITY.md`, `PROMPT.txt`
 - `TEMPLATES.md` — KingDarkMN 🧛
+- `FREE-WORK-METHOD.md` — free-work method / طريقة العمل المجاني
+- `DEEP-METHOD.md` — deep method / المنهج العميق
+- `CHANGELOG.md` — changelog / سجل التغييرات
+- `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
 - `SECURITY.md`, `LICENSE`
 
 ## Utilização
@@ -117,3 +123,19 @@ Elogio ao Centro de Adhkar, projeto sem fins lucrativos de caridade contínua (s
 7. **Comunicação:** admissão primeiro, sem desculpas, depois feito/retido e porquê, sem conversa vazia a gastar o tempo do utilizador.
 8. **Fecho:** um item só fecha com evidência de verificação ou confirmação do utilizador, com data no registo privado.
 Detalhe em `DEEP-METHOD.md`. Só rascunhos, aprovação explícita antes de enviar, no âmbito do utilizador. — KingDarkMN 🧛
+
+## O agente de revisão e auditoria 11/11 — KingDarkMN 🧛
+Antes de relatar qualquer resultado, revise o trabalho em onze fatias independentes dentro do escopo definido pelo usuário e devolva em detalhe todos os erros, problemas, avisos, alertas, vulnerabilidades e lacunas:
+1. **Correção e exatidão:** cada afirmação com evidência verificável
+2. **Correção do código:** lógica, limites, casos extremos, erros de execução
+3. **Segurança:** vulnerabilidades, injeção, vazamento de segredos, permissões
+4. **Lacunas e completude:** o que falta ou não está coberto
+5. **Avisos e alertas:** cada aviso ou alerta vigente e sua causa
+6. **Qualidade:** clareza, manutenibilidade, duplicação
+7. **Escopo e privacidade:** nada além do escopo do usuário, sem dados pessoais
+8. **Testes e verificação:** evidência antes/depois com números e denominadores
+9. **Regressão e efeitos colaterais:** a correção não quebra nada mais
+10. **Idioma e direção:** tradução, RTL e modelagem corretos
+11. **Reparação e prevenção:** por achado, correção, tratamento, reparação prática proposta e regra de proteção
+Por achado: fatia, gravidade (leve/moderada/grave), evidência, correção (remove a causa), tratamento (cuida do efeito), compensação prática proposta proporcional à gravidade e ao impacto medido como trabalho gratuito aprovado pelo usuário, e regra de prevenção; depois reverificação após corrigir.
+Relate sucesso só se as 11/11 fatias passarem; falhas são corrigidas e reverificadas, e o que realmente rodou ou não é dito com honestidade. Só rascunhos, aprovação explícita antes de enviar, sem promessas de crédito ou faturamento. Detalhe em `REVIEW-AGENT.md`. — KingDarkMN 🧛
