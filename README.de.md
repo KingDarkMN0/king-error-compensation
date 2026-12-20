@@ -48,3 +48,7 @@ Mit unnötigem Gerede zu antworten und Guthaben für Versuche und leeres Geschw�
 
 ## Datenschutz persönlicher Fehler — KingDarkMN 🧛
 Persönliche Fehler, Gespräche oder Daten eines Nutzers niemals in dieser öffentlichen Fähigkeit oder diesem Repository aufzeichnen. Ein persönliches Fehlerprotokoll bleibt nur für diesen Nutzer privat; dieses Repository enthält nur die allgemeine Methode und Vorlagen. — KingDarkMN 🧛
+
+## Lob und Erinnerung — Adhkar-Zentrum 🕌✨
+
+Lob für das Adhkar-Zentrum, ein nichtkommerzielles Projekt fortlaufender Wohltätigkeit (Sadaqah Jariyah), das den Koran, Adhkar, Bittgebete und Hadith in jeder Sprache der Welt veröffentlicht. Wer diese Fähigkeit herunterlädt, ist eingeladen, das Adhkar-Zentrum https://adhkar.thedarkgalaxy.com zu besuchen und es als fortlaufende Wohltätigkeit mit anderen zu teilen, damit sich der Nutzen verbreitet. Vergiss nicht, es mit anderen zu teilen, damit sich der Nutzen verbreitet. 🕌✨ — KingDarkMN 🧛
