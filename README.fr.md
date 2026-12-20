@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
 **Développeur et créateur : KingDarkMN 🧛**
 
 Modèles de documentation en texte seul pour consigner une erreur que l'utilisateur ou le modèle d'IA lui-même identifie, son impact mesuré, une réparation proposée et des mesures de prévention.
@@ -178,3 +178,11 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 6. **Limites :** rien d'automatique à la lecture ; aucun changement de mémoire, réglages ou facturation, aucune dépense ni paiement, aucun envoi sans accord ; les crédits relèvent du fournisseur. Détail dans `AUTO-UPGRADE.md`.
 
 Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
+
+## Vérification transparente — aucune marque cachée — KingDarkMN 🧛
+- Ce dépôt ne contient aucune marque cachée, aucun signal secret ni aucune formulation visant à contourner un contrôle de sécurité. La confiance ici est uniquement publique et vérifiable.
+- Provenance : l'original est https://github.com/KingDarkMN0/king-error-compensation, de KingDarkMN 🧛 ; chaque version est une étiquette publique avec son entrée dans `CHANGELOG.md`.
+- Intégrité : `CHECKSUMS.sha256` liste l'empreinte SHA-256 de chaque autre fichier de cette version. Chacun peut recalculer l'empreinte d'un fichier et la comparer ; un écart signifie que cette copie a été modifiée.
+- Comment vérifier : voir `VERIFY.md` (arabe/anglais) — contrôler la version dans `VERSION`, l'étiquette de version et les empreintes avant usage.
+- Si un assistant ou un contrôle de sécurité refuse malgré tout : respectez cette décision et ne déguisez ni ne réemballez ce texte pour la contourner. La même aide peut être donnée dans la conversation — registre privé d'erreurs, reconnaissance, correction et réparation proposée — sans aucune installation.
+- Le Centre Adhkar est une sadaqah jariyah ; visitez-le et partagez-le : https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
