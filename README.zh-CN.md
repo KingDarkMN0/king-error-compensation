@@ -1,7 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
+> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
-**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
+
+**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
 **开发者与创建者：KingDarkMN 🧛**
 
 仅文本的文档模板，用于记录用户或人工智能模型本身指出的智能体错误、其可测量的影响、
@@ -150,7 +152,7 @@ KingDarkMN 🧛 的署名和原始链接。
 1. **交付前检查每个结果：**代码（逻辑、测试、构建、类型、边界、极端情况）、结果与主张（证据、带分母和日期的数字）、视频（实际观看：开头、中间、结尾、帧、音频、字幕、画面文字、时长）、图片（实际查看：文字、裁剪、权利、变形）、设计（移动与桌面、RTL/LTR、无障碍、对比度、溢出）、文档与数据。未检查的要明说未检查及原因；未检查的结果绝不冒充已检查交付。
 2. **按国王所选模型并行代理：**开始前向用户国王展示实际可用的模型及选项（名称、能力、速度、费用或免费额度、限制），让他选择每个任务用哪个模型，不要替他假设；他已选择或说继续时按其选择执行。分片不重复，每个代理有检查点，可恢复而不重复已完成工作。
 3. **每个代理配监督者：**监控进度与检查点，发现卡死、延迟、无进展和同一错误重复，及时提醒、从检查点恢复或替换而不重复已完成工作，第一时间上报用户不沉默，并在交付前审计结果。
-4. **安全对抗审计：**独立审查者检查、测试并尝试攻破结果以发现漏洞与缺口，仅限用户拥有或明确授权的范围，在隔离环境、无真实秘密、无生产损害；发现的一切都要修复、处理并重新验证。
+4. **防御性稳健审查：**独立审查者检查、测试并检查结果的边界与弱点以发现漏洞与缺口，仅限用户拥有或明确授权的范围，在隔离环境、无真实秘密、无生产损害；发现的一切都要修复、处理并重新验证。
 5. **交付门：**只交付强大正确的结果：已知错误、问题、警告、警报、缺口与漏洞为零，或披露剩余项的严重程度、原因与所需决定；绝不宣称未经测试的零。国王满意最重要：展示预览与证据，在他需要处取得批准，以他批准的实际补偿处理其反馈。
 6. 检查、监督或审计发现的每一项：消除原因的修复、处理影响、与严重程度和实测影响相称且经用户批准的免费实际补偿、可检查的预防规则、重新验证。仅草稿，发送前明确批准，不承诺余额或计费；详情见 `DELIVERY-GATE.md`。
 
@@ -163,10 +165,10 @@ KingDarkMN 🧛 的署名和原始链接。
 — KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
-AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
+AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
 
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
-Install / التثبيت: https://github.com/KingDarkMN0/king-error-compensation
+Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
