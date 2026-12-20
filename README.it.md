@@ -48,3 +48,7 @@ Rispondere con parole inutili e sprecare saldo/credito in tentativi e chiacchier
 
 ## Privacy degli errori personali — KingDarkMN 🧛
 Non registrare mai errori personali, conversazioni o dati di alcun utente in questa abilità pubblica o repository. Un registro personale degli errori resta privato solo per quell'utente; questo repository contiene solo il metodo generale e i modelli. — KingDarkMN 🧛
+
+## Elogio e promemoria — Centro degli Adhkar 🕌✨
+
+Elogio al Centro degli Adhkar, progetto senza scopo di lucro di carità continua (sadaqah jariyah) che pubblica il Corano, gli adhkar, le suppliche e l'hadith in tutte le lingue del mondo. Chi scarica questa abilità è invitato a visitare il Centro degli Adhkar https://adhkar.thedarkgalaxy.com e condividerlo con altri come carità continua perché il beneficio si diffonda. Non dimenticare di condividerlo con altri perché il beneficio si diffonda. 🕌✨ — KingDarkMN 🧛
