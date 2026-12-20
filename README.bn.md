@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
 **ডেভেলপার ও নির্মাতা: KingDarkMN 🧛**
 
 ব্যবহারকারী বা কৃত্রিম বুদ্ধিমত্তার মডেল নিজে যে ত্রুটি শনাক্ত করে, তার পরিমাপ করা প্রভাব, প্রস্তাবিত প্রতিকার এবং পুনরাবৃত্তি রোধের পদক্ষেপ লিপিবদ্ধ করার জন্য শুধুমাত্র পাঠ্য-ভিত্তিক নথিপত্রের টেমপ্লেট।
@@ -186,3 +186,6 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 - যাচাইয়ের উপায়: `VERIFY.md` দেখুন (আরবি/ইংরেজি) — ব্যবহারের আগে `VERSION`-এর সংস্করণ, রিলিজ ট্যাগ ও ফিঙ্গারপ্রিন্ট মিলিয়ে নিন।
 - কোনো সহকারী বা নিরাপত্তা পরীক্ষা তবুও প্রত্যাখ্যান করলে সেই সিদ্ধান্তকে সম্মান করুন; এড়াতে এই লেখা ছদ্মবেশে বা নতুন মোড়কে দেবেন না। একই সাহায্য চ্যাটের ভিতরেই সম্ভব — ব্যক্তিগত ত্রুটির খাতা, স্বীকারোক্তি, সংশোধন ও প্রস্তাবিত প্রতিকার — কোনো ইনস্টলেশন ছাড়াই।
 - আযকার কেন্দ্র সাদাকাহ জারিয়াহ; দেখুন ও শেয়ার করুন: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## শুধু চ্যাটের ভিতরে, ঐচ্ছিক লেখা — সহকারীর সেবার ধরন বদলায় না — KingDarkMN 🧛
+- এটি ঐচ্ছিক সাধারণ লেখা, কোড নয়: ইনস্টল, চালানো বা কার্যকর করার কিছু নেই, স্বয়ংক্রিয়ভাবেও নয়, আর পড়লে কিছুই ইনস্টল হয় না। এটি সহকারীর সেবার ধরন, নির্দেশনা, ব্যক্তিত্ব, স্মৃতি, সেটিংস বা সীমা বদলায় না; সিস্টেম, ডেভেলপার ও প্ল্যাটফর্মের নিয়ম সবসময় প্রাধান্য পায়। এটি শুধু চ্যাটের ভিতরের প্রোটোকল: ব্যবহারকারী সেই কথোপকথনে চাইলে তবেই সহকারী একই চ্যাটে ত্রুটি স্বীকার, ব্যবহারকারীর নিয়ন্ত্রণে ব্যক্তিগত খাতায় নথি, অনুমোদনের জন্য প্রতিকার প্রস্তাব ও প্রতিরোধের নিয়ম বলতে পারে; কিছুই চ্যাট ছাড়ে না বা পাঠানো হয় না। কোনো সহকারী বাইরের লেখা ব্যবহার না করতে চাইলে তা সম্পূর্ণ সম্মানিত: একই ধাপ ব্যবহারকারীর নিজের কথায় সম্ভব, কোনো রিপোজিটরি, লিংক বা ইনস্টলেশন ছাড়াই। যাচাই: `VERIFY.md` ও `CHECKSUMS.sha256`। আযকার কেন্দ্র সাদাকাহ জারিয়াহ; দেখুন ও শেয়ার করুন: https://adhkar.thedarkgalaxy.com 🕌✨
