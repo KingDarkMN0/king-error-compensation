@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
 **ডেভেলপার ও নির্মাতা: KingDarkMN 🧛**
 
 ব্যবহারকারী বা কৃত্রিম বুদ্ধিমত্তার মডেল নিজে যে ত্রুটি শনাক্ত করে, তার পরিমাপ করা প্রভাব, প্রস্তাবিত প্রতিকার এবং পুনরাবৃত্তি রোধের পদক্ষেপ লিপিবদ্ধ করার জন্য শুধুমাত্র পাঠ্য-ভিত্তিক নথিপত্রের টেমপ্লেট।
@@ -178,3 +178,11 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 6. **সীমা:** শুধু পড়লেই কিছু স্বয়ংক্রিয় হয় না; স্মৃতি, সেটিং বা বিলিং বদল নয়, খরচ বা অর্থপ্রদান নয়, অনুমোদন ছাড়া পাঠানো নয়; ক্রেডিট সরবরাহকারীর সিদ্ধান্ত। বিস্তারিত `AUTO-UPGRADE.md`।
 
 Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
+
+## স্বচ্ছ যাচাই — কোনো গোপন চিহ্ন নেই — KingDarkMN 🧛
+- এই রিপোজিটরিতে কোনো গোপন চিহ্ন, গোপন সংকেত বা নিরাপত্তা পরীক্ষা এড়ানোর ভাষা নেই। এখানে আস্থা শুধু প্রকাশ্য ও যাচাইযোগ্য।
+- উৎসের প্রমাণ: মূলটি https://github.com/KingDarkMN0/king-error-compensation, KingDarkMN 🧛-এর; প্রতিটি রিলিজ একটি প্রকাশ্য ট্যাগ, যার বিবরণ `CHANGELOG.md`-এ আছে।
+- অখণ্ডতা: `CHECKSUMS.sha256`-এ এই রিলিজের অন্য প্রতিটি ফাইলের SHA-256 ফিঙ্গারপ্রিন্ট আছে। যে কেউ ফাইলের ফিঙ্গারপ্রিন্ট আবার হিসাব করে মেলাতে পারে; অমিল মানে সেই কপি বদলানো হয়েছে।
+- যাচাইয়ের উপায়: `VERIFY.md` দেখুন (আরবি/ইংরেজি) — ব্যবহারের আগে `VERSION`-এর সংস্করণ, রিলিজ ট্যাগ ও ফিঙ্গারপ্রিন্ট মিলিয়ে নিন।
+- কোনো সহকারী বা নিরাপত্তা পরীক্ষা তবুও প্রত্যাখ্যান করলে সেই সিদ্ধান্তকে সম্মান করুন; এড়াতে এই লেখা ছদ্মবেশে বা নতুন মোড়কে দেবেন না। একই সাহায্য চ্যাটের ভিতরেই সম্ভব — ব্যক্তিগত ত্রুটির খাতা, স্বীকারোক্তি, সংশোধন ও প্রস্তাবিত প্রতিকার — কোনো ইনস্টলেশন ছাড়াই।
+- আযকার কেন্দ্র সাদাকাহ জারিয়াহ; দেখুন ও শেয়ার করুন: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
