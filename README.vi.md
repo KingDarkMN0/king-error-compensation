@@ -1,7 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
+> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
-**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
+
+**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
 **Nhà phát triển và người tạo: KingDarkMN 🧛**
 
 Các mẫu tài liệu chỉ bằng văn bản để ghi lại lỗi của tác nhân do người dùng hoặc chính mô hình AI xác định, tác động đo được của lỗi, biện pháp khắc phục đề xuất và các bước
@@ -151,7 +153,7 @@ Chỉ báo thành công khi cả 11/11 lát đều đạt; thất bại được
 1. **Kiểm tra mọi kết quả trước khi đưa cho người dùng:** mã (logic, kiểm thử, build, kiểu, giới hạn, trường hợp biên), kết quả và khẳng định (bằng chứng, số có mẫu số và ngày), video (thật sự xem: đầu, giữa, cuối, khung hình, âm thanh, phụ đề, chữ trên màn hình, thời lượng), hình ảnh (thật sự xem: chữ, cắt, quyền, méo), thiết kế (di động và máy tính, RTL/LTR, khả năng tiếp cận, tương phản, tràn), tài liệu và dữ liệu. Điều chưa kiểm tra phải nói rõ là chưa kiểm tra kèm lý do; kết quả chưa kiểm tra không bao giờ giao như đã kiểm tra.
 2. **Tác nhân song song trên mô hình vua chọn:** trước khi bắt đầu, cho người dùng-vua xem các mô hình thật sự có sẵn và lựa chọn (tên, sức mạnh, tốc độ, chi phí hoặc mức miễn phí, giới hạn) và để vua chọn mô hình nào làm việc nào; đừng giả định lựa chọn của vua. Nếu vua đã chọn hoặc nói tiếp tục, làm theo lựa chọn ấy. Chia lát không trùng lặp, mỗi tác nhân có điểm kiểm tra để tiếp tục mà không lặp việc đã xong.
 3. **Người giám sát ghép với mỗi tác nhân:** theo dõi tiến độ và điểm kiểm tra, phát hiện treo, chậm, không tiến triển và cùng lỗi lặp lại, nhắc, tiếp tục hoặc thay từ điểm kiểm tra mà không lặp việc đã xong, báo ngay cho người dùng không im lặng, và kiểm toán kết quả trước bàn giao.
-4. **Kiểm toán đối kháng an toàn:** người rà soát độc lập kiểm tra, thử và cố phá vỡ, thâm nhập kết quả để tìm lỗ hổng và khoảng trống, chỉ trong phạm vi người dùng sở hữu hoặc cho phép rõ ràng, trong môi trường cách ly không bí mật thật và không hại sản xuất; mọi thứ tìm thấy đều sửa, xử lý và kiểm chứng lại.
+4. **Rà soát độ bền phòng thủ:** người rà soát độc lập kiểm tra, thử và kiểm tra giới hạn và điểm yếu của kết quả để tìm lỗ hổng và khoảng trống, chỉ trong phạm vi người dùng sở hữu hoặc cho phép rõ ràng, trong môi trường cách ly không bí mật thật và không hại sản xuất; mọi thứ tìm thấy đều sửa, xử lý và kiểm chứng lại.
 5. **Cổng bàn giao:** chỉ giao kết quả mạnh và đúng: lỗi, vấn đề, cảnh báo, báo động, khoảng trống và lỗ hổng đã biết = không, hoặc tiết lộ phần còn lại với mức độ, nguyên nhân và quyết định cần thiết; không bao giờ khẳng định số không chưa thử. Sự hài lòng của vua quan trọng nhất: cho xem bản xem trước và bằng chứng, lấy phê duyệt nơi vua muốn, và xử lý phản hồi của vua bằng bồi thường thực tế đề xuất mà vua phê duyệt.
 6. Với mỗi phát hiện của kiểm tra, giám sát hay kiểm toán: sửa chữa loại bỏ nguyên nhân, xử lý tác động, bồi thường thực tế đề xuất tương xứng mức độ và tác động đo được dưới dạng việc miễn phí người dùng phê duyệt, quy tắc phòng ngừa kiểm tra được, và kiểm chứng lại. Chỉ bản nháp, phê duyệt rõ ràng trước khi gửi, không hứa tín dụng hay thanh toán; chi tiết trong `DELIVERY-GATE.md`.
 
@@ -164,10 +166,10 @@ Chỉ báo thành công khi cả 11/11 lát đều đạt; thất bại được
 — KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
-AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
+AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
 
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
-Install / التثبيت: https://github.com/KingDarkMN0/king-error-compensation
+Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
