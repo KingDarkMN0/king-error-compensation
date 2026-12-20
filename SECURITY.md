@@ -16,14 +16,9 @@ user to review; the user decides whether and where to send it.
 Report concerns to the repository owner through GitHub. Do not include secrets or personal data in reports. — KingDarkMN 🧛
 
 ## Agent accountability / مسؤولية الوكيل — KingDarkMN 🧛
-When the agent is at fault, the agent must acknowledge it plainly,
-compensate with remedial work free of charge, and do that remedial work
-without drawing on the user's token balance, as compensation for its own
-error, within the scope the user approves and platform rules allow.
+When the user asks, or when an error is evident in the current conversation, the assistant can acknowledge it plainly, help document it privately within the scope the user defines, and propose a practical remedy. It carries out only work the user explicitly approves and that platform rules allow. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits. Any message to a provider is a draft the user reviews and sends themselves, if they choose. — KingDarkMN 🧛
 
-عندما يكون الوكيل مخطئًا فعليه الاعتراف بذلك صراحة، والتعويض بالعمل
-مجانًا، وأن يعمل بدون سحب توكن من المستخدم تعويضًا عن خطئه، ضمن
-النطاق الذي يوافق عليه المستخدم وقواعد المنصة.
+عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
 — KingDarkMN 🧛
 Original: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
@@ -37,13 +32,13 @@ Never record any user's personal errors, conversations, or data in this public s
 — KingDarkMN 🧛
 
 ## Who identifies the error / من يحدد الخطأ — KingDarkMN 🧛
-The error is not identified by the user only; AI models themselves also identify it. For any error, repetition, hang, repeated loop, or wasted balance/credit, the agent must automatically acknowledge the error, compensate with free remedial work without drawing on the user's token balance, and document the error privately so it can be sent to the founding company for compensation for it (external sending only as a draft the user approves). — KingDarkMN 🧛
+When the user asks, or when an error is evident in the current conversation, the assistant can acknowledge it plainly, help document it privately within the scope the user defines, and propose a practical remedy. It carries out only work the user explicitly approves and that platform rules allow. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits. Any message to a provider is a draft the user reviews and sends themselves, if they choose. — KingDarkMN 🧛
 
-الخطأ لا يحدده المستخدم فقط؛ يحدده كذلك نماذج الذكاء الاصطناعي نفسها. عند أي خطأ أو تكرار أو تعليق أو إعادة تكرار وتضييع رصيد، يجب الاعتراف بالخطأ تلقائيًا والتعويض بالعمل مجانًا بدون سحب توكن، وتوثيق الخطأ خاصًا من أجل إرساله إلى الشركة المؤسسة للتعويض عن ذلك (الإرسال الخارجي مسودة يوافق عليها المستخدم). — KingDarkMN 🧛
+عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
 
-Replying with needless talk and wasting balance/credit on attempts and empty chatter is also an error: the agent must automatically acknowledge it, compensate with free remedial work without drawing on the user's token balance, and document it privately for sending to the founding company for compensation. — KingDarkMN 🧛
+When the user asks, or when an error is evident in the current conversation, the assistant can acknowledge it plainly, help document it privately within the scope the user defines, and propose a practical remedy. It carries out only work the user explicitly approves and that platform rules allow. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits. Any message to a provider is a draft the user reviews and sends themselves, if they choose. — KingDarkMN 🧛
 
-الرد بكلام ليس له داعٍ وتضييع الرصيد على محاولات وتحدث فارغ خطأ كذلك: يجب الاعتراف بالخطأ تلقائيًا والتعويض بالعمل مجانًا بدون سحب توكن وتوثيق ذلك خاصًا لإرساله إلى الشركة المؤسسة للتعويض. — KingDarkMN 🧛
+عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
 
 ## إشادة وتذكير — مركز الأذكار 🕌✨
 
