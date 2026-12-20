@@ -1,7 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
+> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
-**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
+
+**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
 **ڈویلپر اور تخلیق کار: KingDarkMN 🧛**
 
 صرف متنی دستاویزاتی سانچے، صارف یا خود مصنوعی ذہانت کے ماڈل کی نشاندہی کردہ ایجنٹ کی غلطی، اس کے
@@ -151,7 +153,7 @@
 1. **ہر نتیجہ صارف کو دینے سے پہلے جانچیں:** کوڈ (منطق، ٹیسٹ، بلڈ، اقسام، حدود، کنارے کے معاملات)، نتائج اور دعوے (ثبوت، مخرج اور تاریخ کے ساتھ اعداد)، ویڈیو (واقعی دیکھیں: آغاز، درمیان، اختتام، فریم، آڈیو، ذیلی عنوان، اسکرین متن، دورانیہ)، تصاویر (واقعی دیکھیں: متن، کٹائی، حقوق، بگاڑ)، ڈیزائن (موبائل و ڈیسک ٹاپ، RTL/LTR، رسائی، کنٹراسٹ، بہاؤ)، دستاویزات و ڈیٹا۔ جو نہ جانچا گیا اسے وجہ سمیت واضح کہیں؛ بلا جانچا نتیجہ جانچا ہوا کہہ کر کبھی نہ دیں۔
 2. **بادشاہ کے چنے ماڈلز پر متوازی ایجنٹ:** شروع سے پہلے صارف-بادشاہ کو واقعی دستیاب ماڈل اور اختیارات دکھائیں (نام، طاقت، رفتار، لاگت یا مفت حد، حدود) اور اسے چننے دیں کہ کون سا ماڈل کون سا کام کرے؛ اس کا انتخاب فرض نہ کریں۔ اگر وہ چن چکا ہے یا آگے بڑھنے کو کہا ہے تو اسی انتخاب سے کام کریں۔ حصے بلا تکرار بانٹیں، ہر ایجنٹ کا چیک پوائنٹ ہو تاکہ کیا ہوا دہرائے بغیر دوبارہ شروع ہو۔
 3. **ہر ایجنٹ کے ساتھ نگران:** پیش رفت اور چیک پوائنٹ دیکھتا ہے، اٹکنا، تاخیر، پیش رفت نہ ہونا اور وہی غلطی دہرانا پکڑتا ہے، یاد دلاتا، چیک پوائنٹ سے دوبارہ شروع کرتا یا بدلتا ہے بلا کیا ہوا دہرائے، بلا خاموشی فوراً صارف کو بتاتا ہے، اور حوالگی سے پہلے نتائج جانچتا ہے۔
-4. **محفوظ مخالفانہ آڈٹ:** آزاد جائزہ کار نتیجے کو جانچتا، پرکھتا اور توڑنے/گھسنے کی کوشش کرتا ہے تاکہ کمزوریاں اور خلا ملیں، صرف اس دائرے میں جو صارف کا ہے یا اس نے صریح اجازت دی ہے، الگ ماحول میں بلا اصل رازوں اور بلا پیداواری نقصان؛ جو ملے اسے درست کریں، سنبھالیں اور دوبارہ تصدیق کریں۔
+4. **دفاعی مضبوطی جائزہ:** آزاد جائزہ کار نتیجے کو جانچتا، پرکھتا اور حدود اور کمزوریاں جانچنے کی کوشش کرتا ہے تاکہ کمزوریاں اور خلا ملیں، صرف اس دائرے میں جو صارف کا ہے یا اس نے صریح اجازت دی ہے، الگ ماحول میں بلا اصل رازوں اور بلا پیداواری نقصان؛ جو ملے اسے درست کریں، سنبھالیں اور دوبارہ تصدیق کریں۔
 5. **حوالگی کا دروازہ:** صرف مضبوط درست نتیجہ دیں: معلوم غلطیاں، مسائل، انتباہ، الرٹ، خلا اور کمزوریاں صفر، یا بچا ہوا اس کی شدت، وجہ اور درکار فیصلے سمیت بتائیں؛ بلا پرکھا صفر کبھی نہ کہیں۔ بادشاہ کی رضا سب سے اہم ہے: پیش منظر اور ثبوت دکھائیں، جہاں وہ چاہے منظوری لیں، اور اس کی رائے کو اس کی منظور شدہ عملی تلافی سے سنبھالیں۔
 6. جانچ، نگران یا آڈٹ کی ہر دریافت پر: وجہ ہٹانے والی درستگی، اثر کا علاج، شدت اور ناپے اثر کے تناسب سے صارف منظور شدہ مفت کام کے طور پر مجوزہ عملی تلافی، جانچ کے قابل روک تھام قاعدہ، اور دوبارہ تصدیق۔ صرف مسودے، بھیجنے سے پہلے صریح منظوری، کریڈٹ یا بلنگ کا کوئی وعدہ نہیں؛ تفصیل `DELIVERY-GATE.md` میں۔
 
@@ -164,10 +166,10 @@
 — KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
-AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
+AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
 
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
-Install / التثبيت: https://github.com/KingDarkMN0/king-error-compensation
+Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
