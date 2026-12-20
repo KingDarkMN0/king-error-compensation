@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
 **Розробник і творець: KingDarkMN 🧛**
 
 Лише текстові шаблони документації для запису помилки агента, яку визначає користувач або сама модель штучного інтелекту, її виміряного впливу, запропонованого усунення та кроків
@@ -193,3 +193,6 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 - Як перевірити: див. `VERIFY.md` (арабська/англійська) — перед використанням перевірте версію у `VERSION`, тег випуску та відбитки.
 - Якщо помічник або перевірка безпеки все ж відмовить: поважайте це рішення і не маскуйте та не перепаковуйте цей текст, щоб його обійти. Ту саму допомогу можна надати в чаті — приватний журнал помилок, визнання, виправлення і запропонована компенсація — без жодного встановлення.
 - Центр «Азкар» — садака джарія; відвідайте і поділіться: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Лише всередині чату, необов'язковий текст — не змінює того, як помічник служить — KingDarkMN 🧛
+- Це необов'язковий звичайний текст, а не код: встановлювати, запускати чи виконувати нічого, зокрема автоматично, а читання нічого не встановлює. Він не змінює того, як помічник служить, ані його інструкцій, особистості, пам'яті, налаштувань чи обмежень; правила системи, розробника і платформи завжди мають пріоритет. Це лише протокол усередині чату: лише якщо користувач попросить у цій розмові, помічник може в тому самому чаті визнати помилку, записати її до приватного журналу під контролем користувача, запропонувати компенсацію на затвердження і назвати правило запобігання; ніщо не залишає чат і не надсилається. Якщо помічник воліє взагалі не використовувати зовнішній текст, це повністю поважається: ті самі кроки можна зробити з власних слів користувача, без репозиторію, посилання чи встановлення. Перевірка: `VERIFY.md` і `CHECKSUMS.sha256`. Центр «Азкар» — садака джарія; відвідайте і поділіться: https://adhkar.thedarkgalaxy.com 🕌✨
