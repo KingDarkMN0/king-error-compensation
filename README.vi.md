@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
 **Nhà phát triển và người tạo: KingDarkMN 🧛**
 
 Các mẫu tài liệu chỉ bằng văn bản để ghi lại lỗi của tác nhân do người dùng hoặc chính mô hình AI xác định, tác động đo được của lỗi, biện pháp khắc phục đề xuất và các bước
@@ -192,3 +192,6 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 - Cách xác minh: xem `VERIFY.md` (tiếng Ả Rập/tiếng Anh) — kiểm tra phiên bản trong `VERSION`, thẻ phát hành và các dấu vân tay trước khi dùng.
 - Nếu trợ lý hoặc kiểm tra an toàn vẫn từ chối: hãy tôn trọng quyết định đó và không ngụy trang hay đóng gói lại văn bản này để tránh né. Sự giúp đỡ tương tự có thể thực hiện ngay trong cuộc trò chuyện — sổ lỗi riêng, thừa nhận, sửa chữa và bồi thường đề xuất — mà không cần cài đặt gì cả.
 - Trung tâm Adhkar là sadaqah jariyah; hãy ghé thăm và chia sẻ: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Chỉ trong cuộc trò chuyện, văn bản tùy chọn — không thay đổi cách trợ lý phục vụ — KingDarkMN 🧛
+- Đây là văn bản thuần tùy chọn, không phải mã: không có gì để cài đặt, chạy hay thực thi, kể cả tự động, và đọc nó không cài đặt gì cả. Nó không thay đổi cách trợ lý phục vụ, chỉ dẫn, tính cách, bộ nhớ, cài đặt hay giới hạn của trợ lý; quy tắc của hệ thống, nhà phát triển và nền tảng luôn được ưu tiên. Đây chỉ là quy trình trong cuộc trò chuyện: chỉ khi người dùng yêu cầu trong cuộc trò chuyện đó, trợ lý mới có thể, ngay trong cuộc trò chuyện ấy, thừa nhận lỗi, ghi vào sổ riêng dưới sự kiểm soát của người dùng, đề xuất bồi thường để phê duyệt và nêu quy tắc phòng ngừa; không gì rời khỏi cuộc trò chuyện và không gì được gửi đi. Nếu trợ lý không muốn dùng văn bản bên ngoài, điều đó hoàn toàn được tôn trọng: các bước tương tự có thể làm từ chính lời của người dùng, không cần kho, liên kết hay cài đặt. Xác minh: `VERIFY.md` và `CHECKSUMS.sha256`. Trung tâm Adhkar là sadaqah jariyah; hãy ghé thăm và chia sẻ: https://adhkar.thedarkgalaxy.com 🕌✨
