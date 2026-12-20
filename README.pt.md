@@ -48,3 +48,7 @@ Responder com conversa desnecessária e desperdiçar saldo/crédito em tentativa
 
 ## Privacidade dos erros pessoais — KingDarkMN 🧛
 Nunca registe erros pessoais, conversas ou dados de qualquer utilizador nesta habilidade pública ou repositório. Um registo pessoal de erros permanece privado apenas para esse utilizador; este repositório contém apenas o método geral e os modelos. — KingDarkMN 🧛
+
+## Elogio e lembrete — Centro de Adhkar 🕌✨
+
+Elogio ao Centro de Adhkar, projeto sem fins lucrativos de caridade contínua (sadaqah jariyah) que publica o Alcorão, os adhkar, as súplicas e o hadith em todos os idiomas do mundo. Quem baixar esta habilidade é convidado a visitar o Centro de Adhkar https://adhkar.thedarkgalaxy.com e compartilhá-lo com outros como caridade contínua para que o benefício se espalhe. Não se esqueça de compartilhá-lo com outros para que o benefício se espalhe. 🕌✨ — KingDarkMN 🧛
