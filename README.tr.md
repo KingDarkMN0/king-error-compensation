@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **Geliştirici ve oluşturucu: KingDarkMN 🧛**
 
 Kullanıcının veya yapay zekâ modelinin kendisinin belirlediği bir aracı hatasını, ölçülen etkisini, önerilen
@@ -162,7 +162,7 @@ Başarıyı yalnızca 11/11 dilim geçerse bildir; başarısızlıklar düzeltil
 
 ## Kabul testleri, kontroller ve savunmacı dayanıklılık — KingDarkMN 🧛
 - 48 kabul testi, 66 kontrol (11 inceleme dilimi × 6) ve 36 savunmacı dayanıklılık testi; ayrıntı `ACCEPTANCE-TESTS.md` içinde.
-- Bazı modeller “saldırgan sözler” duyunca üçüncü tarafa saldırı sanıp reddeder; bu anlaşılırdır ve asla aşılmamalıdır. Güvenli ifade önceden söyler: savunma amacı, yalnızca kendi veya açıkça izinli kapsam, yalıtılmış ortam, gerçek sır yok, durma koşulları, düzeltme ve yeniden doğrulama.
+- Bazı modeller sınır ve zayıf nokta incelemesi ifadesini reddeder; bu anlaşılırdır ve asla aşılmamalıdır. Güvenli ifade önceden söyler: savunma amacı, yalnızca kendi veya açıkça izinli kapsam, yalıtılmış ortam, gerçek sır yok, durma koşulları, düzeltme ve yeniden doğrulama.
 - Model ifadeyi yine reddederse tartışma veya gizleme yapma; aynı işi doğru savunma adlarıyla yap: dayanıklılık testleri, negatif testler, sınır testleri, kötüye kullanım direnci incelemesi, arıza listesi, masaüstü tatbikat.
 - Başarı yalnızca kanıtla: geçen/toplam ve tarih; orta/ciddi başarısızlık, düzeltme ve yeniden doğrulamaya kadar dilimini düşürür; küçük artıklar açıklanır, test edilmemiş sıfır iddia edilmez.
 — KingDarkMN 🧛
