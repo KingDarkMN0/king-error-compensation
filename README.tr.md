@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.0.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.1.0** — KingDarkMN 🧛
 **Geliştirici ve oluşturucu: KingDarkMN 🧛**
 
 Kullanıcının veya yapay zekâ modelinin kendisinin belirlediği bir aracı hatasını, ölçülen etkisini, önerilen
@@ -147,3 +147,12 @@ Herhangi bir sonuç bildirmeden önce işi, kullanıcının belirlediği kapsamd
 11. **Telafi ve önleme:** bulgu başına düzeltme, işlem, önerilen pratik telafi ve koruma kuralı
 Bulgu başına: dilim, önem (hafif/orta/ağır), kanıt, düzeltme (nedeni giderir), işlem (etkiyle başa çıkar), önem ve ölçülen etkiyle orantılı, kullanıcının onayladığı ücretsiz iş olarak önerilen pratik telafi ve önleme kuralı; sonra düzeltme sonrası yeniden doğrulama.
 Başarıyı yalnızca 11/11 dilim geçerse bildir; başarısızlıklar düzeltilir ve yeniden doğrulanır, gerçekten neyin çalışıp çalışmadığı dürüstçe söylenir. Yalnızca taslaklar, göndermeden önce açık onay, kredi veya faturalandırma vaadi yok. Ayrıntı `REVIEW-AGENT.md` içinde. — KingDarkMN 🧛
+
+## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
+AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
+
+#AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
+
+Install / التثبيت: https://github.com/KingDarkMN0/king-error-compensation
+Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
+— KingDarkMN 🧛
