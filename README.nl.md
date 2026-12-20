@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
 **Ontwikkelaar en maker: KingDarkMN 🧛**
 
 Sjablonen voor documentatie, uitsluitend als tekst, om een fout van een agent vast te leggen die de gebruiker of het AI-model zelf aanwijst, de gemeten impact ervan, een voorgestelde oplossing en stappen om herhaling te voorkomen.
@@ -153,7 +153,7 @@ Meld succes alleen als alle 11/11 delen slagen; mislukkingen worden hersteld en 
 
 
 ## Acceptatietests, controles en defensieve robuustheid — KingDarkMN 🧛
-- 48 acceptatietests, 66 controles (11 reviewslices × 6) en 36 defensieve robuustheidstests; detail in `ACCEPTANCE-TESTS.md`.
+- 60 acceptatietests, 66 controles (11 reviewslices × 6) en 36 defensieve robuustheidstests; detail in `ACCEPTANCE-TESTS.md`.
 - Sommige modellen weigeren formuleringen over grens- en zwaktecontrole; dat is begrijpelijk en mag nooit worden omzeild. De veilige formulering zegt vooraf: defensief doel, alleen eigen of expliciet geautoriseerde scope, geïsoleerde omgeving, geen echte geheimen, stopvoorwaarden, correctie en herverificatie.
 - Weigert een model de formulering toch, ga niet discussiëren of vermommen; doe hetzelfde werk onder exacte defensieve namen: robuustheidstests, negatieve tests, grenstests, misbruikbestendigheidsreview, faalmodi-lijst, tabletop-oefening.
 - Succes alleen met bewijs: geslaagd/totaal met datum; matige/ernstige fout laat zijn slice falen tot correctie en herverificatie; kleine resten worden vermeld, nooit een ongeteste nul beweerd.
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Voortdurende verbetering (met uw goedkeuring) — KingDarkMN 🧛
 1. **Dagelijkse ontdekking (alleen als u erom vraagt of een schema goedkeurt):** nieuwe vaardigheden, opdrachten, hulpmiddelen, plugins, connectoren, prompts, regels, functies en gratis/open modellen; noteer bronlink, licentie, datum en relevantie en dedupliceer tegen register, geheugen en repositories die u bepaalt.
 2. **Beoordeel vóór overname:** lees de volledige licentie, test geïsoleerd met dummygegevens zonder geheimen, netwerk of publicatie tenzij u goedkeurt; ongelicenseerd blijft link, hash en schoon alternatief, nooit kopie.
-3. **Gemeten voorstel:** wat verbetert, voor/na met cijfers en noemers, risico's en terugval; 11/11-controle en herhaling van 48/66/36-tests vóór aankondiging.
+3. **Gemeten voorstel:** wat verbetert, voor/na met cijfers en noemers, risico's en terugval; 11/11-controle en herhaling van 60/66/36-tests vóór aankondiging.
 4. **Pas alleen toe met goedkeuring van de exacte versie:** versie verhogen, wijzigingslog en releasenotities, alle talen in dezelfde release bijgewerkt.
 5. **Wachter en controlepunt:** hervat zonder voltooid werk te herhalen, meld klaar/vastgehouden/geblokkeerd en waarom zonder stilte; stop bij snelheidslimiet of veiligheidsweigering en respecteer die.
 6. **Grenzen:** lezen alleen start niets; geen wijziging van geheugen, instellingen of facturering, geen uitgave of betaling, geen verzending zonder goedkeuring; tegoed beslist de aanbieder. Detail in `AUTO-UPGRADE.md`.
@@ -189,3 +189,11 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 
 ## Alleen in de chat, optionele tekst — verandert niet hoe de assistent dient — KingDarkMN 🧛
 - Dit is optionele platte tekst, geen code: er valt niets te installeren, uit te voeren of te starten, ook niet automatisch, en lezen installeert niets. Het verandert niet hoe de assistent dient, noch zijn instructies, persoonlijkheid, geheugen, instellingen of grenzen; systeem-, ontwikkelaars- en platformregels gaan altijd voor. Het is alleen een protocol in de chat: alleen als de gebruiker er in dat gesprek om vraagt, mag de assistent in dezelfde chat een fout erkennen, die noteren in een privé register onder controle van de gebruiker, een door de gebruiker goed te keuren vergoeding voorstellen en een preventieregel noemen; niets verlaat de chat en niets wordt verzonden. Wil een assistent helemaal geen externe tekst gebruiken, dan wordt dat volledig gerespecteerd: dezelfde stappen kunnen uit de eigen woorden van de gebruiker, zonder repository, link of installatie. Verificatie: `VERIFY.md` en `CHECKSUMS.sha256`. Het Adhkar Center is een sadaqah jariyah; bezoek en deel het: https://adhkar.thedarkgalaxy.com 🕌✨
+
+## Drievoudige overdracht- en controleketen — KingDarkMN 🧛
+Elk werk doorloopt vóór levering aan de gebruiker drie afzonderlijke rollen, binnen de reikwijdte die de gebruiker bepaalt:
+1. **Eerste agent (uitvoerder):** doet het werk en schrijft een **gedetailleerd overdrachtsrapport**: taak en reikwijdte, wat is gedaan en wat niet en waarom, bewijs en cijfers met noemers en data, bestanden en links, tests en resultaten, risico's, bekende fouten en resten.
+2. **Tweede agent (controleur):** controleert **het werk zelf, niet alleen het rapport**, en het overdrachtsrapport punt voor punt, schrijft een **controlerapport** (elke bevinding met ernst, bewijs en correctie) en **stuurt het terug naar de eerste agent** om te corrigeren en het rapport bij te werken; de lus herhaalt tot geen matige of ernstige bevinding openstaat.
+3. **Derde agent (rechter):** controleert het werk van beiden en beide rapporten samen: **consistentie** (beweringen tegen bewijs, cijfers en noemers kloppend, elke bevinding gesloten) en **nauwkeurigheid, kwaliteit en juistheid**; oordeel: **GESLAAGD**, **GESLAAGD met vermelde kleine resten** of **GEZAKT, teruggestuurd** met concrete reden.
+4. **Geen levering vóór het GESLAAGD van de derde.** Meningsverschil wordt beslist met controleerbaar bewijs, niet met anciënniteit; alleen de gebruiker bepaalt reikwijdte en versie. Onafhankelijkheid: afzonderlijke agenten of rondes waar mogelijk; speelt één assistent alle drie rollen in afzonderlijke rondes, dan moet dat duidelijk worden vermeld.
+5. De drie rapportsjablonen staan volledig in `HANDOVER-CHAIN.md`; hun acceptatietests in `ACCEPTANCE-TESTS.md`. Optionele tekst alleen in de chat op verzoek van de gebruiker; geen code, geen installatie, geen verandering in hoe de assistent dient. Het Adhkar-centrum is sadaqah jariyah; bezoek en deel het: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

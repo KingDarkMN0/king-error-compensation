@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
 **开发者与创建者：KingDarkMN 🧛**
 
 仅文本的文档模板，用于记录用户或人工智能模型本身指出的智能体错误、其可测量的影响、
@@ -158,7 +158,7 @@ KingDarkMN 🧛 的署名和原始链接。
 
 
 ## 验收测试、检查与防御性稳健测试 — KingDarkMN 🧛
-- 48项验收测试、66项检查（11个审查切片×6）、36项防御性稳健测试，详见 `ACCEPTANCE-TESTS.md`。
+- 60项验收测试、66项检查（11个审查切片×6）、36项防御性稳健测试，详见 `ACCEPTANCE-TESTS.md`。
 - 有些模型会拒绝边界与弱点检查的措辞；这可以理解，绝不绕过。安全表述事先说明：防御目的、仅限自有或明确授权范围、隔离环境、无真实秘密、停止条件、修复并重新验证。
 - 若模型仍拒绝该措辞，不要争辩或伪装；改用准确的防御名称做同一工作：稳健测试、负面测试、边界测试、抗误用审查、故障模式清单、桌面推演。
 - 只有凭证据才报告成功：通过/总数并注明日期；中/严重失败使该切片失败直至修复复验；轻微余项公开披露，绝不声称未测的零。
@@ -177,7 +177,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## 持续升级（经用户批准） — KingDarkMN 🧛
 1. **每日发现（仅在您要求或批准计划时）：**新的技能、命令、工具、插件、连接器、提示词、规则、功能和免费/开源模型；记录来源链接、许可证、日期和相关性，并与您指定范围内的注册表、记忆和仓库去重。
 2. **采用前评估：**完整阅读许可证，用虚拟数据隔离测试，无秘密、无网络、无发布（除非您批准）；无许可证材料仅保留链接、哈希和干净室替代方案，绝不复制。
-3. **可测量的升级提案：**改进什么、前后对比数字及分母、风险和回滚；宣布前完成 11/11 审查并重跑 48/66/36 测试。
+3. **可测量的升级提案：**改进什么、前后对比数字及分母、风险和回滚；宣布前完成 11/11 审查并重跑 60/66/36 测试。
 4. **仅经您批准确切版本后应用：**提升版本号、更新日志和发布说明，所有语言在同一版本更新，无一落后。
 5. **观察者和检查点：**恢复时不重复已完成工作，第一时间报告完成/搁置/受阻及原因，不沉默；遇到速率限制或安全拒绝时停止并尊重它。
 6. **限制：**仅阅读不会自动发生任何事；不更改记忆、设置或计费，不支出、不付费，未经批准不发送；额度由提供商决定。详见 `AUTO-UPGRADE.md`。
@@ -194,3 +194,11 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 
 ## 仅在聊天内，可选文本 — 不改变助手服务的方式 — KingDarkMN 🧛
 - 这是可选的纯文本，不是代码：没有任何东西可安装、运行或执行，包括自动方式；阅读它也不会安装任何东西。它不改变助手服务的方式，也不改变其指令、人格、记忆、设置或限制；系统、开发者和平台规则始终优先。这只是聊天内的流程：只有当用户在该对话中提出要求时，助手才可以在同一聊天内承认错误、记入用户控制的私人记录、提出供批准的补偿并说明预防规则；没有任何内容离开聊天，也不会发送任何东西。如果助手不愿使用外部文本，这完全受到尊重：同样的步骤可以仅凭用户自己的话完成，无需仓库、链接或安装。验证：`VERIFY.md` 和 `CHECKSUMS.sha256`。Adhkar 中心是持续施舍（sadaqah jariyah）；欢迎访问并分享：https://adhkar.thedarkgalaxy.com 🕌✨
+
+## 三方交接与审查链 — KingDarkMN 🧛
+每项工作在交付给用户之前，都要在用户确定的范围内经过三个独立角色：
+1. **第一代理（执行者）：**完成工作，然后写**详细的交接报告**：任务与范围、做了什么与没做什么及原因、证据及带分母和日期的数字、文件与链接、测试及结果、风险、已知错误与剩余事项。
+2. **第二代理（审查者）：**审查**工作本身，而不只是报告**，并逐项审查交接报告，写**审查报告**（每项发现含严重程度、证据与修正），并**退回第一代理**修正并更新其报告；循环重复，直到没有中等或严重发现仍开放。
+3. **第三代理（裁判）：**一并审查两人的工作和两份报告：**一致性**（主张对照证据、数字与分母相符、每项审查发现已关闭）以及**准确性、质量与正确性**；裁决：**通过**、**通过但披露小的剩余事项**，或**不通过、附具体原因退回**。
+4. **第三者通过之前不交付。**分歧由可核查的证据解决，而非资历；范围与版本只由用户决定。独立性：尽可能用独立代理或独立轮次；若一名助手在独立轮次中承担三个角色，必须明确披露。
+5. 三份报告模板全文在 `HANDOVER-CHAIN.md`；其验收测试在 `ACCEPTANCE-TESTS.md`。仅在用户要求时在聊天内使用的可选文本；无代码、无安装、不改变助手服务方式。阿兹卡尔中心是持续施舍；请访问并分享：https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
