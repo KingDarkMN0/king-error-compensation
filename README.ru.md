@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
 **Разработчик и создатель: KingDarkMN 🧛**
 
 Шаблоны документации только в текстовом виде для записи ошибки агента, указанной пользователем или самой моделью искусственного интеллекта, её измеренного воздействия, предлагаемого исправления и шагов по предотвращению повторения.
@@ -167,3 +167,14 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## Непрерывное улучшение (с вашего одобрения) — KingDarkMN 🧛
+1. **Ежедневный поиск (только по вашему запросу или одобренному расписанию):** новые навыки, команды, инструменты, плагины, коннекторы, промпты, правила, функции и бесплатные/открытые модели; записывайте ссылку на источник, лицензию, дату и пользу, убирайте дубли по реестру, памяти и репозиториям вашего объёма.
+2. **Оценка перед принятием:** прочитайте лицензию полностью, тестируйте изолированно на фиктивных данных без секретов, сети и публикации без вашего одобрения; нелицензионное — только ссылка, хеш и чистая альтернатива, никогда копия.
+3. **Измеренное предложение:** что улучшается, до/после цифрами со знаменателями, риски и откат; обзор 11/11 и повтор тестов 48/66/36 до объявления.
+4. **Применять только с вашего одобрения точной версии:** повышение версии, журнал изменений и заметки выпуска, все языки обновлены в одном выпуске.
+5. **Наблюдатель и контрольная точка:** продолжение без повтора готового, отчёт сделано/удержано/заблокировано и почему без молчания; стоп при лимите скорости или отказе безопасности, с уважением к нему.
+6. **Пределы:** чтение само ничего не запускает; без изменений памяти, настроек или биллинга, без трат и платных путей, без отправки без одобрения; кредиты решает провайдер. Детали в `AUTO-UPGRADE.md`.
+
+Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
