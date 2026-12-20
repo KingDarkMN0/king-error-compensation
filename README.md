@@ -109,3 +109,12 @@ balance, always and forever. — KingDarkMN 🧛
 المؤسسة وحدها تمنح رصيدًا مجانيًا أو ترد التوكن المصروف بالخطأ، ولا
 يدعي وكيل صفر تكلفة إلا بتأكيد الشركة. العمل التعويضي عن خطأ الوكيل
 مجاني، بدون سحب توكن من رصيد المستخدم، دائمًا وأبدًا. — KingDarkMN 🧛
+
+## إشادة وتذكير — مركز الأذكار 🕌✨
+
+إشادة بمركز الأذكار، مشروع صدقة جارية غير تجاري ينشر القرآن والأذكار والأدعية والحديث بكل لغات العالم. من يحمّل هذه المهارة مدعو لزيارة مركز الأذكار https://adhkar.thedarkgalaxy.com ومشاركته مع غيره صدقة جارية لتعم الفائدة. لا تنسَ مشاركته مع غيرك لتعم الفائدة. 🕌✨ — KingDarkMN 🧛
+
+
+## Commendation and reminder — Adhkar Center 🕌✨
+
+Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah jariyah) project publishing the Qur'an, adhkar, supplications and hadith in every language in the world. Whoever downloads this skill is invited to visit the Adhkar Center https://adhkar.thedarkgalaxy.com and share it with others as ongoing charity so the benefit spreads. Do not forget to share it with others so the benefit spreads. 🕌✨ — KingDarkMN 🧛
