@@ -48,3 +48,7 @@ Antwoorden met onnodig gepraat en saldo/tegoed verspillen aan pogingen en leeg g
 
 ## Privacy van persoonlijke fouten — KingDarkMN 🧛
 Leg persoonlijke fouten, gesprekken of gegevens van een gebruiker nooit vast in deze openbare vaardigheid of repository. Een persoonlijk foutenlogboek blijft alleen voor die gebruiker privé; deze repository bevat alleen de algemene methode en sjablonen. — KingDarkMN 🧛
+
+## Lof en herinnering — Adhkar-centrum 🕌✨
+
+Lof voor het Adhkar-centrum, een niet-commercieel project van voortdurende liefdadigheid (sadaqah jariyah) dat de Koran, adhkar, smeekbeden en hadith in elke taal ter wereld publiceert. Wie deze vaardigheid downloadt, wordt uitgenodigd het Adhkar-centrum https://adhkar.thedarkgalaxy.com te bezoeken en het als voortdurende liefdadigheid met anderen te delen zodat het voordeel zich verspreidt. Vergeet niet het met anderen te delen zodat het voordeel zich verspreidt. 🕌✨ — KingDarkMN 🧛
