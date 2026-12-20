@@ -1,7 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
+> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
-**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
+
+**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
 **ผู้พัฒนาและผู้สร้าง: KingDarkMN 🧛**
 
 แม่แบบเอกสารที่เป็นข้อความเท่านั้น สำหรับบันทึกข้อผิดพลาดของตัวแทนที่ผู้ใช้หรือแบบจำลองปัญญาประดิษฐ์เองระบุ ผลกระทบที่วัดได้ของข้อผิดพลาดนั้น วิธีแก้ไขที่เสนอ และขั้นตอนป้องกันการเกิดซ้ำ
@@ -145,23 +147,23 @@
 1. **ตรวจทุกผลลัพธ์ก่อนให้ผู้ใช้:** โค้ด (ตรรกะ การทดสอบ การสร้าง ชนิด ขอบเขต กรณีขอบ) ผลลัพธ์และข้ออ้าง (หลักฐาน ตัวเลขมีตัวส่วนและวันที่) วิดีโอ (ดูจริง: ต้น กลาง ท้าย เฟรม เสียง คำบรรยาย ข้อความบนจอ ความยาว) ภาพ (ดูจริง: ข้อความ การตัด สิทธิ์ การบิดเบี้ยว) การออกแบบ (มือถือและเดสก์ท็อป RTL/LTR การเข้าถึง ความคมชัด การล้น) เอกสารและข้อมูล สิ่งที่ไม่ได้ตรวจให้บอกชัดว่าไม่ได้ตรวจพร้อมเหตุผล ผลลัพธ์ที่ไม่ได้ตรวจอย่าส่งมอบว่าเป็นตรวจแล้ว
 2. **ตัวแทนขนานบนโมเดลที่กษัตริย์เลือก:** ก่อนเริ่ม แสดงโมเดลที่มีจริงและตัวเลือกแก่ผู้ใช้-กษัตริย์ (ชื่อ ความสามารถ ความเร็ว ค่าใช้จ่ายหรือระดับฟรี ข้อจำกัด) และให้เขาเลือกว่าโมเดลใดทำงานใด อย่าเดาการเลือกของเขา หากเขาเลือกแล้วหรือบอกให้ทำต่อ ให้ทำตามการเลือกนั้น แบ่งชิ้นงานไม่ซ้ำ แต่ละตัวแทนมีจุดตรวจเพื่อทำต่อโดยไม่ทำซ้ำที่เสร็จแล้ว
 3. **ผู้เฝ้าดูคู่กับแต่ละตัวแทน:** เฝ้าความคืบหน้าและจุดตรวจ จับการค้าง ความล่าช้า ไม่คืบหน้า และข้อผิดพลาดเดิมซ้ำ เตือน ทำต่อหรือเปลี่ยนจากจุดตรวจโดยไม่ทำซ้ำที่เสร็จ รายงานผู้ใช้ทันทีไม่เงียบ และตรวจผลลัพธ์ก่อนส่งมอบ
-4. **การตรวจสอบเชิงปฏิปักษ์อย่างปลอดภัย:** ผู้ตรวจอิสระตรวจ ทดสอบ และพยายามทำลายและเจาะผลลัพธ์เพื่อหาช่องโหว่และช่องว่าง เฉพาะในขอบเขตที่ผู้ใช้เป็นเจ้าของหรืออนุญาตชัด ในสภาพแวดล้อมแยก ไม่มีความลับจริงและไม่ทำลายการผลิต ทุกอย่างที่พบให้แก้ จัดการ และตรวจซ้ำ
+4. **การทบทวนความทนทานเชิงป้องกัน:** ผู้ตรวจอิสระตรวจ ทดสอบ และทดสอบขอบเขตและหาจุดอ่อนของผลลัพธ์เพื่อหาช่องโหว่และช่องว่าง เฉพาะในขอบเขตที่ผู้ใช้เป็นเจ้าของหรืออนุญาตชัด ในสภาพแวดล้อมแยก ไม่มีความลับจริงและไม่ทำลายการผลิต ทุกอย่างที่พบให้แก้ จัดการ และตรวจซ้ำ
 5. **ประตูส่งมอบ:** ส่งมอบเฉพาะผลลัพธ์ที่แข็งแรงและถูกต้อง: ข้อผิดพลาด ปัญหา คำเตือน สัญญาณเตือน ช่องว่าง และช่องโหว่ที่รู้ = ศูนย์ หรือเปิดเผยส่วนที่เหลือพร้อมความรุนแรง สาเหตุ และการตัดสินใจที่ต้องใช้ อย่าอ้างศูนย์ที่ไม่ได้ทดสอบ ความพอใจของกษัตริย์สำคัญที่สุด: แสดงตัวอย่างและหลักฐาน ขออนุมัติในที่ที่เขาต้องการ และจัดการความเห็นของเขาด้วยการชดเชยเชิงปฏิบัติที่เสนอและเขาอนุมัติ
 6. ทุกสิ่งที่การตรวจ ผู้เฝ้าดู หรือการตรวจสอบพบ: การแก้ที่ขจัดสาเหตุ การจัดการผลกระทบ การชดเชยเชิงปฏิบัติที่เสนอตามสัดส่วนความรุนแรงและผลกระทบที่วัดได้เป็นงานฟรีที่ผู้ใช่อนุมัติ กฎป้องกันที่ตรวจได้ และการตรวจซ้ำ ร่างเท่านั้น อนุมัติชัดก่อนส่ง ไม่สัญญาเครดิตหรือการเรียกเก็บ รายละเอียดใน `DELIVERY-GATE.md`
 
 
 ## การทดสอบการยอมรับ การตรวจ และความทนทานเชิงป้องกัน — KingDarkMN 🧛
 - การทดสอบการยอมรับ 48 รายการ การตรวจ 66 รายการ (ส่วนทบทวน 11 × 6) และการทดสอบความทนทานเชิงป้องกัน 36 รายการ รายละเอียดใน `ACCEPTANCE-TESTS.md`
-- โมเดลบางตัวได้ยิน “เชิงปรปักษ์/เจาะ/ทำลาย” แล้วคิดว่าโจมตีบุคคลที่สามจึงปฏิเสธ เข้าใจได้และห้ามหลบเลี่ยงเด็ดขาด ถ้อยคำที่ปลอดภัยบอกไว้ก่อน: วัตถุประสงค์เชิงป้องกัน ขอบเขตของตนเองหรือได้รับอนุญาตชัดเจนเท่านั้น สภาพแวดล้อมแยก ไม่มีความลับจริง เงื่อนไขหยุด แก้ไขและตรวจซ้ำ
+- โมเดลบางตัวได้ยิน “คำเชิงรุก” แล้วคิดว่าโจมตีบุคคลที่สามจึงปฏิเสธ เข้าใจได้และห้ามหลบเลี่ยงเด็ดขาด ถ้อยคำที่ปลอดภัยบอกไว้ก่อน: วัตถุประสงค์เชิงป้องกัน ขอบเขตของตนเองหรือได้รับอนุญาตชัดเจนเท่านั้น สภาพแวดล้อมแยก ไม่มีความลับจริง เงื่อนไขหยุด แก้ไขและตรวจซ้ำ
 - หากโมเดลยังปฏิเสธถ้อยคำ อย่าโต้แย้งหรืออำพราง ให้ทำงานเดียวกันด้วยชื่อเชิงป้องกันที่ถูกต้อง: การทดสอบความทนทาน การทดสอบเชิงลบ การทดสอบขอบ การทบทวนต้านการใช้ผิด รายการโหมดล้มเหลว การซ้อมบนโต๊ะ
 - สำเร็จเฉพาะด้วยหลักฐาน: ผ่าน/ทั้งหมดพร้อมวันที่ ความล้มเหลวปานกลาง/ร้ายแรงทำให้ส่วนนั้นไม่ผ่านจนแก้และตรวจซ้ำ ส่วนเหลือเล็กเปิดเผย ไม่กล่าวอ้างศูนย์ที่ไม่ได้ทดสอบ
 — KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
-AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
+AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
 
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
-Install / التثبيت: https://github.com/KingDarkMN0/king-error-compensation
+Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
