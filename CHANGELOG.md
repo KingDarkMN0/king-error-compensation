@@ -7,6 +7,12 @@
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
+## v1.5.0 — 2026-12-20 — آلية الترقية اليومية / Daily auto-upgrade mechanism
+- ملف جديد `AUTO-UPGRADE.md` بالعربية والإنجليزية: آلية ترقية يومية تستوعب كل ما يضاف من مهارات وأوامر وأدوات وبرومبتات وقواعد وموصلات وإضافات ومزايا، كلٌّ في دوره، بجرد دلتا بالبصمات وفحص معزول وسقف حمل ومراقب مقترن وبوابة تسليم ونشر بفرع وطلب سحب فقط.
+- الافتراضي للعامة إيقاف: لا جلب ولا ترقية تلقائية لأي مستخدم؛ التلقائي فقط لمن فعّله صراحة في حسابه ومجدوله، مجاني ومفتوح وبلا دفع وبلا بطاقات (API فقط)، وأخطاء أي شخص وبياناته في سجل خاص لا في المستودع العام.
+- New `AUTO-UPGRADE.md` (Arabic/English): a daily upgrade mechanism absorbing newly added skills, commands, tools, prompts, rules, connectors, plugins and features, each in its role, with fingerprint-delta inventory, isolated checks, load cap, paired watcher, delivery gate, and branch + pull-request-only publishing. Default off for the public; automatic only where explicitly enabled by the account owner, free/open, no payment, no approval cards (API only), and individual errors/data kept in a private ledger, never the public repository.
+— KingDarkMN 🧛
+
 ## v1.4.1 — 2026-12-20 — إزالة ألفاظ الزناد والتكرار / Trigger-word and duplication cleanup
 - أُعيدت صياغة جمل شرح سبب الرفض في اللغات الـ22 بلا ألفاظ الزناد نفسها، مع بقاء المعنى: صياغة فحص الحدود ونقاط الضعف، وأسماء المتانة/السلبية/الحدود/مقاومة الإساءة.
 - حُذف تكرار صياغي وبقيت عبارة «يختبر حدود النتيجة»، وبقيت الاختبارات كاملة: 48 قبول + 66 فحصًا + 36 متانة دفاعية، بلا حذف أي بند.
