@@ -1,5 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
+
+**Version / الإصدار: 1.0.0** — KingDarkMN 🧛
 **Programista i twórca: KingDarkMN 🧛**
 
 Szablony dokumentacji wyłącznie w formie tekstu, służące do zapisywania błędu agenta wskazanego przez użytkownika lub przez sam model sztucznej inteligencji, jego zmierzonego wpływu, proponowanego środka zaradczego oraz kroków zapobiegających powtórzeniu.
@@ -14,6 +16,10 @@ Języki: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](
 - `EDITORS.md` — Kilo Code oraz każdy edytor i program do programowania, wyłącznie w formie tekstu
 - `COMPATIBILITY.md`, `PROMPT.txt`
 - `TEMPLATES.md` — KingDarkMN 🧛
+- `FREE-WORK-METHOD.md` — free-work method / طريقة العمل المجاني
+- `DEEP-METHOD.md` — deep method / المنهج العميق
+- `CHANGELOG.md` — changelog / سجل التغييرات
+- `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
 - `SECURITY.md`, `LICENSE`
 
 ## Użycie
@@ -117,3 +123,19 @@ Pochwała dla Centrum Adhkar, niekomercyjnego projektu ciągłej jałmużny (sad
 7. **Komunikacja:** najpierw przyznanie, bez wymówek, potem zrobione/wstrzymane i dlaczego, bez pustych słów marnujących czas użytkownika.
 8. **Zamknięcie:** punkt zamyka się tylko dowodem weryfikacji lub potwierdzeniem użytkownika, z datą w prywatnym rejestrze.
 Szczegóły w `DEEP-METHOD.md`. Tylko projekty, wyraźna zgoda przed wysyłką, w zakresie użytkownika. — KingDarkMN 🧛
+
+## Agent przeglądu i audytu 11/11 — KingDarkMN 🧛
+Przed zgłoszeniem wyniku przejrzyj pracę w jedenastu niezależnych wycinkach w zakresie określonym przez użytkownika i zwróć szczegółowo wszystkie błędy, problemy, ostrzeżenia, alarmy, luki i braki:
+1. **Poprawność i dokładność:** każde twierdzenie z dowodem do sprawdzenia
+2. **Poprawność kodu:** logika, granice, przypadki brzegowe, błędy wykonania
+3. **Bezpieczeństwo:** luki, wstrzyknięcia, wyciek sekretów, uprawnienia
+4. **Luki i kompletność:** czego brakuje lub nie jest pokryte
+5. **Ostrzeżenia i alarmy:** każde istniejące ostrzeżenie lub alarm i jego przyczyna
+6. **Jakość:** jasność, utrzymywalność, duplikacja
+7. **Zakres i prywatność:** nic poza zakresem użytkownika, bez danych osobowych
+8. **Testy i weryfikacja:** dowody przed/po z liczbami i mianownikami
+9. **Regresja i skutki uboczne:** poprawka nie psuje niczego innego
+10. **Język i kierunek:** poprawne tłumaczenie, RTL i kształtowanie
+11. **Zadośćuczynienie i zapobieganie:** na ustalenie poprawka, obsługa, proponowane praktyczne zadośćuczynienie i reguła ochronna
+Na ustalenie: wycinek, powaga (lekka/umiarkowana/poważna), dowód, poprawka (usuwa przyczynę), obsługa (radzi sobie ze skutkiem), proponowane praktyczne zadośćuczynienie proporcjonalne do powagi i zmierzonego wpływu jako darmowa praca zatwierdzona przez użytkownika oraz reguła zapobiegania; potem ponowna weryfikacja po poprawce.
+Zgłaszaj sukces tylko przy przejściu 11/11 wycinków; niepowodzenia są naprawiane i ponownie weryfikowane, a co naprawdę działało lub nie, mówi się uczciwie. Tylko szkice, wyraźna zgoda przed wysłaniem, bez obietnic kredytu ani rozliczeń. Szczegóły w `REVIEW-AGENT.md`. — KingDarkMN 🧛
