@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
 **ڈویلپر اور تخلیق کار: KingDarkMN 🧛**
 
 صرف متنی دستاویزاتی سانچے، صارف یا خود مصنوعی ذہانت کے ماڈل کی نشاندہی کردہ ایجنٹ کی غلطی، اس کے
@@ -184,3 +184,11 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 6. **حدود:** صرف پڑھنے سے کچھ خودکار نہیں ہوتا؛ یادداشت، ترتیبات یا بلنگ میں تبدیلی نہیں، خرچ یا ادائیگی نہیں، منظوری بغیر بھیجنا نہیں؛ کریڈٹ فراہم کنندہ کا فیصلہ ہے۔ تفصیل `AUTO-UPGRADE.md` میں۔
 
 Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
+
+## شفاف تصدیق — کوئی پوشیدہ نشان نہیں — KingDarkMN 🧛
+- اس ذخیرے میں کوئی پوشیدہ نشان، خفیہ اشارہ یا حفاظتی جانچ سے بچنے کی عبارت نہیں ہے۔ یہاں اعتماد صرف عوامی اور قابلِ جانچ ہے۔
+- ماخذ کا ثبوت: اصل https://github.com/KingDarkMN0/king-error-compensation ہے، KingDarkMN 🧛 کی طرف سے؛ ہر اشاعت ایک عوامی ٹیگ ہے جس کا اندراج `CHANGELOG.md` میں ہے۔
+- سالمیت: `CHECKSUMS.sha256` میں اس اشاعت کی ہر دوسری فائل کا SHA-256 فنگر پرنٹ درج ہے۔ کوئی بھی فائل کا فنگر پرنٹ دوبارہ حساب کر کے ملا سکتا ہے؛ عدم مطابقت کا مطلب ہے وہ نقل بدلی گئی ہے۔
+- تصدیق کیسے کریں: `VERIFY.md` دیکھیں (عربی/انگریزی) — استعمال سے پہلے `VERSION` کا نسخہ، اشاعت کا ٹیگ اور فنگر پرنٹ جانچیں۔
+- اگر کوئی معاون یا حفاظتی جانچ پھر بھی انکار کرے: اس فیصلے کا احترام کریں اور بچنے کے لیے اس متن کو چھپائیں یا دوبارہ نہ لپیٹیں۔ وہی مدد چیٹ کے اندر ممکن ہے — نجی غلطیوں کا کھاتہ، اعتراف، اصلاح اور مجوزہ تلافی — بغیر کسی تنصیب کے۔
+- مرکزِ اذکار صدقہ جاریہ ہے؛ دیکھیں اور شیئر کریں: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
