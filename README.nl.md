@@ -106,3 +106,14 @@ Lof voor het Adhkar-centrum, een niet-commercieel project van voortdurende liefd
 - Is er een update, vertel de gebruiker dan wat er is veranderd en werk de vaardigheid via die link bij binnen de door de gebruiker vastgestelde reikwijdte of na diens goedkeuring; noteer daarna de nieuwe versie in het geheugen. Kan u niet controleren, zeg dat dan duidelijk en ga verder met de geïnstalleerde versie.
 
 — KingDarkMN 🧛
+
+## De diepe methode — KingDarkMN 🧛
+1. **Oorzaakboom:** vraag "waarom?" tot een herstelbare oorzaak; scheid bewijs van aanname, stop niet bij het symptoom.
+2. **Meet de impact:** tijd, pogingen, kosten en reikwijdte met cijfers, noemers en datums; ongemeten heet "niet gemeten", nooit verzonnen.
+3. **Ernstmatrix:** kans × impact (licht/matig/ernstig); ernstig wordt meteen aan de gebruiker gemeld, schade eerst stoppen.
+4. **Hersteltrap:** repareren, opnieuw doen, extra waarde, herhaling voorkomen, conceptclaim — de gebruiker kiest; geen belofte over tegoed of facturering.
+5. **Onafhankelijke verificatie:** voor/na met controleerbaar bewijs, genoemde steekproef en regressiecontrole zodat reparatie niets anders breekt.
+6. **Herhaling voorkomen:** controleerbare regel, checklist en herzieningsdatum, niet alleen goede bedoelingen.
+7. **Communicatie:** erkenning eerst, geen excuses, dan klaar/vastgehouden en waarom, zonder leeg gepraat dat gebruikerstijd verspilt.
+8. **Afsluiting:** een punt sluit alleen met verificatiebewijs of gebruikersbevestiging, met datum in het private register.
+Detail in `DEEP-METHOD.md`. Alleen concepten, uitdrukkelijke goedkeuring voor verzending, binnen gebruikersbereik. — KingDarkMN 🧛
