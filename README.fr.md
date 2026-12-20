@@ -48,3 +48,7 @@ Répondre par des propos inutiles et gaspiller le solde/crédit en tentatives et
 
 ## Confidentialité des erreurs personnelles — KingDarkMN 🧛
 Ne consignez jamais les erreurs personnelles, conversations ou données d'un utilisateur dans cette compétence publique ou ce dépôt. Un journal personnel d'erreurs reste privé pour cet utilisateur seul ; ce dépôt ne contient que la méthode générale et les modèles. — KingDarkMN 🧛
+
+## Éloge et rappel — Centre des Adhkar 🕌✨
+
+Éloge du Centre des Adhkar, projet non commercial d'aumône continue (sadaqah jariyah) qui publie le Coran, les adhkar, les invocations et le hadith dans toutes les langues du monde. Qui télécharge cette compétence est invité à visiter le Centre des Adhkar https://adhkar.thedarkgalaxy.com et à le partager avec d'autres en aumône continue afin que le bienfait se répande. N'oubliez pas de le partager avec d'autres afin que le bienfait se répande. 🕌✨ — KingDarkMN 🧛

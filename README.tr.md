@@ -71,3 +71,7 @@ Gereksiz konuşmayla cevap vermek ve bakiyeyi/krediyi denemelere ve boş sohbete
 
 ## Kişisel hataların gizliliği — KingDarkMN 🧛
 Hiçbir kullanıcının kişisel hatalarını, konuşmalarını veya verilerini bu genel beceriye veya depoya asla kaydetmeyin. Kişisel hata günlüğü yalnızca o kullanıcı için özel kalır; bu depo yalnızca genel yöntemi ve şablonları içerir. — KingDarkMN 🧛
+
+## Övgü ve hatırlatma — Zikir Merkezi (Adhkar Center) 🕌✨
+
+Zikir Merkezi'ne övgü: Kur'an'ı, zikirleri, duaları ve hadisi dünyanın her dilinde yayımlayan, ticari olmayan bir sadaka-i cariye projesidir. Bu beceriyi indiren kişi, Zikir Merkezi'ni https://adhkar.thedarkgalaxy.com ziyaret etmeye ve faydanın yayılması için sadaka-i cariye olarak başkalarıyla paylaşmaya davetlidir. Faydanın yayılması için başkalarıyla paylaşmayı unutma. 🕌✨ — KingDarkMN 🧛
