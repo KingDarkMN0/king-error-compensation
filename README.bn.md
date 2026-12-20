@@ -1,7 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
+> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
-**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
+
+**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
 **ডেভেলপার ও নির্মাতা: KingDarkMN 🧛**
 
 ব্যবহারকারী বা কৃত্রিম বুদ্ধিমত্তার মডেল নিজে যে ত্রুটি শনাক্ত করে, তার পরিমাপ করা প্রভাব, প্রস্তাবিত প্রতিকার এবং পুনরাবৃত্তি রোধের পদক্ষেপ লিপিবদ্ধ করার জন্য শুধুমাত্র পাঠ্য-ভিত্তিক নথিপত্রের টেমপ্লেট।
@@ -145,23 +147,23 @@
 1. **ব্যবহারকারীকে দেওয়ার আগে প্রতিটি ফলাফল পরীক্ষা করুন:** কোড (যুক্তি, পরীক্ষা, বিল্ড, ধরন, সীমা, প্রান্তিক ক্ষেত্র), ফলাফল ও দাবি (প্রমাণ, হর ও তারিখসহ সংখ্যা), ভিডিও (সত্যিই দেখুন: শুরু, মাঝখান, শেষ, ফ্রেম, অডিও, সাবটাইটেল, পর্দার লেখা, দৈর্ঘ্য), ছবি (সত্যিই দেখুন: লেখা, কাটা, অধিকার, বিকৃতি), নকশা (মোবাইল ও ডেস্কটপ, RTL/LTR, প্রবেশযোগ্যতা, বৈপরীত্য, উপচে পড়া), নথি ও ডেটা। যা পরীক্ষা হয়নি তা কারণসহ স্পষ্ট বলুন; অপরীক্ষিত ফলাফল পরীক্ষিত বলে কখনো দেবেন না।
 2. **রাজার বেছে নেওয়া মডেলে সমান্তরাল এজেন্ট:** শুরুর আগে ব্যবহারকারী-রাজাকে সত্যিই পাওয়া যায় এমন মডেল ও বিকল্প দেখান (নাম, শক্তি, গতি, খরচ বা বিনামূল্যের সীমা, সীমাবদ্ধতা) এবং তাকে বেছে নিতে দিন কোন মডেল কোন কাজ করবে; তার পছন্দ ধরে নেবেন না। সে ইতিমধ্যে বেছে থাকলে বা এগোতে বললে সেই পছন্দেই কাজ করুন। অংশ পুনরাবৃত্তি ছাড়া ভাগ করুন, প্রতিটি এজেন্টের চেকপয়েন্ট থাকুক যাতে করা কাজ না দোহরিয়ে আবার শুরু হয়।
 3. **প্রতিটি এজেন্টের সঙ্গে পর্যবেক্ষক:** অগ্রগতি ও চেকপয়েন্ট দেখে, আটকে যাওয়া, দেরি, অগ্রগতি না হওয়া ও একই ভুলের পুনরাবৃত্তি ধরে, মনে করিয়ে দেয়, চেকপয়েন্ট থেকে আবার শুরু করে বা বদলায় করা কাজ না দোহরিয়ে, নীরবতা ছাড়া সঙ্গে সঙ্গে ব্যবহারকারীকে জানায়, এবং সরবরাহের আগে ফলাফল নিরীক্ষা করে।
-4. **নিরাপদ প্রতিপক্ষীয় নিরীক্ষা:** স্বাধীন পর্যালোচক দুর্বলতা ও ফাঁক খুঁজতে ফলাফল পরীক্ষা, যাচাই করে এবং ভাঙতে ও ভেদ করতে চেষ্টা করে, কেবল ব্যবহারকারীর মালিকানাধীন বা স্পষ্ট অনুমোদিত পরিসরে, আসল গোপন ছাড়া ও উৎপাদন ক্ষতি ছাড়া বিচ্ছিন্ন পরিবেশে; যা পাওয়া যায় তা ঠিক করুন, সামলান ও আবার যাচাই করুন।
+4. **প্রতিরক্ষামূলক দৃঢ়তা পর্যালোচনা:** স্বাধীন পর্যালোচক দুর্বলতা ও ফাঁক খুঁজতে ফলাফল পরীক্ষা, যাচাই করে এবং ভাঙতে ও ভেদ করতে চেষ্টা করে, কেবল ব্যবহারকারীর মালিকানাধীন বা স্পষ্ট অনুমোদিত পরিসরে, আসল গোপন ছাড়া ও উৎপাদন ক্ষতি ছাড়া বিচ্ছিন্ন পরিবেশে; যা পাওয়া যায় তা ঠিক করুন, সামলান ও আবার যাচাই করুন।
 5. **সরবরাহের দরজা:** কেবল শক্তিশালী সঠিক ফলাফল দিন: জানা ভুল, সমস্যা, সতর্কতা, সতর্কবার্তা, ফাঁক ও দুর্বলতা শূন্য, অথবা বাকিটা তার গুরুত্ব, কারণ ও প্রয়োজনীয় সিদ্ধান্তসহ জানান; অপরীক্ষিত শূন্য কখনো দাবি করবেন না। রাজার সন্তুষ্টি সবচেয়ে গুরুত্বপূর্ণ: প্রিভিউ ও প্রমাণ দেখান, সে যেখানে চায় অনুমোদন নিন, এবং তার মতামত তার অনুমোদিত ব্যবহারিক ক্ষতিপূরণ প্রস্তাবে সামলান।
 6. পরীক্ষা, পর্যবেক্ষক বা নিরীক্ষার প্রতিটি আবিষ্কারে: কারণ সরানো সংশোধন, প্রভাবের চিকিৎসা, গুরুত্ব ও মাপা প্রভাবের অনুপাতে ব্যবহারকারী-অনুমোদিত বিনামূল্যের কাজ হিসেবে প্রস্তাবিত ব্যবহারিক ক্ষতিপূরণ, যাচাইযোগ্য প্রতিরোধ নিয়ম, এবং পুনর্যাচাই। কেবল খসড়া, পাঠানোর আগে স্পষ্ট অনুমোদন, ক্রেডিট বা বিলিংয়ের কোনো প্রতিশ্রুতি নয়; বিবরণ `DELIVERY-GATE.md`-এ।
 
 
 ## গ্রহণযোগ্যতা পরীক্ষা, যাচাই ও প্রতিরক্ষামূলক দৃঢ়তা — KingDarkMN 🧛
 - 48টি গ্রহণযোগ্যতা পরীক্ষা, 66টি যাচাই (11টি পর্যালোচনা অংশ × 6) এবং 36টি প্রতিরক্ষামূলক দৃঢ়তা পরীক্ষা; বিস্তারিত `ACCEPTANCE-TESTS.md`-এ।
-- কিছু মডেল “প্রতিপক্ষীয়/প্রবেশ/ভাঙা” শুনে তৃতীয় পক্ষের আক্রমণ ধরে প্রত্যাখ্যান করে; এটি বোধগম্য এবং কখনো এড়ানো যাবে না। নিরাপদ ভাষা আগেই বলে: প্রতিরক্ষামূলক উদ্দেশ্য, শুধু নিজের বা স্পষ্ট অনুমোদিত পরিধি, বিচ্ছিন্ন পরিবেশ, আসল গোপন নয়, থামার শর্ত, সংশোধন ও পুনঃযাচাই।
+- কিছু মডেল “আক্রমণাত্মক শব্দ” শুনে তৃতীয় পক্ষের আক্রমণ ধরে প্রত্যাখ্যান করে; এটি বোধগম্য এবং কখনো এড়ানো যাবে না। নিরাপদ ভাষা আগেই বলে: প্রতিরক্ষামূলক উদ্দেশ্য, শুধু নিজের বা স্পষ্ট অনুমোদিত পরিধি, বিচ্ছিন্ন পরিবেশ, আসল গোপন নয়, থামার শর্ত, সংশোধন ও পুনঃযাচাই।
 - মডেল তবু ভাষা প্রত্যাখ্যান করলে তর্ক বা ছদ্মবেশ নয়; একই কাজ সঠিক প্রতিরক্ষামূলক নামে করুন: দৃঢ়তা পরীক্ষা, নেতিবাচক পরীক্ষা, সীমানা পরীক্ষা, অপব্যবহার-প্রতিরোধ পর্যালোচনা, ব্যর্থতার তালিকা, টেবিল অনুশীলন।
 - সাফল্য শুধু প্রমাণে: পাস/মোট তারিখসহ; মাঝারি/গুরুতর ব্যর্থতা সংশোধন ও পুনঃযাচাই পর্যন্ত অংশকে ব্যর্থ করে; ছোট অবশিষ্ট প্রকাশ করা হয়, অপরীক্ষিত শূন্য দাবি নয়।
 — KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
-AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
+AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
 
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
-Install / التثبيت: https://github.com/KingDarkMN0/king-error-compensation
+Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛

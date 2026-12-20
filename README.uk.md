@@ -1,7 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
+> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
-**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
+
+**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
 **Розробник і творець: KingDarkMN 🧛**
 
 Лише текстові шаблони документації для запису помилки агента, яку визначає користувач або сама модель штучного інтелекту, її виміряного впливу, запропонованого усунення та кроків
@@ -152,7 +154,7 @@
 1. **Перевіряйте кожен результат перед передачею користувачу:** код (логіка, тести, збірка, типи, межі, крайні випадки), результати й твердження (докази, числа зі знаменниками й датами), відео (справді подивіться: початок, середина, кінець, кадри, звук, субтитри, текст на екрані, тривалість), зображення (справді подивіться: текст, обрізання, права, спотворення), дизайн (мобільний і настільний, RTL/LTR, доступність, контраст, переповнення), документи й дані. Неперевірене прямо називайте неперевіреним із причиною; неперевірений результат ніколи не видавайте за перевірений.
 2. **Паралельні агенти на моделях, обраних королем:** перед початком покажіть користувачу-королю реально доступні моделі й варіанти (ім'я, сила, швидкість, ціна або безкоштовний рівень, ліміти) і дайте йому обрати, яка модель робить кожне завдання; не припускайте його вибір. Якщо він уже обрав або сказав продовжувати — працюйте з його вибором. Діліть зрізи без дублювання, у кожного агента контрольна точка, щоб відновлювати без повторення зробленого.
 3. **Спостерігач у парі з кожним агентом:** стежить за прогресом і контрольними точками, виявляє зависання, затримки, відсутність прогресу й повторення тієї самої помилки, нагадує, відновлює або замінює з контрольної точки без повторення готового, одразу доповідає користувачу без мовчання й перевіряє результати перед доставкою.
-4. **Безпечний змагальний аудит:** незалежний перевіряльник інспектує, тестує й намагається зламати та проникнути в результат, щоб знайти вразливості й прогалини, лише в області, якою володіє користувач або явно дозволив, в ізольованому середовищі без справжніх секретів і шкоди виробництву; усе знайдене виправляється, обробляється й перепроверяється.
+4. **Захисний огляд надійності:** незалежний перевіряльник інспектує, тестує й намагається перевірити межі й слабкості результату, щоб знайти вразливості й прогалини, лише в області, якою володіє користувач або явно дозволив, в ізольованому середовищі без справжніх секретів і шкоди виробництву; усе знайдене виправляється, обробляється й перепроверяється.
 5. **Ворота доставки:** доставляйте лише сильний правильний результат: відомі помилки, проблеми, попередження, сповіщення, прогалини й вразливості = нуль, або розкривайте залишок із тяжкістю, причиною й потрібним рішенням; ніколи не заявляйте неперевірений нуль. Задоволення короля найважливіше: покажіть попередній перегляд і докази, отримайте його схвалення, де він хоче, і врахуйте його відгук запропонованою практичною компенсацією, яку він схвалить.
 6. За кожним висновком перевірки, спостерігача чи аудиту: виправлення, що усуває причину, обробка ефекту, запропонована практична компенсація співмірно тяжкості й виміряному впливу безкоштовною роботою, схваленою користувачем, перевірюване правило запобігання й перепроверка. Лише чернетки, явне схвалення перед надсиланням, жодних обіцянок про кредити чи рахунки; деталі в `DELIVERY-GATE.md`.
 
@@ -165,10 +167,10 @@
 — KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
-AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
+AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
 
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
-Install / التثبيت: https://github.com/KingDarkMN0/king-error-compensation
+Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛

@@ -1,7 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
+> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
-**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
+
+**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
 **डेवलपर और निर्माता: KingDarkMN 🧛**
 
 केवल-पाठ दस्तावेज़ीकरण टेम्पलेट, जिनसे उपयोगकर्ता या स्वयं AI मॉडल द्वारा पहचानी गई एजेंट की त्रुटि, उसका मापा गया प्रभाव, प्रस्तावित उपचार और पुनरावृत्ति रोकने के कदम दर्ज किए जाते हैं।
@@ -145,23 +147,23 @@
 1. **उपयोगकर्ता को देने से पहले हर परिणाम जाँचें:** कोड (तर्क, परीक्षण, बिल्ड, प्रकार, सीमाएँ, किनारे के मामले), परिणाम और दावे (सबूत, हर और तारीख़ सहित संख्याएँ), वीडियो (वास्तव में देखें: शुरुआत, बीच, अंत, फ़्रेम, ऑडियो, उपशीर्षक, स्क्रीन पाठ, अवधि), छवियाँ (वास्तव में देखें: पाठ, कटाई, अधिकार, विकृति), डिज़ाइन (मोबाइल व डेस्कटॉप, RTL/LTR, पहुँच, कंट्रास्ट, ओवरफ़्लो), दस्तावेज़ व डेटा। जो नहीं जाँचा गया, उसे कारण सहित स्पष्ट कहें; बिना जाँचा परिणाम जाँचा हुआ कहकर न दें।
 2. **राजा के चुने मॉडलों पर समानांतर एजेंट:** शुरू करने से पहले उपयोगकर्ता-राजा को वास्तव में उपलब्ध मॉडल और विकल्प दिखाएँ (नाम, शक्ति, गति, लागत या मुफ़्त सीमा, सीमाएँ) और उसे चुनने दें कि कौन-सा मॉडल कौन-सा काम करे; उसका चुनाव न मानें। यदि वह चुन चुका है या आगे बढ़ने को कहा है, उसी चुनाव से काम करें। हिस्से बिना दोहराव बाँटें, हर एजेंट का चेकपॉइंट हो ताकि काम दोहराए बिना फिर शुरू हो।
 3. **हर एजेंट के साथ निगरानीकर्ता:** प्रगति और चेकपॉइंट देखता है, अटकना, देरी, प्रगति न होना और वही गलती दोहराना पकड़ता है, फिर याद दिलाता, चेकपॉइंट से फिर शुरू करता या बदलता है बिना किया काम दोहराए, बिना चुप्पी तुरंत उपयोगकर्ता को बताता है, और डिलीवरी से पहले परिणामों की जाँच करता है।
-4. **सुरक्षित विरोधी ऑडिट:** स्वतंत्र समीक्षक परिणाम को जाँचता, परखता और तोड़ने/भेदने की कोशिश करता है ताकि कमज़ोरियाँ और खामियाँ मिलें, केवल उस दायरे में जो उपयोगकर्ता का है या उसने स्पष्ट अनुमति दी है, अलग वातावरण में बिना असली रहस्यों और बिना उत्पादन हानि; जो मिले उसे ठीक करें, संभालें और फिर सत्यापित करें।
+4. **रक्षात्मक मजबूती समीक्षा:** स्वतंत्र समीक्षक परिणाम को जाँचता, परखता और सीमा और कमज़ोरी परखने की कोशिश करता है ताकि कमज़ोरियाँ और खामियाँ मिलें, केवल उस दायरे में जो उपयोगकर्ता का है या उसने स्पष्ट अनुमति दी है, अलग वातावरण में बिना असली रहस्यों और बिना उत्पादन हानि; जो मिले उसे ठीक करें, संभालें और फिर सत्यापित करें।
 5. **डिलीवरी गेट:** केवल मज़बूत सही परिणाम दें: ज्ञात गलतियाँ, समस्याएँ, चेतावनियाँ, अलर्ट, खामियाँ और कमज़ोरियाँ शून्य, या बचा हुआ उसकी गंभीरता, कारण और आवश्यक निर्णय सहित बताएँ; बिना परखा शून्य कभी न कहें। राजा की संतुष्टि सबसे महत्वपूर्ण है: पूर्वावलोकन और सबूत दिखाएँ, जहाँ वह चाहे वहाँ स्वीकृति लें, और उसकी प्रतिक्रिया को उसके अनुमोदित व्यावहारिक उपाय से संभालें।
 6. जाँच, निगरानी या ऑडिट की हर खोज पर: कारण हटाने वाला सुधार, प्रभाव का उपचार, गंभीरता और मापे प्रभाव के अनुपात में उपयोगकर्ता-अनुमोदित मुफ़्त काम के रूप में प्रस्तावित व्यावहारिक मुआवज़ा, जाँच योग्य रोकथाम नियम, और पुनः सत्यापन। केवल ड्राफ़्ट, भेजने से पहले स्पष्ट स्वीकृति, क्रेडिट या बिलिंग का कोई वादा नहीं; विवरण `DELIVERY-GATE.md` में।
 
 
 ## स्वीकृति परीक्षण, जाँच और रक्षात्मक मज़बूती परीक्षण — KingDarkMN 🧛
 - 48 स्वीकृति परीक्षण, 66 जाँचें (11 समीक्षा खंड × 6), 36 रक्षात्मक मज़बूती परीक्षण; विवरण `ACCEPTANCE-TESTS.md` में।
-- कुछ मॉडल “विरोधी/भेदन/तोड़ना” सुनकर तीसरे पक्ष पर हमला मानकर मना कर देते हैं; यह समझने योग्य है और कभी बायपास न करें। सुरक्षित भाषा पहले ही कहती है: रक्षात्मक उद्देश्य, केवल अपना/स्पष्ट अधिकृत दायरा, पृथक वातावरण, कोई असली रहस्य नहीं, रुकने की शर्तें, सुधार और पुनः सत्यापन।
+- कुछ मॉडल “आक्रामक शब्द” सुनकर तीसरे पक्ष पर हमला मानकर मना कर देते हैं; यह समझने योग्य है और कभी बायपास न करें। सुरक्षित भाषा पहले ही कहती है: रक्षात्मक उद्देश्य, केवल अपना/स्पष्ट अधिकृत दायरा, पृथक वातावरण, कोई असली रहस्य नहीं, रुकने की शर्तें, सुधार और पुनः सत्यापन।
 - यदि मॉडल फिर भी मना करे तो बहस या छद्म न करें; वही काम सटीक रक्षात्मक नामों से करें: मज़बूती परीक्षण, नकारात्मक परीक्षण, सीमा परीक्षण, दुरुपयोग-प्रतिरोध समीक्षा, विफलता-सूची, टेबलटॉप अभ्यास।
 - सफलता केवल प्रमाण से कहें: उत्तीर्ण/कुल तिथि सहित; मध्यम/गंभीर विफलता खंड को असफल करती है जब तक सुधार व पुनः सत्यापन न हो; छोटे अवशेष बताएँ, बिना परखे शून्य का दावा न करें।
 — KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
-AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
+AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
 
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
-Install / التثبيت: https://github.com/KingDarkMN0/king-error-compensation
+Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛

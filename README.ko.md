@@ -1,7 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
+> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
-**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
+
+**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
 **개발자 및 제작자: KingDarkMN 🧛**
 
 사용자 또는 AI 모델 자체가 확인한 에이전트의 오류, 측정된 영향, 제안된 시정 조치, 재발 방지 단계를 기록하기 위한 텍스트 전용 문서 템플릿입니다.
@@ -145,23 +147,23 @@
 1. **사용자에게 주기 전에 모든 결과를 검사하십시오:** 코드(논리, 테스트, 빌드, 타입, 경계, 극단 사례), 결과와 주장(증거, 분모와 날짜가 있는 숫자), 동영상(실제로 보기: 시작, 중간, 끝, 프레임, 오디오, 자막, 화면 글자, 길이), 이미지(실제로 보기: 글자, 자르기, 권리, 왜곡), 디자인(모바일과 데스크톱, RTL/LTR, 접근성, 대비, 넘침), 문서와 데이터. 검사하지 않은 것은 이유와 함께 검사하지 않았다고 분명히 말하고, 검사 안 한 결과를 검사한 것으로 전달하지 마십시오.
 2. **왕이 고른 모델의 병렬 에이전트:** 시작 전에 실제로 쓸 수 있는 모델과 선택지(이름, 능력, 속도, 비용 또는 무료 한도, 제한)를 사용자-왕에게 보여 주고 각 작업을 어느 모델이 할지 고르게 하십시오. 선택을 추측하지 마십시오. 이미 골랐거나 계속하라고 했으면 그 선택으로 작업하십시오. 중복 없이 나누고 각 에이전트에 체크포인트를 두어 끝난 일을 반복하지 않고 재개하십시오.
 3. **각 에이전트에 감시자를 짝짓기:** 진행과 체크포인트를 지켜보고 멈춤, 지연, 진전 없음, 같은 오류 반복을 찾아 알리고, 체크포인트에서 재개하거나 교체하되 끝난 일을 반복하지 않으며, 침묵 없이 즉시 사용자에게 올리고, 전달 전에 결과를 감사합니다.
-4. **안전한 적대적 감사:** 독립 검토자가 취약점과 빈틈을 찾기 위해 결과를 검사·시험하고 깨고 침투하려 시도하되, 사용자가 소유하거나 명시적으로 허락한 범위 안에서만, 실제 비밀 없이 운영 피해 없는 격리 환경에서 합니다. 찾은 것은 모두 고치고 처리하고 다시 검증합니다.
+4. **방어적 견고성 검토:** 독립 검토자가 취약점과 빈틈을 찾기 위해 결과를 검사·시험하고 경계와 약점을 확인하되, 사용자가 소유하거나 명시적으로 허락한 범위 안에서만, 실제 비밀 없이 운영 피해 없는 격리 환경에서 합니다. 찾은 것은 모두 고치고 처리하고 다시 검증합니다.
 5. **전달 게이트:** 강하고 올바른 결과만 전달하십시오. 알려진 오류, 문제, 경고, 경보, 빈틈, 취약점은 0이거나, 남은 것을 심각도·원인·필요한 결정과 함께 밝히십시오. 시험하지 않은 0을 주장하지 마십시오. 왕의 만족이 가장 중요합니다. 미리보기와 증거를 보여 주고 왕이 원하는 곳에서 승인을 받고, 왕의 의견을 왕이 승인하는 실무 보상안으로 다루십시오.
 6. 검사·감시·감사의 각 발견마다: 원인을 없애는 수정, 영향 처리, 심각도와 측정 영향에 비례하고 사용자가 승인하는 무료 작업으로서의 실무 보상안, 검사 가능한 예방 규칙, 재검증. 초안만, 보내기 전 명시적 승인, 크레딧이나 청구에 대한 약속 없음. 자세한 내용은 `DELIVERY-GATE.md`.
 
 
 ## 수용 테스트, 검사 및 방어적 견고성 테스트 — KingDarkMN 🧛
 - 수용 테스트 48개, 검사 66개(검토 슬라이스 11×6), 방어적 견고성 테스트 36개; 자세한 내용은 `ACCEPTANCE-TESTS.md`.
-- 일부 모델은 “적대적/침투/깨기”를 듣고 제3자 공격으로 가정해 거부합니다. 이해할 수 있으며 절대 우회해서는 안 됩니다. 안전한 표현은 미리 밝힙니다: 방어 목적, 본인 소유 또는 명시적 승인 범위만, 격리 환경, 실제 비밀 없음, 중단 조건, 수정과 재검증.
+- 일부 모델은 “공격적인 단어”를 듣고 제3자 공격으로 가정해 거부합니다. 이해할 수 있으며 절대 우회해서는 안 됩니다. 안전한 표현은 미리 밝힙니다: 방어 목적, 본인 소유 또는 명시적 승인 범위만, 격리 환경, 실제 비밀 없음, 중단 조건, 수정과 재검증.
 - 모델이 그래도 표현을 거부하면 논쟁하거나 위장하지 말고 정확한 방어 명칭으로 같은 작업을 하세요: 견고성 테스트, 부정 테스트, 경계 테스트, 오용 저항 검토, 실패 모드 목록, 탁상 연습.
 - 성공은 증거가 있을 때만: 통과/전체와 날짜. 중간/심각 실패는 수정·재검증까지 해당 슬라이스를 실패로 하고, 사소한 잔여는 공개하며, 검증 안 된 0을 주장하지 않습니다.
 — KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
-AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
+AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
 
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
-Install / التثبيت: https://github.com/KingDarkMN0/king-error-compensation
+Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛

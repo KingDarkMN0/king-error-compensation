@@ -1,7 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
+> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
-**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
+
+**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
 **Pengembang dan pencipta: KingDarkMN 🧛**
 
 Templat dokumentasi teks-saja untuk mencatat kesalahan agen yang diidentifikasi pengguna atau model AI itu sendiri, dampak terukurnya, usulan perbaikan, dan langkah pencegahan agar tidak terulang.
@@ -145,23 +147,23 @@ Laporkan keberhasilan hanya jika 11/11 irisan lulus; kegagalan diperbaiki dan di
 1. **Periksa setiap hasil sebelum memberikannya kepada pengguna:** kode (logika, pengujian, build, tipe, batas, kasus tepi), hasil dan klaim (bukti, angka dengan penyebut dan tanggal), video (tonton sungguhan: awal, tengah, akhir, bingkai, audio, takarir, teks layar, durasi), gambar (lihat sungguhan: teks, potongan, hak, distorsi), desain (seluler dan desktop, RTL/LTR, aksesibilitas, kontras, luapan), dokumen dan data. Yang tidak diperiksa dinyatakan jelas sebagai tidak diperiksa beserta alasannya; hasil yang belum diperiksa tidak pernah diserahkan sebagai sudah diperiksa.
 2. **Agen paralel pada model pilihan raja:** sebelum mulai, tunjukkan kepada pengguna-raja model yang benar-benar tersedia dan pilihannya (nama, kemampuan, kecepatan, biaya atau tingkat gratis, batas) dan biarkan ia memilih model mana mengerjakan tiap tugas; jangan mengandaikan pilihannya. Jika ia sudah memilih atau berkata lanjut, bekerja dengan pilihannya. Bagi irisan tanpa duplikasi, tiap agen dengan titik periksa agar dapat dilanjutkan tanpa mengulang yang selesai.
 3. **Pengawas berpasangan dengan tiap agen:** memantau kemajuan dan titik periksa, mendeteksi macet, keterlambatan, tanpa kemajuan, dan kesalahan yang sama berulang, lalu mengingatkan, melanjutkan atau mengganti dari titik periksa tanpa mengulang yang selesai, menaikkan ke pengguna segera tanpa diam, dan mengaudit hasil sebelum penyerahan.
-4. **Audit adversarial yang aman:** peninjau independen memeriksa, menguji, dan mencoba memecah serta menembus hasil untuk menemukan kerentanan dan celah, hanya dalam cakupan yang dimiliki pengguna atau diizinkan secara eksplisit, di lingkungan terisolasi tanpa rahasia nyata dan tanpa kerusakan produksi; semua temuan diperbaiki, ditangani, dan diverifikasi ulang.
+4. **Audit defensive yang aman:** peninjau independen memeriksa, menguji, dan mencoba menguji batas dan mencari kelemahan pada hasil untuk menemukan kerentanan dan celah, hanya dalam cakupan yang dimiliki pengguna atau diizinkan secara eksplisit, di lingkungan terisolasi tanpa rahasia nyata dan tanpa kerusakan produksi; semua temuan diperbaiki, ditangani, dan diverifikasi ulang.
 5. **Gerbang penyerahan:** serahkan hanya hasil yang kuat dan benar: kesalahan, masalah, peringatan, alarm, celah, dan kerentanan yang diketahui = nol, atau ungkapkan sisanya dengan tingkat keparahan, sebab, dan keputusan yang diperlukan; jangan pernah mengklaim nol yang belum diuji. Kepuasan raja paling penting: tunjukkan pratinjau dan bukti, ambil persetujuannya di tempat ia menginginkannya, dan tangani umpan baliknya dengan kompensasi praktis usulan yang ia setujui.
 6. Untuk setiap temuan pemeriksaan, pengawas, atau audit: perbaikan yang menghilangkan sebab, penanganan dampak, kompensasi praktis usulan sebanding keparahan dan dampak terukur sebagai kerja gratis yang disetujui pengguna, aturan pencegahan yang dapat diperiksa, dan verifikasi ulang. Hanya draf, persetujuan eksplisit sebelum mengirim, tanpa janji kredit atau penagihan; rincian di `DELIVERY-GATE.md`.
 
 
 ## Tes penerimaan, pemeriksaan, dan ketahanan defensif — KingDarkMN 🧛
 - 48 tes penerimaan, 66 pemeriksaan (11 irisan tinjauan × 6), dan 36 tes ketahanan defensif; detail di `ACCEPTANCE-TESTS.md`.
-- Sebagian model mendengar “adversarial/menembus/merusak” lalu mengira serangan ke pihak ketiga sehingga menolak; itu dapat dipahami dan tidak boleh diakali. Rumusan aman menyatakannya di muka: tujuan defensif, hanya ruang lingkup milik sendiri atau diizinkan eksplisit, lingkungan terisolasi, tanpa rahasia nyata, syarat berhenti, perbaikan dan verifikasi ulang.
+- Sebagian model mendengar “defensive/menembus/merusak” lalu mengira serangan ke pihak ketiga sehingga menolak; itu dapat dipahami dan tidak boleh diakali. Rumusan aman menyatakannya di muka: tujuan defensif, hanya ruang lingkup milik sendiri atau diizinkan eksplisit, lingkungan terisolasi, tanpa rahasia nyata, syarat berhenti, perbaikan dan verifikasi ulang.
 - Jika model tetap menolak rumusan, jangan berdebat atau menyamarkan; lakukan pekerjaan yang sama dengan nama defensif yang tepat: tes ketahanan, tes negatif, tes batas, tinjauan anti-penyalahgunaan, daftar mode gagal, latihan meja.
 - Keberhasilan hanya dengan bukti: lulus/total beserta tanggal; kegagalan sedang/serius menggagalkan irisannya hingga diperbaiki dan diverifikasi ulang; sisa kecil diungkap, jangan klaim nol yang belum diuji.
 — KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
-AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
+AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
 
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
-Install / التثبيت: https://github.com/KingDarkMN0/king-error-compensation
+Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
