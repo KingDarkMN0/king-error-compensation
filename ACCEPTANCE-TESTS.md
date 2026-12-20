@@ -4,13 +4,13 @@
 # اختبارات القبول والفحوص واختبارات المتانة الدفاعية — KingDarkMN 🧛
 
 **Developer / المطوّر: KingDarkMN 🧛** — Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation
-Version / الإصدار: 1.6.1
+Version / الإصدار: 1.7.0
 
 ## Counts / الأعداد
-- **48 acceptance tests** — does the delivered result satisfy the user-king's stated scope and quality bar?
+- **60 acceptance tests** — does the delivered result satisfy the user-king's stated scope and quality bar?
 - **66 checks** — 11 review slices × 6 checks each, before any result is reported.
 - **36 defensive robustness tests** — negative, boundary and misuse-resistance tests of your **own or explicitly authorized** result only.
-- **48 اختبار قبول** — هل النتيجة المسلمة تستوفي نطاق الملك/المستخدم وحد الجودة؟
+- **60 اختبار قبول** — هل النتيجة المسلمة تستوفي نطاق الملك/المستخدم وحد الجودة؟
 - **66 فحصًا** — 11 شريحة مراجعة × 6 فحوص لكل شريحة، قبل إعلان أي نتيجة.
 - **36 اختبار متانة دفاعية** — اختبارات سلبية وحدود ومقاومة إساءة لنتيجتك **المملوكة أو المأذونة صراحة** فقط.
 
@@ -34,7 +34,7 @@ Some models refuse boundary and weakness-check wording even for legitimate quali
 Report success only with evidence: acceptance passed/total, checks passed/total, robustness passed/total, each with date; any moderate/serious failure fails its slice until fixed and re-verified; minor remainders are disclosed, never hidden. Never claim an untested zero.
 لا تُعلن نجاحًا إلا بدليل: قبول ناجح/المجموع، فحوص ناجحة/المجموع، متانة ناجحة/المجموع، كل بتاريخه؛ وأي فشل متوسط/جسيم يُفشل شريحته حتى يُصلح ويُعاد التحقق؛ والبقايا البسيطة تُفصح ولا تُخفى. ولا ادعاء صفر غير مختبر.
 
-## 48 acceptance tests / 48 اختبار قبول
+## 60 acceptance tests / 60 اختبار قبول
 1. Result matches the user's stated scope exactly / النتيجة تطابق نطاق المستخدم بعينه
 2. Every claim has inspectable evidence / كل ادعاء له دليل قابل للفحص
 3. Numbers carry denominators and dates / الأرقام بمقاماتها وتواريخها
@@ -83,6 +83,18 @@ Report success only with evidence: acceptance passed/total, checks passed/total,
 46. What was not checked is stated with reason / ما لم يُفحص مذكور مع سببه
 47. Actually-used vs not-used stated honestly / المستخدم فعلًا مقابل غير المستخدم مذكور بصدق
 48. King/user satisfaction asked and addressed / رضا الملك/المستخدم سُئل وعولج
+49. [Chain] First agent delivery report complete: scope, done/not done, evidence, tests, remainders / [السلسلة] تقرير تسليم الأول كامل: نطاق، منجز/غير منجز، أدلة، اختبارات، بقايا
+50. [Chain] First agent declares ready-for-review, not final success / [السلسلة] الأول يعلن جاهزًا للمراجعة لا نجاحًا نهائيًا
+51. [Chain] Second agent reviewed the work itself, not only the report / [السلسلة] الثاني راجع العمل نفسه لا التقرير فقط
+52. [Chain] Every review finding has severity, evidence, proposed fix / [السلسلة] كل بند مراجعة له خطورة ودليل وإصلاح مقترح
+53. [Chain] Review returned to first agent; fixes applied and delivery report updated / [السلسلة] المراجعة أُرجعت للأول؛ الإصلاحات نُفذت وتقرير التسليم حُدّث
+54. [Chain] Loop repeated until no moderate/serious finding open / [السلسلة] الحلقة تكررت حتى لا بند متوسط/جسيم مفتوح
+55. [Chain] Third agent checked consistency: claims vs evidence, numbers/denominators match / [السلسلة] الثالث فحص الاتساق: الادعاءات مقابل الأدلة والأرقام والمقامات متطابقة
+56. [Chain] Third agent judged accuracy, quality, correctness separately / [السلسلة] الثالث حكم على الدقة والجودة والصحة منفصلة
+57. [Chain] Verdict is PASS / PASS with disclosed minor remainders / FAIL returned with reason / [السلسلة] الحكم ناجح / ناجح ببقايا بسيطة مفصح عنها / فاشل يُرجع بسبب
+58. [Chain] No delivery to user before third agent PASS / [السلسلة] لا تسليم للمستخدم قبل ناجح الثالث
+59. [Chain] Independence disclosed: separate agents or one assistant in separate passes / [السلسلة] الاستقلال مفصح: وكلاء منفصلون أو مساعد واحد بتمريرات منفصلة
+60. [Chain] Disagreement settled by checkable evidence; unproven marked unproven / [السلسلة] الخلاف حُسم بدليل قابل للفحص؛ وغير المثبت موسوم غير مثبت
 
 ## 66 checks (11 slices × 6) / 66 فحصًا (11 شريحة × 6)
 
