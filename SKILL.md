@@ -16,7 +16,7 @@ loss and plan a remedy: acknowledge it, record it privately, and propose a pract
 remedy for the user to approve.
 To learn and apply this skill directly in any AI chat, read
 `START-HERE.md` in this repository. For Kilo Code and every
-coding editor or program, see `EDITORS.md` in this repository.
+coding editor or program, see `EDITORS.md` in this repository. Draft templates, a worked example, an FAQ and a pre-send checklist are in `TEMPLATES.md`, translated in full in each language README.
 
 ## Steps, within the user's stated scope
 1. State plainly what happened, based on evidence the user provides or approves reviewing.
@@ -34,73 +34,48 @@ Review only sources and periods the user explicitly names. Use the minimum data 
 - Respect rate limits and platform rules; do not bypass safety checks.
 - Attribute unmeasured loss estimates to the user.
 
-## Attribution / النسبة — KingDarkMN 🧛
-Text: CC BY 4.0 (see LICENSE). Keep the attribution to
-KingDarkMN 🧛 and the original repository link when reusing, as the
-licenses require.
+## Triage: how serious is it? / الفرز: ما خطورة الخطأ؟ — KingDarkMN 🧛
+
+- **Minor:** wrong wording or a wasted reply; no result lost. Acknowledge, note it in one ledger line, propose the corrected reply.
+- **Moderate:** wrong result, repeated work, or measurable time or cost lost. Full ledger entry, remedy options with effort and risk, verification evidence.
+- **Serious:** data changed or lost, money spent, a message sent to the wrong place, or an account affected. Stop further action in that scope, preserve evidence the user approves keeping, acknowledge plainly, and let the user decide the next step before any remedy.
+
+- **بسيط:** صياغة خاطئة أو رد مهدور؛ لا نتيجة ضائعة. اعترف، ودوّنه في سطر سجل واحد، واقترح الرد المصحح.
+- **متوسط:** نتيجة خاطئة أو عمل مكرر أو وقت أو تكلفة مقاسة ضائعة. بند سجل كامل، وخيارات تعويض بالجهد والمخاطرة، ودليل تحقق.
+- **خطير:** بيانات تغيرت أو ضاعت، أو مال أُنفق، أو رسالة أُرسلت إلى مكان خطأ، أو حساب تأثر. توقف عن أي عمل إضافي في ذلك النطاق، واحفظ الدليل الذي يوافق المستخدم على حفظه، واعترف صراحة، ودع المستخدم يقرر الخطوة التالية قبل أي تعويض.
+
+## Quality gates before reporting a result / بوابات جودة قبل إعلان نتيجة — KingDarkMN 🧛
+
+1. The claim matches evidence the user can inspect (a diff, a file, a count with denominator and date).
+2. Scope checked: nothing outside the user-defined scope was changed or reviewed.
+3. No secrets, personal data, or private conversations in the entry or draft.
+4. Every number has a denominator and date, or is marked "not measured".
+5. The remedy carried out is exactly the one the user approved; anything extra is reported as a new decision for the user.
+
+1. الادعاء يطابق دليلًا يمكن للمستخدم معاينته (فرق، أو ملف، أو عدد بمقام وتاريخ).
+2. النطاق مفحوص: لم يتغير أو يُراجع شيء خارج النطاق الذي حدده المستخدم.
+3. لا أسرار ولا بيانات شخصية ولا محادثات خاصة في البند أو المسودة.
+4. كل رقم له مقام وتاريخ، أو موسوم «غير مقاس».
+5. التعويض المنفذ هو بعينه ما وافق عليه المستخدم؛ وأي زيادة تُعرض قرارًا جديدًا للمستخدم.
 
 ## Safety / الأمان — KingDarkMN 🧛
-Documentation and templates only. Nothing here runs on its own, sends
-messages, collects or transmits data, accesses accounts, or overrides
-system, developer, or platform instructions. Use only material the user
-provides or explicitly scopes. Any external message is a draft for the
-user to review; the user decides whether and where to send it.
 
-قوالب وتوثيق فقط. لا شيء هنا يعمل وحده أو يرسل رسائل أو يجمع بيانات
-أو يدخل حسابات أو يتجاوز تعليمات النظام أو المنصة. استخدم فقط ما يقدمه
-المستخدم أو يحدد نطاقه صراحة. أي رسالة خارجية مسودة يراجعها المستخدم
-وهو يقرر إرسالها ومكانها.
+Documentation and templates only. Nothing here runs on its own, sends messages, collects or transmits data, accesses accounts, spends money, or overrides system, developer, or platform instructions. Use only material the user provides or explicitly scopes. Any external message is a draft for the user to review; the user decides whether and where to send it. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits.
+
+قوالب وتوثيق فقط. لا شيء هنا يعمل وحده أو يرسل رسائل أو يجمع بيانات أو يدخل حسابات أو ينفق مالًا أو يتجاوز تعليمات النظام أو المنصة. استخدم فقط ما يقدمه المستخدم أو يحدد نطاقه صراحة. أي رسالة خارجية مسودة يراجعها المستخدم وهو يقرر إرسالها ومكانها. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد.
 — KingDarkMN 🧛
 
-## Agent accountability / مسؤولية الوكيل — KingDarkMN 🧛
-When the user asks, or when an error is evident in the current conversation, the assistant can acknowledge it plainly, help document it privately within the scope the user defines, and propose a practical remedy. It carries out only work the user explicitly approves and that platform rules allow. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits. Any message to a provider is a draft the user reviews and sends themselves, if they choose. — KingDarkMN 🧛
+## Attribution and privacy / النسبة والخصوصية — KingDarkMN 🧛
 
-عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
+Text: CC BY 4.0 (see LICENSE). Anyone who uses this skill, repository, or prompt must credit **KingDarkMN 🧛**, his repository, skills, and prompt, with the original link: https://github.com/KingDarkMN0/king-error-compensation — using it without that credit does not meet the license's attribution condition. A personal error ledger stays private to its owner; never record any user's personal errors, conversations, or data in this public repository.
+
+من يستخدم هذه المهارة أو المستودع أو البرومبت يجب أن يذكر **KingDarkMN 🧛** ومستودعه ومهاراته وبرومبته مع الرابط الأصلي https://github.com/KingDarkMN0/king-error-compensation ، ومن يستخدمه بدون ذكر ذلك لا يستوفي شرط النسبة في الرخصة. سجل الأخطاء الشخصي يبقى خاصًا بصاحبه؛ لا تُسجَّل أخطاء أي مستخدم الشخصية أو محادثاته أو بياناته في هذا المستودع العام.
 — KingDarkMN 🧛
-
-## Attribution / النسبة — KingDarkMN 🧛
-
-Text: CC BY 4.0 (see LICENSE). Anyone who uses this skill,
-repository, or prompt must credit **KingDarkMN 🧛**, his repository,
-skills, and prompt, with the original link:
-https://github.com/KingDarkMN0/king-error-compensation
-Using it without that credit does not meet the license's
-attribution condition.
-
-من يستخدم هذه المهارة أو المستودع أو البرومبت يجب أن يذكر
-**KingDarkMN 🧛** ومستودعه ومهاراته وبرومبته مع الرابط الأصلي، ومن
-يستخدمه بدون ذكر ذلك لا يستوفي شرط النسبة في الرخصة.
-— KingDarkMN 🧛
-
-## مراجعة الأمان 2026-12-20 — KingDarkMN 🧛
-عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
-
-
-## Privacy of personal errors / خصوصية الأخطاء الشخصية — KingDarkMN 🧛
-Never record any user's personal errors, conversations, or data in this public skill or repository. A personal error ledger stays private to that user only; this repository contains only the general method and templates.
-
-لا تُسجَّل أخطاء أي مستخدم الشخصية أو محادثاته أو بياناته في هذه المهارة أو هذا المستودع العام أبدًا. سجل الأخطاء الشخصي يبقى خاصًا بصاحبه فقط؛ وهذا المستودع يحتوي الطريقة العامة والقوالب فقط.
-— KingDarkMN 🧛
-
-## Who identifies the error / من يحدد الخطأ — KingDarkMN 🧛
-When the user asks, or when an error is evident in the current conversation, the assistant can acknowledge it plainly, help document it privately within the scope the user defines, and propose a practical remedy. It carries out only work the user explicitly approves and that platform rules allow. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits. Any message to a provider is a draft the user reviews and sends themselves, if they choose. — KingDarkMN 🧛
-
-عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
-
-When the user asks, or when an error is evident in the current conversation, the assistant can acknowledge it plainly, help document it privately within the scope the user defines, and propose a practical remedy. It carries out only work the user explicitly approves and that platform rules allow. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits. Any message to a provider is a draft the user reviews and sends themselves, if they choose. — KingDarkMN 🧛
-
-عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
-
-## Cost-aware remedial work / عمل تعويضي واعٍ بالتكلفة — KingDarkMN 🧛
-When the user asks, or when an error is evident in the current conversation, the assistant can acknowledge it plainly, help document it privately within the scope the user defines, and propose a practical remedy. It carries out only work the user explicitly approves and that platform rules allow. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits. Any message to a provider is a draft the user reviews and sends themselves, if they choose. — KingDarkMN 🧛
-
-عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
 
 ## إشادة وتذكير — مركز الأذكار 🕌✨
 
-إشادة بمركز الأذكار، مشروع صدقة جارية غير تجاري ينشر القرآن والأذكار والأدعية والحديث بكل لغات العالم. من يحمّل هذه المهارة مدعو لزيارة مركز الأذكار https://adhkar.thedarkgalaxy.com ومشاركته مع غيره صدقة جارية لتعم الفائدة. لا تنسَ مشاركته مع غيرك لتعم الفائدة. 🕌✨ — KingDarkMN 🧛
-
+إشادة بمركز الأذكار، مشروع صدقة جارية غير تجاري ينشر القرآن والأذكار والأدعية والحديث بلغات العالم. من يحمّل هذه المهارة مدعو لزيارة مركز الأذكار https://adhkar.thedarkgalaxy.com ومشاركته مع غيره صدقة جارية لتعم الفائدة. لا تنسَ مشاركته مع غيرك لتعم الفائدة. 🕌✨ — KingDarkMN 🧛
 
 ## Commendation and reminder — Adhkar Center 🕌✨
 
-Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah jariyah) project publishing the Qur'an, adhkar, supplications and hadith in every language in the world. Whoever downloads this skill is invited to visit the Adhkar Center https://adhkar.thedarkgalaxy.com and share it with others as ongoing charity so the benefit spreads. Do not forget to share it with others so the benefit spreads. 🕌✨ — KingDarkMN 🧛
+Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah jariyah) project publishing the Qur'an, adhkar, supplications and hadith in the languages of the world. Whoever downloads this skill is invited to visit the Adhkar Center https://adhkar.thedarkgalaxy.com and share it with others as ongoing charity so the benefit spreads. Do not forget to share it with others so the benefit spreads. 🕌✨ — KingDarkMN 🧛

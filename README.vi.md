@@ -14,6 +14,7 @@ Ngôn ngữ: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [
 - `SKILL.md` — mẫu và giới hạn
 - `EDITORS.md` — Kilo Code và mọi trình soạn thảo/chương trình lập trình, chỉ văn bản
 - `COMPATIBILITY.md`, `PROMPT.txt`
+- `TEMPLATES.md` — KingDarkMN 🧛
 - `SECURITY.md`, `LICENSE`
 
 ## Cách dùng
@@ -32,19 +33,63 @@ phát triển hoặc nền tảng. Chỉ dùng tài liệu người dùng cung c
 xem xét; người dùng quyết định có gửi hay không và gửi đi đâu.
 — KingDarkMN 🧛
 
-## Trách nhiệm của tác nhân — KingDarkMN 🧛
-Khi người dùng yêu cầu, hoặc khi lỗi rõ ràng trong cuộc trò chuyện hiện tại, trợ lý có thể thừa nhận rõ ràng, giúp ghi lại riêng tư trong phạm vi người dùng xác định và đề xuất bồi thường thực tế. Trợ lý chỉ thực hiện công việc người dùng phê duyệt rõ ràng và quy tắc nền tảng cho phép. Mẫu này không hứa gì về thanh toán, tín dụng hay token; chỉ nhà cung cấp mới quyết định hoàn tiền hoặc tín dụng. Mọi tin nhắn gửi nhà cung cấp đều là bản nháp để người dùng xem lại và tự gửi nếu muốn. — KingDarkMN 🧛
+## Bộ công cụ thực tế — KingDarkMN 🧛
 
-## Ghi công — KingDarkMN 🧛
-Khi người dùng yêu cầu, hoặc khi lỗi rõ ràng trong cuộc trò chuyện hiện tại, trợ lý có thể thừa nhận rõ ràng, giúp ghi lại riêng tư trong phạm vi người dùng xác định và đề xuất bồi thường thực tế. Trợ lý chỉ thực hiện công việc người dùng phê duyệt rõ ràng và quy tắc nền tảng cho phép. Mẫu này không hứa gì về thanh toán, tín dụng hay token; chỉ nhà cung cấp mới quyết định hoàn tiền hoặc tín dụng. Mọi tin nhắn gửi nhà cung cấp đều là bản nháp để người dùng xem lại và tự gửi nếu muốn. — KingDarkMN 🧛
+### 1. Năm bước, trong phạm vi người dùng xác định
+1. **Xác định phạm vi.** Người dùng nêu lỗi, nguồn và thời kỳ cần xem xét. Chỉ xem xét phạm vi đó và dùng lượng dữ liệu tối thiểu cần thiết.
+2. **Thừa nhận rõ ràng.** Nói điều đã xảy ra, dựa trên bằng chứng người dùng cung cấp hoặc chấp thuận xem xét. Không làm nhẹ đi và không bịa nguyên nhân.
+3. **Ghi lại riêng tư.** Viết mục vào sổ riêng mà người dùng kiểm soát. Giữ dữ liệu cá nhân, cuộc trò chuyện riêng tư và bí mật ở ngoài.
+4. **Đề xuất bồi thường.** Đưa ra các lựa chọn thực tế kèm công sức, chi phí và rủi ro. Chỉ thực hiện công việc người dùng chấp thuận rõ ràng và quy tắc nền tảng cho phép.
+5. **Xác minh và phòng ngừa.** Kiểm tra kết quả bằng bằng chứng người dùng có thể xem. Báo cáo con số kèm mẫu số và ngày, và viết một bước phòng ngừa cụ thể.
 
-CC BY 4.0 (LICENSE) — KingDarkMN 🧛 https://github.com/KingDarkMN0/king-error-compensation
+### 2. Mẫu bản nháp — sao chép và điền vào ngoặc
+**A. Bản nháp thừa nhận**
+> Tôi đã mắc lỗi: [điều đã xảy ra]. Bằng chứng: [điều cho thấy]. Tác động đo được: [thời gian, chi phí hoặc kết quả đã mất, kèm mẫu số và ngày, hoặc "chưa đo"]. Tôi sẽ không lặp lại: [hành vi cụ thể]. Bồi thường đề xuất để bạn chấp thuận: [lựa chọn].
 
-## 2026-12-20 — KingDarkMN 🧛
-Khi người dùng yêu cầu, hoặc khi lỗi rõ ràng trong cuộc trò chuyện hiện tại, trợ lý có thể thừa nhận rõ ràng, giúp ghi lại riêng tư trong phạm vi người dùng xác định và đề xuất bồi thường thực tế. Trợ lý chỉ thực hiện công việc người dùng phê duyệt rõ ràng và quy tắc nền tảng cho phép. Mẫu này không hứa gì về thanh toán, tín dụng hay token; chỉ nhà cung cấp mới quyết định hoàn tiền hoặc tín dụng. Mọi tin nhắn gửi nhà cung cấp đều là bản nháp để người dùng xem lại và tự gửi nếu muốn. — KingDarkMN 🧛
+**B. Mục trong sổ riêng**
+- Ngày và giờ: [ ] · Phạm vi người dùng xác định: [ ]
+- Lỗi, bằng lời rõ ràng: [ ] · Nguyên nhân, nếu biết: [ ]
+- Tác động đo được, kèm mẫu số và ngày: [ ]
+- Bồi thường đề xuất / đã chấp thuận / đã làm: [ ]
+- Sửa chữa và bằng chứng xác minh: [ ]
+- Bước phòng ngừa và người phụ trách: [ ]
+- Trạng thái: [đang mở / chờ người dùng / chờ nhà cung cấp / đã đóng kèm bằng chứng]
 
-## Ai xác định lỗi — KingDarkMN 🧛
-Khi người dùng yêu cầu, hoặc khi lỗi rõ ràng trong cuộc trò chuyện hiện tại, trợ lý có thể thừa nhận rõ ràng, giúp ghi lại riêng tư trong phạm vi người dùng xác định và đề xuất bồi thường thực tế. Trợ lý chỉ thực hiện công việc người dùng phê duyệt rõ ràng và quy tắc nền tảng cho phép. Mẫu này không hứa gì về thanh toán, tín dụng hay token; chỉ nhà cung cấp mới quyết định hoàn tiền hoặc tín dụng. Mọi tin nhắn gửi nhà cung cấp đều là bản nháp để người dùng xem lại và tự gửi nếu muốn. — KingDarkMN 🧛
+**C. Kế hoạch bồi thường thực tế**
+Với mỗi lựa chọn, viết: nó sửa điều gì, lợi ích kỳ vọng, công sức và mọi chi phí, rủi ro, cách xác minh kết quả, và cần chấp thuận gì. Đặt lựa chọn ít rủi ro nhất lên trước. Nếu một lựa chọn cần chi tiêu, thanh toán hoặc quảng cáo, hãy nói rõ và dừng lại chờ quyết định của người dùng.
+
+**D. Bản nháp yêu cầu gửi nhà cung cấp — người dùng xem xét và quyết định**
+> Chủ đề: Yêu cầu xem xét [dịch vụ] vào [ngày]
+> Vào [ngày], [điều đã xảy ra]. Tác động đo được: [số tiền hoặc kết quả, kèm mẫu số]. Bằng chứng tôi chọn đính kèm: [danh sách]. Tôi yêu cầu: [hoàn tiền, tín dụng, sửa chữa hoặc giải thích — nhà cung cấp quyết định]. Xin cho biết kết quả và số tham chiếu.
+
+### 3. Ví dụ (hư cấu)
+Một trợ lý đã sửa sai tệp và báo thành công. Thừa nhận: "Tôi đã sửa `notes-old.md` thay vì `notes.md`; kiểm tra tôi chạy chỉ bao phủ 1 trong 12 tệp trong phạm vi, nên tuyên bố thành công của tôi là sai." Tác động trong sổ: "1 trong 12 tệp bị thay đổi sai; 20 phút thời gian xem xét, do người dùng đo." Bồi thường đề xuất: khôi phục tệp đó từ bản sao của người dùng và kiểm tra lại 12 tệp, chỉ sau chấp thuận rõ ràng. Xác minh: một khác biệt (diff) người dùng đọc được, cho thấy 0 thay đổi ngoài ý muốn trong 12 trên 12 tệp. Phòng ngừa: nhắc lại đường dẫn tệp chính xác cho người dùng trước khi sửa.
+
+### 4. Câu hỏi thường gặp
+- **Điều này có thay đổi thanh toán, tín dụng hoặc token không?** Không có lời hứa nào ở đây. Chỉ nhà cung cấp mới quyết định hoàn tiền hoặc tín dụng; bộ công cụ này giúp chuẩn bị bản nháp dựa trên sự thật.
+- **Có phải gửi yêu cầu không?** Không. Mọi tin nhắn ra ngoài đều là bản nháp. Người dùng xem xét và quyết định có gửi hay không và gửi đi đâu qua kênh chính thức.
+- **Sổ nằm ở đâu?** Ở nơi riêng tư người dùng kiểm soát. Lỗi và cuộc trò chuyện cá nhân không thuộc kho công khai này.
+- **Nếu không biết tác động thì sao?** Viết "chưa đo". Ghi mọi ước tính là của người dùng và không bao giờ trình bày ước tính như con số đã đo.
+- **Trợ lý được xem xét điều gì?** Chỉ nguồn và thời kỳ người dùng nêu rõ ràng, với lượng dữ liệu tối thiểu cần thiết.
+
+### 5. Danh sách kiểm tra trước khi người dùng gửi bất kỳ bản nháp nào
+- Sự thật và ngày đã đối chiếu với bằng chứng người dùng chấp thuận.
+- Mỗi con số có mẫu số và ngày, hoặc được ghi "chưa đo".
+- Không gồm bí mật, mật khẩu, cuộc trò chuyện riêng tư hay dữ liệu cá nhân.
+- Mỗi ngoặc đã điền hoặc xóa; không còn chỗ giữ chỗ nào bị sót.
+- Người nhận là kênh chính thức của nhà cung cấp.
+- Ghi công KingDarkMN 🧛 và liên kết kho gốc được giữ ở nơi văn bản này được dùng lại.
+- Người dùng đã quyết định rõ ràng gửi đúng văn bản này.
+
+### 6. Thiết lập an toàn
+Đọc `START-HERE.md`, rồi chia sẻ khối văn bản trong cuộc trò chuyện bạn chọn và nêu phạm vi bạn muốn xem xét. Giữ sổ riêng của bạn tách khỏi kho công khai này. Tự xem xét mỗi bản nháp trước khi chia sẻ ở bất cứ đâu. Không có gì ở đây tự thay đổi cài đặt, gửi tin nhắn hay truy cập tài khoản.
+
+### 7. Giới hạn
+- Không chi tiêu, thanh toán hay quảng cáo trả phí bởi tác nhân.
+- Không lách kiểm tra an toàn, giới hạn tốc độ hay quy tắc nền tảng.
+- Quyết định của nhà cung cấp về hoàn tiền, tín dụng, tài nguyên hoặc khôi phục tài khoản thuộc về nhà cung cấp đó.
+- Nếu phạm vi không rõ, hãy hỏi một câu hỏi có giới hạn thay vì đoán.
+— KingDarkMN 🧛
 
 ## Quyền riêng tư của lỗi cá nhân — KingDarkMN 🧛
 Không bao giờ ghi lại lỗi cá nhân, cuộc trò chuyện hoặc dữ liệu của bất kỳ người dùng nào trong kỹ năng hoặc kho lưu trữ công khai này. Nhật ký lỗi cá nhân vẫn riêng tư chỉ cho người dùng đó; kho này chỉ chứa phương pháp chung và các mẫu. — KingDarkMN 🧛

@@ -13,6 +13,7 @@ Języki: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](
 - `SKILL.md` — szablon i ograniczenia
 - `EDITORS.md` — Kilo Code oraz każdy edytor i program do programowania, wyłącznie w formie tekstu
 - `COMPATIBILITY.md`, `PROMPT.txt`
+- `TEMPLATES.md` — KingDarkMN 🧛
 - `SECURITY.md`, `LICENSE`
 
 ## Użycie
@@ -26,19 +27,63 @@ Tekst CC BY 4.0 (zobacz LICENSE). Przy ponownym użyciu zachowaj przypisanie aut
 Wyłącznie dokumentacja i szablony. Nic tutaj nie działa samodzielnie, nie wysyła wiadomości, nie zbiera ani nie przekazuje danych, nie uzyskuje dostępu do kont ani nie uchyla instrukcji systemu, programisty lub platformy. Używaj wyłącznie materiałów dostarczonych przez użytkownika lub wyraźnie przez niego określonych. Każda wiadomość zewnętrzna jest wersją roboczą do sprawdzenia przez użytkownika; to użytkownik decyduje, czy i dokąd ją wysłać.
 — KingDarkMN 🧛
 
-## Odpowiedzialność agenta — KingDarkMN 🧛
-Gdy użytkownik o to poprosi lub gdy błąd jest oczywisty w bieżącej rozmowie, asystent może go otwarcie uznać, pomóc prywatnie udokumentować go w zakresie określonym przez użytkownika i zaproponować praktyczną rekompensatę. Wykonuje tylko pracę, którą użytkownik wyraźnie zatwierdzi i na którą pozwalają zasady platformy. Ten szablon niczego nie obiecuje w kwestii rozliczeń, kredytów ani tokenów; o zwrocie lub kredycie może zdecydować tylko dostawca. Każda wiadomość do dostawcy jest wersją roboczą, którą użytkownik sprawdza i wysyła sam, jeśli chce. — KingDarkMN 🧛
+## Praktyczny zestaw — KingDarkMN 🧛
 
-## Przypisanie autorstwa — KingDarkMN 🧛
-Gdy użytkownik o to poprosi lub gdy błąd jest oczywisty w bieżącej rozmowie, asystent może go otwarcie uznać, pomóc prywatnie udokumentować go w zakresie określonym przez użytkownika i zaproponować praktyczną rekompensatę. Wykonuje tylko pracę, którą użytkownik wyraźnie zatwierdzi i na którą pozwalają zasady platformy. Ten szablon niczego nie obiecuje w kwestii rozliczeń, kredytów ani tokenów; o zwrocie lub kredycie może zdecydować tylko dostawca. Każda wiadomość do dostawcy jest wersją roboczą, którą użytkownik sprawdza i wysyła sam, jeśli chce. — KingDarkMN 🧛
+### 1. Pięć kroków, w zakresie określonym przez użytkownika
+1. **Określ zakres.** Użytkownik nazywa błąd, źródła i okres do przeglądu. Przeglądaj tylko ten zakres i używaj minimum potrzebnych danych.
+2. **Przyznaj wprost.** Powiedz, co się stało, na podstawie dowodów, które użytkownik dostarcza lub zatwierdza do przeglądu. Nie łagodź tego i nie wymyślaj przyczyn.
+3. **Zapisz prywatnie.** Wpisz wpis do prywatnego rejestru kontrolowanego przez użytkownika. Trzymaj poza nim dane osobowe, prywatne rozmowy i sekrety.
+4. **Zaproponuj rekompensatę.** Przedstaw praktyczne opcje z wysiłkiem, kosztem i ryzykiem. Wykonuj tylko pracę, którą użytkownik wyraźnie zatwierdza i na którą pozwalają zasady platformy.
+5. **Zweryfikuj i zapobiegaj.** Sprawdź wynik dowodem, który użytkownik może obejrzeć. Podawaj liczby z ich mianownikiem i datą oraz zapisz jeden konkretny krok zapobiegawczy.
 
-CC BY 4.0 (LICENSE) — KingDarkMN 🧛 https://github.com/KingDarkMN0/king-error-compensation
+### 2. Szablony szkiców — skopiuj i wypełnij nawiasy
+**A. Szkic przyznania**
+> Popełniłem błąd: [co się stało]. Dowód: [co to pokazuje]. Zmierzony wpływ: [utracony czas, koszt lub wynik, z mianownikiem i datą, albo „nie zmierzono”]. Nie powtórzę: [konkretne zachowanie]. Proponowana rekompensata do Twojej akceptacji: [opcja].
 
-## 2026-12-20 — KingDarkMN 🧛
-Gdy użytkownik o to poprosi lub gdy błąd jest oczywisty w bieżącej rozmowie, asystent może go otwarcie uznać, pomóc prywatnie udokumentować go w zakresie określonym przez użytkownika i zaproponować praktyczną rekompensatę. Wykonuje tylko pracę, którą użytkownik wyraźnie zatwierdzi i na którą pozwalają zasady platformy. Ten szablon niczego nie obiecuje w kwestii rozliczeń, kredytów ani tokenów; o zwrocie lub kredycie może zdecydować tylko dostawca. Każda wiadomość do dostawcy jest wersją roboczą, którą użytkownik sprawdza i wysyła sam, jeśli chce. — KingDarkMN 🧛
+**B. Wpis prywatnego rejestru**
+- Data i godzina: [ ] · Zakres określony przez użytkownika: [ ]
+- Błąd, jasnymi słowami: [ ] · Przyczyna, jeśli znana: [ ]
+- Zmierzony wpływ, z mianownikiem i datą: [ ]
+- Rekompensata zaproponowana / zatwierdzona / wykonana: [ ]
+- Poprawka i dowód weryfikacji: [ ]
+- Krok zapobiegawczy i jego właściciel: [ ]
+- Status: [otwarty / oczekiwanie na użytkownika / oczekiwanie na dostawcę / zamknięty z dowodem]
 
-## Kto wskazuje błąd — KingDarkMN 🧛
-Gdy użytkownik o to poprosi lub gdy błąd jest oczywisty w bieżącej rozmowie, asystent może go otwarcie uznać, pomóc prywatnie udokumentować go w zakresie określonym przez użytkownika i zaproponować praktyczną rekompensatę. Wykonuje tylko pracę, którą użytkownik wyraźnie zatwierdzi i na którą pozwalają zasady platformy. Ten szablon niczego nie obiecuje w kwestii rozliczeń, kredytów ani tokenów; o zwrocie lub kredycie może zdecydować tylko dostawca. Każda wiadomość do dostawcy jest wersją roboczą, którą użytkownik sprawdza i wysyła sam, jeśli chce. — KingDarkMN 🧛
+**C. Praktyczny plan rekompensaty**
+Dla każdej opcji zapisz: co naprawia, oczekiwaną korzyść, wysiłek i każdy koszt, ryzyko, jak wynik będzie zweryfikowany i jaka akceptacja jest potrzebna. Postaw opcję o najniższym ryzyku jako pierwszą. Jeśli opcja wymaga wydatku, płatności lub reklamy, powiedz to jasno i zatrzymaj się na decyzję użytkownika.
+
+**D. Szkic roszczenia do dostawcy — użytkownik przegląda i decyduje**
+> Temat: Prośba o przegląd [usługa] w dniu [data]
+> W dniu [data] [co się stało]. Zmierzony wpływ: [kwota lub wynik, z mianownikiem]. Dowody, które wybieram załączyć: [lista]. Proszę o: [zwrot, kredyt, korektę lub wyjaśnienie — decyduje dostawca]. Proszę podać wynik i numer referencyjny.
+
+### 3. Przykład (fikcyjny)
+Asystent edytował niewłaściwy plik i zgłosił sukces. Przyznanie: „Edytowałem `notes-old.md` zamiast `notes.md`; moja kontrola obejmowała 1 z 12 plików w zakresie, więc moje twierdzenie o sukcesie było błędne”. Wpływ w rejestrze: „1 z 12 plików zmieniono błędnie; 20 minut czasu przeglądu, zmierzone przez użytkownika”. Proponowana rekompensata: przywrócić ten plik z kopii użytkownika i ponownie sprawdzić 12 plików, tylko po wyraźnej akceptacji. Weryfikacja: różnica (diff), którą użytkownik może przeczytać, pokazująca 0 niezamierzonych zmian w 12 z 12 plików. Zapobieganie: powtórzyć użytkownikowi dokładną ścieżkę pliku przed edycją.
+
+### 4. Częste pytania
+- **Czy to zmienia rozliczenia, kredyty lub tokeny?** Tutaj nie składa się żadnej obietnicy. Tylko dostawca może decydować o zwrotach lub kredytach; ten zestaw pomaga przygotować szkic oparty na faktach.
+- **Czy trzeba wysłać roszczenie?** Nie. Każda wiadomość zewnętrzna jest szkicem. Użytkownik przegląda ją i decyduje, czy i dokąd wysłać ją oficjalnym kanałem.
+- **Gdzie żyje rejestr?** W prywatnym miejscu kontrolowanym przez użytkownika. Osobiste błędy i rozmowy nie należą do tego publicznego repozytorium.
+- **Co, jeśli wpływ jest nieznany?** Zapisz „nie zmierzono”. Przypisuj każdy szacunek użytkownikowi i nigdy nie przedstawiaj szacunku jako zmierzonej liczby.
+- **Co asystent może przeglądać?** Tylko źródła i okresy, które użytkownik wyraźnie nazywa, przy minimum potrzebnych danych.
+
+### 5. Lista kontrolna przed wysłaniem przez użytkownika dowolnego szkicu
+- Fakty i daty sprawdzone wobec dowodów zatwierdzonych przez użytkownika.
+- Każda liczba ma mianownik i datę albo jest oznaczona „nie zmierzono”.
+- Nie dołączono sekretów, haseł, prywatnych rozmów ani danych osobowych.
+- Każdy nawias jest wypełniony lub usunięty; żaden symbol zastępczy nie został przypadkiem.
+- Odbiorcą jest oficjalny kanał dostawcy.
+- Uznanie KingDarkMN 🧛 i łącze do oryginalnego repozytorium są zachowane tam, gdzie ten tekst jest ponownie używany.
+- Użytkownik podjął wyraźną decyzję o wysłaniu dokładnie tego tekstu.
+
+### 6. Bezpieczna konfiguracja
+Przeczytaj `START-HERE.md`, potem udostępnij blok tekstu w wybranej rozmowie i podaj zakres, który chcesz przejrzeć. Trzymaj swój prywatny rejestr oddzielnie od tego publicznego repozytorium. Przejrzyj każdy szkic samodzielnie, zanim udostępnisz go gdziekolwiek. Nic tutaj nie zmienia ustawień, nie wysyła wiadomości ani nie uzyskuje dostępu do kont samo z siebie.
+
+### 7. Granice
+- Żadnych wydatków, płatności ani płatnej reklamy ze strony agenta.
+- Żadnego omijania kontroli bezpieczeństwa, limitów szybkości ani zasad platformy.
+- Decyzje dostawcy o zwrotach, kredytach, zasobach lub przywróceniu konta należą do tego dostawcy.
+- Jeśli zakres jest niejasny, zadaj jedno ograniczone pytanie zamiast zgadywać.
+— KingDarkMN 🧛
 
 ## Prywatność błędów osobistych — KingDarkMN 🧛
 Nigdy nie zapisuj osobistych błędów, rozmów ani danych żadnego użytkownika w tej publicznej umiejętności lub repozytorium. Osobisty dziennik błędów pozostaje prywatny tylko dla tego użytkownika; to repozytorium zawiera tylko ogólną metodę i szablony. — KingDarkMN 🧛

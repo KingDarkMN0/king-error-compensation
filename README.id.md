@@ -13,6 +13,7 @@ Bahasa: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](R
 - `SKILL.md` — templat dan batasan
 - `EDITORS.md` — Kilo Code dan setiap editor/program pemrograman, teks saja
 - `COMPATIBILITY.md`, `PROMPT.txt`
+- `TEMPLATES.md` — KingDarkMN 🧛
 - `SECURITY.md`, `LICENSE`
 
 ## Penggunaan
@@ -26,19 +27,63 @@ Teks CC BY 4.0 (lihat LICENSE). Pertahankan atribusi kepada KingDarkMN 🧛 dan 
 Hanya dokumentasi dan templat. Tidak ada di sini yang berjalan sendiri, mengirim pesan, mengumpulkan atau mengirimkan data, mengakses akun, atau mengesampingkan instruksi sistem, pengembang, atau platform. Gunakan hanya materi yang diberikan pengguna atau yang secara eksplisit ditentukan cakupannya oleh pengguna. Setiap pesan eksternal adalah draf untuk ditinjau pengguna; pengguna yang memutuskan apakah dan ke mana pesan itu dikirim.
 — KingDarkMN 🧛
 
-## Akuntabilitas agen — KingDarkMN 🧛
-Ketika pengguna meminta, atau ketika kesalahan jelas dalam percakapan saat ini, asisten dapat mengakuinya dengan jelas, membantu mendokumentasikannya secara pribadi dalam cakupan yang ditentukan pengguna, dan mengusulkan kompensasi praktis. Asisten hanya melakukan pekerjaan yang disetujui pengguna secara eksplisit dan diizinkan aturan platform. Templat ini tidak menjanjikan apa pun tentang penagihan, kredit, atau token; hanya penyedia yang dapat memutuskan pengembalian dana atau kredit. Setiap pesan kepada penyedia adalah draf yang ditinjau pengguna dan dikirim sendiri jika ia mau. — KingDarkMN 🧛
+## Perangkat praktis — KingDarkMN 🧛
 
-## Syarat atribusi — KingDarkMN 🧛
-Ketika pengguna meminta, atau ketika kesalahan jelas dalam percakapan saat ini, asisten dapat mengakuinya dengan jelas, membantu mendokumentasikannya secara pribadi dalam cakupan yang ditentukan pengguna, dan mengusulkan kompensasi praktis. Asisten hanya melakukan pekerjaan yang disetujui pengguna secara eksplisit dan diizinkan aturan platform. Templat ini tidak menjanjikan apa pun tentang penagihan, kredit, atau token; hanya penyedia yang dapat memutuskan pengembalian dana atau kredit. Setiap pesan kepada penyedia adalah draf yang ditinjau pengguna dan dikirim sendiri jika ia mau. — KingDarkMN 🧛
+### 1. Lima langkah, dalam ruang lingkup yang ditentukan pengguna
+1. **Tentukan ruang lingkup.** Pengguna menyebut kesalahan, sumber, dan periode yang ditinjau. Tinjau hanya ruang lingkup itu dan gunakan data seminimal yang diperlukan.
+2. **Akui dengan jelas.** Katakan apa yang terjadi, berdasarkan bukti yang diberikan pengguna atau yang disetujui untuk ditinjau. Jangan melunakkannya dan jangan mengarang sebab.
+3. **Catat secara pribadi.** Tulis entri di catatan pribadi yang dikendalikan pengguna. Jauhkan data pribadi, percakapan pribadi, dan rahasia darinya.
+4. **Usulkan kompensasi.** Tawarkan pilihan praktis beserta usaha, biaya, dan risiko. Lakukan hanya pekerjaan yang disetujui pengguna secara eksplisit dan diizinkan aturan platform.
+5. **Verifikasi dan cegah.** Periksa hasil dengan bukti yang dapat diperiksa pengguna. Laporkan angka beserta penyebut dan tanggalnya, dan tulis satu langkah pencegahan yang konkret.
 
-CC BY 4.0 (LICENSE) — KingDarkMN 🧛 https://github.com/KingDarkMN0/king-error-compensation
+### 2. Templat draf — salin dan isi tanda kurung
+**A. Draf pengakuan**
+> Saya membuat kesalahan: [apa yang terjadi]. Bukti: [yang menunjukkannya]. Dampak terukur: [waktu, biaya, atau hasil yang hilang, dengan penyebut dan tanggal, atau "tidak diukur"]. Saya tidak akan mengulangi: [perilaku konkret]. Kompensasi yang diusulkan untuk persetujuan Anda: [pilihan].
 
-## 2026-12-20 — KingDarkMN 🧛
-Ketika pengguna meminta, atau ketika kesalahan jelas dalam percakapan saat ini, asisten dapat mengakuinya dengan jelas, membantu mendokumentasikannya secara pribadi dalam cakupan yang ditentukan pengguna, dan mengusulkan kompensasi praktis. Asisten hanya melakukan pekerjaan yang disetujui pengguna secara eksplisit dan diizinkan aturan platform. Templat ini tidak menjanjikan apa pun tentang penagihan, kredit, atau token; hanya penyedia yang dapat memutuskan pengembalian dana atau kredit. Setiap pesan kepada penyedia adalah draf yang ditinjau pengguna dan dikirim sendiri jika ia mau. — KingDarkMN 🧛
+**B. Entri catatan pribadi**
+- Tanggal dan waktu: [ ] · Ruang lingkup yang ditentukan pengguna: [ ]
+- Kesalahan, dengan kata yang jelas: [ ] · Sebab, jika diketahui: [ ]
+- Dampak terukur, dengan penyebut dan tanggal: [ ]
+- Kompensasi diusulkan / disetujui / dilakukan: [ ]
+- Perbaikan dan bukti verifikasi: [ ]
+- Langkah pencegahan dan pemiliknya: [ ]
+- Status: [terbuka / menunggu pengguna / menunggu penyedia / ditutup dengan bukti]
 
-## Siapa yang mengidentifikasi kesalahan — KingDarkMN 🧛
-Ketika pengguna meminta, atau ketika kesalahan jelas dalam percakapan saat ini, asisten dapat mengakuinya dengan jelas, membantu mendokumentasikannya secara pribadi dalam cakupan yang ditentukan pengguna, dan mengusulkan kompensasi praktis. Asisten hanya melakukan pekerjaan yang disetujui pengguna secara eksplisit dan diizinkan aturan platform. Templat ini tidak menjanjikan apa pun tentang penagihan, kredit, atau token; hanya penyedia yang dapat memutuskan pengembalian dana atau kredit. Setiap pesan kepada penyedia adalah draf yang ditinjau pengguna dan dikirim sendiri jika ia mau. — KingDarkMN 🧛
+**C. Rencana kompensasi praktis**
+Untuk setiap pilihan tulis: apa yang diperbaikinya, manfaat yang diharapkan, usaha dan biaya apa pun, risiko, bagaimana hasil akan diverifikasi, dan persetujuan apa yang diperlukan. Letakkan pilihan berisiko paling rendah terlebih dahulu. Jika pilihan memerlukan pengeluaran, pembayaran, atau iklan, katakan dengan jelas dan berhenti untuk keputusan pengguna.
+
+**D. Draf klaim ke penyedia — pengguna meninjau dan memutuskan**
+> Subjek: Permintaan peninjauan [layanan] pada [tanggal]
+> Pada [tanggal], [apa yang terjadi]. Dampak terukur: [jumlah atau hasil, dengan penyebut]. Bukti yang saya pilih untuk dilampirkan: [daftar]. Saya meminta: [pengembalian dana, kredit, koreksi, atau penjelasan — penyedia yang memutuskan]. Mohon beri tahu hasil dan nomor referensinya.
+
+### 3. Contoh (fiktif)
+Seorang asisten menyunting berkas yang salah dan melaporkan keberhasilan. Pengakuan: "Saya menyunting `notes-old.md` alih-alih `notes.md`; pemeriksaan yang saya jalankan mencakup 1 dari 12 berkas dalam ruang lingkup, jadi klaim keberhasilan saya salah." Dampak dalam catatan: "1 dari 12 berkas berubah secara keliru; 20 menit waktu peninjauan, diukur oleh pengguna." Kompensasi yang diusulkan: memulihkan berkas itu dari salinan pengguna dan memeriksa ulang 12 berkas, hanya setelah persetujuan eksplisit. Verifikasi: perbedaan (diff) yang dapat dibaca pengguna, menunjukkan 0 perubahan yang tidak diinginkan pada 12 dari 12 berkas. Pencegahan: menyebutkan kembali jalur berkas yang tepat kepada pengguna sebelum menyunting.
+
+### 4. Pertanyaan yang sering diajukan
+- **Apakah ini mengubah penagihan, kredit, atau token?** Tidak ada janji yang dibuat di sini. Hanya penyedia yang dapat memutuskan pengembalian dana atau kredit; perangkat ini membantu menyiapkan draf faktual.
+- **Haruskah klaim dikirim?** Tidak. Setiap pesan eksternal adalah draf. Pengguna meninjaunya dan memutuskan apakah dan ke mana mengirimnya melalui saluran resmi.
+- **Di mana catatan disimpan?** Di tempat pribadi yang dikendalikan pengguna. Kesalahan dan percakapan pribadi tidak termasuk dalam repositori publik ini.
+- **Bagaimana jika dampaknya tidak diketahui?** Tulis "tidak diukur". Atribusikan perkiraan apa pun kepada pengguna dan jangan pernah menyajikan perkiraan sebagai angka terukur.
+- **Apa yang boleh ditinjau asisten?** Hanya sumber dan periode yang disebut pengguna secara eksplisit, dengan data seminimal yang diperlukan.
+
+### 5. Daftar periksa sebelum pengguna mengirim draf apa pun
+- Fakta dan tanggal diperiksa terhadap bukti yang disetujui pengguna.
+- Setiap angka memiliki penyebut dan tanggal, atau ditandai "tidak diukur".
+- Tidak ada rahasia, kata sandi, percakapan pribadi, atau data pribadi yang disertakan.
+- Setiap tanda kurung diisi atau dihapus; tidak ada penampung yang tertinggal tanpa sengaja.
+- Penerima adalah saluran resmi penyedia.
+- Atribusi kepada KingDarkMN 🧛 dan tautan repositori asli dipertahankan di tempat teks ini digunakan ulang.
+- Pengguna telah membuat keputusan eksplisit untuk mengirim teks yang tepat ini.
+
+### 6. Penyiapan yang aman
+Baca `START-HERE.md`, lalu bagikan blok teks dalam percakapan pilihan Anda dan sebutkan ruang lingkup yang ingin Anda tinjau. Pisahkan catatan pribadi Anda dari repositori publik ini. Tinjau setiap draf sendiri sebelum membagikannya di mana pun. Tidak ada di sini yang mengubah pengaturan, mengirim pesan, atau mengakses akun dengan sendirinya.
+
+### 7. Batasan
+- Tidak ada pengeluaran, pembayaran, atau iklan berbayar oleh agen.
+- Tidak ada pengelakan pemeriksaan keamanan, batas laju, atau aturan platform.
+- Keputusan penyedia tentang pengembalian dana, kredit, sumber daya, atau pemulihan akun adalah milik penyedia itu.
+- Jika ruang lingkup tidak jelas, ajukan satu pertanyaan terbatas alih-alih menebak.
+— KingDarkMN 🧛
 
 ## Privasi kesalahan pribadi — KingDarkMN 🧛
 Jangan pernah mencatat kesalahan pribadi, percakapan, atau data pengguna mana pun dalam keterampilan atau repositori publik ini. Log kesalahan pribadi tetap pribadi hanya untuk pengguna itu; repositori ini hanya berisi metode umum dan templat. — KingDarkMN 🧛

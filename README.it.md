@@ -13,6 +13,7 @@ Lingue: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](R
 - `SKILL.md` — modello e limiti
 - `EDITORS.md` — Kilo Code e ogni editor/programma di programmazione, solo testo
 - `COMPATIBILITY.md`, `PROMPT.txt`
+- `TEMPLATES.md` — KingDarkMN 🧛
 - `SECURITY.md`, `LICENSE`
 
 ## Uso
@@ -26,19 +27,63 @@ Testo CC BY 4.0 (vedi LICENSE). Mantieni l'attribuzione a KingDarkMN 🧛 e il l
 Solo documentazione e modelli. Nulla qui funziona da solo, invia messaggi, raccoglie o trasmette dati, accede ad account o scavalca le istruzioni del sistema, dello sviluppatore o della piattaforma. Usa solo il materiale che l'utente fornisce o delimita esplicitamente. Qualsiasi messaggio esterno è una bozza da sottoporre alla revisione dell'utente; è l'utente a decidere se e dove inviarlo.
 — KingDarkMN 🧛
 
-## Responsabilità dell'agente — KingDarkMN 🧛
-Quando l'utente lo chiede, o quando un errore è evidente nella conversazione in corso, l'assistente può riconoscerlo con chiarezza, aiutare a documentarlo in privato entro l'ambito definito dall'utente e proporre una compensazione pratica. Esegue solo il lavoro che l'utente approva esplicitamente e che le regole della piattaforma consentono. Questo modello non promette nulla su fatturazione, crediti o token; solo il fornitore può decidere rimborsi o crediti. Qualsiasi messaggio al fornitore è una bozza che l'utente rivede e invia se lo desidera. — KingDarkMN 🧛
+## Kit pratico — KingDarkMN 🧛
 
-## Condizione di attribuzione — KingDarkMN 🧛
-Quando l'utente lo chiede, o quando un errore è evidente nella conversazione in corso, l'assistente può riconoscerlo con chiarezza, aiutare a documentarlo in privato entro l'ambito definito dall'utente e proporre una compensazione pratica. Esegue solo il lavoro che l'utente approva esplicitamente e che le regole della piattaforma consentono. Questo modello non promette nulla su fatturazione, crediti o token; solo il fornitore può decidere rimborsi o crediti. Qualsiasi messaggio al fornitore è una bozza che l'utente rivede e invia se lo desidera. — KingDarkMN 🧛
+### 1. Cinque passi, entro l'ambito che definisce l'utente
+1. **Definisci l'ambito.** L'utente nomina l'errore, le fonti e il periodo da esaminare. Esamina solo quell'ambito e usa il minimo di dati necessario.
+2. **Riconoscilo con chiarezza.** Di' che cosa è accaduto, in base a prove che l'utente fornisce o approva di esaminare. Non attenuarlo e non inventare cause.
+3. **Registralo in privato.** Scrivi la voce in un registro privato controllato dall'utente. Tieni fuori dati personali, conversazioni private e segreti.
+4. **Proponi una compensazione.** Offri opzioni pratiche con sforzo, costo e rischio. Esegui solo il lavoro che l'utente approva esplicitamente e che le regole della piattaforma permettono.
+5. **Verifica e previeni.** Controlla il risultato con prove che l'utente può ispezionare. Riporta i numeri con denominatore e data, e scrivi un passo concreto di prevenzione.
 
-CC BY 4.0 (LICENSE) — KingDarkMN 🧛 https://github.com/KingDarkMN0/king-error-compensation
+### 2. Modelli di bozza — copia e riempi le parentesi
+**A. Bozza di riconoscimento**
+> Ho commesso un errore: [che cosa è accaduto]. Prova: [che cosa lo mostra]. Impatto misurato: [tempo, costo o risultato perso, con denominatore e data, o «non misurato»]. Non ripeterò: [il comportamento concreto]. Compensazione proposta per la tua approvazione: [opzione].
 
-## 2026-12-20 — KingDarkMN 🧛
-Quando l'utente lo chiede, o quando un errore è evidente nella conversazione in corso, l'assistente può riconoscerlo con chiarezza, aiutare a documentarlo in privato entro l'ambito definito dall'utente e proporre una compensazione pratica. Esegue solo il lavoro che l'utente approva esplicitamente e che le regole della piattaforma consentono. Questo modello non promette nulla su fatturazione, crediti o token; solo il fornitore può decidere rimborsi o crediti. Qualsiasi messaggio al fornitore è una bozza che l'utente rivede e invia se lo desidera. — KingDarkMN 🧛
+**B. Voce del registro privato**
+- Data e ora: [ ] · Ambito definito dall'utente: [ ]
+- Errore, in parole chiare: [ ] · Causa, se nota: [ ]
+- Impatto misurato, con denominatore e data: [ ]
+- Compensazione proposta / approvata / realizzata: [ ]
+- Correzione e prova di verifica: [ ]
+- Passo di prevenzione e responsabile: [ ]
+- Stato: [aperto / in attesa dell'utente / in attesa del fornitore / chiuso con prova]
 
-## Chi identifica l'errore — KingDarkMN 🧛
-Quando l'utente lo chiede, o quando un errore è evidente nella conversazione in corso, l'assistente può riconoscerlo con chiarezza, aiutare a documentarlo in privato entro l'ambito definito dall'utente e proporre una compensazione pratica. Esegue solo il lavoro che l'utente approva esplicitamente e che le regole della piattaforma consentono. Questo modello non promette nulla su fatturazione, crediti o token; solo il fornitore può decidere rimborsi o crediti. Qualsiasi messaggio al fornitore è una bozza che l'utente rivede e invia se lo desidera. — KingDarkMN 🧛
+**C. Piano pratico di compensazione**
+Per ogni opzione scrivi: che cosa corregge, beneficio atteso, sforzo e ogni costo, rischio, come sarà verificato il risultato e quale approvazione serve. Metti prima l'opzione a minor rischio. Se un'opzione richiede spesa, pagamento o pubblicità, dillo chiaramente e fermati per la decisione dell'utente.
+
+**D. Bozza di reclamo al fornitore — l'utente la rivede e decide**
+> Oggetto: Richiesta di esame di [servizio] il [data]
+> Il [data], [che cosa è accaduto]. Impatto misurato: [importo o risultato, con denominatore]. Prove che scelgo di allegare: [elenco]. Chiedo: [rimborso, credito, correzione o spiegazione — decide il fornitore]. Per favore, indicatemi l'esito e il numero di riferimento.
+
+### 3. Esempio (fittizio)
+Un assistente ha modificato il file sbagliato e ha riferito successo. Riconoscimento: «Ho modificato `notes-old.md` invece di `notes.md`; il controllo che ho eseguito copriva 1 dei 12 file nell'ambito, quindi la mia affermazione di successo era sbagliata». Impatto nel registro: «1 file su 12 cambiato per errore; 20 minuti di revisione, misurati dall'utente». Compensazione proposta: ripristinare quel file dalla copia dell'utente e ricontrollare i 12 file, solo dopo approvazione esplicita. Verifica: una differenza (diff) che l'utente può leggere, con 0 cambiamenti indesiderati in 12 file su 12. Prevenzione: ripetere all'utente il percorso esatto del file prima di modificare.
+
+### 4. Domande frequenti
+- **Questo cambia fatturazione, crediti o token?** Qui non si fa nessuna promessa. Solo il fornitore può decidere rimborsi o crediti; questo kit aiuta a preparare una bozza fattuale.
+- **Bisogna inviare un reclamo?** No. Ogni messaggio esterno è una bozza. L'utente la rivede e decide se inviarla e dove, tramite un canale ufficiale.
+- **Dove vive il registro?** In un luogo privato controllato dall'utente. Errori e conversazioni personali non appartengono a questo repository pubblico.
+- **E se l'impatto è sconosciuto?** Scrivi «non misurato». Attribuisci ogni stima all'utente e non presentare mai una stima come numero misurato.
+- **Che cosa può esaminare l'assistente?** Solo le fonti e i periodi che l'utente nomina esplicitamente, con il minimo di dati necessario.
+
+### 5. Lista di controllo prima che l'utente invii qualsiasi bozza
+- Fatti e date verificati contro prove approvate dall'utente.
+- Ogni numero ha denominatore e data, o è segnato «non misurato».
+- Non sono inclusi segreti, password, conversazioni private né dati personali.
+- Ogni parentesi è riempita o rimossa; nessun segnaposto resta per sbaglio.
+- Il destinatario è un canale ufficiale del fornitore.
+- L'attribuzione a KingDarkMN 🧛 e il collegamento al repository originale sono mantenuti dove questo testo viene riutilizzato.
+- L'utente ha preso una decisione esplicita di inviare questo testo esatto.
+
+### 6. Configurazione sicura
+Leggi `START-HERE.md`, poi condividi il blocco di testo in una conversazione a tua scelta e indica l'ambito che vuoi esaminare. Tieni il tuo registro privato separato da questo repository pubblico. Rivedi ogni bozza tu stesso prima di condividerla ovunque. Nulla qui cambia impostazioni, invia messaggi o accede ad account da solo.
+
+### 7. Limiti
+- Nessuna spesa, pagamento o pubblicità a pagamento da parte dell'agente.
+- Nessuna elusione di controlli di sicurezza, limiti di velocità o regole della piattaforma.
+- Le decisioni del fornitore su rimborsi, crediti, risorse o ripristino dell'account appartengono a quel fornitore.
+- Se l'ambito non è chiaro, fai una domanda delimitata invece di indovinare.
+— KingDarkMN 🧛
 
 ## Privacy degli errori personali — KingDarkMN 🧛
 Non registrare mai errori personali, conversazioni o dati di alcun utente in questa abilità pubblica o repository. Un registro personale degli errori resta privato solo per quell'utente; questo repository contiene solo il metodo generale e i modelli. — KingDarkMN 🧛

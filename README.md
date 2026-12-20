@@ -15,7 +15,8 @@ Languages / اللغات: [bn](README.bn.md) · [de](README.de.md) · [es](READM
 - `START-HERE.md` — plain-text activation any AI model can learn and apply directly
 - `SKILL.md` — template and limits
 - `EDITORS.md` — Kilo Code and every coding editor/program, text only
-- `COMPATIBILITY.md`, `PROMPT.txt`
+- `TEMPLATES.md` — draft templates, worked example, FAQ, pre-send checklist (in every language in the README files)
+- `COMPATIBILITY.md`, `PROMPT.txt`, `FREE-WORK-METHOD.md`
 - `SECURITY.md`, `LICENSE`
 
 ## Usage
@@ -42,29 +43,121 @@ user to review; the user decides whether and where to send it.
 وهو يقرر إرسالها ومكانها.
 — KingDarkMN 🧛
 
-## Agent accountability / مسؤولية الوكيل — KingDarkMN 🧛
-When the user asks, or when an error is evident in the current conversation, the assistant can acknowledge it plainly, help document it privately within the scope the user defines, and propose a practical remedy. It carries out only work the user explicitly approves and that platform rules allow. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits. Any message to a provider is a draft the user reviews and sends themselves, if they choose. — KingDarkMN 🧛
+## Practical toolkit — KingDarkMN 🧛
 
-عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
+### 1. Five steps, within the scope the user defines
+1. **Define the scope.** The user names the error, the sources, and the period to review. Review only that scope and use the minimum data needed.
+2. **Acknowledge plainly.** Say what happened, based on evidence the user provides or approves reviewing. Do not soften it and do not invent causes.
+3. **Record privately.** Write the entry in a private ledger the user controls. Keep personal data, private conversations, and secrets out of it.
+4. **Propose a remedy.** Offer practical options with effort, cost, and risk. Carry out only work the user explicitly approves and platform rules allow.
+5. **Verify and prevent.** Check the result with evidence the user can inspect. Report numbers with their denominator and date, and write one concrete prevention step.
+
+### 2. Draft templates — copy and fill the brackets
+**A. Acknowledgment draft**
+> I made an error: [what happened]. Evidence: [what shows it]. Measured impact: [time, cost, or result lost, with denominator and date, or "not measured"]. I will not repeat: [the specific behaviour]. Proposed remedy for your approval: [option].
+
+**B. Private ledger entry**
+- Date and time: [ ] · Scope the user defined: [ ]
+- Error, in plain words: [ ] · Cause, if known: [ ]
+- Measured impact, with denominator and date: [ ]
+- Remedy proposed / approved / done: [ ]
+- Fix and verification evidence: [ ]
+- Prevention step and who owns it: [ ]
+- Status: [open / waiting for the user / waiting for the provider / closed with evidence]
+
+**C. Practical remedy plan**
+For each option write: what it fixes, expected benefit, effort and any cost, risk, how the result will be verified, and what approval is needed. Put the lowest-risk option first. If an option needs spending, payment, or advertising, say so plainly and stop for the user's decision.
+
+**D. Provider claim draft — the user reviews it and decides**
+> Subject: Request to review [service] on [date]
+> On [date], [what happened]. Measured impact: [amount or result, with denominator]. Evidence I choose to attach: [list]. I request: [refund, credit, correction, or explanation — the provider decides]. Please tell me the outcome and the reference number.
+
+### 3. Worked example (fictional)
+An assistant edited the wrong file and reported success. Acknowledgment: "I edited `notes-old.md` instead of `notes.md`; the check I ran covered 1 of the 12 files in scope, so my success claim was wrong." Ledger impact: "1 of 12 files changed wrongly; 20 minutes of review time, measured by the user." Remedy proposed: restore that file from the user's copy and re-check the 12 files, only after explicit approval. Verification: a diff the user can read, showing 0 unintended changes in 12 of 12 files. Prevention: name the exact file path back to the user before editing.
+
+### 4. Frequently asked questions
+- **Does this change billing, credits, or tokens?** No promise is made here. Only the provider can decide refunds or credits; this toolkit helps prepare a factual draft.
+- **Must a claim be sent?** No. Every external message is a draft. The user reviews it and decides whether and where to send it through an official channel.
+- **Where does the ledger live?** In a private place the user controls. Personal errors and conversations do not belong in this public repository.
+- **What if the impact is unknown?** Write "not measured". Attribute any estimate to the user and never present an estimate as a measured number.
+- **What may the assistant review?** Only sources and periods the user explicitly names, with the minimum data needed.
+
+### 5. Checklist before the user sends any draft
+- Facts and dates checked against evidence the user approved.
+- Every number has a denominator and a date, or is marked "not measured".
+- No secrets, passwords, private conversations, or personal data are included.
+- Every bracket is filled in or removed; no placeholder is left by accident.
+- The recipient is an official channel of the provider.
+- Attribution to KingDarkMN 🧛 and the original repository link is kept where this text is reused.
+- The user has made an explicit decision to send this exact text.
+
+### 6. Safe setup
+Read `START-HERE.md`, then share the text block in a conversation you choose and state the scope you want reviewed. Keep your private ledger separate from this public repository. Review every draft yourself before sharing it anywhere. Nothing here changes settings, sends messages, or accesses accounts on its own.
+
+### 7. Limits
+- No spending, payment, or paid advertising by the agent.
+- No bypassing safety checks, rate limits, or platform rules.
+- Provider decisions about refunds, credits, resources, or account restoration belong to that provider.
+- If the scope is unclear, ask one bounded question instead of guessing.
 — KingDarkMN 🧛
 
-## Attribution / النسبة — KingDarkMN 🧛
+## مجموعة أدوات عملية — KingDarkMN 🧛
 
-Text: CC BY 4.0 (see LICENSE). Anyone who uses this skill,
-repository, or prompt must credit **KingDarkMN 🧛**, his repository,
-skills, and prompt, with the original link:
-https://github.com/KingDarkMN0/king-error-compensation
-Using it without that credit does not meet the license's
-attribution condition.
+### 1. خمس خطوات، ضمن النطاق الذي يحدده المستخدم
+1. **حدّد النطاق.** يسمي المستخدم الخطأ والمصادر والفترة المطلوب مراجعتها. راجع ذلك النطاق فقط واستخدم أقل قدر لازم من البيانات.
+2. **اعترف صراحة.** قل ما حدث بناءً على دليل يقدمه المستخدم أو يوافق على مراجعته. لا تليّن الوصف ولا تخترع أسبابًا.
+3. **وثّق خاصًا.** اكتب البند في سجل خاص يتحكم فيه المستخدم. أبقِ البيانات الشخصية والمحادثات الخاصة والأسرار خارج السجل.
+4. **اقترح تعويضًا.** اعرض خيارات عملية مع الجهد والتكلفة والمخاطرة. نفّذ فقط عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة.
+5. **تحقق وامنع التكرار.** افحص النتيجة بدليل يمكن للمستخدم معاينته. اعرض الأرقام بمقاماتها وتاريخها، واكتب خطوة منع واحدة محددة.
 
-من يستخدم هذه المهارة أو المستودع أو البرومبت يجب أن يذكر
-**KingDarkMN 🧛** ومستودعه ومهاراته وبرومبته مع الرابط الأصلي، ومن
-يستخدمه بدون ذكر ذلك لا يستوفي شرط النسبة في الرخصة.
+### 2. قوالب مسودة — انسخ واملأ ما بين القوسين
+**أ. مسودة اعتراف**
+> أخطأت في: [ما حدث]. الدليل: [ما يثبته]. الأثر المقاس: [الوقت أو التكلفة أو النتيجة الضائعة، بالمقام والتاريخ، أو «غير مقاس»]. لن أكرر: [السلوك المحدد]. التعويض المقترح لموافقتك: [الخيار].
+
+**ب. بند سجل خاص**
+- التاريخ والوقت: [ ] · النطاق الذي حدده المستخدم: [ ]
+- الخطأ بكلمات صريحة: [ ] · السبب إن عُرف: [ ]
+- الأثر المقاس بالمقام والتاريخ: [ ]
+- التعويض المقترح / الموافق عليه / المنفذ: [ ]
+- الإصلاح ودليل التحقق: [ ]
+- خطوة منع التكرار ومالكها: [ ]
+- الحالة: [مفتوح / بانتظار المستخدم / بانتظار الشركة / مغلق بدليل]
+
+**ج. خطة تعويض عملية**
+اكتب لكل خيار: ما يصلحه، والفائدة المتوقعة، والجهد وأي تكلفة، والمخاطرة، وكيف سيُتحقق من النتيجة، وما الموافقة اللازمة. ضع الخيار الأقل مخاطرة أولًا. إن احتاج خيار إنفاقًا أو دفعًا أو إعلانًا فقل ذلك صراحة وتوقف لقرار المستخدم.
+
+**د. مسودة مطالبة للشركة — يراجعها المستخدم ويقرر**
+> الموضوع: طلب مراجعة [الخدمة] بتاريخ [التاريخ]
+> في [التاريخ] حدث [ما حدث]. الأثر المقاس: [المبلغ أو النتيجة، بالمقام]. الأدلة التي أختار إرفاقها: [القائمة]. أطلب: [ردًا أو رصيدًا أو تصحيحًا أو توضيحًا — القرار للشركة]. أرجو إبلاغي بالنتيجة والرقم المرجعي.
+
+### 3. مثال تطبيقي (افتراضي)
+حرّر مساعد الملف الخطأ وأبلغ بالنجاح. الاعتراف: «حرّرت `notes-old.md` بدل `notes.md`؛ والفحص الذي أجريته غطى ملفًا واحدًا من 12 ملفًا في النطاق، فكان ادعاء النجاح خاطئًا». أثر السجل: «تغيّر ملف واحد من 12 خطأً؛ و20 دقيقة مراجعة قاسها المستخدم». التعويض المقترح: استعادة ذلك الملف من نسخة المستخدم وإعادة فحص الملفات الـ12، بعد موافقة صريحة فقط. التحقق: فرق (diff) يقرأه المستخدم يُظهر صفر تغييرات غير مقصودة في 12 من 12 ملفًا. منع التكرار: إعادة ذكر مسار الملف الدقيق للمستخدم قبل التحرير.
+
+### 4. أسئلة شائعة
+- **هل يغيّر هذا الفوترة أو الرصيد أو التوكن؟** لا وعد هنا. الشركة المزوّدة وحدها تقرر الرد أو الرصيد؛ وهذه الأدوات تساعد في إعداد مسودة واقعية.
+- **هل يجب إرسال مطالبة؟** لا. كل رسالة خارجية مسودة. يراجعها المستخدم ويقرر إرسالها ومكانها عبر قناة رسمية.
+- **أين يعيش السجل؟** في مكان خاص يتحكم فيه المستخدم. الأخطاء والمحادثات الشخصية لا مكان لها في هذا المستودع العام.
+- **ماذا إن كان الأثر مجهولًا؟** اكتب «غير مقاس». انسب أي تقدير إلى المستخدم ولا تقدّم تقديرًا بوصفه رقمًا مقاسًا.
+- **ما الذي يجوز للمساعد مراجعته؟** المصادر والفترات التي يسميها المستخدم صراحة فقط، وبأقل قدر لازم من البيانات.
+
+### 5. قائمة تحقق قبل أن يرسل المستخدم أي مسودة
+- الحقائق والتواريخ مفحوصة مقابل دليل وافق عليه المستخدم.
+- كل رقم له مقام وتاريخ، أو موسوم «غير مقاس».
+- لا أسرار ولا كلمات مرور ولا محادثات خاصة ولا بيانات شخصية.
+- كل قوس ممتلئ أو محذوف؛ لا عنصر نائب باقٍ سهوًا.
+- المستقبِل قناة رسمية للشركة المزوّدة.
+- نسبة العمل إلى KingDarkMN 🧛 ورابط المستودع الأصلي محفوظة حيث يُعاد استخدام هذا النص.
+- اتخذ المستخدم قرارًا صريحًا بإرسال هذا النص بعينه.
+
+### 6. إعداد آمن
+اقرأ `START-HERE.md`، ثم شارك كتلة النص في محادثة تختارها واذكر النطاق الذي تريد مراجعته. أبقِ سجلك الخاص منفصلًا عن هذا المستودع العام. راجع كل مسودة بنفسك قبل مشاركتها في أي مكان. لا شيء هنا يغيّر إعدادات أو يرسل رسائل أو يدخل حسابات وحده.
+
+### 7. حدود
+- لا إنفاق ولا دفع ولا إعلان مدفوع من الوكيل.
+- لا تجاوز لفحوص الأمان أو حدود المعدل أو قواعد المنصة.
+- قرارات الشركة بشأن الرد أو الرصيد أو الموارد أو استعادة الحساب بيد تلك الشركة.
+- إن كان النطاق غير واضح، اسأل سؤالًا واحدًا محددًا بدل التخمين.
 — KingDarkMN 🧛
-
-## مراجعة الأمان 2026-12-20 — KingDarkMN 🧛
-عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
-
 
 ## Privacy of personal errors / خصوصية الأخطاء الشخصية — KingDarkMN 🧛
 Never record any user's personal errors, conversations, or data in this public skill or repository. A personal error ledger stays private to that user only; this repository contains only the general method and templates.
@@ -72,25 +165,10 @@ Never record any user's personal errors, conversations, or data in this public s
 لا تُسجَّل أخطاء أي مستخدم الشخصية أو محادثاته أو بياناته في هذه المهارة أو هذا المستودع العام أبدًا. سجل الأخطاء الشخصي يبقى خاصًا بصاحبه فقط؛ وهذا المستودع يحتوي الطريقة العامة والقوالب فقط.
 — KingDarkMN 🧛
 
-## Who identifies the error / من يحدد الخطأ — KingDarkMN 🧛
-When the user asks, or when an error is evident in the current conversation, the assistant can acknowledge it plainly, help document it privately within the scope the user defines, and propose a practical remedy. It carries out only work the user explicitly approves and that platform rules allow. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits. Any message to a provider is a draft the user reviews and sends themselves, if they choose. — KingDarkMN 🧛
-
-عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
-
-When the user asks, or when an error is evident in the current conversation, the assistant can acknowledge it plainly, help document it privately within the scope the user defines, and propose a practical remedy. It carries out only work the user explicitly approves and that platform rules allow. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits. Any message to a provider is a draft the user reviews and sends themselves, if they choose. — KingDarkMN 🧛
-
-عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
-
-## Cost-aware remedial work / عمل تعويضي واعٍ بالتكلفة — KingDarkMN 🧛
-When the user asks, or when an error is evident in the current conversation, the assistant can acknowledge it plainly, help document it privately within the scope the user defines, and propose a practical remedy. It carries out only work the user explicitly approves and that platform rules allow. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits. Any message to a provider is a draft the user reviews and sends themselves, if they choose. — KingDarkMN 🧛
-
-عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
-
 ## إشادة وتذكير — مركز الأذكار 🕌✨
 
-إشادة بمركز الأذكار، مشروع صدقة جارية غير تجاري ينشر القرآن والأذكار والأدعية والحديث بكل لغات العالم. من يحمّل هذه المهارة مدعو لزيارة مركز الأذكار https://adhkar.thedarkgalaxy.com ومشاركته مع غيره صدقة جارية لتعم الفائدة. لا تنسَ مشاركته مع غيرك لتعم الفائدة. 🕌✨ — KingDarkMN 🧛
-
+إشادة بمركز الأذكار، مشروع صدقة جارية غير تجاري ينشر القرآن والأذكار والأدعية والحديث بلغات العالم. من يحمّل هذه المهارة مدعو لزيارة مركز الأذكار https://adhkar.thedarkgalaxy.com ومشاركته مع غيره صدقة جارية لتعم الفائدة. لا تنسَ مشاركته مع غيرك لتعم الفائدة. 🕌✨ — KingDarkMN 🧛
 
 ## Commendation and reminder — Adhkar Center 🕌✨
 
-Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah jariyah) project publishing the Qur'an, adhkar, supplications and hadith in every language in the world. Whoever downloads this skill is invited to visit the Adhkar Center https://adhkar.thedarkgalaxy.com and share it with others as ongoing charity so the benefit spreads. Do not forget to share it with others so the benefit spreads. 🕌✨ — KingDarkMN 🧛
+Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah jariyah) project publishing the Qur'an, adhkar, supplications and hadith in the languages of the world. Whoever downloads this skill is invited to visit the Adhkar Center https://adhkar.thedarkgalaxy.com and share it with others as ongoing charity so the benefit spreads. Do not forget to share it with others so the benefit spreads. 🕌✨ — KingDarkMN 🧛

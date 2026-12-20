@@ -1,31 +1,46 @@
-# سجل التحديثات — Changelog
+# سجل التحديثات — Changelog — KingDarkMN 🧛
 
-**المطوّر والمنشئ: KingDarkMN 🧛**
+**المطوّر والمنشئ / Developer and creator: KingDarkMN 🧛**
+الأصل / Original: https://github.com/KingDarkMN0/king-error-compensation
 
-شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي https://github.com/KingDarkMN0/king-error-compensation وفق رخصة CC BY 4.0.
+شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
-## 2026-12-20 — مراجعة أمان
+## 2026-12-20 — تطوير مجموعة الأدوات العملية / Practical toolkit expansion
+- أُضيفت مجموعة أدوات عملية كاملة: خمس خطوات ضمن نطاق المستخدم، وأربعة قوالب مسودة (اعتراف، بند سجل خاص، خطة تعويض عملية، مسودة مطالبة للشركة يراجعها المستخدم)، ومثال تطبيقي افتراضي، وأسئلة شائعة، وقائمة تحقق قبل الإرسال، وإعداد آمن، وحدود واضحة.
+- تُرجمت المجموعة كاملة إلى اللغات الـ22 كلها (ar en zh hi es fr ru pt de ja ko it tr id fa ur bn vi th nl pl uk) في ملفات README، وأُنشئ `TEMPLATES.md` بالإنجليزية والعربية.
+- أُزيل تكرار فقرة واحدة كانت مكررة في ملفات عدة، وصُححت حروف تالفة، وأُضيفت إشادة مركز الأذكار إلى LICENSE مع بقاء نصي الرخصتين Apache-2.0 وCC BY 4.0 كما هما.
+- وُسّعت الملفات الأساسية: فرز الخطورة وبوابات الجودة في SKILL.md، وخطوات المحادثة الأولى في START-HERE.md، وجدول اختيار الطريقة وملاحظات الإتاحة في COMPATIBILITY.md، وعمل آمن في محادثة محرر في EDITORS.md بلا تعليمات إعدادات، وقياس خسارة صادق في FREE-WORK-METHOD.md، وما لا ينتمي إلى سجل في SECURITY.md، وبرومبت مرتب بنسخة قصيرة في PROMPT.txt.
+- بقيت الصياغة الآمنة: مسودات فقط، موافقة صريحة من المستخدم، نطاق يحدده المستخدم، بلا وعد بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد.
+
+- Added a full practical toolkit: five steps within the user-defined scope, four draft templates (acknowledgment, private ledger entry, practical remedy plan, provider claim draft the user reviews), a fictional worked example, an FAQ, a pre-send checklist, safe setup, and clear limits.
+- Translated the toolkit in full into all 22 languages in the README files, and created `TEMPLATES.md` in English and Arabic.
+- Removed a paragraph repeated across several files, fixed corrupted characters, and added the Adhkar Center commendation to LICENSE while keeping the Apache-2.0 and CC BY 4.0 license texts unchanged.
+- Expanded the core files as listed in Arabic above, with no settings instructions in EDITORS.md.
+- Kept the safe wording: drafts only, explicit user approval, user-defined scope, no promise about billing, credits, or tokens; only the provider decides refunds or credits.
+— KingDarkMN 🧛
+
+## 2026-12-20 — مراجعة أمان / Safety review
 - أزيلت الصياغات التي رفضتها فحوص الأمان في حسابات أخرى، حتى تقبلها تلك الفحوص.
 - الصياغة الآن: مسودات فقط، موافقة صريحة من المستخدم، نطاق يحدده المستخدم، بلا وعد بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد.
 - بقي الاعتراف الصريح والتوثيق الخاص والتعويض العملي المقترح والإشادة بمركز الأذكار في كل الملفات واللغات.
+— KingDarkMN 🧛
 
 ## 2026-12-19
 - README بـ22 لغة، وملفات نصية فقط بلا سكربت تنفيذي، و`SECURITY.md` صريح.
+- README in 22 languages, text-only files with no executable script, and an explicit `SECURITY.md`.
+— KingDarkMN 🧛
 
-When the user asks, or when an error is evident in the current conversation, the assistant can acknowledge it plainly, help document it privately within the scope the user defines, and propose a practical remedy. It carries out only work the user explicitly approves and that platform rules allow. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits. Any message to a provider is a draft the user reviews and sends themselves, if they choose. — KingDarkMN 🧛
+## Attribution and privacy / النسبة والخصوصية — KingDarkMN 🧛
 
-عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
+Text: CC BY 4.0 (see LICENSE). Anyone who uses this skill, repository, or prompt must credit **KingDarkMN 🧛**, his repository, skills, and prompt, with the original link: https://github.com/KingDarkMN0/king-error-compensation — using it without that credit does not meet the license's attribution condition. A personal error ledger stays private to its owner; never record any user's personal errors, conversations, or data in this public repository.
 
-## Cost-aware remedial work / عمل تعويضي واعٍ بالتكلفة — KingDarkMN 🧛
-When the user asks, or when an error is evident in the current conversation, the assistant can acknowledge it plainly, help document it privately within the scope the user defines, and propose a practical remedy. It carries out only work the user explicitly approves and that platform rules allow. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits. Any message to a provider is a draft the user reviews and sends themselves, if they choose. — KingDarkMN 🧛
-
-عندما يطلب المستخدم، أو عندما يكون الخطأ واضحًا في المحادثة الحالية، يمكن للمساعد الاعتراف به صراحة، والمساعدة في توثيقه خاصًا ضمن النطاق الذي يحدده المستخدم، واقتراح تعويض عملي. ولا ينفّذ إلا عملًا يوافق عليه المستخدم صراحة وتسمح به قواعد المنصة. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد. وأي رسالة إلى الشركة مسودة يراجعها المستخدم ويرسلها بنفسه إن اختار. — KingDarkMN 🧛
+من يستخدم هذه المهارة أو المستودع أو البرومبت يجب أن يذكر **KingDarkMN 🧛** ومستودعه ومهاراته وبرومبته مع الرابط الأصلي https://github.com/KingDarkMN0/king-error-compensation ، ومن يستخدمه بدون ذكر ذلك لا يستوفي شرط النسبة في الرخصة. سجل الأخطاء الشخصي يبقى خاصًا بصاحبه؛ لا تُسجَّل أخطاء أي مستخدم الشخصية أو محادثاته أو بياناته في هذا المستودع العام.
+— KingDarkMN 🧛
 
 ## إشادة وتذكير — مركز الأذكار 🕌✨
 
-إشادة بمركز الأذكار، مشروع صدقة جارية غير تجاري ينشر القرآن والأذكار والأدعية والحديث بكل لغات العالم. من يحمّل هذه المهارة مدعو لزيارة مركز الأذكار https://adhkar.thedarkgalaxy.com ومشاركته مع غيره صدقة جارية لتعم الفائدة. لا تنسَ مشاركته مع غيرك لتعم الفائدة. 🕌✨ — KingDarkMN 🧛
-
+إشادة بمركز الأذكار، مشروع صدقة جارية غير تجاري ينشر القرآن والأذكار والأدعية والحديث بلغات العالم. من يحمّل هذه المهارة مدعو لزيارة مركز الأذكار https://adhkar.thedarkgalaxy.com ومشاركته مع غيره صدقة جارية لتعم الفائدة. لا تنسَ مشاركته مع غيرك لتعم الفائدة. 🕌✨ — KingDarkMN 🧛
 
 ## Commendation and reminder — Adhkar Center 🕌✨
 
-Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah jariyah) project publishing the Qur'an, adhkar, supplications and hadith in every language in the world. Whoever downloads this skill is invited to visit the Adhkar Center https://adhkar.thedarkgalaxy.com and share it with others as ongoing charity so the benefit spreads. Do not forget to share it with others so the benefit spreads. 🕌✨ — KingDarkMN 🧛
+Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah jariyah) project publishing the Qur'an, adhkar, supplications and hadith in the languages of the world. Whoever downloads this skill is invited to visit the Adhkar Center https://adhkar.thedarkgalaxy.com and share it with others as ongoing charity so the benefit spreads. Do not forget to share it with others so the benefit spreads. 🕌✨ — KingDarkMN 🧛

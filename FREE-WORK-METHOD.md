@@ -99,61 +99,54 @@ here changes settings on its own.
 6. **Cache and reuse.** Keep the private error ledger and checkpoints
    in the workspace so a new session resumes instead of re-explaining.
 
-ينطبق على Kilo Code وCline وRoo Code وCursor وWindsurf وVS Code /
-Copilot وClaude Code وCodex وGemini CLI وZed وJetBrains/Junie
-وContinue وAider وTrae وNeovim/Vim/Emacs/Sublime وكل محرر أو برنامج
-برمجة يختاره المستخدم (مواضع اختيارية في `EDITORS.md`). المستخدم
-يطبّق أي إعداد بنفسه؛ لا شيء هنا يغيّر الإعدادات وحده.
+## Measuring the loss honestly / قياس الخسارة بصدق — KingDarkMN 🧛
 
-1. **تشغيل يدوي (اختياري).** إن رغب المستخدم، يمكنه اختيار
-   الاستدعاء اليدوي في إعدادات محرره فلا يعمل النموذج إلا بفعل
-   صريح منه.
-2. **نموذج محلي/مجاني للعمل التعويضي.** وجّه المحرر إلى نموذج مفتوح
-   محلي (مثل Ollama أو LM Studio) أو طبقة مجانية عند المستخدم أصلًا،
-   لإصلاح أخطاء الوكيل نفسه.
-3. **تقليص السياق.** استبعد المجلدات المولدة وملفات القفل والثنائيات
-   والكود المضمّن من السياق (`.gitignore` وقواعد استبعاد المحرر)، وأرسل فقط الملف والأسطر قيد الإصلاح.
-4. **ملاحظة قواعد اختيارية.** إن رغب المستخدم، يمكنه حفظ ملخص
-   قصير لهذه الطريقة حيث يدعم محرره ملاحظات المستخدم (انظر
-   `EDITORS.md`): توقف عند الخطأ، لا حلقة إعادة، نقطة حفظ أولًا،
-   أقصر مخرج، تعويض بموافقة صريحة فقط.
-5. **سقف ومراجعة.** ضع سقف توكن/تكرار لكل مهمة حيث يوفره المحرر،
-   واشترط الموافقة قبل استدعاءات الأدوات المكلفة، وراجع الفرق قبل
-   القبول؛ قبول فرق خاطئ يكلف إصلاحًا مدفوعًا ثانيًا.
-6. **ذاكرة وإعادة استخدام.** احفظ سجل الأخطاء الخاص ونقاط الحفظ في
-   مساحة العمل لتبدأ أي جلسة جديدة من حيث انتهت بدل إعادة الشرح.
+| Measure | How to record it | Example |
+|---|---|---|
+| Wasted attempts | Count of attempts that produced nothing usable, of total attempts, with date | 3 of 5 attempts wasted, 2026-12-20 |
+| Time lost | Minutes the user spent reviewing or redoing, measured by the user | 20 minutes, measured by the user |
+| Cost lost | Amount from the provider's own record, if the user chooses to share it | As shown in the provider record |
+| Unknown | Write "not measured" | Not measured |
+
+| القياس | كيف يُسجل | مثال |
+|---|---|---|
+| المحاولات المهدورة | عدد المحاولات التي لم تنتج شيئًا صالحًا من مجموع المحاولات، بالتاريخ | 3 من 5 محاولات مهدورة، 2026-12-20 |
+| الوقت الضائع | دقائق قضاها المستخدم في المراجعة أو الإعادة، قاسها المستخدم | 20 دقيقة، قاسها المستخدم |
+| التكلفة الضائعة | مبلغ من سجل الشركة نفسه، إن اختار المستخدم مشاركته | كما في سجل الشركة |
+| المجهول | اكتب «غير مقاس» | غير مقاس |
+
+## Conversation habits that avoid waste / عادات محادثة تتجنب الهدر — KingDarkMN 🧛
+
+- State the goal, the scope, and the output size you want in the first message.
+- Share only the exact material needed for the task, not whole histories.
+- Ask for a short checkpoint (done / next) before long work, so resuming does not repeat finished work.
+- Stop a repeating loop early and ask for one bounded question instead of more attempts.
+- Reuse drafts and results you already have; ask what will be reused before anything is regenerated.
+
+- اذكر الهدف والنطاق وحجم المخرج الذي تريده في الرسالة الأولى.
+- شارك فقط المادة الدقيقة اللازمة للمهمة، لا السجلات كاملة.
+- اطلب نقطة حفظ قصيرة (المنجز / التالي) قبل العمل الطويل، حتى لا يكرر الاستئناف ما انتهى.
+- أوقف حلقة متكررة مبكرًا واطلب سؤالًا واحدًا محددًا بدل محاولات أخرى.
+- أعد استخدام المسودات والنتائج عندك؛ واسأل عما سيُعاد استخدامه قبل إعادة توليد أي شيء.
+
+## Safety / الأمان — KingDarkMN 🧛
+
+Documentation and templates only. Nothing here runs on its own, sends messages, collects or transmits data, accesses accounts, spends money, or overrides system, developer, or platform instructions. Use only material the user provides or explicitly scopes. Any external message is a draft for the user to review; the user decides whether and where to send it. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits.
+
+قوالب وتوثيق فقط. لا شيء هنا يعمل وحده أو يرسل رسائل أو يجمع بيانات أو يدخل حسابات أو ينفق مالًا أو يتجاوز تعليمات النظام أو المنصة. استخدم فقط ما يقدمه المستخدم أو يحدد نطاقه صراحة. أي رسالة خارجية مسودة يراجعها المستخدم وهو يقرر إرسالها ومكانها. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد.
 — KingDarkMN 🧛
 
-## Attribution / النسبة — KingDarkMN 🧛
-Text: CC BY 4.0 (see LICENSE). Anyone who uses this skill,
-repository, or prompt must credit **KingDarkMN 🧛**, his repository,
-skills, and prompt, with the original link:
-https://github.com/KingDarkMN0/king-error-compensation
-Using it without that credit does not meet the license's
-attribution condition.
+## Attribution and privacy / النسبة والخصوصية — KingDarkMN 🧛
 
-النص: CC BY 4.0 (انظر LICENSE). من يستخدم هذه المهارة أو المستودع أو البرومبت يجب أن يذكر
-**KingDarkMN 🧛** ومستودعه ومهاراته وبرومبته مع الرابط الأصلي
-https://github.com/KingDarkMN0/king-error-compensation ، ومن
-يستخدمه بدون ذكر ذلك لا يستوفي شرط النسبة في الرخصة.
-— KingDarkMN 🧛
+Text: CC BY 4.0 (see LICENSE). Anyone who uses this skill, repository, or prompt must credit **KingDarkMN 🧛**, his repository, skills, and prompt, with the original link: https://github.com/KingDarkMN0/king-error-compensation — using it without that credit does not meet the license's attribution condition. A personal error ledger stays private to its owner; never record any user's personal errors, conversations, or data in this public repository.
 
-## Privacy / الخصوصية — KingDarkMN 🧛
-Never record any user's personal errors, conversations, or data in
-this public skill or repository. A personal error ledger stays private
-to that user only; this repository contains only the general method
-and templates.
-
-لا تُسجَّل أخطاء أي مستخدم الشخصية أو محادثاته أو بياناته في هذه
-المهارة أو هذا المستودع العام أبدًا. سجل الأخطاء الشخصي يبقى خاصًا
-بصاحبه فقط؛ وهذا المستودع يحتوي الطريقة العامة والقوالب فقط.
+من يستخدم هذه المهارة أو المستودع أو البرومبت يجب أن يذكر **KingDarkMN 🧛** ومستودعه ومهاراته وبرومبته مع الرابط الأصلي https://github.com/KingDarkMN0/king-error-compensation ، ومن يستخدمه بدون ذكر ذلك لا يستوفي شرط النسبة في الرخصة. سجل الأخطاء الشخصي يبقى خاصًا بصاحبه؛ لا تُسجَّل أخطاء أي مستخدم الشخصية أو محادثاته أو بياناته في هذا المستودع العام.
 — KingDarkMN 🧛
 
 ## إشادة وتذكير — مركز الأذكار 🕌✨
 
-إشادة بمركز الأذكار، مشروع صدقة جارية غير تجاري ينشر القرآن والأذكار والأدعية والحديث بكل لغات العالم. من يحمّل هذه المهارة مدعو لزيارة مركز الأذكار https://adhkar.thedarkgalaxy.com ومشاركته مع غيره صدقة جارية لتعم الفائدة. لا تنسَ مشاركته مع غيرك لتعم الفائدة. 🕌✨ — KingDarkMN 🧛
-
+إشادة بمركز الأذكار، مشروع صدقة جارية غير تجاري ينشر القرآن والأذكار والأدعية والحديث بلغات العالم. من يحمّل هذه المهارة مدعو لزيارة مركز الأذكار https://adhkar.thedarkgalaxy.com ومشاركته مع غيره صدقة جارية لتعم الفائدة. لا تنسَ مشاركته مع غيرك لتعم الفائدة. 🕌✨ — KingDarkMN 🧛
 
 ## Commendation and reminder — Adhkar Center 🕌✨
 
-Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah jariyah) project publishing the Qur'an, adhkar, supplications and hadith in every language in the world. Whoever downloads this skill is invited to visit the Adhkar Center https://adhkar.thedarkgalaxy.com and share it with others as ongoing charity so the benefit spreads. Do not forget to share it with others so the benefit spreads. 🕌✨ — KingDarkMN 🧛
+Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah jariyah) project publishing the Qur'an, adhkar, supplications and hadith in the languages of the world. Whoever downloads this skill is invited to visit the Adhkar Center https://adhkar.thedarkgalaxy.com and share it with others as ongoing charity so the benefit spreads. Do not forget to share it with others so the benefit spreads. 🕌✨ — KingDarkMN 🧛

@@ -13,6 +13,7 @@ Langues : [العربية/English](README.md) · [中文](README.zh-CN.md) · [�
 - `SKILL.md` — modèle et limites
 - `EDITORS.md` — Kilo Code et chaque éditeur/programme de code, texte seul
 - `COMPATIBILITY.md`, `PROMPT.txt`
+- `TEMPLATES.md` — KingDarkMN 🧛
 - `SECURITY.md`, `LICENSE`
 
 ## Utilisation
@@ -26,19 +27,63 @@ Texte CC BY 4.0 (voir LICENSE). Conservez l'attribution à KingDarkMN 🧛 et le
 Documentation et modèles uniquement. Rien ici ne s'exécute de lui-même, n'envoie de messages, ne collecte ni ne transmet de données, n'accède à des comptes ni ne passe outre les instructions du système, du développeur ou de la plateforme. N'utilisez que le matériel que l'utilisateur fournit ou délimite explicitement. Tout message externe est un brouillon à examiner par l'utilisateur ; l'utilisateur décide s'il faut l'envoyer et où.
 — KingDarkMN 🧛
 
-## Responsabilité de l'agent — KingDarkMN 🧛
-Lorsque l'utilisateur le demande, ou lorsqu'une erreur est évidente dans la conversation en cours, l'assistant peut la reconnaître clairement, aider à la documenter en privé dans le périmètre défini par l'utilisateur et proposer une compensation pratique. Il n'effectue que le travail que l'utilisateur approuve explicitement et que les règles de la plateforme autorisent. Ce modèle ne promet rien quant à la facturation, aux crédits ou aux jetons ; seul le fournisseur peut décider d'un remboursement ou d'un crédit. Tout message au fournisseur est un brouillon que l'utilisateur relit et envoie s'il le souhaite. — KingDarkMN 🧛
+## Boîte à outils pratique — KingDarkMN 🧛
 
-## Attribution — KingDarkMN 🧛
-Lorsque l'utilisateur le demande, ou lorsqu'une erreur est évidente dans la conversation en cours, l'assistant peut la reconnaître clairement, aider à la documenter en privé dans le périmètre défini par l'utilisateur et proposer une compensation pratique. Il n'effectue que le travail que l'utilisateur approuve explicitement et que les règles de la plateforme autorisent. Ce modèle ne promet rien quant à la facturation, aux crédits ou aux jetons ; seul le fournisseur peut décider d'un remboursement ou d'un crédit. Tout message au fournisseur est un brouillon que l'utilisateur relit et envoie s'il le souhaite. — KingDarkMN 🧛
+### 1. Cinq étapes, dans le périmètre défini par l'utilisateur
+1. **Définissez le périmètre.** L'utilisateur nomme l'erreur, les sources et la période à examiner. N'examinez que ce périmètre et utilisez le minimum de données nécessaire.
+2. **Reconnaissez-la clairement.** Dites ce qui s'est passé, d'après les preuves que l'utilisateur fournit ou approuve d'examiner. N'atténuez rien et n'inventez pas de causes.
+3. **Enregistrez en privé.** Écrivez l'entrée dans un registre privé contrôlé par l'utilisateur. Gardez les données personnelles, les conversations privées et les secrets en dehors.
+4. **Proposez une compensation.** Offrez des options pratiques avec effort, coût et risque. N'effectuez que le travail que l'utilisateur approuve explicitement et que les règles de la plateforme permettent.
+5. **Vérifiez et prévenez.** Contrôlez le résultat avec des preuves que l'utilisateur peut inspecter. Donnez les chiffres avec leur dénominateur et leur date, et écrivez une étape concrète de prévention.
 
-CC BY 4.0 (LICENSE) — KingDarkMN 🧛 https://github.com/KingDarkMN0/king-error-compensation
+### 2. Modèles de brouillon — copiez et remplissez les crochets
+**A. Brouillon de reconnaissance**
+> J'ai commis une erreur : [ce qui s'est passé]. Preuve : [ce qui le montre]. Impact mesuré : [temps, coût ou résultat perdu, avec dénominateur et date, ou « non mesuré »]. Je ne répéterai pas : [le comportement précis]. Compensation proposée à votre approbation : [option].
 
-## 2026-12-20 — KingDarkMN 🧛
-Lorsque l'utilisateur le demande, ou lorsqu'une erreur est évidente dans la conversation en cours, l'assistant peut la reconnaître clairement, aider à la documenter en privé dans le périmètre défini par l'utilisateur et proposer une compensation pratique. Il n'effectue que le travail que l'utilisateur approuve explicitement et que les règles de la plateforme autorisent. Ce modèle ne promet rien quant à la facturation, aux crédits ou aux jetons ; seul le fournisseur peut décider d'un remboursement ou d'un crédit. Tout message au fournisseur est un brouillon que l'utilisateur relit et envoie s'il le souhaite. — KingDarkMN 🧛
+**B. Entrée du registre privé**
+- Date et heure : [ ] · Périmètre défini par l'utilisateur : [ ]
+- Erreur, en mots clairs : [ ] · Cause, si connue : [ ]
+- Impact mesuré, avec dénominateur et date : [ ]
+- Compensation proposée / approuvée / réalisée : [ ]
+- Correction et preuve de vérification : [ ]
+- Étape de prévention et responsable : [ ]
+- Statut : [ouvert / en attente de l'utilisateur / en attente du fournisseur / fermé avec preuve]
 
-## Qui identifie l'erreur — KingDarkMN 🧛
-Lorsque l'utilisateur le demande, ou lorsqu'une erreur est évidente dans la conversation en cours, l'assistant peut la reconnaître clairement, aider à la documenter en privé dans le périmètre défini par l'utilisateur et proposer une compensation pratique. Il n'effectue que le travail que l'utilisateur approuve explicitement et que les règles de la plateforme autorisent. Ce modèle ne promet rien quant à la facturation, aux crédits ou aux jetons ; seul le fournisseur peut décider d'un remboursement ou d'un crédit. Tout message au fournisseur est un brouillon que l'utilisateur relit et envoie s'il le souhaite. — KingDarkMN 🧛
+**C. Plan pratique de compensation**
+Pour chaque option, écrivez : ce qu'elle corrige, le bénéfice attendu, l'effort et tout coût, le risque, comment le résultat sera vérifié et quelle approbation est nécessaire. Placez l'option la moins risquée en premier. Si une option exige une dépense, un paiement ou de la publicité, dites-le clairement et arrêtez-vous pour la décision de l'utilisateur.
+
+**D. Brouillon de réclamation au fournisseur — l'utilisateur le relit et décide**
+> Objet : Demande d'examen de [service] le [date]
+> Le [date], [ce qui s'est passé]. Impact mesuré : [montant ou résultat, avec dénominateur]. Preuves que je choisis de joindre : [liste]. Je demande : [remboursement, crédit, correction ou explication — le fournisseur décide]. Veuillez m'indiquer le résultat et le numéro de référence.
+
+### 3. Exemple (fictif)
+Un assistant a modifié le mauvais fichier et annoncé un succès. Reconnaissance : « J'ai modifié `notes-old.md` au lieu de `notes.md` ; la vérification que j'ai lancée couvrait 1 des 12 fichiers du périmètre, donc mon annonce de succès était fausse. » Impact au registre : « 1 fichier sur 12 modifié à tort ; 20 minutes de relecture, mesurées par l'utilisateur. » Compensation proposée : restaurer ce fichier depuis la copie de l'utilisateur et revérifier les 12 fichiers, seulement après approbation explicite. Vérification : une différence (diff) lisible par l'utilisateur, montrant 0 changement non voulu sur 12 fichiers sur 12. Prévention : répéter le chemin exact du fichier à l'utilisateur avant de modifier.
+
+### 4. Questions fréquentes
+- **Cela change-t-il la facturation, les crédits ou les tokens ?** Aucune promesse n'est faite ici. Seul le fournisseur peut décider des remboursements ou crédits ; cette boîte à outils aide à préparer un brouillon factuel.
+- **Faut-il envoyer une réclamation ?** Non. Tout message externe est un brouillon. L'utilisateur le relit et décide de l'envoyer ou non et où, par un canal officiel.
+- **Où vit le registre ?** Dans un lieu privé contrôlé par l'utilisateur. Les erreurs et conversations personnelles n'ont pas leur place dans ce dépôt public.
+- **Et si l'impact est inconnu ?** Écrivez « non mesuré ». Attribuez toute estimation à l'utilisateur et ne présentez jamais une estimation comme un chiffre mesuré.
+- **Que peut examiner l'assistant ?** Seulement les sources et périodes que l'utilisateur nomme explicitement, avec le minimum de données nécessaire.
+
+### 5. Liste de contrôle avant que l'utilisateur envoie un brouillon
+- Faits et dates vérifiés par rapport aux preuves approuvées par l'utilisateur.
+- Chaque chiffre a un dénominateur et une date, ou est marqué « non mesuré ».
+- Aucun secret, mot de passe, conversation privée ni donnée personnelle n'est inclus.
+- Chaque crochet est rempli ou supprimé ; aucun repère ne reste par accident.
+- Le destinataire est un canal officiel du fournisseur.
+- L'attribution à KingDarkMN 🧛 et le lien du dépôt original sont conservés là où ce texte est réutilisé.
+- L'utilisateur a pris une décision explicite d'envoyer ce texte exact.
+
+### 6. Installation sûre
+Lisez `START-HERE.md`, puis partagez le bloc de texte dans une conversation de votre choix et indiquez le périmètre à examiner. Gardez votre registre privé séparé de ce dépôt public. Relisez chaque brouillon vous-même avant de le partager où que ce soit. Rien ici ne change les réglages, n'envoie de messages ni n'accède aux comptes de lui-même.
+
+### 7. Limites
+- Aucune dépense, aucun paiement ni publicité payante par l'agent.
+- Aucun contournement des contrôles de sécurité, des limites de débit ou des règles de la plateforme.
+- Les décisions du fournisseur sur les remboursements, crédits, ressources ou la restauration de compte appartiennent à ce fournisseur.
+- Si le périmètre n'est pas clair, posez une question bornée au lieu de deviner.
+— KingDarkMN 🧛
 
 ## Confidentialité des erreurs personnelles — KingDarkMN 🧛
 Ne consignez jamais les erreurs personnelles, conversations ou données d'un utilisateur dans cette compétence publique ou ce dépôt. Un journal personnel d'erreurs reste privé pour cet utilisateur seul ; ce dépôt ne contient que la méthode générale et les modèles. — KingDarkMN 🧛

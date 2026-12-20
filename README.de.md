@@ -13,6 +13,7 @@ Sprachen: [العربية/English](README.md) · [中文](README.zh-CN.md) · [�
 - `SKILL.md` — Vorlage und Grenzen
 - `EDITORS.md` — Kilo Code und jeder Code-Editor/jedes Programm, nur Text
 - `COMPATIBILITY.md`, `PROMPT.txt`
+- `TEMPLATES.md` — KingDarkMN 🧛
 - `SECURITY.md`, `LICENSE`
 
 ## Verwendung
@@ -26,19 +27,63 @@ Text CC BY 4.0 (siehe LICENSE). Behalten Sie bei Wiederverwendung die Namensnenn
 Nur Dokumentation und Vorlagen. Nichts hier läuft von selbst, sendet Nachrichten, sammelt oder überträgt Daten, greift auf Konten zu oder setzt System-, Entwickler- oder Plattformanweisungen außer Kraft. Verwenden Sie nur Material, das der Nutzer bereitstellt oder ausdrücklich abgrenzt. Jede externe Nachricht ist ein Entwurf zur Prüfung durch den Nutzer; der Nutzer entscheidet, ob und wohin sie gesendet wird.
 — KingDarkMN 🧛
 
-## Verantwortung des Agenten — KingDarkMN 🧛
-Wenn der Nutzer es wünscht oder ein Fehler im aktuellen Gespräch offensichtlich ist, kann der Assistent ihn offen anerkennen, ihn im vom Nutzer festgelegten Rahmen privat dokumentieren helfen und einen praktischen Ausgleich vorschlagen. Er führt nur Arbeiten aus, die der Nutzer ausdrücklich genehmigt und die die Plattformregeln erlauben. Diese Vorlage verspricht nichts zu Abrechnung, Guthaben oder Token; über Erstattungen oder Guthaben entscheidet allein der Anbieter. Jede Nachricht an den Anbieter ist ein Entwurf, den der Nutzer prüft und bei Wunsch selbst sendet. — KingDarkMN 🧛
+## Praktisches Toolkit — KingDarkMN 🧛
 
-## Namensnennung — KingDarkMN 🧛
-Wenn der Nutzer es wünscht oder ein Fehler im aktuellen Gespräch offensichtlich ist, kann der Assistent ihn offen anerkennen, ihn im vom Nutzer festgelegten Rahmen privat dokumentieren helfen und einen praktischen Ausgleich vorschlagen. Er führt nur Arbeiten aus, die der Nutzer ausdrücklich genehmigt und die die Plattformregeln erlauben. Diese Vorlage verspricht nichts zu Abrechnung, Guthaben oder Token; über Erstattungen oder Guthaben entscheidet allein der Anbieter. Jede Nachricht an den Anbieter ist ein Entwurf, den der Nutzer prüft und bei Wunsch selbst sendet. — KingDarkMN 🧛
+### 1. Fünf Schritte, innerhalb des vom Nutzer festgelegten Rahmens
+1. **Rahmen festlegen.** Der Nutzer benennt den Fehler, die Quellen und den zu prüfenden Zeitraum. Prüfen Sie nur diesen Rahmen und verwenden Sie die mindestens nötigen Daten.
+2. **Offen anerkennen.** Sagen Sie, was geschehen ist, gestützt auf Belege, die der Nutzer bereitstellt oder zur Prüfung genehmigt. Beschönigen Sie nichts und erfinden Sie keine Ursachen.
+3. **Privat aufzeichnen.** Schreiben Sie den Eintrag in ein privates Protokoll, das der Nutzer kontrolliert. Halten Sie persönliche Daten, private Gespräche und Geheimnisse heraus.
+4. **Ausgleich vorschlagen.** Bieten Sie praktische Optionen mit Aufwand, Kosten und Risiko. Führen Sie nur Arbeiten aus, die der Nutzer ausdrücklich genehmigt und die Plattformregeln erlauben.
+5. **Prüfen und verhindern.** Kontrollieren Sie das Ergebnis mit Belegen, die der Nutzer einsehen kann. Nennen Sie Zahlen mit Nenner und Datum und schreiben Sie einen konkreten Verhinderungsschritt.
 
-CC BY 4.0 (LICENSE) — KingDarkMN 🧛 https://github.com/KingDarkMN0/king-error-compensation
+### 2. Entwurfsvorlagen — kopieren und Klammern ausfüllen
+**A. Entwurf einer Anerkennung**
+> Ich habe einen Fehler gemacht: [was geschehen ist]. Beleg: [was es zeigt]. Gemessene Auswirkung: [verlorene Zeit, Kosten oder Ergebnis, mit Nenner und Datum, oder „nicht gemessen“]. Ich werde nicht wiederholen: [das konkrete Verhalten]. Vorgeschlagener Ausgleich zu Ihrer Genehmigung: [Option].
 
-## 2026-12-20 — KingDarkMN 🧛
-Wenn der Nutzer es wünscht oder ein Fehler im aktuellen Gespräch offensichtlich ist, kann der Assistent ihn offen anerkennen, ihn im vom Nutzer festgelegten Rahmen privat dokumentieren helfen und einen praktischen Ausgleich vorschlagen. Er führt nur Arbeiten aus, die der Nutzer ausdrücklich genehmigt und die die Plattformregeln erlauben. Diese Vorlage verspricht nichts zu Abrechnung, Guthaben oder Token; über Erstattungen oder Guthaben entscheidet allein der Anbieter. Jede Nachricht an den Anbieter ist ein Entwurf, den der Nutzer prüft und bei Wunsch selbst sendet. — KingDarkMN 🧛
+**B. Eintrag im privaten Protokoll**
+- Datum und Uhrzeit: [ ] · Vom Nutzer festgelegter Rahmen: [ ]
+- Fehler in klaren Worten: [ ] · Ursache, falls bekannt: [ ]
+- Gemessene Auswirkung, mit Nenner und Datum: [ ]
+- Ausgleich vorgeschlagen / genehmigt / erledigt: [ ]
+- Korrektur und Prüfbeleg: [ ]
+- Verhinderungsschritt und Verantwortlicher: [ ]
+- Status: [offen / wartet auf Nutzer / wartet auf Anbieter / mit Beleg geschlossen]
 
-## Wer den Fehler erkennt — KingDarkMN 🧛
-Wenn der Nutzer es wünscht oder ein Fehler im aktuellen Gespräch offensichtlich ist, kann der Assistent ihn offen anerkennen, ihn im vom Nutzer festgelegten Rahmen privat dokumentieren helfen und einen praktischen Ausgleich vorschlagen. Er führt nur Arbeiten aus, die der Nutzer ausdrücklich genehmigt und die die Plattformregeln erlauben. Diese Vorlage verspricht nichts zu Abrechnung, Guthaben oder Token; über Erstattungen oder Guthaben entscheidet allein der Anbieter. Jede Nachricht an den Anbieter ist ein Entwurf, den der Nutzer prüft und bei Wunsch selbst sendet. — KingDarkMN 🧛
+**C. Praktischer Ausgleichsplan**
+Schreiben Sie für jede Option: was sie behebt, erwarteter Nutzen, Aufwand und etwaige Kosten, Risiko, wie das Ergebnis geprüft wird und welche Genehmigung nötig ist. Stellen Sie die Option mit dem geringsten Risiko zuerst. Braucht eine Option Ausgaben, Zahlung oder Werbung, sagen Sie es klar und halten Sie für die Entscheidung des Nutzers an.
+
+**D. Entwurf einer Forderung an den Anbieter — der Nutzer prüft und entscheidet**
+> Betreff: Bitte um Prüfung von [Dienst] am [Datum]
+> Am [Datum] ist [was geschehen ist]. Gemessene Auswirkung: [Betrag oder Ergebnis, mit Nenner]. Belege, die ich beizufügen wähle: [Liste]. Ich bitte um: [Erstattung, Guthaben, Korrektur oder Erklärung — der Anbieter entscheidet]. Bitte teilen Sie mir Ergebnis und Referenznummer mit.
+
+### 3. Beispiel (fiktiv)
+Ein Assistent bearbeitete die falsche Datei und meldete Erfolg. Anerkennung: „Ich habe `notes-old.md` statt `notes.md` bearbeitet; meine Prüfung deckte 1 von 12 Dateien im Rahmen ab, also war meine Erfolgsmeldung falsch.“ Auswirkung im Protokoll: „1 von 12 Dateien falsch geändert; 20 Minuten Prüfzeit, vom Nutzer gemessen.“ Vorgeschlagener Ausgleich: diese Datei aus der Kopie des Nutzers wiederherstellen und die 12 Dateien erneut prüfen, nur nach ausdrücklicher Genehmigung. Prüfung: ein Unterschied (diff), den der Nutzer lesen kann, mit 0 unbeabsichtigten Änderungen in 12 von 12 Dateien. Verhinderung: den genauen Dateipfad vor dem Bearbeiten dem Nutzer wiederholen.
+
+### 4. Häufige Fragen
+- **Ändert das Abrechnung, Guthaben oder Token?** Hier wird nichts versprochen. Nur der Anbieter kann über Erstattungen oder Guthaben entscheiden; dieses Toolkit hilft, einen sachlichen Entwurf vorzubereiten.
+- **Muss eine Forderung gesendet werden?** Nein. Jede externe Nachricht ist ein Entwurf. Der Nutzer prüft ihn und entscheidet, ob und wohin er über einen offiziellen Kanal gesendet wird.
+- **Wo lebt das Protokoll?** An einem privaten Ort, den der Nutzer kontrolliert. Persönliche Fehler und Gespräche gehören nicht in dieses öffentliche Repository.
+- **Was, wenn die Auswirkung unbekannt ist?** Schreiben Sie „nicht gemessen“. Schreiben Sie jede Schätzung dem Nutzer zu und stellen Sie eine Schätzung nie als gemessene Zahl dar.
+- **Was darf der Assistent prüfen?** Nur Quellen und Zeiträume, die der Nutzer ausdrücklich benennt, mit den mindestens nötigen Daten.
+
+### 5. Checkliste, bevor der Nutzer einen Entwurf sendet
+- Fakten und Daten gegen vom Nutzer genehmigte Belege geprüft.
+- Jede Zahl hat Nenner und Datum oder ist als „nicht gemessen“ markiert.
+- Keine Geheimnisse, Passwörter, privaten Gespräche oder persönlichen Daten enthalten.
+- Jede Klammer ist ausgefüllt oder entfernt; kein Platzhalter bleibt versehentlich.
+- Der Empfänger ist ein offizieller Kanal des Anbieters.
+- Namensnennung von KingDarkMN 🧛 und Link zum Original-Repository bleiben erhalten, wo dieser Text wiederverwendet wird.
+- Der Nutzer hat ausdrücklich entschieden, genau diesen Text zu senden.
+
+### 6. Sichere Einrichtung
+Lesen Sie `START-HERE.md`, teilen Sie dann den Textblock in einem Gespräch Ihrer Wahl und nennen Sie den Rahmen, der geprüft werden soll. Halten Sie Ihr privates Protokoll getrennt von diesem öffentlichen Repository. Prüfen Sie jeden Entwurf selbst, bevor Sie ihn irgendwo teilen. Nichts hier ändert Einstellungen, sendet Nachrichten oder greift von selbst auf Konten zu.
+
+### 7. Grenzen
+- Keine Ausgaben, Zahlungen oder bezahlte Werbung durch den Agenten.
+- Kein Umgehen von Sicherheitsprüfungen, Ratenlimits oder Plattformregeln.
+- Entscheidungen des Anbieters über Erstattungen, Guthaben, Ressourcen oder Kontowiederherstellung gehören diesem Anbieter.
+- Ist der Rahmen unklar, stellen Sie eine begrenzte Frage statt zu raten.
+— KingDarkMN 🧛
 
 ## Datenschutz persönlicher Fehler — KingDarkMN 🧛
 Persönliche Fehler, Gespräche oder Daten eines Nutzers niemals in dieser öffentlichen Fähigkeit oder diesem Repository aufzeichnen. Ein persönliches Fehlerprotokoll bleibt nur für diesen Nutzer privat; dieses Repository enthält nur die allgemeine Methode und Vorlagen. — KingDarkMN 🧛
