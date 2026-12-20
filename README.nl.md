@@ -13,6 +13,7 @@ Talen: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](RE
 - `SKILL.md` — sjabloon en grenzen
 - `EDITORS.md` — Kilo Code en elke programmeereditor en elk programmeerprogramma, uitsluitend als tekst
 - `COMPATIBILITY.md`, `PROMPT.txt`
+- `TEMPLATES.md` — KingDarkMN 🧛
 - `SECURITY.md`, `LICENSE`
 
 ## Gebruik
@@ -26,19 +27,63 @@ Tekst CC BY 4.0 (zie LICENSE). Behoud bij hergebruik de naamsvermelding van King
 Uitsluitend documentatie en sjablonen. Niets hier draait uit zichzelf, verstuurt berichten, verzamelt of verzendt gegevens, krijgt toegang tot accounts of zet instructies van het systeem, de ontwikkelaar of het platform opzij. Gebruik alleen materiaal dat de gebruiker aanlevert of uitdrukkelijk afbakent. Elk extern bericht is een concept dat de gebruiker controleert; de gebruiker beslist of en waar het wordt verstuurd.
 — KingDarkMN 🧛
 
-## Verantwoordelijkheid van de agent — KingDarkMN 🧛
-Wanneer de gebruiker erom vraagt, of wanneer een fout in het huidige gesprek duidelijk is, kan de assistent die openlijk erkennen, helpen deze privé vast te leggen binnen de door de gebruiker bepaalde reikwijdte en een praktische compensatie voorstellen. Hij voert alleen werk uit dat de gebruiker uitdrukkelijk goedkeurt en dat de platformregels toestaan. Deze sjabloon belooft niets over facturering, tegoed of tokens; alleen de aanbieder kan over terugbetaling of tegoed beslissen. Elk bericht aan de aanbieder is een concept dat de gebruiker controleert en desgewenst zelf verstuurt. — KingDarkMN 🧛
+## Praktische toolkit — KingDarkMN 🧛
 
-## Naamsvermelding — KingDarkMN 🧛
-Wanneer de gebruiker erom vraagt, of wanneer een fout in het huidige gesprek duidelijk is, kan de assistent die openlijk erkennen, helpen deze privé vast te leggen binnen de door de gebruiker bepaalde reikwijdte en een praktische compensatie voorstellen. Hij voert alleen werk uit dat de gebruiker uitdrukkelijk goedkeurt en dat de platformregels toestaan. Deze sjabloon belooft niets over facturering, tegoed of tokens; alleen de aanbieder kan over terugbetaling of tegoed beslissen. Elk bericht aan de aanbieder is een concept dat de gebruiker controleert en desgewenst zelf verstuurt. — KingDarkMN 🧛
+### 1. Vijf stappen, binnen de reikwijdte die de gebruiker bepaalt
+1. **Bepaal de reikwijdte.** De gebruiker noemt de fout, de bronnen en de te bekijken periode. Bekijk alleen die reikwijdte en gebruik de minimaal nodige gegevens.
+2. **Erken het duidelijk.** Zeg wat er gebeurde, op basis van bewijs dat de gebruiker geeft of goedkeurt om te bekijken. Verzwak het niet en verzin geen oorzaken.
+3. **Leg het privé vast.** Schrijf de vermelding in een privélogboek dat de gebruiker beheert. Houd persoonlijke gegevens, privégesprekken en geheimen erbuiten.
+4. **Stel een compensatie voor.** Bied praktische opties met inspanning, kosten en risico. Voer alleen werk uit dat de gebruiker uitdrukkelijk goedkeurt en dat platformregels toestaan.
+5. **Verifieer en voorkom.** Controleer het resultaat met bewijs dat de gebruiker kan inzien. Rapporteer cijfers met hun noemer en datum, en schrijf één concrete preventiestap.
 
-CC BY 4.0 (LICENSE) — KingDarkMN 🧛 https://github.com/KingDarkMN0/king-error-compensation
+### 2. Concept-sjablonen — kopieer en vul de haken in
+**A. Concept van erkenning**
+> Ik heb een fout gemaakt: [wat er gebeurde]. Bewijs: [wat het toont]. Gemeten impact: [verloren tijd, kosten of resultaat, met noemer en datum, of "niet gemeten"]. Ik zal niet herhalen: [het concrete gedrag]. Voorgestelde compensatie ter goedkeuring: [optie].
 
-## 2026-12-20 — KingDarkMN 🧛
-Wanneer de gebruiker erom vraagt, of wanneer een fout in het huidige gesprek duidelijk is, kan de assistent die openlijk erkennen, helpen deze privé vast te leggen binnen de door de gebruiker bepaalde reikwijdte en een praktische compensatie voorstellen. Hij voert alleen werk uit dat de gebruiker uitdrukkelijk goedkeurt en dat de platformregels toestaan. Deze sjabloon belooft niets over facturering, tegoed of tokens; alleen de aanbieder kan over terugbetaling of tegoed beslissen. Elk bericht aan de aanbieder is een concept dat de gebruiker controleert en desgewenst zelf verstuurt. — KingDarkMN 🧛
+**B. Vermelding in het privélogboek**
+- Datum en tijd: [ ] · Door gebruiker bepaalde reikwijdte: [ ]
+- Fout, in duidelijke woorden: [ ] · Oorzaak, indien bekend: [ ]
+- Gemeten impact, met noemer en datum: [ ]
+- Compensatie voorgesteld / goedgekeurd / gedaan: [ ]
+- Herstel en verificatiebewijs: [ ]
+- Preventiestap en eigenaar: [ ]
+- Status: [open / wacht op gebruiker / wacht op aanbieder / gesloten met bewijs]
 
-## Wie de fout aanwijst — KingDarkMN 🧛
-Wanneer de gebruiker erom vraagt, of wanneer een fout in het huidige gesprek duidelijk is, kan de assistent die openlijk erkennen, helpen deze privé vast te leggen binnen de door de gebruiker bepaalde reikwijdte en een praktische compensatie voorstellen. Hij voert alleen werk uit dat de gebruiker uitdrukkelijk goedkeurt en dat de platformregels toestaan. Deze sjabloon belooft niets over facturering, tegoed of tokens; alleen de aanbieder kan over terugbetaling of tegoed beslissen. Elk bericht aan de aanbieder is een concept dat de gebruiker controleert en desgewenst zelf verstuurt. — KingDarkMN 🧛
+**C. Praktisch compensatieplan**
+Schrijf voor elke optie: wat het herstelt, verwacht voordeel, inspanning en eventuele kosten, risico, hoe het resultaat wordt geverifieerd en welke goedkeuring nodig is. Zet de optie met het laagste risico eerst. Vereist een optie uitgaven, betaling of reclame, zeg dat duidelijk en stop voor de beslissing van de gebruiker.
+
+**D. Conceptclaim aan de aanbieder — de gebruiker bekijkt en beslist**
+> Onderwerp: Verzoek om [dienst] op [datum] te bekijken
+> Op [datum] gebeurde [wat er gebeurde]. Gemeten impact: [bedrag of resultaat, met noemer]. Bewijs dat ik kies bij te voegen: [lijst]. Ik verzoek: [terugbetaling, tegoed, correctie of uitleg — de aanbieder beslist]. Laat mij de uitkomst en het referentienummer weten.
+
+### 3. Voorbeeld (fictief)
+Een assistent bewerkte het verkeerde bestand en meldde succes. Erkenning: "Ik bewerkte `notes-old.md` in plaats van `notes.md`; mijn controle dekte 1 van de 12 bestanden in de reikwijdte, dus mijn succesclaim was fout." Impact in het logboek: "1 van 12 bestanden verkeerd gewijzigd; 20 minuten kijktijd, gemeten door de gebruiker." Voorgestelde compensatie: dat bestand herstellen uit de kopie van de gebruiker en de 12 bestanden opnieuw controleren, alleen na uitdrukkelijke goedkeuring. Verificatie: een verschil (diff) dat de gebruiker kan lezen, met 0 onbedoelde wijzigingen in 12 van 12 bestanden. Preventie: het exacte bestandspad aan de gebruiker herhalen vóór het bewerken.
+
+### 4. Veelgestelde vragen
+- **Verandert dit facturering, tegoed of tokens?** Hier wordt niets beloofd. Alleen de aanbieder kan beslissen over terugbetalingen of tegoed; deze toolkit helpt een feitelijk concept voor te bereiden.
+- **Moet een claim worden verstuurd?** Nee. Elk extern bericht is een concept. De gebruiker bekijkt het en beslist of en waarheen het via een officieel kanaal wordt verstuurd.
+- **Waar leeft het logboek?** Op een privéplek die de gebruiker beheert. Persoonlijke fouten en gesprekken horen niet in deze openbare repository.
+- **Wat als de impact onbekend is?** Schrijf "niet gemeten". Schrijf elke schatting toe aan de gebruiker en presenteer een schatting nooit als gemeten cijfer.
+- **Wat mag de assistent bekijken?** Alleen bronnen en perioden die de gebruiker uitdrukkelijk noemt, met de minimaal nodige gegevens.
+
+### 5. Checklist voordat de gebruiker een concept verstuurt
+- Feiten en datums gecontroleerd tegen bewijs dat de gebruiker goedkeurde.
+- Elk cijfer heeft een noemer en datum, of is gemarkeerd "niet gemeten".
+- Geen geheimen, wachtwoorden, privégesprekken of persoonlijke gegevens opgenomen.
+- Elke haak is ingevuld of verwijderd; geen plaatsaanduiding blijft per ongeluk.
+- De ontvanger is een officieel kanaal van de aanbieder.
+- Vermelding van KingDarkMN 🧛 en de link naar de originele repository blijven behouden waar deze tekst wordt hergebruikt.
+- De gebruiker heeft uitdrukkelijk besloten precies deze tekst te versturen.
+
+### 6. Veilige installatie
+Lees `START-HERE.md`, deel daarna het tekstblok in een gesprek naar keuze en noem de reikwijdte die je bekeken wilt hebben. Houd je privélogboek gescheiden van deze openbare repository. Bekijk elk concept zelf voordat je het ergens deelt. Niets hier verandert instellingen, verstuurt berichten of benadert accounts uit zichzelf.
+
+### 7. Grenzen
+- Geen uitgaven, betaling of betaalde reclame door de agent.
+- Geen omzeiling van veiligheidscontroles, snelheidslimieten of platformregels.
+- Beslissingen van de aanbieder over terugbetalingen, tegoed, middelen of accountherstel behoren aan die aanbieder.
+- Is de reikwijdte onduidelijk, stel dan één begrensde vraag in plaats van te gissen.
+— KingDarkMN 🧛
 
 ## Privacy van persoonlijke fouten — KingDarkMN 🧛
 Leg persoonlijke fouten, gesprekken of gegevens van een gebruiker nooit vast in deze openbare vaardigheid of repository. Een persoonlijk foutenlogboek blijft alleen voor die gebruiker privé; deze repository bevat alleen de algemene methode en sjablonen. — KingDarkMN 🧛
