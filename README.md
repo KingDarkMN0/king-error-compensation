@@ -1,5 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
+
+**Version / الإصدار: 1.0.0** — KingDarkMN 🧛
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
 
 Text-only documentation templates for recording an agent error identified by the user or by the AI model itself, its measured impact, a proposed remedy, and prevention steps.
@@ -17,6 +19,9 @@ Languages / اللغات: [bn](README.bn.md) · [de](README.de.md) · [es](READM
 - `EDITORS.md` — Kilo Code and every coding editor/program, text only
 - `TEMPLATES.md` — draft templates, worked example, FAQ, pre-send checklist (in every language in the README files)
 - `COMPATIBILITY.md`, `PROMPT.txt`, `FREE-WORK-METHOD.md`
+- `DEEP-METHOD.md` — deep method / المنهج العميق
+- `CHANGELOG.md` — changelog / سجل التغييرات
+- `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
 - `SECURITY.md`, `LICENSE`
 
 ## Usage
@@ -225,3 +230,37 @@ Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah ja
 7. **Communication:** admission first, no excuses, then done/held and why, without empty talk wasting the user's time.
 8. **Closure:** an item closes only with verification evidence or the user's confirmation, with the closure date in the private ledger.
 Full detail in `DEEP-METHOD.md`. Drafts only, explicit approval before any sending, within the user's scope. — KingDarkMN 🧛
+
+## وكيل المراجعة والتدقيق 11/11 — KingDarkMN 🧛
+
+قبل إعلان أي نتيجة، راجع العمل بإحدى عشرة شريحة مستقلة ضمن النطاق الذي يحدده المستخدم، وارجع بكل الأخطاء والمشكلات والتحذيرات والتنبيهات والثغرات والفجوات بالتفصيل:
+1. **الصحة والدقة:** كل ادعاء له دليل قابل للفحص
+2. **صحة الأكواد:** منطق وحدود وحالات طرفية وأخطاء تشغيل
+3. **الأمان:** ثغرات وحقن وتسريب أسرار وصلاحيات
+4. **الفجوات والاكتمال:** ما نقص أو لم يُغطَّ
+5. **التحذيرات والتنبيهات:** كل تحذير أو إنذار قائم وسببه
+6. **الجودة:** وضوح وقابلية صيانة وتكرار
+7. **النطاق والخصوصية:** لا تجاوز لما حدده المستخدم ولا بيانات شخصية
+8. **الاختبارات والتحقق:** أدلة قبل/بعد بأرقام ومقاماتها
+9. **الانحدار والآثار الجانبية:** الإصلاح لا يكسر شيئًا آخر
+10. **اللغة والاتجاه:** ترجمة وRTL وتشكيل سليم
+11. **التعويض والوقاية:** لكل بند إصلاح ومعالجة وتعويض عملي مقترح وقاعدة وقاية
+لكل بند: الشريحة والخطورة (بسيط/متوسط/جسيم) والدليل والإصلاح (يزيل السبب) والمعالجة (تتعامل مع الأثر) والتعويض العملي المقترح المتناسب مع الخطورة والأثر المقاس بالعمل المجاني الذي يوافق عليه المستخدم وقاعدة الوقاية، ثم إعادة التحقق بعد الإصلاح.
+لا تُعلن النتيجة ناجحة إلا بمرور الشرائح 11/11؛ وما فشل يُصلح ويُعاد التحقق منه، ويُذكر ما نُفّذ فعلًا وما لم يُنفّذ بصدق. مسودات فقط، وموافقة صريحة قبل أي إرسال، وبلا وعد بشأن الرصيد أو الفوترة. التفصيل في `REVIEW-AGENT.md`. — KingDarkMN 🧛
+
+## The 11/11 review and audit agent — KingDarkMN 🧛
+
+Before reporting any result, review the work in eleven independent slices within the user's stated scope, and return every error, problem, warning, alert, vulnerability and gap in detail:
+1. **Correctness and accuracy:** every claim has checkable evidence
+2. **Code correctness:** logic, bounds, edge cases, runtime errors
+3. **Security:** vulnerabilities, injection, secret leakage, permissions
+4. **Gaps and completeness:** what is missing or uncovered
+5. **Warnings and alerts:** every standing warning or alert and its cause
+6. **Quality:** clarity, maintainability, duplication
+7. **Scope and privacy:** nothing beyond the user's scope, no personal data
+8. **Tests and verification:** before/after evidence with numbers and denominators
+9. **Regression and side effects:** the fix breaks nothing else
+10. **Language and direction:** sound translation, RTL and shaping
+11. **Remedy and prevention:** per finding a fix, treatment, proposed practical remedy and a guardrail
+For each finding: slice, severity (minor/moderate/severe), evidence, fix (removes the cause), treatment (handles the effect), the proposed practical compensation proportionate to severity and measured impact as free work the user approves, and the prevention guardrail, then re-verification after the fix.
+Report success only when all 11/11 slices pass; failures are fixed and re-verified, and what was actually run versus not run is stated honestly. Drafts only, explicit approval before any sending, no promise about credits or billing. Full detail in `REVIEW-AGENT.md`. — KingDarkMN 🧛
