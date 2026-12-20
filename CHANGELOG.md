@@ -7,6 +7,13 @@
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
+## v1.6.1 — 2026-12-20 — داخل المحادثة فقط، نص اختياري / In-chat only, optional text
+- قسم صريح بكل اللغات الـ22 (21/21 README وSKILL.md) وفي SAFE-USE.md وVERIFY.md وSTART-HERE.md: نص اختياري لا كود، لا تثبيت ولا تشغيل تلقائي أو غير تلقائي، لا يبدّل طريقة خدمة المساعد ولا تعليماته أو ذاكرته أو حدوده، بروتوكول داخل المحادثة فقط بطلب المستخدم، ورفض استخدام النص الخارجي محترم تمامًا والخطوات نفسها ممكنة من كلمات المستخدم بلا رابط أو تثبيت.
+- الاختبارات كاملة 48/66/36، والبصمات العلنية في CHECKSUMS.sha256 محدثة، والشفافية باقية بلا علامة مخفية.
+- Explicit section in all 22 languages (21/21 READMEs and SKILL.md) and in SAFE-USE.md, VERIFY.md and START-HERE.md: optional text, not code; nothing to install or run, automatically or otherwise; it does not change how the assistant serves or its instructions, memory or limits; an in-chat-only protocol at the user's request; declining external text is fully respected and the same steps work from the user's own words with no link or installation.
+- Tests kept complete 48/66/36; public fingerprints in CHECKSUMS.sha256 refreshed; transparency kept, no hidden marks.
+— KingDarkMN 🧛
+
 ## v1.6.0 — 2026-12-20 — تحقق شفاف: بصمات علنية وملف تحقق / Transparent verification: public fingerprints and a verify file
 - ملف جديد `VERIFY.md` (عربي/إنجليزي): إثبات مصدر، شرح أمان واضح، وخطوات تحقق علنية؛ وقسم تحقق شفاف مترجم بكل اللغات الـ22 في 21/21 README وSKILL.md.
 - ملف جديد `CHECKSUMS.sha256`: بصمة SHA-256 علنية لكل ملف آخر في الإصدار، يعيد أي شخص حسابها ومقارنتها.
