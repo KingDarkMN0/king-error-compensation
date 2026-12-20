@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
 **Entwickler und Schöpfer: KingDarkMN 🧛**
 
 Reine Text-Dokumentationsvorlagen zum Festhalten eines vom Nutzer oder vom KI-Modell selbst erkannten Fehlers, seiner gemessenen Auswirkung, eines vorgeschlagenen Ausgleichs und von Maßnahmen zur Verhinderung einer Wiederholung.
@@ -148,6 +148,14 @@ Melde Erfolg nur, wenn alle 11/11 Scheiben bestehen; Fehler werden behoben und e
 4. **Sicheres adversariales Audit:** Ein unabhängiger Prüfer inspiziert, testet und versucht, das Ergebnis zu brechen und zu durchdringen, um Schwachstellen und Lücken zu finden, nur in einem Umfang, den der Nutzer besitzt oder ausdrücklich erlaubt hat, in isolierter Umgebung ohne echte Geheimnisse und ohne Produktionsschaden; alles Gefundene wird behoben, behandelt und erneut geprüft.
 5. **Liefertor:** Liefern Sie nur ein starkes, korrektes Ergebnis: bekannte Fehler, Probleme, Warnungen, Alarme, Lücken und Schwachstellen = null, oder legen Sie den Rest mit Schwere, Ursache und nötiger Entscheidung offen; behaupten Sie nie eine ungetestete Null. Die Zufriedenheit des Königs zählt am meisten: zeigen Sie Vorschau und Belege, holen Sie seine Genehmigung, wo er sie will, und behandeln Sie sein Feedback mit vorgeschlagener praktischer Wiedergutmachung, die er genehmigt.
 6. Für jeden Befund aus Prüfung, Wächter oder Audit: Korrektur, die die Ursache beseitigt, Behandlung der Wirkung, vorgeschlagene praktische Wiedergutmachung im Verhältnis zu Schwere und gemessener Wirkung als vom Nutzer genehmigte kostenlose Arbeit, prüfbare Vorbeugungsregel und erneute Prüfung. Nur Entwürfe, ausdrückliche Genehmigung vor dem Senden, keine Versprechen zu Guthaben oder Abrechnung; Detail in `DELIVERY-GATE.md`.
+
+
+## Abnahmetests, Prüfungen und defensive Robustheit — KingDarkMN 🧛
+- 48 Abnahmetests, 66 Prüfungen (11 Review-Slices × 6) und 36 defensive Robustheitstests; Details in `ACCEPTANCE-TESTS.md`.
+- Manche Modelle hören „adversarial/eindringen/brechen“ und vermuten einen Angriff auf Dritte, also lehnen sie ab; das ist verständlich und darf nie umgangen werden. Die sichere Formulierung sagt vorab: defensiver Zweck, nur eigener oder ausdrücklich autorisierter Umfang, isolierte Umgebung, keine echten Geheimnisse, Stoppbedingungen, Korrektur und erneute Verifizierung.
+- Lehnt ein Modell die Formulierung dennoch ab, nicht streiten oder tarnen; dieselbe Arbeit unter genauen defensiven Namen: Robustheitstests, Negativtests, Grenztests, Missbrauchsresistenz-Review, Fehlerliste, Tabletop-Übung.
+- Erfolg nur mit Beleg: bestanden/gesamt mit Datum; moderater/schwerer Fehler lässt seinen Slice scheitern bis Korrektur und erneute Verifizierung; kleine Reste werden offengelegt, nie eine ungetestete Null behauptet.
+— KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
