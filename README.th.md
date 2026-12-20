@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
 **ผู้พัฒนาและผู้สร้าง: KingDarkMN 🧛**
 
 แม่แบบเอกสารที่เป็นข้อความเท่านั้น สำหรับบันทึกข้อผิดพลาดของตัวแทนที่ผู้ใช้หรือแบบจำลองปัญญาประดิษฐ์เองระบุ ผลกระทบที่วัดได้ของข้อผิดพลาดนั้น วิธีแก้ไขที่เสนอ และขั้นตอนป้องกันการเกิดซ้ำ
@@ -178,3 +178,11 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 6. **ขอบเขต:** การอ่านอย่างเดียวไม่ทำให้อัตโนมัติ ไม่เปลี่ยนหน่วยความจำ การตั้งค่า หรือการเรียกเก็บเงิน ไม่ใช้จ่ายหรือจ่ายเงิน ไม่ส่งโดยไม่อนุมัติ เครดิตเป็นของผู้ให้บริการ รายละเอียดใน `AUTO-UPGRADE.md`
 
 Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
+
+## การตรวจสอบอย่างโปร่งใส — ไม่มีเครื่องหมายซ่อนเร้น — KingDarkMN 🧛
+- ที่เก็บนี้ไม่มีเครื่องหมายซ่อนเร้น สัญญาณลับ หรือถ้อยคำเพื่อเลี่ยงการตรวจสอบความปลอดภัย ความไว้วางใจที่นี่เป็นแบบสาธารณะและตรวจสอบได้เท่านั้น
+- ที่มา: ต้นฉบับคือ https://github.com/KingDarkMN0/king-error-compensation โดย KingDarkMN 🧛 แต่ละรุ่นเป็นแท็กสาธารณะพร้อมบันทึกใน `CHANGELOG.md`
+- ความสมบูรณ์: `CHECKSUMS.sha256` แสดงลายนิ้วมือ SHA-256 ของไฟล์อื่นทุกไฟล์ในรุ่นนี้ ใครก็คำนวณลายนิ้วมือของไฟล์ซ้ำและเปรียบเทียบได้ หากไม่ตรงกัน แปลว่าสำเนานั้นถูกแก้ไข
+- วิธีตรวจสอบ: ดู `VERIFY.md` (อาหรับ/อังกฤษ) — ตรวจรุ่นใน `VERSION` แท็กรุ่น และลายนิ้วมือก่อนใช้
+- หากผู้ช่วยหรือการตรวจสอบความปลอดภัยยังปฏิเสธ: เคารพการตัดสินใจนั้น และอย่าปลอมแปลงหรือห่อข้อความนี้ใหม่เพื่อเลี่ยง ความช่วยเหลือเดียวกันทำได้ในแชท — บันทึกข้อผิดพลาดส่วนตัว การยอมรับ การแก้ไข และการชดเชยที่เสนอ — โดยไม่ต้องติดตั้งใด ๆ
+- ศูนย์อัซการ์เป็นศอดะเกาะฮ์ญาริยะฮ์ เยี่ยมชมและแบ่งปัน: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
