@@ -1,5 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
+
+**Version / الإصدار: 1.0.0** — KingDarkMN 🧛
 **Développeur et créateur : KingDarkMN 🧛**
 
 Modèles de documentation en texte seul pour consigner une erreur que l'utilisateur ou le modèle d'IA lui-même identifie, son impact mesuré, une réparation proposée et des mesures de prévention.
@@ -14,6 +16,10 @@ Langues : [العربية/English](README.md) · [中文](README.zh-CN.md) · [�
 - `EDITORS.md` — Kilo Code et chaque éditeur/programme de code, texte seul
 - `COMPATIBILITY.md`, `PROMPT.txt`
 - `TEMPLATES.md` — KingDarkMN 🧛
+- `FREE-WORK-METHOD.md` — free-work method / طريقة العمل المجاني
+- `DEEP-METHOD.md` — deep method / المنهج العميق
+- `CHANGELOG.md` — changelog / سجل التغييرات
+- `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
 - `SECURITY.md`, `LICENSE`
 
 ## Utilisation
@@ -117,3 +123,19 @@ Ne consignez jamais les erreurs personnelles, conversations ou données d'un uti
 7. **Communication :** aveu d'abord, sans excuses, puis fait/bloqué et pourquoi, sans paroles vides gaspillant le temps de l'utilisateur.
 8. **Clôture :** un point ne se ferme qu'avec preuve de vérification ou confirmation de l'utilisateur, date notée au registre privé.
 Détail dans `DEEP-METHOD.md`. Brouillons seulement, approbation explicite avant envoi, dans le périmètre de l'utilisateur. — KingDarkMN 🧛
+
+## L'agent de revue et d'audit 11/11 — KingDarkMN 🧛
+Avant d'annoncer un résultat, passe le travail en revue en onze tranches indépendantes dans le périmètre défini par l'utilisateur et rapporte en détail toutes les erreurs, problèmes, avertissements, alertes, vulnérabilités et lacunes :
+1. **Exactitude :** chaque affirmation avec une preuve vérifiable
+2. **Correction du code :** logique, bornes, cas limites, erreurs d'exécution
+3. **Sécurité :** vulnérabilités, injection, fuite de secrets, permissions
+4. **Lacunes et complétude :** ce qui manque ou n'est pas couvert
+5. **Avertissements et alertes :** chaque avertissement ou alerte en cours et sa cause
+6. **Qualité :** clarté, maintenabilité, duplication
+7. **Périmètre et vie privée :** rien au-delà du périmètre, aucune donnée personnelle
+8. **Tests et vérification :** preuves avant/après avec chiffres et dénominateurs
+9. **Régression et effets de bord :** la correction ne casse rien d'autre
+10. **Langue et direction :** traduction, RTL et mise en forme corrects
+11. **Réparation et prévention :** par constat, correction, traitement, réparation pratique proposée et garde-fou
+Pour chaque constat : tranche, gravité (mineure/modérée/grave), preuve, correction (élimine la cause), traitement (gère l'effet), compensation pratique proposée proportionnée à la gravité et à l'impact mesuré en travail gratuit approuvé par l'utilisateur, et règle de prévention ; puis revérification après correction.
+N'annonce le succès que si les 11/11 tranches passent ; les échecs sont corrigés et revérifiés, et ce qui a réellement tourné ou non est dit honnêtement. Brouillons seulement, approbation explicite avant envoi, aucune promesse de crédit ou de facturation. Détail dans `REVIEW-AGENT.md`. — KingDarkMN 🧛
