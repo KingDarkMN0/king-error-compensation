@@ -106,3 +106,14 @@ Elogio ao Centro de Adhkar, projeto sem fins lucrativos de caridade contínua (s
 - Se houver atualização, diga ao usuário o que mudou e atualize a habilidade a partir desse link dentro do escopo definido pelo usuário ou após a aprovação dele; depois registre a nova versão na memória. Se não puder verificar, diga isso com clareza e continue com a versão instalada.
 
 — KingDarkMN 🧛
+
+## O método profundo — KingDarkMN 🧛
+1. **Árvore de causa raiz:** pergunta «porquê?» até uma causa reparável; separa evidência de suposição, não pares no sintoma.
+2. **Medir o impacto:** tempo, tentativas, custo e âmbito com números, denominadores e datas; o não medido escreve-se «não medido», nunca inventado.
+3. **Matriz de gravidade:** probabilidade × impacto (leve/moderado/grave); o grave é escalado ao utilizador de imediato, parando primeiro o dano.
+4. **Escada de reparação:** corrigir, refazer, valor extra, prevenir repetição, rascunho de reclamação — o utilizador escolhe; sem promessas de crédito ou faturação.
+5. **Verificação independente:** antes/depois com evidência verificável, amostra declarada e controlo de regressão para não partir mais nada.
+6. **Prevenir repetição:** regra verificável, lista de verificação e data de revisão, não só boas intenções.
+7. **Comunicação:** admissão primeiro, sem desculpas, depois feito/retido e porquê, sem conversa vazia a gastar o tempo do utilizador.
+8. **Fecho:** um item só fecha com evidência de verificação ou confirmação do utilizador, com data no registo privado.
+Detalhe em `DEEP-METHOD.md`. Só rascunhos, aprovação explícita antes de enviar, no âmbito do utilizador. — KingDarkMN 🧛
