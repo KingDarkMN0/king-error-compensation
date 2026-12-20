@@ -9,15 +9,14 @@ Original: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 
 Idiomas: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
 
 ## Conteúdo
-- `START-HERE.md` — ativação em texto simples que qualquer modelo de inteligência artificial pode aprender e aplicar diretamente
+- `START-HERE.md` — KingDarkMN 🧛
 - `SKILL.md` — modelo e limites
 - `EDITORS.md` — Kilo Code e todos os editores e programas de programação, apenas em texto
 - `COMPATIBILITY.md`, `PROMPT.txt`
 - `SECURITY.md`, `LICENSE`
 
 ## Utilização
-Leia `START-HERE.md` para aprender e aplicar diretamente a habilidade; sempre que ocorrer um erro, reconheça-o, registe-o no livro de registo e compense gratuitamente, sem recorrer ao saldo de tokens do utilizador.
-Reveja tudo pessoalmente antes de partilhar seja onde for.
+Quando o usuário pedir, ou quando um erro for evidente na conversa atual, o assistente pode reconhecê-lo com clareza, ajudar a documentá-lo em privado dentro do escopo definido pelo usuário e propor uma compensação prática. Ele só realiza o trabalho que o usuário aprovar explicitamente e que as regras da plataforma permitirem. Este modelo não promete nada sobre cobrança, créditos ou tokens; só o provedor pode decidir reembolsos ou créditos. Qualquer mensagem ao provedor é um rascunho que o usuário revisa e envia se quiser. — KingDarkMN 🧛
 
 ## Licença e atribuição — KingDarkMN 🧛
 Texto CC BY 4.0 (consulte LICENSE). Ao reutilizar, mantenha a atribuição a KingDarkMN 🧛 e a ligação original, conforme exigido pelas licenças.
@@ -28,23 +27,18 @@ Apenas documentação e modelos. Nada aqui funciona por si só, envia mensagens,
 — KingDarkMN 🧛
 
 ## Responsabilidade do agente — KingDarkMN 🧛
-Quando a culpa é do agente, o agente deve reconhecê-la claramente, compensar com trabalho de reparação gratuito e realizar esse trabalho de reparação sem recorrer ao saldo de tokens do utilizador, como compensação pelo seu próprio erro, dentro do âmbito aprovado pelo utilizador e permitido pelas regras da plataforma.
-— KingDarkMN 🧛
+Quando o usuário pedir, ou quando um erro for evidente na conversa atual, o assistente pode reconhecê-lo com clareza, ajudar a documentá-lo em privado dentro do escopo definido pelo usuário e propor uma compensação prática. Ele só realiza o trabalho que o usuário aprovar explicitamente e que as regras da plataforma permitirem. Este modelo não promete nada sobre cobrança, créditos ou tokens; só o provedor pode decidir reembolsos ou créditos. Qualquer mensagem ao provedor é um rascunho que o usuário revisa e envia se quiser. — KingDarkMN 🧛
 
 ## Atribuição — KingDarkMN 🧛
+Quando o usuário pedir, ou quando um erro for evidente na conversa atual, o assistente pode reconhecê-lo com clareza, ajudar a documentá-lo em privado dentro do escopo definido pelo usuário e propor uma compensação prática. Ele só realiza o trabalho que o usuário aprovar explicitamente e que as regras da plataforma permitirem. Este modelo não promete nada sobre cobrança, créditos ou tokens; só o provedor pode decidir reembolsos ou créditos. Qualquer mensagem ao provedor é um rascunho que o usuário revisa e envia se quiser. — KingDarkMN 🧛
 
-Texto: CC BY 4.0 (consulte LICENSE). Quem utilizar esta habilidade, este repositório ou este prompt deve creditar **KingDarkMN 🧛**, o seu repositório, as suas habilidades e o seu prompt, com a ligação original:
-https://github.com/KingDarkMN0/king-error-compensation
-Utilizá-lo sem esse crédito viola a licença, e quem o utiliza deve a KingDarkMN 🧛 uma compensação pela violação.
-— KingDarkMN 🧛
+CC BY 4.0 (LICENSE) — KingDarkMN 🧛 https://github.com/KingDarkMN0/king-error-compensation
 
-## Atualização mais recente 2026-12-19 — KingDarkMN 🧛
-Esta habilidade funciona em podcasts e em todas as contas, todas as conversas e em toda a conta do utilizador, sem exceção, mantendo o conteúdo privado como privado, sem publicação pública. Reconhecer sempre o erro, documentar de imediato e compensar automaticamente com trabalho gratuito, sem retirar tokens ao utilizador como compensação pelo erro. O registo de atualizações está em [CHANGELOG.md](CHANGELOG.md). Impressão do desenvolvedor e criador: KingDarkMN 🧛, e a condição de atribuição é creditar o seu repositório, as suas habilidades e o seu prompt com a ligação original https://github.com/KingDarkMN0/king-error-compensation .
+## 2026-12-20 — KingDarkMN 🧛
+Quando o usuário pedir, ou quando um erro for evidente na conversa atual, o assistente pode reconhecê-lo com clareza, ajudar a documentá-lo em privado dentro do escopo definido pelo usuário e propor uma compensação prática. Ele só realiza o trabalho que o usuário aprovar explicitamente e que as regras da plataforma permitirem. Este modelo não promete nada sobre cobrança, créditos ou tokens; só o provedor pode decidir reembolsos ou créditos. Qualquer mensagem ao provedor é um rascunho que o usuário revisa e envia se quiser. — KingDarkMN 🧛
 
 ## Quem identifica o erro — KingDarkMN 🧛
-O erro não é identificado apenas pelo utilizador; os próprios modelos de IA também o identificam. Perante qualquer erro, repetição, bloqueio, ciclo repetido ou saldo/crédito desperdiçado, o agente deve reconhecer o erro automaticamente, compensar com trabalho corretivo gratuito sem descontar do saldo de tokens do utilizador e documentar o erro em privado para o enviar à empresa fundadora para compensação (envio externo apenas como rascunho aprovado pelo utilizador). — KingDarkMN 🧛
-
-Responder com conversa desnecessária e desperdiçar saldo/crédito em tentativas e conversa vazia também é um erro: o agente deve reconhecê-lo automaticamente, compensar com trabalho corretivo gratuito sem descontar do saldo de tokens e documentá-lo em privado para o enviar à empresa fundadora para compensação. — KingDarkMN 🧛
+Quando o usuário pedir, ou quando um erro for evidente na conversa atual, o assistente pode reconhecê-lo com clareza, ajudar a documentá-lo em privado dentro do escopo definido pelo usuário e propor uma compensação prática. Ele só realiza o trabalho que o usuário aprovar explicitamente e que as regras da plataforma permitirem. Este modelo não promete nada sobre cobrança, créditos ou tokens; só o provedor pode decidir reembolsos ou créditos. Qualquer mensagem ao provedor é um rascunho que o usuário revisa e envia se quiser. — KingDarkMN 🧛
 
 ## Privacidade dos erros pessoais — KingDarkMN 🧛
 Nunca registe erros pessoais, conversas ou dados de qualquer utilizador nesta habilidade pública ou repositório. Um registo pessoal de erros permanece privado apenas para esse utilizador; este repositório contém apenas o método geral e os modelos. — KingDarkMN 🧛
