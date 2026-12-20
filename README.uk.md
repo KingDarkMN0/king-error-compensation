@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **Розробник і творець: KingDarkMN 🧛**
 
 Лише текстові шаблони документації для запису помилки агента, яку визначає користувач або сама модель штучного інтелекту, її виміряного впливу, запропонованого усунення та кроків
@@ -161,7 +161,7 @@
 
 ## Приймальні тести, перевірки та захисна стійкість — KingDarkMN 🧛
 - 48 приймальних тестів, 66 перевірок (11 розділів огляду × 6) і 36 захисних тестів стійкості; деталі в `ACCEPTANCE-TESTS.md`.
-- Деякі моделі чують «змагальний/проникнути/зламати» і припускають атаку на третю сторону, тому відмовляють; це зрозуміло і ніколи не обходиться. Безпечне формулювання заздалегідь каже: захисна мета, лише власна або явно дозволена область, ізольоване середовище, без справжніх секретів, умови зупинки, виправлення і повторна перевірка.
+- Деякі моделі відхиляють формулювання перевірки меж і слабких місць; це зрозуміло і ніколи не обходиться. Безпечне формулювання заздалегідь каже: захисна мета, лише власна або явно дозволена область, ізольоване середовище, без справжніх секретів, умови зупинки, виправлення і повторна перевірка.
 - Якщо модель усе ж відмовляє формулюванню, не сперечайтеся і не маскуйте; робіть ту саму роботу під точними захисними назвами: тести стійкості, негативні, граничні, огляд стійкості до зловживання, список відмов, настільна вправа.
 - Успіх лише з доказом: пройдено/усього з датою; помірний/серйозний провал провалює розділ до виправлення і повторної перевірки; дрібні залишки розкриваються, нуль без тесту не заявляється.
 — KingDarkMN 🧛
