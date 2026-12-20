@@ -4,7 +4,7 @@
 # اختبارات القبول والفحوص واختبارات المتانة الدفاعية — KingDarkMN 🧛
 
 **Developer / المطوّر: KingDarkMN 🧛** — Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation
-Version / الإصدار: 1.6.0
+Version / الإصدار: 1.6.1
 
 ## Counts / الأعداد
 - **48 acceptance tests** — does the delivered result satisfy the user-king's stated scope and quality bar?
