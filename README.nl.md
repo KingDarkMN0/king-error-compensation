@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
 **Ontwikkelaar en maker: KingDarkMN 🧛**
 
 Sjablonen voor documentatie, uitsluitend als tekst, om een fout van een agent vast te leggen die de gebruiker of het AI-model zelf aanwijst, de gemeten impact ervan, een voorgestelde oplossing en stappen om herhaling te voorkomen.
@@ -178,3 +178,11 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 6. **Grenzen:** lezen alleen start niets; geen wijziging van geheugen, instellingen of facturering, geen uitgave of betaling, geen verzending zonder goedkeuring; tegoed beslist de aanbieder. Detail in `AUTO-UPGRADE.md`.
 
 Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
+
+## Transparante verificatie — geen verborgen tekens — KingDarkMN 🧛
+- Deze repository bevat geen verborgen teken, geheim signaal of formulering om een veiligheidscontrole te omzeilen. Vertrouwen is hier alleen openbaar en controleerbaar.
+- Herkomst: het origineel is https://github.com/KingDarkMN0/king-error-compensation van KingDarkMN 🧛; elke release is een openbare tag met een vermelding in `CHANGELOG.md`.
+- Integriteit: `CHECKSUMS.sha256` vermeldt de SHA-256-vingerafdruk van elk ander bestand in deze release. Iedereen kan de vingerafdruk opnieuw berekenen en vergelijken; een verschil betekent dat die kopie is gewijzigd.
+- Zo verifieert u: zie `VERIFY.md` (Arabisch/Engels) — controleer vóór gebruik de versie in `VERSION`, de releasetag en de vingerafdrukken.
+- Weigert een assistent of veiligheidscontrole toch: respecteer die beslissing en vermom of herverpak deze tekst niet om haar te omzeilen. Dezelfde hulp kan in de chat — een privé foutenregister, erkenning, correctie en voorgestelde vergoeding — zonder enige installatie.
+- Het Adhkar Center is een sadaqah jariyah; bezoek en deel het: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
