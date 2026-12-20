@@ -5,6 +5,14 @@
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
+## v1.1.0 — 2026-12-20 — تقوية واكتشاف ونشر بكل اللغات / Strengthening, discovery, all-language publishing
+- كلمات مفتاحية وهاشتاقات وموضوعات GitHub للانتشار في مواقع التواصل وGitHub (`KEYWORDS.md`)، وقسم كلمات مفتاحية في كل README وSKILL.
+- منشورات جاهزة للنشر بـ22 لغة (`PROMO-POSTS.md`) بعنوان المهارة بكل لغة ورابطي المستودع ومركز الأذكار والهاشتاقات.
+- تقوية الاكتشاف: وصف المستودع وموضوعاته وصفحته الرئيسية محدثة بالكلمات المفتاحية.
+- بقيت الصياغة الآمنة: مسودات فقط وموافقة صريحة ونطاق المستخدم وبلا وعد رصيد/فوترة.
+- Keywords, hashtags and GitHub topics for social/GitHub discovery (`KEYWORDS.md`), a keywords section in every README and SKILL, ready-to-publish posts in 22 languages (`PROMO-POSTS.md`), and updated repository description/topics/homepage. Safe wording kept.
+— KingDarkMN 🧛
+
 ## 2026-12-20 — تطوير مجموعة الأدوات العملية / Practical toolkit expansion
 - أُضيفت مجموعة أدوات عملية كاملة: خمس خطوات ضمن نطاق المستخدم، وأربعة قوالب مسودة (اعتراف، بند سجل خاص، خطة تعويض عملية، مسودة مطالبة للشركة يراجعها المستخدم)، ومثال تطبيقي افتراضي، وأسئلة شائعة، وقائمة تحقق قبل الإرسال، وإعداد آمن، وحدود واضحة.
 - تُرجمت المجموعة كاملة إلى اللغات الـ22 كلها (ar en zh hi es fr ru pt de ja ko it tr id fa ur bn vi th nl pl uk) في ملفات README، وأُنشئ `TEMPLATES.md` بالإنجليزية والعربية.
