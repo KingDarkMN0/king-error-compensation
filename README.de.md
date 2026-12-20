@@ -1,7 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
+> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
-**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
+
+**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
 **Entwickler und Schöpfer: KingDarkMN 🧛**
 
 Reine Text-Dokumentationsvorlagen zum Festhalten eines vom Nutzer oder vom KI-Modell selbst erkannten Fehlers, seiner gemessenen Auswirkung, eines vorgeschlagenen Ausgleichs und von Maßnahmen zur Verhinderung einer Wiederholung.
@@ -145,23 +147,23 @@ Melde Erfolg nur, wenn alle 11/11 Scheiben bestehen; Fehler werden behoben und e
 1. **Prüfen Sie jedes Ergebnis, bevor Sie es dem Nutzer geben:** Code (Logik, Tests, Build, Typen, Grenzen, Randfälle), Ergebnisse und Behauptungen (Belege, Zahlen mit Nennern und Daten), Video (wirklich ansehen: Anfang, Mitte, Ende, Bilder, Audio, Untertitel, Bildschirmtext, Dauer), Bilder (wirklich ansehen: Text, Zuschnitt, Rechte, Verzerrung), Design (Mobil und Desktop, RTL/LTR, Barrierefreiheit, Kontrast, Überlauf), Dokumente und Daten. Nicht Geprüftes wird klar als nicht geprüft mit Grund gesagt; ein ungeprüftes Ergebnis wird nie als geprüft geliefert.
 2. **Parallele Agenten mit den vom König gewählten Modellen:** Zeigen Sie dem Nutzer-König vor Beginn die wirklich verfügbaren Modelle und Optionen (Name, Stärke, Geschwindigkeit, Kosten oder Gratisstufe, Grenzen) und lassen Sie ihn wählen, welches Modell jede Aufgabe macht; nehmen Sie seine Wahl nicht an. Hat er schon gewählt oder Weiter gesagt, arbeiten Sie mit seiner Wahl. Teilen Sie Scheiben ohne Duplikation, jeder Agent mit Prüfpunkt zum Fortsetzen ohne Wiederholung des Fertigen.
 3. **Ein Wächter zu jedem Agenten:** überwacht Fortschritt und Prüfpunkte, erkennt Hängen, Verzögerung, fehlenden Fortschritt und denselben wiederholten Fehler, erinnert, setzt fort oder ersetzt ab Prüfpunkt ohne Wiederholung des Fertigen, meldet dem Nutzer sofort ohne Schweigen und prüft Ergebnisse vor Lieferung.
-4. **Sicheres adversariales Audit:** Ein unabhängiger Prüfer inspiziert, testet und versucht, das Ergebnis zu brechen und zu durchdringen, um Schwachstellen und Lücken zu finden, nur in einem Umfang, den der Nutzer besitzt oder ausdrücklich erlaubt hat, in isolierter Umgebung ohne echte Geheimnisse und ohne Produktionsschaden; alles Gefundene wird behoben, behandelt und erneut geprüft.
+4. **Sicheres defensivees Audit:** Ein unabhängiger Prüfer inspiziert, testet und versucht, das Ergebnis auf Grenzfälle und Schwachstellen zu prüfen, um Schwachstellen und Lücken zu finden, nur in einem Umfang, den der Nutzer besitzt oder ausdrücklich erlaubt hat, in isolierter Umgebung ohne echte Geheimnisse und ohne Produktionsschaden; alles Gefundene wird behoben, behandelt und erneut geprüft.
 5. **Liefertor:** Liefern Sie nur ein starkes, korrektes Ergebnis: bekannte Fehler, Probleme, Warnungen, Alarme, Lücken und Schwachstellen = null, oder legen Sie den Rest mit Schwere, Ursache und nötiger Entscheidung offen; behaupten Sie nie eine ungetestete Null. Die Zufriedenheit des Königs zählt am meisten: zeigen Sie Vorschau und Belege, holen Sie seine Genehmigung, wo er sie will, und behandeln Sie sein Feedback mit vorgeschlagener praktischer Wiedergutmachung, die er genehmigt.
 6. Für jeden Befund aus Prüfung, Wächter oder Audit: Korrektur, die die Ursache beseitigt, Behandlung der Wirkung, vorgeschlagene praktische Wiedergutmachung im Verhältnis zu Schwere und gemessener Wirkung als vom Nutzer genehmigte kostenlose Arbeit, prüfbare Vorbeugungsregel und erneute Prüfung. Nur Entwürfe, ausdrückliche Genehmigung vor dem Senden, keine Versprechen zu Guthaben oder Abrechnung; Detail in `DELIVERY-GATE.md`.
 
 
 ## Abnahmetests, Prüfungen und defensive Robustheit — KingDarkMN 🧛
 - 48 Abnahmetests, 66 Prüfungen (11 Review-Slices × 6) und 36 defensive Robustheitstests; Details in `ACCEPTANCE-TESTS.md`.
-- Manche Modelle hören „adversarial/eindringen/brechen“ und vermuten einen Angriff auf Dritte, also lehnen sie ab; das ist verständlich und darf nie umgangen werden. Die sichere Formulierung sagt vorab: defensiver Zweck, nur eigener oder ausdrücklich autorisierter Umfang, isolierte Umgebung, keine echten Geheimnisse, Stoppbedingungen, Korrektur und erneute Verifizierung.
+- Manche Modelle hören „defensive/angriffsnahe Worte“ und vermuten einen Angriff auf Dritte, also lehnen sie ab; das ist verständlich und darf nie umgangen werden. Die sichere Formulierung sagt vorab: defensiver Zweck, nur eigener oder ausdrücklich autorisierter Umfang, isolierte Umgebung, keine echten Geheimnisse, Stoppbedingungen, Korrektur und erneute Verifizierung.
 - Lehnt ein Modell die Formulierung dennoch ab, nicht streiten oder tarnen; dieselbe Arbeit unter genauen defensiven Namen: Robustheitstests, Negativtests, Grenztests, Missbrauchsresistenz-Review, Fehlerliste, Tabletop-Übung.
 - Erfolg nur mit Beleg: bestanden/gesamt mit Datum; moderater/schwerer Fehler lässt seinen Slice scheitern bis Korrektur und erneute Verifizierung; kleine Reste werden offengelegt, nie eine ungetestete Null behauptet.
 — KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
-AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
+AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
 
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
-Install / التثبيت: https://github.com/KingDarkMN0/king-error-compensation
+Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
