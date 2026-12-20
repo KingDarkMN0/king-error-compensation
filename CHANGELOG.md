@@ -7,6 +7,15 @@
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
+## v1.7.0 — 2026-12-20 — سلسلة التسليم والمراجعة الثلاثية / Triple handover-and-review chain
+- قسم جديد بكل اللغات الـ22 (21/21 README وSKILL.md): الوكيل الأول ينجز ويكتب تقرير تسليم مفصلًا، الثاني يراجع العمل نفسه وتقرير التسليم ويكتب تقرير مراجعة ويرجعه للأول للإصلاح في حلقة حتى لا بند متوسط/جسيم مفتوح، الثالث يراجع عملهما وتقريريهما واتساقهما ودقتهما وجودتهما وصحتهما ويحكم ناجح/ناجح ببقايا بسيطة مفصح عنها/فاشل يُرجع؛ لا تسليم قبل حكم الثالث بالناجح.
+- ملف جديد `HANDOVER-CHAIN.md` (عربي/إنجليزي): لماذا السلسلة، الأدوار، قواعد الاستقلال والخلاف بالدليل، وقوالب التقارير الثلاثة كاملة ومثال مصغر؛ وإشارات إليه في TEMPLATES وSTART-HERE وSAFE-USE وVERIFY وDELIVERY-GATE وREVIEW-AGENT.
+- اختبارات قبول السلسلة 12 جديدة (49–60)؛ الأعداد الآن 60 قبول + 66 فحصًا + 36 متانة دفاعية في كل الملفات التي تذكر الأعداد، وبصمات `CHECKSUMS.sha256` أُعيد توليدها شاملة `HANDOVER-CHAIN.md` وتُحقق منها.
+- New section in all 22 languages (21/21 READMEs and SKILL.md): first agent does the work and writes a detailed delivery report, second reviews the work itself and the delivery report, writes a review report and returns it to the first for fixes in a loop until no moderate/serious finding is open, third reviews both agents' work and both reports for consistency, accuracy, quality and correctness and judges PASS / PASS with disclosed minor remainders / FAIL returned; no delivery before the third agent's PASS.
+- New `HANDOVER-CHAIN.md` (Arabic/English): why the chain, roles, independence and evidence-settled disagreement rules, the three report templates in full and a mini example; pointers in TEMPLATES, START-HERE, SAFE-USE, VERIFY, DELIVERY-GATE and REVIEW-AGENT.
+- Twelve new chain acceptance tests (49–60); counts now 60 acceptance + 66 checks + 36 defensive robustness in every file that states counts, and `CHECKSUMS.sha256` fingerprints regenerated including `HANDOVER-CHAIN.md` and verified.
+— KingDarkMN 🧛
+
 ## v1.6.1 — 2026-12-20 — داخل المحادثة فقط، نص اختياري / In-chat only, optional text
 - قسم صريح بكل اللغات الـ22 (21/21 README وSKILL.md) وفي SAFE-USE.md وVERIFY.md وSTART-HERE.md: نص اختياري لا كود، لا تثبيت ولا تشغيل تلقائي أو غير تلقائي، لا يبدّل طريقة خدمة المساعد ولا تعليماته أو ذاكرته أو حدوده، بروتوكول داخل المحادثة فقط بطلب المستخدم، ورفض استخدام النص الخارجي محترم تمامًا والخطوات نفسها ممكنة من كلمات المستخدم بلا رابط أو تثبيت.
 - الاختبارات كاملة 48/66/36، والبصمات العلنية في CHECKSUMS.sha256 محدثة، والشفافية باقية بلا علامة مخفية.
