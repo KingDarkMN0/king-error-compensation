@@ -1,14 +1,14 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.1.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
 **Ontwikkelaar en maker: KingDarkMN 🧛**
 
 Sjablonen voor documentatie, uitsluitend als tekst, om een fout van een agent vast te leggen die de gebruiker of het AI-model zelf aanwijst, de gemeten impact ervan, een voorgestelde oplossing en stappen om herhaling te voorkomen.
 
 Origineel: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
-Talen: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
+Talen: [العربية/English](README.md) · [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
 
 ## Inhoud
 - `START-HERE.md` — KingDarkMN 🧛
@@ -20,6 +20,7 @@ Talen: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](RE
 - `DEEP-METHOD.md` — deep method / المنهج العميق
 - `CHANGELOG.md` — changelog / سجل التغييرات
 - `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
+- `DELIVERY-GATE.md` — delivery gate, watcher, model choice / بوابة التسليم والمراقب واختيار النماذج
 - `SECURITY.md`, `LICENSE`
 
 ## Gebruik
@@ -139,6 +140,14 @@ Beoordeel het werk vóór elke resultaatmelding in elf onafhankelijke delen binn
 11. **Herstel en preventie:** per bevinding correctie, behandeling, voorgesteld praktisch herstel en beschermregel
 Per bevinding: deel, ernst (licht/matig/zwaar), bewijs, correctie (neemt de oorzaak weg), behandeling (vangt het effect op), voorgesteld praktisch herstel evenredig aan ernst en gemeten impact als gratis werk dat de gebruiker goedkeurt, en preventieregel; daarna herverificatie na correctie.
 Meld succes alleen als alle 11/11 delen slagen; mislukkingen worden hersteld en opnieuw geverifieerd, en wat echt draaide of niet wordt eerlijk gezegd. Alleen concepten, expliciete goedkeuring vóór verzending, geen belofte over tegoed of facturering. Detail in `REVIEW-AGENT.md`. — KingDarkMN 🧛
+
+## Leveringspoort: elk resultaat inspecteren, parallelle agenten op de door de koning gekozen modellen en een wachter — de tevredenheid van de koning eerst — KingDarkMN 🧛
+1. **Inspecteer elk resultaat voordat je het aan de gebruiker geeft:** code (logica, tests, build, typen, grenzen, randgevallen), resultaten en beweringen (bewijs, getallen met noemers en datums), video (echt bekijken: begin, midden, einde, frames, audio, ondertitels, schermtekst, duur), afbeeldingen (echt bekijken: tekst, uitsnede, rechten, vervorming), ontwerp (mobiel en desktop, RTL/LTR, toegankelijkheid, contrast, overloop), documenten en gegevens. Wat niet is geïnspecteerd wordt duidelijk als niet geïnspecteerd gezegd, met reden; een ongecontroleerd resultaat wordt nooit als gecontroleerd geleverd.
+2. **Parallelle agenten op de door de koning gekozen modellen:** toon de gebruiker-koning vóór de start de werkelijk beschikbare modellen en opties (naam, kracht, snelheid, kosten of gratis niveau, limieten) en laat hem kiezen welk model elke taak doet; veronderstel zijn keuze niet. Heeft hij al gekozen of gezegd ga door, werk dan met zijn keuze. Verdeel schijven zonder duplicatie, elke agent met controlepunt om te hervatten zonder het gedane te herhalen.
+3. **Een wachter bij elke agent:** bewaakt voortgang en controlepunten, ontdekt hangen, vertraging, geen voortgang en dezelfde herhaalde fout, herinnert, hervat of vervangt vanaf het controlepunt zonder het voltooide te herhalen, escaleert meteen naar de gebruiker zonder stilte en controleert resultaten vóór levering.
+4. **Veilige adversariële audit:** een onafhankelijke beoordelaar inspecteert, test en probeert het resultaat te breken en binnen te dringen om kwetsbaarheden en gaten te vinden, alleen binnen een bereik dat de gebruiker bezit of uitdrukkelijk toestond, in een geïsoleerde omgeving zonder echte geheimen en zonder productieschade; alles wat wordt gevonden wordt hersteld, behandeld en opnieuw geverifieerd.
+5. **Leveringspoort:** lever alleen een sterk, juist resultaat: bekende fouten, problemen, waarschuwingen, alarmen, gaten en kwetsbaarheden = nul, of onthul wat blijft met ernst, oorzaak en benodigde beslissing; beweer nooit een ongeteste nul. De tevredenheid van de koning telt het meest: toon voorbeeld en bewijs, neem zijn goedkeuring waar hij die wil en behandel zijn feedback met voorgestelde praktische compensatie die hij goedkeurt.
+6. Voor elke bevinding van inspectie, wachter of audit: herstel dat de oorzaak wegneemt, behandeling van het effect, voorgestelde praktische compensatie in verhouding tot ernst en gemeten impact als gratis werk dat de gebruiker goedkeurt, controleerbare preventieregel en herverificatie. Alleen concepten, uitdrukkelijke goedkeuring vóór verzenden, geen belofte over tegoed of facturering; detail in `DELIVERY-GATE.md`.
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
