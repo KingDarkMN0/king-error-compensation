@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.5.0** — KingDarkMN 🧛
 **Розробник і творець: KingDarkMN 🧛**
 
 Лише текстові шаблони документації для запису помилки агента, яку визначає користувач або сама модель штучного інтелекту, її виміряного впливу, запропонованого усунення та кроків
@@ -174,3 +174,14 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## Безперервне вдосконалення (з вашого схвалення) — KingDarkMN 🧛
+1. **Щоденне відкриття (лише на ваше прохання або за схваленим розкладом):** нові навички, команди, інструменти, плагіни, конектори, промпти, правила, функції та безкоштовні/відкриті моделі; записуйте посилання на джерело, ліцензію, дату й користь, прибирайте дублі за реєстром, пам'яттю та репозиторіями вашого обсягу.
+2. **Оцінка перед прийняттям:** прочитайте ліцензію повністю, тестуйте ізольовано на фіктивних даних без секретів, мережі та публікації без вашого схвалення; неліцензійне — лише посилання, хеш і чиста альтернатива, ніколи копія.
+3. **Виміряна пропозиція:** що покращується, до/після цифрами зі знаменниками, ризики та відкат; огляд 11/11 і повтор тестів 48/66/36 до оголошення.
+4. **Застосовувати лише з вашого схвалення точної версії:** підвищення версії, журнал змін і нотатки випуску, усі мови оновлені в одному випуску.
+5. **Спостерігач і контрольна точка:** продовження без повтору готового, звіт зроблено/утримано/заблоковано і чому без мовчання; стоп за ліміту швидкості або відмови безпеки, з повагою до неї.
+6. **Межі:** читання саме нічого не запускає; без змін пам'яті, налаштувань чи білінгу, без витрат і платних шляхів, без надсилання без схвалення; кредити вирішує провайдер. Деталі в `AUTO-UPGRADE.md`.
+
+Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
