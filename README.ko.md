@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.5.0** — KingDarkMN 🧛
 **개발자 및 제작자: KingDarkMN 🧛**
 
 사용자 또는 AI 모델 자체가 확인한 에이전트의 오류, 측정된 영향, 제안된 시정 조치, 재발 방지 단계를 기록하기 위한 텍스트 전용 문서 템플릿입니다.
@@ -167,3 +167,14 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## 지속적 개선(사용자 승인 시) — KingDarkMN 🧛
+1. **일일 발견(요청하거나 일정을 승인한 경우에만):** 새로운 스킬, 명령, 도구, 플러그인, 커넥터, 프롬프트, 규칙, 기능, 무료/오픈 모델. 출처 링크, 라이선스, 날짜, 관련성을 기록하고 지정한 범위의 레지스트리, 메모리, 저장소와 중복을 제거합니다.
+2. **채택 전 평가:** 라이선스 전문을 읽고, 더미 데이터로 격리 테스트하며, 승인 없이는 비밀·네트워크·게시 없음. 무라이선스는 링크, 해시, 클린룸 대안만, 절대 복사하지 않음.
+3. **측정된 제안:** 무엇이 개선되는지, 전후 수치와 분모, 위험과 롤백. 발표 전 11/11 검토와 48/66/36 테스트 재실행.
+4. **정확한 버전을 승인한 경우에만 적용:** 버전 인상, 변경 로그, 릴리스 노트, 모든 언어를 같은 릴리스에서 업데이트해 뒤처짐 없음.
+5. **감시자와 체크포인트:** 완료분을 반복하지 않고 재개, 완료/보류/차단과 이유를 침묵 없이 즉시 보고. 속도 제한이나 안전 거부 시 중단하고 존중.
+6. **한계:** 읽기만으로 자동 실행 없음. 메모리·설정·청구 변경 없음, 지출·유료 없음, 승인 없는 전송 없음. 크레딧은 제공자 결정. 자세한 내용은 `AUTO-UPGRADE.md`.
+
+Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
