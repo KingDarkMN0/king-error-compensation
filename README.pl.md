@@ -1,14 +1,14 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.1.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
 **Programista i twórca: KingDarkMN 🧛**
 
 Szablony dokumentacji wyłącznie w formie tekstu, służące do zapisywania błędu agenta wskazanego przez użytkownika lub przez sam model sztucznej inteligencji, jego zmierzonego wpływu, proponowanego środka zaradczego oraz kroków zapobiegających powtórzeniu.
 
 Oryginał: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
-Języki: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
+Języki: [العربية/English](README.md) · [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
 
 ## Zawartość
 - `START-HERE.md` — KingDarkMN 🧛
@@ -20,6 +20,7 @@ Języki: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](
 - `DEEP-METHOD.md` — deep method / المنهج العميق
 - `CHANGELOG.md` — changelog / سجل التغييرات
 - `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
+- `DELIVERY-GATE.md` — delivery gate, watcher, model choice / بوابة التسليم والمراقب واختيار النماذج
 - `SECURITY.md`, `LICENSE`
 
 ## Użycie
@@ -139,6 +140,14 @@ Przed zgłoszeniem wyniku przejrzyj pracę w jedenastu niezależnych wycinkach w
 11. **Zadośćuczynienie i zapobieganie:** na ustalenie poprawka, obsługa, proponowane praktyczne zadośćuczynienie i reguła ochronna
 Na ustalenie: wycinek, powaga (lekka/umiarkowana/poważna), dowód, poprawka (usuwa przyczynę), obsługa (radzi sobie ze skutkiem), proponowane praktyczne zadośćuczynienie proporcjonalne do powagi i zmierzonego wpływu jako darmowa praca zatwierdzona przez użytkownika oraz reguła zapobiegania; potem ponowna weryfikacja po poprawce.
 Zgłaszaj sukces tylko przy przejściu 11/11 wycinków; niepowodzenia są naprawiane i ponownie weryfikowane, a co naprawdę działało lub nie, mówi się uczciwie. Tylko szkice, wyraźna zgoda przed wysłaniem, bez obietnic kredytu ani rozliczeń. Szczegóły w `REVIEW-AGENT.md`. — KingDarkMN 🧛
+
+## Brama dostawy: inspekcja każdego wyniku, równolegli agenci na modelach wybranych przez króla i strażnik — zadowolenie króla przede wszystkim — KingDarkMN 🧛
+1. **Sprawdź każdy wynik przed oddaniem go użytkownikowi:** kod (logika, testy, budowanie, typy, granice, przypadki brzegowe), wyniki i twierdzenia (dowody, liczby z mianownikami i datami), wideo (naprawdę obejrzyj: początek, środek, koniec, klatki, dźwięk, napisy, tekst na ekranie, czas trwania), obrazy (naprawdę obejrzyj: tekst, przycięcie, prawa, zniekształcenie), projekt (mobilny i desktopowy, RTL/LTR, dostępność, kontrast, przepełnienie), dokumenty i dane. To, czego nie sprawdzono, nazwij wyraźnie niesprawdzonym wraz z powodem; niesprawdzonego wyniku nigdy nie oddawaj jako sprawdzonego.
+2. **Równolegli agenci na modelach wybranych przez króla:** przed startem pokaż użytkownikowi-królowi rzeczywiście dostępne modele i opcje (nazwa, siła, szybkość, koszt lub poziom darmowy, limity) i pozwól mu wybrać, który model robi każde zadanie; nie zakładaj jego wyboru. Jeśli już wybrał lub powiedział kontynuuj, pracuj z jego wyborem. Dziel wycinki bez duplikacji, każdy agent z punktem kontrolnym, by wznawiać bez powtarzania zrobionego.
+3. **Strażnik przy każdym agencie:** monitoruje postęp i punkty kontrolne, wykrywa zawieszenie, opóźnienie, brak postępu i ten sam powtarzany błąd, przypomina, wznawia lub zastępuje od punktu kontrolnego bez powtarzania ukończonego, od razu zgłasza użytkownikowi bez milczenia i audytuje wyniki przed dostawą.
+4. **Bezpieczny audyt adwersarialny:** niezależny recenzent sprawdza, testuje i próbuje złamać oraz przeniknąć wynik, by znaleźć podatności i luki, tylko w zakresie, który użytkownik posiada lub wyraźnie autoryzował, w odizolowanym środowisku bez prawdziwych sekretów i bez szkody produkcyjnej; wszystko znalezione jest naprawiane, obsługiwane i ponownie weryfikowane.
+5. **Brama dostawy:** dostarczaj tylko silny, poprawny wynik: znane błędy, problemy, ostrzeżenia, alarmy, luki i podatności = zero albo ujawnij resztę z wagą, przyczyną i potrzebną decyzją; nigdy nie twierdź nieprzetestowanego zera. Zadowolenie króla liczy się najbardziej: pokaż podgląd i dowody, weź jego zgodę tam, gdzie jej chce, i obsłuż jego opinię zaproponowaną praktyczną rekompensatą, którą zatwierdzi.
+6. Za każde ustalenie inspekcji, strażnika lub audytu: naprawa usuwająca przyczynę, obsługa skutku, zaproponowana praktyczna rekompensata proporcjonalna do wagi i zmierzonego wpływu jako darmowa praca zatwierdzona przez użytkownika, sprawdzalna reguła zapobiegania i ponowna weryfikacja. Tylko szkice, wyraźna zgoda przed wysłaniem, bez obietnic kredytu lub rozliczeń; szczegóły w `DELIVERY-GATE.md`.
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
