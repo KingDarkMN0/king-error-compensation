@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
 **开发者与创建者：KingDarkMN 🧛**
 
 仅文本的文档模板，用于记录用户或人工智能模型本身指出的智能体错误、其可测量的影响、
@@ -153,6 +153,14 @@ KingDarkMN 🧛 的署名和原始链接。
 4. **安全对抗审计：**独立审查者检查、测试并尝试攻破结果以发现漏洞与缺口，仅限用户拥有或明确授权的范围，在隔离环境、无真实秘密、无生产损害；发现的一切都要修复、处理并重新验证。
 5. **交付门：**只交付强大正确的结果：已知错误、问题、警告、警报、缺口与漏洞为零，或披露剩余项的严重程度、原因与所需决定；绝不宣称未经测试的零。国王满意最重要：展示预览与证据，在他需要处取得批准，以他批准的实际补偿处理其反馈。
 6. 检查、监督或审计发现的每一项：消除原因的修复、处理影响、与严重程度和实测影响相称且经用户批准的免费实际补偿、可检查的预防规则、重新验证。仅草稿，发送前明确批准，不承诺余额或计费；详情见 `DELIVERY-GATE.md`。
+
+
+## 验收测试、检查与防御性稳健测试 — KingDarkMN 🧛
+- 48项验收测试、66项检查（11个审查切片×6）、36项防御性稳健测试，详见 `ACCEPTANCE-TESTS.md`。
+- 有些模型听到“对抗/渗透/破解”会以为攻击第三方而拒绝；这可以理解，绝不绕过。安全表述事先说明：防御目的、仅限自有或明确授权范围、隔离环境、无真实秘密、停止条件、修复并重新验证。
+- 若模型仍拒绝该措辞，不要争辩或伪装；改用准确的防御名称做同一工作：稳健测试、负面测试、边界测试、抗误用审查、故障模式清单、桌面推演。
+- 只有凭证据才报告成功：通过/总数并注明日期；中/严重失败使该切片失败直至修复复验；轻微余项公开披露，绝不声称未测的零。
+— KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
