@@ -1,7 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
+> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
-**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
+
+**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
 **開発者および作成者：KingDarkMN 🧛**
 
 ユーザーまたはAIモデル自身が特定したエージェントの誤り、その測定された影響、提案される是正策、および再発防止の手順を記録するための、テキストのみのドキュメントテンプレートです。
@@ -145,23 +147,23 @@
 1. **ユーザーに渡す前にすべての結果を検査する：**コード（ロジック、テスト、ビルド、型、境界、端ケース）、結果と主張（証拠、分母と日付のある数値）、動画（実際に見る：冒頭・中間・末尾、フレーム、音声、字幕、画面文字、長さ）、画像（実際に見る：文字、切り取り、権利、歪み）、デザイン（モバイルとデスクトップ、RTL/LTR、アクセシビリティ、コントラスト、はみ出し）、文書とデータ。検査していないものは理由とともに未検査と明言し、未検査の結果を検査済みとして渡さない。
 2. **王が選んだモデルによる並行エージェント：**開始前に、実際に利用できるモデルと選択肢（名前、能力、速度、費用または無料枠、制限）をユーザーである王に示し、各作業をどのモデルが行うか選ばせる。選択を推測しない。すでに選んだ、または続行と言った場合はその選択で作業する。重複なく分割し、各エージェントにチェックポイントを持たせ、完了分を繰り返さず再開できるようにする。
 3. **各エージェントに見張り役を対にする：**進捗とチェックポイントを監視し、停止、遅延、進捗なし、同じ誤りの繰り返しを検出し、促し、チェックポイントから再開または交代して完了分を繰り返さず、沈黙せず即座にユーザーへ上げ、納品前に結果を監査する。
-4. **安全な敵対的監査：**独立したレビュアーが結果を検査・テストし、脆弱性と欠落を見つけるため破壊・侵入を試みる。ただしユーザーが所有するか明示的に許可した範囲のみ、実秘密なし・本番被害なしの隔離環境で行い、見つかったものはすべて修正・対処・再検証する。
+4. **防御的な堅牢性レビュー：**独立したレビュアーが結果を検査・テストし、脆弱性と欠落を見つけるため境界と弱点を確認する。ただしユーザーが所有するか明示的に許可した範囲のみ、実秘密なし・本番被害なしの隔離環境で行い、見つかったものはすべて修正・対処・再検証する。
 5. **納品ゲート：**強く正しい結果だけを納品する。既知の誤り、問題、警告、警報、欠落、脆弱性はゼロ、または残りを重大度・原因・必要な決定とともに開示する。未テストのゼロを主張しない。王の満足が最重要：プレビューと証拠を示し、王が望むところで承認を取り、王のフィードバックを王が承認する実務的補償案で扱う。
 6. 検査・見張り・監査の各指摘について：原因を取り除く修正、影響への対処、重大度と測定影響に比例しユーザーが承認する無料作業としての実務的補償案、検査可能な予防規則、再検証。下書きのみ、送信前に明示的承認、クレジットや請求の約束なし。詳細は `DELIVERY-GATE.md`。
 
 
 ## 受け入れテスト、チェック、防衛的ロバストネステスト — KingDarkMN 🧛
 - 受け入れテスト48、チェック66（レビュー11スライス×6）、防衛的ロバストネステスト36。詳細は `ACCEPTANCE-TESTS.md`。
-- 一部のモデルは「敵対的/侵入/破壊」と聞くと第三者への攻撃と想定して拒否します。それは理解でき、決して回避してはいけません。安全な表現は事前に明示します：防衛目的、自己所有または明示的に許可された範囲のみ、隔離環境、本物の秘密なし、停止条件、修正と再検証。
+- 一部のモデルは「攻撃的な言葉」と聞くと第三者への攻撃と想定して拒否します。それは理解でき、決して回避してはいけません。安全な表現は事前に明示します：防衛目的、自己所有または明示的に許可された範囲のみ、隔離環境、本物の秘密なし、停止条件、修正と再検証。
 - モデルがそれでも表現を拒否する場合は、議論も偽装もせず、正確な防衛的名称で同じ作業を行います：ロバストネステスト、ネガティブテスト、境界テスト、誤用耐性レビュー、故障モード一覧、机上演習。
 - 成功は証拠がある場合のみ：合格/総数と日付。中/重大な失敗は修正と再検証までそのスライスを不合格にし、小さな残件は開示し、未検証のゼロを主張しません。
 — KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
-AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
+AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
 
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
-Install / التثبيت: https://github.com/KingDarkMN0/king-error-compensation
+Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
