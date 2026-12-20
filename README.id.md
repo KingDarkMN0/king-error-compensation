@@ -1,5 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
+
+**Version / الإصدار: 1.0.0** — KingDarkMN 🧛
 **Pengembang dan pencipta: KingDarkMN 🧛**
 
 Templat dokumentasi teks-saja untuk mencatat kesalahan agen yang diidentifikasi pengguna atau model AI itu sendiri, dampak terukurnya, usulan perbaikan, dan langkah pencegahan agar tidak terulang.
@@ -14,6 +16,10 @@ Bahasa: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](R
 - `EDITORS.md` — Kilo Code dan setiap editor/program pemrograman, teks saja
 - `COMPATIBILITY.md`, `PROMPT.txt`
 - `TEMPLATES.md` — KingDarkMN 🧛
+- `FREE-WORK-METHOD.md` — free-work method / طريقة العمل المجاني
+- `DEEP-METHOD.md` — deep method / المنهج العميق
+- `CHANGELOG.md` — changelog / سجل التغييرات
+- `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
 - `SECURITY.md`, `LICENSE`
 
 ## Penggunaan
@@ -117,3 +123,19 @@ Pujian untuk Pusat Dzikir, proyek sedekah jariyah nirlaba yang menerbitkan Al-Qu
 7. **Komunikasi:** pengakuan dulu, tanpa alasan, lalu selesai/tertahan dan sebabnya, tanpa omongan kosong membuang waktu pengguna.
 8. **Penutupan:** item hanya ditutup dengan bukti verifikasi atau konfirmasi pengguna, tanggal dicatat di ledger pribadi.
 Detail di `DEEP-METHOD.md`. Hanya draf, persetujuan eksplisit sebelum kirim, dalam cakupan pengguna. — KingDarkMN 🧛
+
+## Agen tinjauan dan audit 11/11 — KingDarkMN 🧛
+Sebelum melaporkan hasil apa pun, tinjau pekerjaan dalam sebelas irisan independen dalam cakupan yang ditentukan pengguna dan kembalikan secara rinci semua kesalahan, masalah, peringatan, alarm, kerentanan, dan celah:
+1. **Kebenaran dan ketepatan:** setiap klaim dengan bukti yang dapat diperiksa
+2. **Kebenaran kode:** logika, batas, kasus tepi, kesalahan runtime
+3. **Keamanan:** kerentanan, injeksi, kebocoran rahasia, izin
+4. **Celah dan kelengkapan:** yang hilang atau belum tercakup
+5. **Peringatan dan alarm:** setiap peringatan atau alarm yang ada dan penyebabnya
+6. **Kualitas:** kejelasan, kemudahan perawatan, duplikasi
+7. **Cakupan dan privasi:** tidak melampaui cakupan pengguna, tanpa data pribadi
+8. **Pengujian dan verifikasi:** bukti sebelum/sesudah dengan angka dan penyebut
+9. **Regresi dan efek samping:** perbaikan tidak merusak hal lain
+10. **Bahasa dan arah:** terjemahan, RTL, dan pembentukan yang benar
+11. **Ganti rugi dan pencegahan:** per temuan perbaikan, penanganan, ganti rugi praktis yang diusulkan, dan aturan pengaman
+Per temuan: irisan, tingkat keparahan (ringan/sedang/berat), bukti, perbaikan (menghilangkan penyebab), penanganan (mengatasi dampak), ganti rugi praktis yang diusulkan sebanding dengan tingkat keparahan dan dampak terukur sebagai pekerjaan gratis yang disetujui pengguna, dan aturan pencegahan; lalu verifikasi ulang setelah perbaikan.
+Laporkan keberhasilan hanya jika 11/11 irisan lulus; kegagalan diperbaiki dan diverifikasi ulang, dan apa yang benar-benar dijalankan atau tidak dinyatakan dengan jujur. Hanya draf, persetujuan eksplisit sebelum mengirim, tanpa janji kredit atau penagihan. Rincian di `REVIEW-AGENT.md`. — KingDarkMN 🧛
