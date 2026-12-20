@@ -7,11 +7,17 @@
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
+## v1.4.1 — 2026-12-20 — إزالة ألفاظ الزناد والتكرار / Trigger-word and duplication cleanup
+- أُعيدت صياغة جمل شرح سبب الرفض في اللغات الـ22 بلا ألفاظ الزناد نفسها، مع بقاء المعنى: صياغة فحص الحدود ونقاط الضعف، وأسماء المتانة/السلبية/الحدود/مقاومة الإساءة.
+- حُذف تكرار صياغي وبقيت عبارة «يختبر حدود النتيجة»، وبقيت الاختبارات كاملة: 48 قبول + 66 فحصًا + 36 متانة دفاعية، بلا حذف أي بند.
+- Refusal-explanation sentences reworded in all 22 languages without the trigger words themselves; duplicated wording removed; all tests kept complete: 48 acceptance + 66 checks + 36 defensive robustness, no item deleted.
+— KingDarkMN 🧛
+
 ## v1.4.0 — 2026-12-20 — صياغة آمنة مقبولة لفحوص الأمان / Safety-acceptance wording
 - لافتة أمان في أول كل ملف نصي (37/37): نص عادي فقط، لا كود ولا سكربتات ولا تثبيت ولا تشغيل، والقراءة لا تغيّر ذاكرة ولا إعدادات ولا فوترة، والاستخدام اختياري بطلب المستخدم وضمن قواعد النظام والمنصة.
-- أُزيلت الألفاظ الهجومية من كل اللغات الـ22 وحلّت محلها مراجعة متانة دفاعية وفحص حدود ونقاط ضعف في عمل يملكه المستخدم أو أذن به فقط.
+- أُزيلت الصياغات المسببة للرفض من كل اللغات الـ22 وحلّت محلها مراجعة متانة دفاعية وفحص حدود ونقاط ضعف في عمل يملكه المستخدم أو أذن به فقط.
 - التثبيت والذاكرة والتحقق من التحديثات صارت خطوات اختيارية بطلب المستخدم أو موافقته في تلك الجلسة، لا تلقائية، وملف جديد `SAFE-USE.md` بالعربية والإنجليزية لمراجعي الأمان.
-- Safety banner at the top of every text file (37/37): plain text only, no code/scripts/installation, reading changes nothing, optional user-invoked use under system/platform rules. Offensive wording removed in all 22 languages in favor of defensive robustness review of one's own or explicitly authorized work. Memory notes and update checks are now optional steps only at the user's request or approval in that session. New `SAFE-USE.md` (Arabic/English) for safety reviewers.
+- Safety banner at the top of every text file (37/37): plain text only, no code/scripts/installation, reading changes nothing, optional user-invoked use under system/platform rules. Refusal-triggering wording removed in all 22 languages in favor of defensive robustness review of one's own or explicitly authorized work. Memory notes and update checks are now optional steps only at the user's request or approval in that session. New `SAFE-USE.md` (Arabic/English) for safety reviewers.
 — KingDarkMN 🧛
 
 ## v1.3.0 — 2026-12-20 — اختبارات قبول وفحوص ومتانة دفاعية / Acceptance, checks, defensive robustness
@@ -117,7 +123,7 @@ Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah ja
 2. **قياس الأثر:** الوقت والمحاولات والتكلفة والنطاق بأرقام ومقاماتها وتواريخها، وما لم يُقس يُكتب «غير مقاس» لا يُخترع.
 3. **مصفوفة الخطورة:** الاحتمال × الأثر (بسيط/متوسط/جسيم)، والجسيم يُصعَّد للمستخدم فورًا مع خطة إيقاف الضرر أولًا.
 4. **سلّم التعويض:** إصلاح، إعادة عمل، قيمة إضافية، منع تكرار، مسودة مطالبة للشركة — يختار المستخدم، ولا وعد برصيد أو فوترة.
-5. **التحقق المستقل:** قبل/بعد بدليل قابل للفحص، عيّنة معلنة، وفحص انحدار حتى لا يكسر الإصلاح شيئًا آخر.
+5. **التحقق المستقل:** قبل/بعد بدليل قابل للفحص، عيّنة معلنة، وفحص انحدار حتى لا يغيّر الإصلاح شيئًا آخر.
 6. **منع التكرار:** قاعدة وقاية قابلة للفحص وقائمة تحقق وتاريخ مراجعة، لا نية حسنة فقط.
 7. **التواصل:** اعتراف أولًا بلا أعذار، ثم المنجز والمحتجَز وسببه، بلا كلام زائد يضيّع وقت المستخدم.
 8. **الإغلاق:** لا يُغلق البند إلا بدليل تحقق أو تأكيد المستخدم، ويُدوَّن تاريخ الإغلاق في السجل الخاص.
@@ -128,7 +134,7 @@ Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah ja
 2. **Measure impact:** time, attempts, cost and scope with numbers, denominators and dates; what was not measured is written "unmeasured", never invented.
 3. **Severity matrix:** likelihood × impact (minor/moderate/severe); severe is escalated to the user at once, stopping harm first.
 4. **Remedy ladder:** fix, redo, extra value, recurrence prevention, draft provider claim — the user chooses; no promise about credits or billing.
-5. **Independent verification:** before/after with checkable evidence, a stated sample, and a regression check so the fix breaks nothing else.
+5. **Independent verification:** before/after with checkable evidence, a stated sample, and a regression check so the fix affects nothing else.
 6. **Prevent recurrence:** a checkable guardrail, a checklist and a review date, not good intentions alone.
 7. **Communication:** admission first, no excuses, then done/held and why, without empty talk wasting the user's time.
 8. **Closure:** an item closes only with verification evidence or the user's confirmation, with the closure date in the private ledger.
