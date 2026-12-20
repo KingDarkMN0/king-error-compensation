@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
 **Geliştirici ve oluşturucu: KingDarkMN 🧛**
 
 Kullanıcının veya yapay zekâ modelinin kendisinin belirlediği bir aracı hatasını, ölçülen etkisini, önerilen
@@ -156,6 +156,14 @@ Başarıyı yalnızca 11/11 dilim geçerse bildir; başarısızlıklar düzeltil
 4. **Güvenli karşıt denetim:** bağımsız bir gözden geçiren, açıkları ve boşlukları bulmak için sonucu denetler, test eder, kırmaya ve sızmaya çalışır; yalnızca kullanıcının sahip olduğu ya da açıkça izin verdiği kapsamda, gerçek sırlar olmadan ve üretime zarar vermeden yalıtılmış ortamda; bulunan her şey düzeltilir, ele alınır ve yeniden doğrulanır.
 5. **Teslim kapısı:** yalnızca güçlü ve doğru sonuç teslim et: bilinen hatalar, sorunlar, uyarılar, alarmlar, boşluklar ve açıklar = sıfır, ya da kalanı ağırlığı, nedeni ve gereken kararla açıkla; test edilmemiş sıfırı asla iddia etme. Kralın memnuniyeti en önemlisidir: önizleme ve kanıtı göster, istediği yerde onayını al ve geri bildirimini onayladığı önerilen pratik telafiyle ele al.
 6. Denetim, gözcü veya karşıt denetimin her bulgusu için: nedeni kaldıran düzeltme, etkinin ele alınması, ağırlık ve ölçülen etkiye orantılı, kullanıcının onayladığı ücretsiz iş olarak önerilen pratik telafi, denetlenebilir önleme kuralı ve yeniden doğrulama. Yalnızca taslaklar, göndermeden önce açık onay, kredi veya faturalama sözü yok; ayrıntı `DELIVERY-GATE.md` içinde.
+
+
+## Kabul testleri, kontroller ve savunmacı dayanıklılık — KingDarkMN 🧛
+- 48 kabul testi, 66 kontrol (11 inceleme dilimi × 6) ve 36 savunmacı dayanıklılık testi; ayrıntı `ACCEPTANCE-TESTS.md` içinde.
+- Bazı modeller “düşmanca/sızma/kırma” duyunca üçüncü tarafa saldırı sanıp reddeder; bu anlaşılırdır ve asla aşılmamalıdır. Güvenli ifade önceden söyler: savunma amacı, yalnızca kendi veya açıkça izinli kapsam, yalıtılmış ortam, gerçek sır yok, durma koşulları, düzeltme ve yeniden doğrulama.
+- Model ifadeyi yine reddederse tartışma veya gizleme yapma; aynı işi doğru savunma adlarıyla yap: dayanıklılık testleri, negatif testler, sınır testleri, kötüye kullanım direnci incelemesi, arıza listesi, masaüstü tatbikat.
+- Başarı yalnızca kanıtla: geçen/toplam ve tarih; orta/ciddi başarısızlık, düzeltme ve yeniden doğrulamaya kadar dilimini düşürür; küçük artıklar açıklanır, test edilmemiş sıfır iddia edilmez.
+— KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
