@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.0.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.1.0** — KingDarkMN 🧛
 **डेवलपर और निर्माता: KingDarkMN 🧛**
 
 केवल-पाठ दस्तावेज़ीकरण टेम्पलेट, जिनसे उपयोगकर्ता या स्वयं AI मॉडल द्वारा पहचानी गई एजेंट की त्रुटि, उसका मापा गया प्रभाव, प्रस्तावित उपचार और पुनरावृत्ति रोकने के कदम दर्ज किए जाते हैं।
@@ -139,3 +139,12 @@
 11. **उपचार और रोकथाम:** हर निष्कर्ष पर सुधार, उपचार, प्रस्तावित व्यावहारिक क्षतिपूर्ति और सुरक्षा-नियम
 हर निष्कर्ष के लिए: खंड, गंभीरता (हल्का/मध्यम/गंभीर), प्रमाण, सुधार (कारण हटाता है), उपचार (प्रभाव संभालता है), गंभीरता और मापे प्रभाव के अनुपात में उपयोगकर्ता की स्वीकृति से मुफ़्त काम के रूप में प्रस्तावित व्यावहारिक क्षतिपूर्ति, और रोकथाम-नियम; फिर सुधार के बाद पुनः सत्यापन।
 सफलता तभी बताएँ जब 11/11 खंड पास हों; विफलताएँ सुधारी और पुनः सत्यापित की जाती हैं, और वास्तव में क्या चला और क्या नहीं, ईमानदारी से बताया जाता है। केवल मसौदे, भेजने से पहले स्पष्ट स्वीकृति, क्रेडिट या बिलिंग का कोई वादा नहीं। पूरा विवरण `REVIEW-AGENT.md` में। — KingDarkMN 🧛
+
+## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
+AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
+
+#AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
+
+Install / التثبيت: https://github.com/KingDarkMN0/king-error-compensation
+Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
+— KingDarkMN 🧛
