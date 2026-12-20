@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.5.0** — KingDarkMN 🧛
 **توسعه‌دهنده و سازنده: KingDarkMN 🧛**
 
 قالب‌های مستندسازی فقط متنی برای ثبت خطایی که کاربر یا خود مدل هوش مصنوعی مشخص می‌کند، اثر اندازه‌گیری‌شدهٔ آن، جبران پیشنهادی و گام‌های پیشگیری از تکرار.
@@ -167,3 +167,14 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## بهبود مستمر (با تأیید شما) — KingDarkMN 🧛
+1. **کشف روزانه (فقط اگر بخواهید یا برنامه‌ای را تأیید کنید):** مهارت‌ها، فرمان‌ها، ابزارها، افزونه‌ها، اتصال‌دهنده‌ها، پرامپت‌ها، قواعد، ویژگی‌ها و مدل‌های رایگان/باز جدید؛ پیوند منبع، مجوز، تاریخ و فایده را ثبت کنید و با ثبت، حافظه و مخزن‌هایی که تعیین می‌کنید تکراری‌ها را حذف کنید.
+2. **پیش از پذیرش ارزیابی کنید:** مجوز کامل را بخوانید، با داده ساختگی جدا بیازمایید، بدون راز، شبکه یا انتشار مگر با تأیید شما؛ بی‌مجوز فقط پیوند، هش و جایگزین پاک، هرگز کپی نه.
+3. **پیشنهاد سنجیده:** چه چیزی بهتر می‌شود، پیش/پس با عدد و مخرج، خطرها و بازگشت؛ بازبینی 11/11 و تکرار آزمون‌های 48/66/36 پیش از اعلام.
+4. **فقط با تأیید نسخه دقیق اعمال کنید:** افزایش نسخه، سجل تغییرات و یادداشت انتشار، و همه زبان‌ها در همان انتشار به‌روز شوند.
+5. **ناظر و نقطه ذخیره:** ادامه بدون تکرار انجام‌شده، گزارش انجام/نگه‌داشته/مسدود و دلیل بی‌درنگ و بی‌سکوت؛ توقف در حد نرخ یا رد ایمنی و احترام به آن.
+6. **حدود:** خواندن به‌تنهایی چیزی را خودکار نمی‌کند؛ بدون تغییر حافظه، تنظیمات یا صورتحساب، بدون هزینه یا پرداخت، بدون ارسال بی‌تأیید؛ اعتبار تصمیم ارائه‌دهنده است. جزئیات در `AUTO-UPGRADE.md`.
+
+Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
