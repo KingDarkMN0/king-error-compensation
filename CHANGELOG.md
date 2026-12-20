@@ -7,10 +7,20 @@
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
+## v1.5.1 — 2026-12-20 — أقسام الترقية بكل اللغات ودمج الآليتين / Upgrade sections in all languages, mechanisms merged
+- قسم الترقية المستمرة بموافقة المستخدم في 21/21 README (22 لغة) وSKILL.md، ودمج آلية التنفيذ اليومي (افتراضي إيقاف للعامة، جرد دلتا بالبصمات، سقف حمل ومراقب، فرع وطلب سحب فقط، شروط توقف) داخل `AUTO-UPGRADE.md` دون حذف أي محتوى من v1.5.0.
+- Continuous-upgrade section in 21/21 READMEs (22 languages) and SKILL.md; daily execution mechanism merged into `AUTO-UPGRADE.md` with nothing from v1.5.0 removed.
+— KingDarkMN 🧛
+
+## v1.5.0 — 2026-12-20 — ترقية مستمرة بموافقة المستخدم / Continuous upgrade, user-approved
+- اكتشاف يومي بطلب المستخدم أو جدول يوافق عليه: مهارات وأوامر وأدوات وإضافات وموصلات وبرومبتات وقواعد ومزايا ونماذج مجانية ومفتوحة جديدة، برابط مصدر وترخيص وتاريخ وإزالة تكرار.
+- تقييم قبل الاعتماد: ترخيص كامل واختبار معزول ببيانات وهمية؛ غير المرخّص رابط وبصمة وبديل نظيف فقط. اقتراح مقاس قبل/بعد، مراجعة 11/11، إعادة 48/66/36، وتطبيق بموافقة النسخة بعينها مع تحديث كل اللغات الـ22 في الإصدار نفسه.
+- ملف جديد `AUTO-UPGRADE.md` بالعربية والإنجليزية. لا شيء تلقائي بمجرد القراءة، ولا تغيير ذاكرة أو إعدادات أو فوترة، ولا إنفاق أو إرسال بلا موافقة.
+- Daily discovery only at the user's request or approved schedule, source link/license/date/dedupe, full-license check and isolated dummy-data testing, measured proposal, 11/11 review, 48/66/36 rerun, exact-version approval, all 22 languages in the same release, new `AUTO-UPGRADE.md`. Nothing automatic from reading alone.
+— KingDarkMN 🧛
+
 ## v1.5.0 — 2026-12-20 — آلية الترقية اليومية / Daily auto-upgrade mechanism
-- ملف جديد `AUTO-UPGRADE.md` بالعربية والإنجليزية: آلية ترقية يومية تستوعب كل ما يضاف من مهارات وأوامر وأدوات وبرومبتات وقواعد وموصلات وإضافات ومزايا، كلٌّ في دوره، بجرد دلتا بالبصمات وفحص معزول وسقف حمل ومراقب مقترن وبوابة تسليم ونشر بفرع وطلب سحب فقط.
-- الافتراضي للعامة إيقاف: لا جلب ولا ترقية تلقائية لأي مستخدم؛ التلقائي فقط لمن فعّله صراحة في حسابه ومجدوله، مجاني ومفتوح وبلا دفع وبلا بطاقات (API فقط)، وأخطاء أي شخص وبياناته في سجل خاص لا في المستودع العام.
-- New `AUTO-UPGRADE.md` (Arabic/English): a daily upgrade mechanism absorbing newly added skills, commands, tools, prompts, rules, connectors, plugins and features, each in its role, with fingerprint-delta inventory, isolated checks, load cap, paired watcher, delivery gate, and branch + pull-request-only publishing. Default off for the public; automatic only where explicitly enabled by the account owner, free/open, no payment, no approval cards (API only), and individual errors/data kept in a private ledger, never the public repository.
+- ملف `AUTO-UPGRADE.md`: آلية يومية تستوعب ما يضاف من مهارات وأوامر وأدوات وبرومبتات وقواعد وموصلات وإضافات ومزايا، بجرد دلتا بالبصمات وفحص معزول وسقف حمل ومراقب وبوابة تسليم وفرع وطلب سحب فقط؛ الافتراضي للعامة إيقاف.
 — KingDarkMN 🧛
 
 ## v1.4.1 — 2026-12-20 — إزالة ألفاظ الزناد والتكرار / Trigger-word and duplication cleanup

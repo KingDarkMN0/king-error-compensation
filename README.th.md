@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
 **ผู้พัฒนาและผู้สร้าง: KingDarkMN 🧛**
 
 แม่แบบเอกสารที่เป็นข้อความเท่านั้น สำหรับบันทึกข้อผิดพลาดของตัวแทนที่ผู้ใช้หรือแบบจำลองปัญญาประดิษฐ์เองระบุ ผลกระทบที่วัดได้ของข้อผิดพลาดนั้น วิธีแก้ไขที่เสนอ และขั้นตอนป้องกันการเกิดซ้ำ
@@ -167,3 +167,14 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## การปรับปรุงต่อเนื่อง (ด้วยการอนุมัติของคุณ) — KingDarkMN 🧛
+1. **ค้นพบรายวัน (เฉพาะเมื่อคุณขอหรืออนุมัติตาราง):** ทักษะ คำสั่ง เครื่องมือ ปลั๊กอิน ตัวเชื่อมต่อ พรอมป์ กฎ คุณสมบัติ และโมเดลฟรี/เปิดใหม่ บันทึกลิงก์แหล่งที่มา ใบอนุญาต วันที่ และความเกี่ยวข้อง และตัดซ้ำกับทะเบียน หน่วยความจำ และคลังที่คุณกำหนด
+2. **ประเมินก่อนนำมาใช้:** อ่านใบอนุญาตฉบับเต็ม ทดสอบแยกด้วยข้อมูลจำลอง ไม่มีข้อมูลลับ เครือข่าย หรือเผยแพร่ เว้นแต่คุณอนุมัติ ไม่มีใบอนุญาตมีเพียงลิงก์ แฮช และทางเลือกสะอาด ไม่คัดลอกเด็ดขาด
+3. **ข้อเสนอที่วัดได้:** อะไรดีขึ้น ก่อน/หลังด้วยตัวเลขและตัวหาร ความเสี่ยงและการย้อนกลับ ตรวจ 11/11 และทำซ้ำการทดสอบ 48/66/36 ก่อนประกาศ
+4. **ใช้เฉพาะเมื่ออนุมัติเวอร์ชันที่ถูกต้อง:** เพิ่มเวอร์ชัน บันทึกการเปลี่ยนแปลงและหมายเหตุเผยแพร่ ทุกภาษาอัปเดตในรุ่นเดียวกัน
+5. **ผู้เฝ้าดูและจุดตรวจ:** ทำต่อโดยไม่ทำซ้ำงานเสร็จ รายงานเสร็จ/ค้าง/ติดขัดและเหตุผลทันทีไม่เงียบ หยุดที่ขีดจำกัดอัตราหรือการปฏิเสธความปลอดภัยและเคารพ
+6. **ขอบเขต:** การอ่านอย่างเดียวไม่ทำให้อัตโนมัติ ไม่เปลี่ยนหน่วยความจำ การตั้งค่า หรือการเรียกเก็บเงิน ไม่ใช้จ่ายหรือจ่ายเงิน ไม่ส่งโดยไม่อนุมัติ เครดิตเป็นของผู้ให้บริการ รายละเอียดใน `AUTO-UPGRADE.md`
+
+Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
