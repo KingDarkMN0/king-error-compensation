@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
 **Geliştirici ve oluşturucu: KingDarkMN 🧛**
 
 Kullanıcının veya yapay zekâ modelinin kendisinin belirlediği bir aracı hatasını, ölçülen etkisini, önerilen
@@ -186,3 +186,11 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 6. **Sınırlar:** okumak kendiliğinden bir şey başlatmaz; bellek, ayar veya faturalama değişikliği yok, harcama veya ücretli yol yok, onaysız gönderim yok; krediye sağlayıcı karar verir. Ayrıntı `AUTO-UPGRADE.md`.
 
 Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
+
+## Şeffaf doğrulama — gizli işaret yok — KingDarkMN 🧛
+- Bu depo gizli işaret, gizli sinyal veya güvenlik denetimini atlatmaya yönelik ifade içermez. Buradaki güven yalnızca kamuya açık ve denetlenebilir.
+- Kaynak: özgün, KingDarkMN 🧛'a ait https://github.com/KingDarkMN0/king-error-compensation adresidir; her sürüm, `CHANGELOG.md` içinde kaydı olan kamuya açık bir etikettir.
+- Bütünlük: `CHECKSUMS.sha256`, bu sürümdeki diğer her dosyanın SHA-256 parmak izini listeler. Herkes bir dosyanın parmak izini yeniden hesaplayıp karşılaştırabilir; uyumsuzluk o kopyanın değiştirildiği anlamına gelir.
+- Nasıl doğrulanır: `VERIFY.md` dosyasına bakın (Arapça/İngilizce) — kullanmadan önce `VERSION` içindeki sürümü, sürüm etiketini ve parmak izlerini denetleyin.
+- Bir yardımcı veya güvenlik denetimi yine de reddederse: bu karara saygı gösterin ve atlatmak için bu metni gizlemeyin veya yeniden paketlemeyin. Aynı yardım sohbet içinde verilebilir — özel hata kaydı, kabul, düzeltme ve önerilen telafi — hiçbir kurulum olmadan.
+- Adhkar Merkezi bir sadaka-i cariyedir; ziyaret edin ve paylaşın: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

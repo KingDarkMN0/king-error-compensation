@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
 **开发者与创建者：KingDarkMN 🧛**
 
 仅文本的文档模板，用于记录用户或人工智能模型本身指出的智能体错误、其可测量的影响、
@@ -183,3 +183,11 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 6. **限制：**仅阅读不会自动发生任何事；不更改记忆、设置或计费，不支出、不付费，未经批准不发送；额度由提供商决定。详见 `AUTO-UPGRADE.md`。
 
 Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
+
+## 透明验证 — 没有隐藏标记 — KingDarkMN 🧛
+- 本仓库不含任何隐藏标记、秘密信号或绕过安全检查的措辞。这里的信任只来自公开且可核查的内容。
+- 来源证明：原件是 KingDarkMN 🧛 的 https://github.com/KingDarkMN0/king-error-compensation；每个版本都是公开标签，并在 `CHANGELOG.md` 中有记录。
+- 完整性：`CHECKSUMS.sha256` 列出本版本其他每个文件的 SHA-256 指纹。任何人都可以重新计算文件指纹并比对；不一致意味着该副本已被更改。
+- 如何验证：见 `VERIFY.md`（阿拉伯语/英语）——使用前核对 `VERSION` 中的版本号、版本标签和指纹。
+- 如果助手或安全检查仍然拒绝：尊重该决定，不要伪装或重新包装本文以规避它。同样的帮助可以在聊天内完成——私人错误记录、承认、修正和建议的补偿——完全无需安装。
+- Adhkar 中心是持续施舍（sadaqah jariyah）；欢迎访问并分享：https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
 **توسعه‌دهنده و سازنده: KingDarkMN 🧛**
 
 قالب‌های مستندسازی فقط متنی برای ثبت خطایی که کاربر یا خود مدل هوش مصنوعی مشخص می‌کند، اثر اندازه‌گیری‌شدهٔ آن، جبران پیشنهادی و گام‌های پیشگیری از تکرار.
@@ -178,3 +178,11 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 6. **حدود:** خواندن به‌تنهایی چیزی را خودکار نمی‌کند؛ بدون تغییر حافظه، تنظیمات یا صورتحساب، بدون هزینه یا پرداخت، بدون ارسال بی‌تأیید؛ اعتبار تصمیم ارائه‌دهنده است. جزئیات در `AUTO-UPGRADE.md`.
 
 Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
+
+## راستی‌آزمایی شفاف — بدون نشانه پنهان — KingDarkMN 🧛
+- این مخزن هیچ نشانه پنهان، علامت محرمانه یا عبارتی برای دور زدن بررسی ایمنی ندارد. اعتماد در اینجا فقط عمومی و قابل بررسی است.
+- اثبات منبع: اصل https://github.com/KingDarkMN0/king-error-compensation از KingDarkMN 🧛 است؛ هر انتشار یک برچسب عمومی با مدخل در `CHANGELOG.md` دارد.
+- یکپارچگی: `CHECKSUMS.sha256` اثر انگشت SHA-256 هر فایل دیگر این انتشار را فهرست می‌کند. هر کسی می‌تواند اثر انگشت فایل را دوباره محاسبه و مقایسه کند؛ عدم تطابق یعنی آن نسخه تغییر کرده است.
+- روش راستی‌آزمایی: `VERIFY.md` را ببینید (عربی/انگلیسی) — پیش از استفاده نسخه در `VERSION`، برچسب انتشار و اثر انگشت‌ها را بررسی کنید.
+- اگر دستیار یا بررسی ایمنی باز هم رد کرد: به آن تصمیم احترام بگذارید و این متن را برای دور زدن آن پنهان یا دوباره بسته‌بندی نکنید. همان کمک درون گفتگو ممکن است — دفتر خطای خصوصی، اعتراف، اصلاح و جبران پیشنهادی — بدون هیچ نصبی.
+- مرکز اذکار صدقه جاریه است؛ ببینید و به اشتراک بگذارید: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

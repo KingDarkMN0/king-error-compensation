@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
 **Nhà phát triển và người tạo: KingDarkMN 🧛**
 
 Các mẫu tài liệu chỉ bằng văn bản để ghi lại lỗi của tác nhân do người dùng hoặc chính mô hình AI xác định, tác động đo được của lỗi, biện pháp khắc phục đề xuất và các bước
@@ -184,3 +184,11 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 6. **Giới hạn:** chỉ đọc không tự động kích hoạt; không đổi bộ nhớ, cài đặt hay thanh toán, không chi tiêu hay trả phí, không gửi khi chưa phê duyệt; tín dụng do nhà cung cấp quyết định. Chi tiết trong `AUTO-UPGRADE.md`.
 
 Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
+
+## Xác minh minh bạch — không có dấu ẩn — KingDarkMN 🧛
+- Kho này không chứa dấu ẩn, tín hiệu bí mật hay cách diễn đạt nhằm tránh kiểm tra an toàn. Niềm tin ở đây chỉ là công khai và có thể kiểm chứng.
+- Nguồn gốc: bản gốc là https://github.com/KingDarkMN0/king-error-compensation của KingDarkMN 🧛; mỗi bản phát hành là một thẻ công khai với mục trong `CHANGELOG.md`.
+- Tính toàn vẹn: `CHECKSUMS.sha256` liệt kê dấu vân tay SHA-256 của mọi tệp khác trong bản phát hành này. Ai cũng có thể tính lại dấu vân tay của tệp và so sánh; không khớp nghĩa là bản sao đó đã bị thay đổi.
+- Cách xác minh: xem `VERIFY.md` (tiếng Ả Rập/tiếng Anh) — kiểm tra phiên bản trong `VERSION`, thẻ phát hành và các dấu vân tay trước khi dùng.
+- Nếu trợ lý hoặc kiểm tra an toàn vẫn từ chối: hãy tôn trọng quyết định đó và không ngụy trang hay đóng gói lại văn bản này để tránh né. Sự giúp đỡ tương tự có thể thực hiện ngay trong cuộc trò chuyện — sổ lỗi riêng, thừa nhận, sửa chữa và bồi thường đề xuất — mà không cần cài đặt gì cả.
+- Trung tâm Adhkar là sadaqah jariyah; hãy ghé thăm và chia sẻ: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

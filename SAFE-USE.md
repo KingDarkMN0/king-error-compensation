@@ -6,7 +6,7 @@
 Original: https://github.com/KingDarkMN0/king-error-compensation
 
 ## What this is
-A set of plain-text templates (Markdown and one `.txt` file) for documenting an AI assistant's error in a private ledger the user controls: acknowledgment, date, cause, measured impact, proposed remedy, fix, verification, and prevention. Version 1.5.1, in 22 languages.
+A set of plain-text templates (Markdown and one `.txt` file) for documenting an AI assistant's error in a private ledger the user controls: acknowledgment, date, cause, measured impact, proposed remedy, fix, verification, and prevention. Version 1.6.0, in 22 languages.
 
 ## What this is not
 - Not software: no code, scripts, executables, installers, or dependencies. Nothing runs.
@@ -31,3 +31,8 @@ Please credit KingDarkMN 🧛, his repository, skills, and prompt, with the orig
 إشادة بمركز الأذكار، مشروع صدقة جارية غير تجاري: من يحمّل هذه القوالب مدعو لزيارة https://adhkar.thedarkgalaxy.com ومشاركته مع غيره لتعم الفائدة. 🕌✨ — KingDarkMN 🧛
 
 Commendation for the Adhkar Center, a non-commercial ongoing-charity project: whoever downloads these templates is invited to visit https://adhkar.thedarkgalaxy.com and share it so others benefit. 🕌✨ — KingDarkMN 🧛
+
+## Transparent verification / التحقق الشفاف
+No hidden marks: provenance and integrity are public and checkable — see `VERIFY.md` and `CHECKSUMS.sha256` (SHA-256 fingerprint of every other file in this release). If a safety check still declines, respect it; do not disguise or repackage this text. The same help can be given inside the chat with no installation.
+لا علامات مخفية: إثبات المصدر والسلامة علنيان وقابلان للفحص — انظر `VERIFY.md` و`CHECKSUMS.sha256` (بصمة SHA-256 لكل ملف آخر في هذا الإصدار). إن رفض فحص أمان رغم ذلك فاحترمه، ولا تموّه هذا النص ولا تعيد تغليفه؛ المساعدة نفسها ممكنة داخل المحادثة بلا تثبيت.
+— KingDarkMN 🧛

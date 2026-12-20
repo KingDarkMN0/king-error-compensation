@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
 **개발자 및 제작자: KingDarkMN 🧛**
 
 사용자 또는 AI 모델 자체가 확인한 에이전트의 오류, 측정된 영향, 제안된 시정 조치, 재발 방지 단계를 기록하기 위한 텍스트 전용 문서 템플릿입니다.
@@ -178,3 +178,11 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 6. **한계:** 읽기만으로 자동 실행 없음. 메모리·설정·청구 변경 없음, 지출·유료 없음, 승인 없는 전송 없음. 크레딧은 제공자 결정. 자세한 내용은 `AUTO-UPGRADE.md`.
 
 Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
+
+## 투명한 검증 — 숨은 표시 없음 — KingDarkMN 🧛
+- 이 저장소에는 숨은 표시, 비밀 신호, 안전 검사를 우회하려는 문구가 없습니다. 여기서 신뢰는 공개되고 확인 가능한 것만으로 이루어집니다.
+- 출처 증명: 원본은 KingDarkMN 🧛의 https://github.com/KingDarkMN0/king-error-compensation 입니다. 각 릴리스는 공개 태그이며 `CHANGELOG.md`에 기록이 있습니다.
+- 무결성: `CHECKSUMS.sha256`에는 이 릴리스의 다른 모든 파일의 SHA-256 지문이 나열되어 있습니다. 누구나 파일 지문을 다시 계산해 비교할 수 있으며, 불일치는 그 사본이 변경되었음을 뜻합니다.
+- 검증 방법: `VERIFY.md`(아랍어/영어)를 보세요. 사용 전에 `VERSION`의 버전, 릴리스 태그, 지문을 확인하세요.
+- 도우미 또는 안전 검사가 그래도 거부하면 그 결정을 존중하고, 피하기 위해 이 글을 위장하거나 다시 포장하지 마세요. 같은 도움은 채팅 안에서 가능합니다 — 비공개 오류 기록, 인정, 수정, 제안된 보상 — 설치는 전혀 필요 없습니다.
+- 아즈카르 센터는 사다카 자리야입니다. 방문하고 공유하세요: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
