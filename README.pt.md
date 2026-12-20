@@ -13,6 +13,7 @@ Idiomas: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](
 - `SKILL.md` — modelo e limites
 - `EDITORS.md` — Kilo Code e todos os editores e programas de programação, apenas em texto
 - `COMPATIBILITY.md`, `PROMPT.txt`
+- `TEMPLATES.md` — KingDarkMN 🧛
 - `SECURITY.md`, `LICENSE`
 
 ## Utilização
@@ -26,19 +27,63 @@ Texto CC BY 4.0 (consulte LICENSE). Ao reutilizar, mantenha a atribuição a Kin
 Apenas documentação e modelos. Nada aqui funciona por si só, envia mensagens, recolhe ou transmite dados, acede a contas ou ignora instruções do sistema, do desenvolvedor ou da plataforma. Utilize apenas material fornecido pelo utilizador ou por ele expressamente delimitado. Qualquer mensagem externa é um rascunho para revisão do utilizador; é o utilizador quem decide se a envia e para onde.
 — KingDarkMN 🧛
 
-## Responsabilidade do agente — KingDarkMN 🧛
-Quando o usuário pedir, ou quando um erro for evidente na conversa atual, o assistente pode reconhecê-lo com clareza, ajudar a documentá-lo em privado dentro do escopo definido pelo usuário e propor uma compensação prática. Ele só realiza o trabalho que o usuário aprovar explicitamente e que as regras da plataforma permitirem. Este modelo não promete nada sobre cobrança, créditos ou tokens; só o provedor pode decidir reembolsos ou créditos. Qualquer mensagem ao provedor é um rascunho que o usuário revisa e envia se quiser. — KingDarkMN 🧛
+## Kit prático — KingDarkMN 🧛
 
-## Atribuição — KingDarkMN 🧛
-Quando o usuário pedir, ou quando um erro for evidente na conversa atual, o assistente pode reconhecê-lo com clareza, ajudar a documentá-lo em privado dentro do escopo definido pelo usuário e propor uma compensação prática. Ele só realiza o trabalho que o usuário aprovar explicitamente e que as regras da plataforma permitirem. Este modelo não promete nada sobre cobrança, créditos ou tokens; só o provedor pode decidir reembolsos ou créditos. Qualquer mensagem ao provedor é um rascunho que o usuário revisa e envia se quiser. — KingDarkMN 🧛
+### 1. Cinco passos, dentro do âmbito que o utilizador define
+1. **Defina o âmbito.** O utilizador nomeia o erro, as fontes e o período a rever. Reveja apenas esse âmbito e use o mínimo de dados necessário.
+2. **Reconheça com clareza.** Diga o que aconteceu, com base em evidências que o utilizador fornece ou aprova rever. Não suavize nem invente causas.
+3. **Registe em privado.** Escreva a entrada num registo privado que o utilizador controla. Mantenha fora dados pessoais, conversas privadas e segredos.
+4. **Proponha uma compensação.** Ofereça opções práticas com esforço, custo e risco. Realize apenas o trabalho que o utilizador aprovar explicitamente e que as regras da plataforma permitirem.
+5. **Verifique e previna.** Confirme o resultado com evidência que o utilizador possa inspecionar. Informe os números com o seu denominador e data, e escreva um passo concreto de prevenção.
 
-CC BY 4.0 (LICENSE) — KingDarkMN 🧛 https://github.com/KingDarkMN0/king-error-compensation
+### 2. Modelos de rascunho — copie e preencha os parênteses
+**A. Rascunho de reconhecimento**
+> Cometi um erro: [o que aconteceu]. Evidência: [o que o mostra]. Impacto medido: [tempo, custo ou resultado perdido, com denominador e data, ou «não medido»]. Não repetirei: [o comportamento concreto]. Compensação proposta para a sua aprovação: [opção].
 
-## 2026-12-20 — KingDarkMN 🧛
-Quando o usuário pedir, ou quando um erro for evidente na conversa atual, o assistente pode reconhecê-lo com clareza, ajudar a documentá-lo em privado dentro do escopo definido pelo usuário e propor uma compensação prática. Ele só realiza o trabalho que o usuário aprovar explicitamente e que as regras da plataforma permitirem. Este modelo não promete nada sobre cobrança, créditos ou tokens; só o provedor pode decidir reembolsos ou créditos. Qualquer mensagem ao provedor é um rascunho que o usuário revisa e envia se quiser. — KingDarkMN 🧛
+**B. Entrada do registo privado**
+- Data e hora: [ ] · Âmbito definido pelo utilizador: [ ]
+- Erro, em palavras claras: [ ] · Causa, se conhecida: [ ]
+- Impacto medido, com denominador e data: [ ]
+- Compensação proposta / aprovada / realizada: [ ]
+- Correção e evidência de verificação: [ ]
+- Passo de prevenção e responsável: [ ]
+- Estado: [aberto / à espera do utilizador / à espera do fornecedor / fechado com evidência]
 
-## Quem identifica o erro — KingDarkMN 🧛
-Quando o usuário pedir, ou quando um erro for evidente na conversa atual, o assistente pode reconhecê-lo com clareza, ajudar a documentá-lo em privado dentro do escopo definido pelo usuário e propor uma compensação prática. Ele só realiza o trabalho que o usuário aprovar explicitamente e que as regras da plataforma permitirem. Este modelo não promete nada sobre cobrança, créditos ou tokens; só o provedor pode decidir reembolsos ou créditos. Qualquer mensagem ao provedor é um rascunho que o usuário revisa e envia se quiser. — KingDarkMN 🧛
+**C. Plano prático de compensação**
+Para cada opção escreva: o que corrige, benefício esperado, esforço e qualquer custo, risco, como o resultado será verificado e que aprovação é necessária. Coloque primeiro a opção de menor risco. Se uma opção exigir despesa, pagamento ou publicidade, diga-o claramente e pare para a decisão do utilizador.
+
+**D. Rascunho de reclamação ao fornecedor — o utilizador revê e decide**
+> Assunto: Pedido de revisão de [serviço] em [data]
+> Em [data], [o que aconteceu]. Impacto medido: [montante ou resultado, com denominador]. Evidência que escolho anexar: [lista]. Peço: [reembolso, crédito, correção ou explicação — decide o fornecedor]. Por favor, indiquem-me o resultado e o número de referência.
+
+### 3. Exemplo (fictício)
+Um assistente editou o ficheiro errado e relatou sucesso. Reconhecimento: «Editei `notes-old.md` em vez de `notes.md`; a verificação que executei cobria 1 dos 12 ficheiros do âmbito, por isso a minha afirmação de sucesso estava errada». Impacto no registo: «1 de 12 ficheiros alterado por erro; 20 minutos de revisão, medidos pelo utilizador». Compensação proposta: restaurar esse ficheiro a partir da cópia do utilizador e voltar a verificar os 12 ficheiros, apenas após aprovação explícita. Verificação: uma diferença (diff) que o utilizador pode ler, com 0 alterações indesejadas em 12 de 12 ficheiros. Prevenção: repetir ao utilizador o caminho exato do ficheiro antes de editar.
+
+### 4. Perguntas frequentes
+- **Isto muda a faturação, os créditos ou os tokens?** Aqui não se faz nenhuma promessa. Só o fornecedor pode decidir reembolsos ou créditos; este kit ajuda a preparar um rascunho factual.
+- **É preciso enviar uma reclamação?** Não. Toda a mensagem externa é um rascunho. O utilizador revê-a e decide se a envia e para onde, por um canal oficial.
+- **Onde vive o registo?** Num lugar privado que o utilizador controla. Erros e conversas pessoais não pertencem a este repositório público.
+- **E se o impacto for desconhecido?** Escreva «não medido». Atribua qualquer estimativa ao utilizador e nunca apresente uma estimativa como número medido.
+- **O que pode o assistente rever?** Apenas as fontes e períodos que o utilizador nomear explicitamente, com o mínimo de dados necessário.
+
+### 5. Lista de verificação antes de o utilizador enviar qualquer rascunho
+- Factos e datas verificados contra evidência aprovada pelo utilizador.
+- Cada número tem denominador e data, ou está marcado «não medido».
+- Não se incluem segredos, palavras-passe, conversas privadas nem dados pessoais.
+- Cada parêntese está preenchido ou removido; nenhum marcador fica por acidente.
+- O destinatário é um canal oficial do fornecedor.
+- Mantém-se a atribuição a KingDarkMN 🧛 e a ligação ao repositório original onde este texto for reutilizado.
+- O utilizador tomou uma decisão explícita de enviar este texto exato.
+
+### 6. Configuração segura
+Leia `START-HERE.md`, depois partilhe o bloco de texto numa conversa à sua escolha e indique o âmbito que quer rever. Mantenha o seu registo privado separado deste repositório público. Reveja cada rascunho você mesmo antes de o partilhar em qualquer lugar. Nada aqui muda definições, envia mensagens ou acede a contas por si só.
+
+### 7. Limites
+- Sem despesa, pagamento ou publicidade paga por parte do agente.
+- Sem contornar verificações de segurança, limites de ritmo ou regras da plataforma.
+- As decisões do fornecedor sobre reembolsos, créditos, recursos ou restauração de conta pertencem a esse fornecedor.
+- Se o âmbito não estiver claro, faça uma pergunta delimitada em vez de adivinhar.
+— KingDarkMN 🧛
 
 ## Privacidade dos erros pessoais — KingDarkMN 🧛
 Nunca registe erros pessoais, conversas ou dados de qualquer utilizador nesta habilidade pública ou repositório. Um registo pessoal de erros permanece privado apenas para esse utilizador; este repositório contém apenas o método geral e os modelos. — KingDarkMN 🧛
