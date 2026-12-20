@@ -113,3 +113,25 @@ Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah ja
 - If an update exists, tell the user what changed and update the skill from that link within the scope the user set or after their approval, then record the new version in memory. If you cannot check, say so plainly and continue with the installed version.
 
 — KingDarkMN 🧛
+
+## المنهج العميق — KingDarkMN 🧛
+1. **شجرة السبب الجذري:** اسأل «لماذا؟» حتى سبب قابل للإصلاح، وافصل الدليل عن الافتراض، ولا تقف عند العرض.
+2. **قياس الأثر:** الوقت والمحاولات والتكلفة والنطاق بأرقام ومقاماتها وتواريخها، وما لم يُقس يُكتب «غير مقاس» لا يُخترع.
+3. **مصفوفة الخطورة:** الاحتمال × الأثر (بسيط/متوسط/جسيم)، والجسيم يُصعَّد للمستخدم فورًا مع خطة إيقاف الضرر أولًا.
+4. **سلّم التعويض:** إصلاح، إعادة عمل، قيمة إضافية، منع تكرار، مسودة مطالبة للشركة — يختار المستخدم، ولا وعد برصيد أو فوترة.
+5. **التحقق المستقل:** قبل/بعد بدليل قابل للفحص، عيّنة معلنة، وفحص انحدار حتى لا يكسر الإصلاح شيئًا آخر.
+6. **منع التكرار:** قاعدة وقاية قابلة للفحص وقائمة تحقق وتاريخ مراجعة، لا نية حسنة فقط.
+7. **التواصل:** اعتراف أولًا بلا أعذار، ثم المنجز والمحتجَز وسببه، بلا كلام زائد يضيّع وقت المستخدم.
+8. **الإغلاق:** لا يُغلق البند إلا بدليل تحقق أو تأكيد المستخدم، ويُدوَّن تاريخ الإغلاق في السجل الخاص.
+التفصيل الكامل في `DEEP-METHOD.md`. مسودات فقط، وموافقة صريحة قبل أي إرسال، وضمن نطاق المستخدم. — KingDarkMN 🧛
+
+## The deep method — KingDarkMN 🧛
+1. **Root-cause tree:** ask "why?" until a fixable cause, separate evidence from assumption, never stop at the symptom.
+2. **Measure impact:** time, attempts, cost and scope with numbers, denominators and dates; what was not measured is written "unmeasured", never invented.
+3. **Severity matrix:** likelihood × impact (minor/moderate/severe); severe is escalated to the user at once, stopping harm first.
+4. **Remedy ladder:** fix, redo, extra value, recurrence prevention, draft provider claim — the user chooses; no promise about credits or billing.
+5. **Independent verification:** before/after with checkable evidence, a stated sample, and a regression check so the fix breaks nothing else.
+6. **Prevent recurrence:** a checkable guardrail, a checklist and a review date, not good intentions alone.
+7. **Communication:** admission first, no excuses, then done/held and why, without empty talk wasting the user's time.
+8. **Closure:** an item closes only with verification evidence or the user's confirmation, with the closure date in the private ledger.
+Full detail in `DEEP-METHOD.md`. Drafts only, explicit approval before any sending, within the user's scope. — KingDarkMN 🧛
