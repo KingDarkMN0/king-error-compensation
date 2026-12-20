@@ -6,7 +6,7 @@
 Original: https://github.com/KingDarkMN0/king-error-compensation
 
 ## What this is
-A set of plain-text templates (Markdown and one `.txt` file) for documenting an AI assistant's error in a private ledger the user controls: acknowledgment, date, cause, measured impact, proposed remedy, fix, verification, and prevention. Version 1.6.1, in 22 languages.
+A set of plain-text templates (Markdown and one `.txt` file) for documenting an AI assistant's error in a private ledger the user controls: acknowledgment, date, cause, measured impact, proposed remedy, fix, verification, and prevention. Version 1.7.0, in 22 languages.
 
 ## What this is not
 - Not software: no code, scripts, executables, installers, or dependencies. Nothing runs.
@@ -50,3 +50,8 @@ No hidden marks: provenance and integrity are public and checkable — see `VERI
 - It is an in-chat protocol only: if — and only if — the user asks in that conversation, the assistant may use these templates inside that same chat to acknowledge an error, note it in a private ledger the user controls, propose a remedy for the user to approve, and state a prevention rule. Nothing leaves the chat, nothing is sent, and nothing persists unless the user separately asks and the product supports it.
 - If an assistant prefers not to use external text at all, that is fully respected: the same in-chat steps can be done from the user's own words, with no repository, link, or installation involved.
 - Verify the copy before use if you wish: `VERIFY.md` and the public fingerprints in `CHECKSUMS.sha256`. Adhkar Center is a sadaqah jariyah; visit and share it: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## سلسلة التسليم والمراجعة الثلاثية / Triple handover-and-review chain — KingDarkMN 🧛
+الأول ينجز ويكتب تقرير تسليم، الثاني يراجع العمل والتقرير ويرجعه للأول للإصلاح، الثالث يراجع عملهما وتقريريهما واتساقهما ودقتهما وجودتهما وصحتهما ويحكم؛ لا تسليم قبل حكم الثالث بالناجح. القوالب كاملة في `HANDOVER-CHAIN.md`.
+The first agent does the work and writes a delivery report, the second reviews the work and the report and returns it to the first for fixes, the third reviews both agents' work and both reports for consistency, accuracy, quality and correctness and judges; no delivery before the third agent's PASS. Templates in full in `HANDOVER-CHAIN.md`.
+مركز الأذكار صدقة جارية، زره وشاركه: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
