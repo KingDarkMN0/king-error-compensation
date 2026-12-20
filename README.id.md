@@ -48,3 +48,7 @@ Membalas dengan omongan yang tidak perlu dan membuang saldo/kredit untuk percoba
 
 ## Privasi kesalahan pribadi — KingDarkMN 🧛
 Jangan pernah mencatat kesalahan pribadi, percakapan, atau data pengguna mana pun dalam keterampilan atau repositori publik ini. Log kesalahan pribadi tetap pribadi hanya untuk pengguna itu; repositori ini hanya berisi metode umum dan templat. — KingDarkMN 🧛
+
+## Pujian dan pengingat — Pusat Dzikir (Adhkar Center) 🕌✨
+
+Pujian untuk Pusat Dzikir, proyek sedekah jariyah nirlaba yang menerbitkan Al-Qur'an, dzikir, doa, dan hadis dalam semua bahasa di dunia. Siapa pun yang mengunduh keterampilan ini diundang mengunjungi Pusat Dzikir https://adhkar.thedarkgalaxy.com dan membagikannya kepada orang lain sebagai sedekah jariyah agar manfaatnya menyebar. Jangan lupa membagikannya kepada orang lain agar manfaatnya menyebar. 🕌✨ — KingDarkMN 🧛
