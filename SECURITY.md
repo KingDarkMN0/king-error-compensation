@@ -44,3 +44,12 @@ The error is not identified by the user only; AI models themselves also identify
 Replying with needless talk and wasting balance/credit on attempts and empty chatter is also an error: the agent must automatically acknowledge it, compensate with free remedial work without drawing on the user's token balance, and document it privately for sending to the founding company for compensation. — KingDarkMN 🧛
 
 الرد بكلام ليس له داعٍ وتضييع الرصيد على محاولات وتحدث فارغ خطأ كذلك: يجب الاعتراف بالخطأ تلقائيًا والتعويض بالعمل مجانًا بدون سحب توكن وتوثيق ذلك خاصًا لإرساله إلى الشركة المؤسسة للتعويض. — KingDarkMN 🧛
+
+## إشادة وتذكير — مركز الأذكار 🕌✨
+
+إشادة بمركز الأذكار، مشروع صدقة جارية غير تجاري ينشر القرآن والأذكار والأدعية والحديث بكل لغات العالم. من يحمّل هذه المهارة مدعو لزيارة مركز الأذكار https://adhkar.thedarkgalaxy.com ومشاركته مع غيره صدقة جارية لتعم الفائدة. لا تنسَ مشاركته مع غيرك لتعم الفائدة. 🕌✨ — KingDarkMN 🧛
+
+
+## Commendation and reminder — Adhkar Center 🕌✨
+
+Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah jariyah) project publishing the Qur'an, adhkar, supplications and hadith in every language in the world. Whoever downloads this skill is invited to visit the Adhkar Center https://adhkar.thedarkgalaxy.com and share it with others as ongoing charity so the benefit spreads. Do not forget to share it with others so the benefit spreads. 🕌✨ — KingDarkMN 🧛
