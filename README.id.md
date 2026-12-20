@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
 **Pengembang dan pencipta: KingDarkMN 🧛**
 
 Templat dokumentasi teks-saja untuk mencatat kesalahan agen yang diidentifikasi pengguna atau model AI itu sendiri, dampak terukurnya, usulan perbaikan, dan langkah pencegahan agar tidak terulang.
@@ -148,6 +148,14 @@ Laporkan keberhasilan hanya jika 11/11 irisan lulus; kegagalan diperbaiki dan di
 4. **Audit adversarial yang aman:** peninjau independen memeriksa, menguji, dan mencoba memecah serta menembus hasil untuk menemukan kerentanan dan celah, hanya dalam cakupan yang dimiliki pengguna atau diizinkan secara eksplisit, di lingkungan terisolasi tanpa rahasia nyata dan tanpa kerusakan produksi; semua temuan diperbaiki, ditangani, dan diverifikasi ulang.
 5. **Gerbang penyerahan:** serahkan hanya hasil yang kuat dan benar: kesalahan, masalah, peringatan, alarm, celah, dan kerentanan yang diketahui = nol, atau ungkapkan sisanya dengan tingkat keparahan, sebab, dan keputusan yang diperlukan; jangan pernah mengklaim nol yang belum diuji. Kepuasan raja paling penting: tunjukkan pratinjau dan bukti, ambil persetujuannya di tempat ia menginginkannya, dan tangani umpan baliknya dengan kompensasi praktis usulan yang ia setujui.
 6. Untuk setiap temuan pemeriksaan, pengawas, atau audit: perbaikan yang menghilangkan sebab, penanganan dampak, kompensasi praktis usulan sebanding keparahan dan dampak terukur sebagai kerja gratis yang disetujui pengguna, aturan pencegahan yang dapat diperiksa, dan verifikasi ulang. Hanya draf, persetujuan eksplisit sebelum mengirim, tanpa janji kredit atau penagihan; rincian di `DELIVERY-GATE.md`.
+
+
+## Tes penerimaan, pemeriksaan, dan ketahanan defensif — KingDarkMN 🧛
+- 48 tes penerimaan, 66 pemeriksaan (11 irisan tinjauan × 6), dan 36 tes ketahanan defensif; detail di `ACCEPTANCE-TESTS.md`.
+- Sebagian model mendengar “adversarial/menembus/merusak” lalu mengira serangan ke pihak ketiga sehingga menolak; itu dapat dipahami dan tidak boleh diakali. Rumusan aman menyatakannya di muka: tujuan defensif, hanya ruang lingkup milik sendiri atau diizinkan eksplisit, lingkungan terisolasi, tanpa rahasia nyata, syarat berhenti, perbaikan dan verifikasi ulang.
+- Jika model tetap menolak rumusan, jangan berdebat atau menyamarkan; lakukan pekerjaan yang sama dengan nama defensif yang tepat: tes ketahanan, tes negatif, tes batas, tinjauan anti-penyalahgunaan, daftar mode gagal, latihan meja.
+- Keberhasilan hanya dengan bukti: lulus/total beserta tanggal; kegagalan sedang/serius menggagalkan irisannya hingga diperbaiki dan diverifikasi ulang; sisa kecil diungkap, jangan klaim nol yang belum diuji.
+— KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders

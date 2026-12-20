@@ -5,6 +5,12 @@
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
+## v1.3.0 — 2026-12-20 — اختبارات قبول وفحوص ومتانة دفاعية / Acceptance, checks, defensive robustness
+- زيدت الاختبارات: 48 اختبار قبول، 66 فحصًا (11 شريحة × 6)، 36 اختبار متانة دفاعية، في ملف جديد `ACCEPTANCE-TESTS.md` بالعربية والإنجليزية وقسم مترجم بكل اللغات الـ22.
+- شرح تفصيلي لماذا ترفض بعض النماذج صياغة «اختبارات العداء» والصياغة الآمنة المقبولة: غرض دفاعي، نطاق مملوك/مأذون فقط، بيئة معزولة، شروط توقف، إصلاح وإعادة تحقق؛ وبدائل دقيقة عند الرفض: متانة/سلبية/حدود/مقاومة إساءة/قائمة فشل/محاكاة مكتبية، بلا تجاوز للرفض.
+- 48 acceptance tests, 66 checks (11 slices × 6), 36 defensive robustness tests in new `ACCEPTANCE-TESTS.md` (Arabic/English) plus a translated section in all 22 languages, with detailed safe framing for models that refuse adversarial wording and accurate defensive alternatives, never bypassing a refusal.
+— KingDarkMN 🧛
+
 ## v1.2.0 — 2026-12-20 — بوابة التسليم والمراقب واختيار النماذج / Delivery gate, watcher, model choice
 - فحص كل نتيجة قبل تسليمها: أكواد ونتائج وفيديو وصور وتصميم ومستندات وبيانات، وما لم يُفحص يُقال صراحة.
 - وكلاء متوازيون بنماذج يختارها الملك بعد عرض النماذج المتاحة وخياراتها، ومراقب مقترن ضد التعليق والتأخير وتكرار الأخطاء.

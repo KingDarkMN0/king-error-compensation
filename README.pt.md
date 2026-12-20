@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
 **Desenvolvedor e criador: KingDarkMN 🧛**
 
 Modelos de documentação apenas em texto para registar um erro do agente identificado pelo utilizador ou pelo próprio modelo de IA, o seu impacto medido, uma solução proposta e medidas de prevenção.
@@ -148,6 +148,14 @@ Relate sucesso só se as 11/11 fatias passarem; falhas são corrigidas e reverif
 4. **Auditoria adversarial segura:** um revisor independente inspeciona, testa e tenta quebrar e penetrar o resultado para achar vulnerabilidades e lacunas, apenas em escopo que o usuário possui ou autorizou explicitamente, em ambiente isolado sem segredos reais nem dano à produção; tudo o que for achado é corrigido, tratado e reverificado.
 5. **Porta de entrega:** entregue apenas resultado forte e correto: erros, problemas, avisos, alertas, lacunas e vulnerabilidades conhecidos = zero, ou revele o que resta com gravidade, causa e decisão necessária; nunca afirme zero não testado. A satisfação do rei é o mais importante: mostre prévia e evidência, tome a aprovação dele onde ele quiser e atenda ao retorno dele com compensação prática proposta que ele aprove.
 6. Para cada achado de inspeção, vigilante ou auditoria: correção que remove a causa, tratamento do efeito, compensação prática proposta proporcional à gravidade e ao impacto medido como trabalho gratuito aprovado pelo usuário, regra de prevenção verificável e reverificação. Apenas rascunhos, aprovação explícita antes de enviar, sem promessa de crédito ou faturamento; detalhe em `DELIVERY-GATE.md`.
+
+
+## Testes de aceitação, verificações e robustez defensiva — KingDarkMN 🧛
+- 48 testes de aceitação, 66 verificações (11 secções de revisão × 6) e 36 testes de robustez defensiva; detalhe em `ACCEPTANCE-TESTS.md`.
+- Alguns modelos ouvem «adversarial/penetrar/quebrar» e supõem ataque a terceiros, por isso recusam; é compreensível e nunca deve ser contornado. A formulação segura declara antes: fim defensivo, só âmbito próprio ou explicitamente autorizado, ambiente isolado, sem segredos reais, condições de paragem, correção e reverificação.
+- Se um modelo ainda recusar a formulação, não discuta nem disfarce; faça o mesmo trabalho com nomes defensivos exatos: testes de robustez, negativos, de limites, revisão antiabuso, lista de falhas, exercício de mesa.
+- Sucesso só com evidência: aprovados/total com data; falha moderada/grave reprova a secção até corrigir e reverificar; restos menores são divulgados, nunca zero não testado.
+— KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
