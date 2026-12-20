@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **ผู้พัฒนาและผู้สร้าง: KingDarkMN 🧛**
 
 แม่แบบเอกสารที่เป็นข้อความเท่านั้น สำหรับบันทึกข้อผิดพลาดของตัวแทนที่ผู้ใช้หรือแบบจำลองปัญญาประดิษฐ์เองระบุ ผลกระทบที่วัดได้ของข้อผิดพลาดนั้น วิธีแก้ไขที่เสนอ และขั้นตอนป้องกันการเกิดซ้ำ
@@ -154,7 +154,7 @@
 
 ## การทดสอบการยอมรับ การตรวจ และความทนทานเชิงป้องกัน — KingDarkMN 🧛
 - การทดสอบการยอมรับ 48 รายการ การตรวจ 66 รายการ (ส่วนทบทวน 11 × 6) และการทดสอบความทนทานเชิงป้องกัน 36 รายการ รายละเอียดใน `ACCEPTANCE-TESTS.md`
-- โมเดลบางตัวได้ยิน “คำเชิงรุก” แล้วคิดว่าโจมตีบุคคลที่สามจึงปฏิเสธ เข้าใจได้และห้ามหลบเลี่ยงเด็ดขาด ถ้อยคำที่ปลอดภัยบอกไว้ก่อน: วัตถุประสงค์เชิงป้องกัน ขอบเขตของตนเองหรือได้รับอนุญาตชัดเจนเท่านั้น สภาพแวดล้อมแยก ไม่มีความลับจริง เงื่อนไขหยุด แก้ไขและตรวจซ้ำ
+- โมเดลบางตัวปฏิเสธถ้อยคำการตรวจขอบเขตและจุดอ่อน เข้าใจได้และห้ามหลบเลี่ยงเด็ดขาด ถ้อยคำที่ปลอดภัยบอกไว้ก่อน: วัตถุประสงค์เชิงป้องกัน ขอบเขตของตนเองหรือได้รับอนุญาตชัดเจนเท่านั้น สภาพแวดล้อมแยก ไม่มีความลับจริง เงื่อนไขหยุด แก้ไขและตรวจซ้ำ
 - หากโมเดลยังปฏิเสธถ้อยคำ อย่าโต้แย้งหรืออำพราง ให้ทำงานเดียวกันด้วยชื่อเชิงป้องกันที่ถูกต้อง: การทดสอบความทนทาน การทดสอบเชิงลบ การทดสอบขอบ การทบทวนต้านการใช้ผิด รายการโหมดล้มเหลว การซ้อมบนโต๊ะ
 - สำเร็จเฉพาะด้วยหลักฐาน: ผ่าน/ทั้งหมดพร้อมวันที่ ความล้มเหลวปานกลาง/ร้ายแรงทำให้ส่วนนั้นไม่ผ่านจนแก้และตรวจซ้ำ ส่วนเหลือเล็กเปิดเผย ไม่กล่าวอ้างศูนย์ที่ไม่ได้ทดสอบ
 — KingDarkMN 🧛
