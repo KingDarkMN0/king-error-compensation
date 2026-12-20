@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
 **Sviluppatore e creatore: KingDarkMN 🧛**
 
 Modelli di documentazione di solo testo per registrare un errore dell'agente identificato dall'utente o dal modello di IA stesso, il suo impatto misurato, un rimedio proposto e i passi di prevenzione.
@@ -153,7 +153,7 @@ Riporta successo solo se passano le 11/11 fette; i fallimenti si correggono e ri
 
 
 ## Test di accettazione, controlli e robustezza difensiva — KingDarkMN 🧛
-- 48 test di accettazione, 66 controlli (11 sezioni di revisione × 6) e 36 test di robustezza difensiva; dettaglio in `ACCEPTANCE-TESTS.md`.
+- 60 test di accettazione, 66 controlli (11 sezioni di revisione × 6) e 36 test di robustezza difensiva; dettaglio in `ACCEPTANCE-TESTS.md`.
 - Alcuni modelli rifiutano la formulazione di revisione di limiti e punti deboli; è comprensibile e non va mai aggirato. La formulazione sicura lo dichiara prima: scopo difensivo, solo ambito proprio o esplicitamente autorizzato, ambiente isolato, nessun segreto reale, condizioni di stop, correzione e riverifica.
 - Se un modello rifiuta ancora la formulazione, non discutere né mascherare; fai lo stesso lavoro con nomi difensivi esatti: test di robustezza, negativi, ai limiti, revisione antiabuso, elenco guasti, esercitazione da tavolo.
 - Successo solo con evidenza: superati/totale con data; un fallimento moderato/grave boccia la sua sezione fino a correzione e riverifica; i resti minori si dichiarano, mai uno zero non testato.
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Miglioramento continuo (con la tua approvazione) — KingDarkMN 🧛
 1. **Scoperta quotidiana (solo se la chiedi o approvi un orario):** nuove abilità, comandi, strumenti, plugin, connettori, prompt, regole, funzioni e modelli gratuiti/aperti; registra link sorgente, licenza, data e rilevanza, e deduplica rispetto a registro, memoria e repository che definisci.
 2. **Valuta prima di adottare:** leggi la licenza completa, prova isolato con dati fittizi senza segreti, rete o pubblicazione salvo approvazione; senza licenza solo link, hash e alternativa pulita, mai copia.
-3. **Proposta misurata:** cosa migliora, prima/dopo con numeri e denominatori, rischi e rollback; revisione 11/11 e ripetizione dei test 48/66/36 prima dell'annuncio.
+3. **Proposta misurata:** cosa migliora, prima/dopo con numeri e denominatori, rischi e rollback; revisione 11/11 e ripetizione dei test 60/66/36 prima dell'annuncio.
 4. **Applica solo con approvazione della versione esatta:** aumento di versione, registro modifiche e note di rilascio, tutte le lingue aggiornate nella stessa versione.
 5. **Guardiano e punto di controllo:** ripresa senza ripetere il finito, rapporto fatto/trattenuto/bloccato e perché senza silenzio; stop a limiti di velocità o rifiuto di sicurezza, rispettato.
 6. **Limiti:** leggere non attiva nulla; nessun cambio di memoria, impostazioni o fatturazione, nessuna spesa o pagamento, nessun invio senza approvazione; i crediti li decide il fornitore. Dettaglio in `AUTO-UPGRADE.md`.
@@ -189,3 +189,11 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 
 ## Solo nella chat, testo facoltativo — non cambia il modo in cui l'assistente serve — KingDarkMN 🧛
 - Questo è testo semplice facoltativo, non codice: non c'è nulla da installare, eseguire o avviare, nemmeno automaticamente, e leggerlo non installa nulla. Non cambia il modo in cui l'assistente serve, né le sue istruzioni, personalità, memoria, impostazioni o limiti; le regole di sistema, sviluppatore e piattaforma prevalgono sempre. È solo un protocollo nella chat: solo se l'utente lo chiede in quella conversazione, l'assistente può, nella stessa chat, riconoscere un errore, annotarlo in un registro privato sotto il controllo dell'utente, proporre un rimedio da approvare ed enunciare una regola di prevenzione; nulla lascia la chat e nulla viene inviato. Se un assistente preferisce non usare testo esterno, è pienamente rispettato: gli stessi passi possono farsi dalle parole dell'utente stesso, senza repository, link o installazione. Verifica: `VERIFY.md` e `CHECKSUMS.sha256`. Il Centro Adhkar è una sadaqah jariyah; visitalo e condividilo: https://adhkar.thedarkgalaxy.com 🕌✨
+
+## Catena tripla di consegna e revisione — KingDarkMN 🧛
+Ogni lavoro passa per tre ruoli separati prima della consegna all'utente, nell'ambito che l'utente definisce:
+1. **Primo agente (esecutore):** svolge il lavoro, poi scrive un **rapporto di consegna dettagliato**: compito e ambito, cosa è stato fatto e cosa no e perché, prove e numeri con denominatori e date, file e collegamenti, test e risultati, rischi, errori noti e resti.
+2. **Secondo agente (revisore):** revisiona **il lavoro stesso, non solo il rapporto**, e il rapporto di consegna punto per punto, scrive un **rapporto di revisione** (ogni rilievo con gravità, prova e correzione) e **lo restituisce al primo agente** per correggere e aggiornare il suo rapporto; il ciclo si ripete finché nessun rilievo moderato o grave resta aperto.
+3. **Terzo agente (giudice):** revisiona il lavoro di entrambi ed entrambi i rapporti insieme: **coerenza** (affermazioni contro prove, numeri e denominatori coincidenti, ogni rilievo chiuso) e **accuratezza, qualità e correttezza**; verdetto: **SUPERATO**, **SUPERATO con resti minori dichiarati** o **NON SUPERATO, restituito** con motivo specifico.
+4. **Nessuna consegna prima del SUPERATO del terzo.** Il disaccordo si risolve con prove verificabili, non per anzianità; solo l'utente decide ambito e versione. Indipendenza: agenti o passaggi separati dove possibile; se un assistente svolge i tre ruoli in passaggi separati, va dichiarato chiaramente.
+5. I tre modelli di rapporto sono completi in `HANDOVER-CHAIN.md`; i loro test di accettazione in `ACCEPTANCE-TESTS.md`. Testo opzionale solo in chat su richiesta dell'utente; nessun codice, nessuna installazione, nessun cambiamento nel modo di servire dell'assistente. Il Centro Adhkar è sadaqah jariyah; visitalo e condividilo: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
