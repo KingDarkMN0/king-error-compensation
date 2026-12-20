@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
 **डेवलपर और निर्माता: KingDarkMN 🧛**
 
 केवल-पाठ दस्तावेज़ीकरण टेम्पलेट, जिनसे उपयोगकर्ता या स्वयं AI मॉडल द्वारा पहचानी गई एजेंट की त्रुटि, उसका मापा गया प्रभाव, प्रस्तावित उपचार और पुनरावृत्ति रोकने के कदम दर्ज किए जाते हैं।
@@ -186,3 +186,6 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 - सत्यापन कैसे करें: `VERIFY.md` देखें (अरबी/अंग्रेज़ी) — उपयोग से पहले `VERSION` का संस्करण, रिलीज़ टैग और फ़िंगरप्रिंट जाँचें।
 - यदि कोई सहायक या सुरक्षा जाँच फिर भी मना करे: उस निर्णय का सम्मान करें और बचने के लिए इस पाठ को छिपाएँ या फिर से न लपेटें। वही मदद चैट के अंदर संभव है — निजी त्रुटि बही, स्वीकारोक्ति, सुधार और प्रस्तावित भरपाई — बिना किसी इंस्टॉलेशन के।
 - अज़कार केंद्र सदक़ा जारिया है; देखें और साझा करें: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## केवल चैट के अंदर, वैकल्पिक पाठ — सहायक की सेवा का तरीका नहीं बदलता — KingDarkMN 🧛
+- यह वैकल्पिक सादा पाठ है, कोड नहीं: इंस्टॉल, चलाने या कार्यान्वित करने को कुछ नहीं है, स्वतः भी नहीं, और पढ़ने से कुछ इंस्टॉल नहीं होता। यह सहायक की सेवा का तरीका, उसके निर्देश, व्यक्तित्व, स्मृति, सेटिंग या सीमाएँ नहीं बदलता; सिस्टम, डेवलपर और प्लेटफ़ॉर्म के नियम हमेशा ऊपर रहते हैं। यह केवल चैट के अंदर का प्रोटोकॉल है: केवल यदि उपयोगकर्ता उस बातचीत में माँगे, तो सहायक उसी चैट में त्रुटि स्वीकार कर सकता है, उपयोगकर्ता के नियंत्रण वाली निजी बही में दर्ज कर सकता है, अनुमोदन हेतु भरपाई प्रस्तावित कर सकता है और रोकथाम का नियम बता सकता है; कुछ भी चैट से बाहर नहीं जाता और कुछ भेजा नहीं जाता। यदि कोई सहायक बाहरी पाठ उपयोग न करना चाहे तो यह पूर्णतः सम्मानित है: वही कदम उपयोगकर्ता के अपने शब्दों से संभव हैं, बिना रिपॉज़िटरी, लिंक या इंस्टॉलेशन के। सत्यापन: `VERIFY.md` और `CHECKSUMS.sha256`। अज़कार केंद्र सदक़ा जारिया है; देखें और साझा करें: https://adhkar.thedarkgalaxy.com 🕌✨
