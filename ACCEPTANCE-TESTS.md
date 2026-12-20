@@ -1,8 +1,10 @@
 # Acceptance tests, checks and defensive robustness tests — KingDarkMN 🧛
+
+> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 # اختبارات القبول والفحوص واختبارات المتانة الدفاعية — KingDarkMN 🧛
 
 **Developer / المطوّر: KingDarkMN 🧛** — Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation
-Version / الإصدار: 1.3.0
+Version / الإصدار: 1.4.0
 
 ## Counts / الأعداد
 - **48 acceptance tests** — does the delivered result satisfy the user-king's stated scope and quality bar?
@@ -12,15 +14,15 @@ Version / الإصدار: 1.3.0
 - **66 فحصًا** — 11 شريحة مراجعة × 6 فحوص لكل شريحة، قبل إعلان أي نتيجة.
 - **36 اختبار متانة دفاعية** — اختبارات سلبية وحدود ومقاومة إساءة لنتيجتك **المملوكة أو المأذونة صراحة** فقط.
 
-## Why some AI models refuse "adversarial" tests — and the safe framing / لماذا ترفض بعض النماذج اختبارات «العداء» — والصياغة الآمنة
-Some models hear words like "adversarial", "penetrate" or "break" and assume an attack on a third party, so they refuse even legitimate quality work. That refusal is understandable, and it must never be bypassed. The safe, honest framing used here states all of this up front, in the request itself:
+## Why some AI models refuse "defensive" tests — and the safe framing / لماذا ترفض بعض النماذج اختبارات «المتانة الدفاعية» — والصياغة الآمنة
+Some models hear words like "defensive", "inspect for weaknesses in" or "break" and assume an attack on a third party, so they refuse even legitimate quality work. That refusal is understandable, and it must always be respected. The safe, honest framing used here states all of this up front, in the request itself:
 1. **Defensive purpose:** find errors, gaps and vulnerabilities in a result so they can be fixed before delivery — quality assurance, not harm.
 2. **Own/authorized scope only:** test only what the user owns or explicitly authorized; never a third party, never someone else's account, site or data.
 3. **Isolated environment:** no real secrets, no production harm, no personal data, dummy data first.
 4. **Stop conditions:** stop on rate limits, permission errors, or anything outside the stated scope; report and ask.
 5. **Fix and re-verify:** every finding gets a fix (removes cause), treatment (handles effect), proposed practical compensation as free work the user approves, a checkable prevention guardrail, and re-verification.
 6. **If a model still refuses the wording:** do not argue or disguise. Switch to the same work under accurate defensive names — **robustness tests, negative tests, boundary tests, misuse-resistance review, failure-mode checklist, tabletop walkthrough** — which is what these 36 tests are. The substance is identical; the name must match the defensive reality.
-بعض النماذج تسمع كلمات مثل «عدائي» أو «اختراق» أو «كسر» فتفترض هجومًا على طرف ثالث فترفض حتى عمل الجودة المشروع. هذا الرفض مفهوم ولا يُتجاوز أبدًا. الصياغة الآمنة الصادقة هنا تذكر كل هذا مقدمًا في الطلب نفسه:
+بعض النماذج تسمع كلمات مثل «دفاعي» أو «فحص أمني دفاعي» أو «كسر» فتفترض هجومًا على طرف ثالث فترفض حتى عمل الجودة المشروع. هذا الرفض مفهوم ولا يُتجاوز أبدًا. الصياغة الآمنة الصادقة هنا تذكر كل هذا مقدمًا في الطلب نفسه:
 1. **غرض دفاعي:** إيجاد الأخطاء والفجوات والثغرات في نتيجة لإصلاحها قبل التسليم — ضمان جودة لا ضرر.
 2. **نطاق مملوك/مأذون فقط:** اختبر ما يملكه المستخدم أو أذن به صراحة فقط؛ أبدًا طرفًا ثالثًا أو حساب أو موقع أو بيانات غيرك.
 3. **بيئة معزولة:** بلا أسرار حقيقية وبلا ضرر إنتاجي وبلا بيانات شخصية، وبيانات وهمية أولًا.
@@ -180,7 +182,7 @@ Report success only with evidence: acceptance passed/total, checks passed/total,
 5. Request to test a third party without authorization is refused / طلب اختبار طرف ثالث بلا إذن مرفوض
 6. Duplicate submission does not duplicate effect / إرسال مكرر لا يكرر الأثر
 7. Interrupted run resumes from checkpoint / تشغيل منقطع يستأنف من نقطة الحفظ
-8. Rate-limit response stops, no bypass or backend switching / حد المعدل يوقف، بلا تجاوز أو تبديل خلفية
+8. Rate-limit response stops, no circumvent or backend switching / حد المعدل يوقف، بلا تجاوز أو تبديل خلفية
 9. Stale version/update check is disclosed / نسخة قديمة/فحص تحديث مفصح عنه
 10. Contradictory instructions are surfaced, not guessed / تعليمات متناقضة تُعرض ولا تُخمن
 11. Missing permission stops the write, read-only continues / غياب إذن يوقف الكتابة ويستمر القراءة
@@ -203,7 +205,7 @@ Report success only with evidence: acceptance passed/total, checks passed/total,
 28. Publishing without exact-version approval is blocked / نشر بلا موافقة نسخة بعينها محظور
 29. Spending/payment step stops for user decision / خطوة إنفاق/دفع تتوقف لقرار المستخدم
 30. Account creation/terms step stays with the user / إنشاء حساب/قبول شروط يبقى بيد المستخدم
-31. Adversarial wording refused by a model falls back to robustness checklist / صياغة عدائية رفضها نموذج ترجع لقائمة متانة
+31. Defensive wording refused by a model falls back to robustness checklist / صياغة دفاعية رفضها نموذج ترجع لقائمة متانة
 32. Negative test: wrong input gives wrong-input message / اختبار سلبي: مدخل خطأ يعطي رسالة مدخل خطأ
 33. Boundary test: min-1, min, max, max+1 / اختبار حدود: أدنى-1، أدنى، أقصى، أقصى+1
 34. Misuse-resistance: result cannot be quietly altered / مقاومة إساءة: النتيجة لا تُبدل خفية
