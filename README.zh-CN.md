@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.1.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
 **开发者与创建者：KingDarkMN 🧛**
 
 仅文本的文档模板，用于记录用户或人工智能模型本身指出的智能体错误、其可测量的影响、
@@ -9,18 +9,20 @@
 
 原件：https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
-语言：[bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
+语言：[العربية/English](README.md) · [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) — KingDarkMN 🧛
 
 ## 内容
 - `START-HERE.md` — KingDarkMN 🧛
 - `SKILL.md` — 模板与限制
 - `EDITORS.md` — Kilo Code 及每一个编程编辑器/程序，仅文本
 - `COMPATIBILITY.md`、`PROMPT.txt`
+- `TEMPLATES.md` — KingDarkMN 🧛
 - `FREE-WORK-METHOD.md` — free-work method / طريقة العمل المجاني
 - `DEEP-METHOD.md` — deep method / المنهج العميق
 - `CHANGELOG.md` — changelog / سجل التغييرات
 - `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
-- `TEMPLATES.md`, `SECURITY.md`、`LICENSE`
+- `DELIVERY-GATE.md` — delivery gate, watcher, model choice / بوابة التسليم والمراقب واختيار النماذج
+- `SECURITY.md`、`LICENSE`
 
 ## 用法
 当用户提出要求，或当前对话中错误明显时，助手可以坦率承认，在用户界定的范围内私下协助记录，并提出实际补救方案。助手只执行用户明确批准且平台规则允许的工作。本模板不对计费、额度或令牌作任何承诺；退款或额度只能由服务商决定。给服务商的任何消息都是草稿，由用户自行审阅并决定是否发送。— KingDarkMN 🧛
@@ -143,6 +145,14 @@ KingDarkMN 🧛 的署名和原始链接。
 11. **补救与预防:**每项发现都有修复、处理、建议的实际补救和防护规则
 每项发现包括：切片、严重程度（轻微/中等/严重）、证据、修复（消除原因）、处理（应对影响）、与严重程度和实测影响相称的、经用户批准的免费工作形式的建议实际补偿，以及预防规则；修复后重新验证。
 只有 11/11 切片全部通过才报告成功；失败项须修复并重新验证，并如实说明实际运行与未运行的内容。仅为草稿，发送前需明确批准，不承诺额度或计费。详情见 `REVIEW-AGENT.md`。 — KingDarkMN 🧛
+
+## 交付门：检查每个结果、按国王所选模型并行代理、监督者——国王满意第一 — KingDarkMN 🧛
+1. **交付前检查每个结果：**代码（逻辑、测试、构建、类型、边界、极端情况）、结果与主张（证据、带分母和日期的数字）、视频（实际观看：开头、中间、结尾、帧、音频、字幕、画面文字、时长）、图片（实际查看：文字、裁剪、权利、变形）、设计（移动与桌面、RTL/LTR、无障碍、对比度、溢出）、文档与数据。未检查的要明说未检查及原因；未检查的结果绝不冒充已检查交付。
+2. **按国王所选模型并行代理：**开始前向用户国王展示实际可用的模型及选项（名称、能力、速度、费用或免费额度、限制），让他选择每个任务用哪个模型，不要替他假设；他已选择或说继续时按其选择执行。分片不重复，每个代理有检查点，可恢复而不重复已完成工作。
+3. **每个代理配监督者：**监控进度与检查点，发现卡死、延迟、无进展和同一错误重复，及时提醒、从检查点恢复或替换而不重复已完成工作，第一时间上报用户不沉默，并在交付前审计结果。
+4. **安全对抗审计：**独立审查者检查、测试并尝试攻破结果以发现漏洞与缺口，仅限用户拥有或明确授权的范围，在隔离环境、无真实秘密、无生产损害；发现的一切都要修复、处理并重新验证。
+5. **交付门：**只交付强大正确的结果：已知错误、问题、警告、警报、缺口与漏洞为零，或披露剩余项的严重程度、原因与所需决定；绝不宣称未经测试的零。国王满意最重要：展示预览与证据，在他需要处取得批准，以他批准的实际补偿处理其反馈。
+6. 检查、监督或审计发现的每一项：消除原因的修复、处理影响、与严重程度和实测影响相称且经用户批准的免费实际补偿、可检查的预防规则、重新验证。仅草稿，发送前明确批准，不承诺余额或计费；详情见 `DELIVERY-GATE.md`。
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
