@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.5.0** — KingDarkMN 🧛
 **Geliştirici ve oluşturucu: KingDarkMN 🧛**
 
 Kullanıcının veya yapay zekâ modelinin kendisinin belirlediği bir aracı hatasını, ölçülen etkisini, önerilen
@@ -175,3 +175,14 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## Sürekli iyileştirme (onayınızla) — KingDarkMN 🧛
+1. **Günlük keşif (yalnızca isterseniz veya bir programı onaylarsanız):** yeni beceriler, komutlar, araçlar, eklentiler, bağlayıcılar, istemler, kurallar, özellikler ve ücretsiz/açık modeller; kaynak bağlantısı, lisans, tarih ve yararı kaydedin, belirlediğiniz kayıt, bellek ve depolarla yinelenenleri ayıklayın.
+2. **Benimsemeden önce değerlendirin:** lisansın tamamını okuyun, sahte veriyle yalıtılmış test edin, onayınız olmadan sır, ağ veya yayın yok; lisanssız olan yalnızca bağlantı, özet ve temiz alternatif, asla kopya değil.
+3. **Ölçülmüş öneri:** neyin iyileştiği, paydalarıyla önce/sonra sayıları, riskler ve geri dönüş; duyurudan önce 11/11 inceleme ve 48/66/36 testlerinin tekrarı.
+4. **Yalnızca tam sürümü onaylarsanız uygulayın:** sürüm yükseltme, değişiklik günlüğü ve sürüm notları, tüm diller aynı sürümde güncellenir.
+5. **Gözcü ve denetim noktası:** biteni tekrarlamadan sürdürme, yapıldı/bekletildi/engellendi ve nedeni sessiz kalmadan bildirme; hız sınırında veya güvenlik reddinde durma ve saygı.
+6. **Sınırlar:** okumak kendiliğinden bir şey başlatmaz; bellek, ayar veya faturalama değişikliği yok, harcama veya ücretli yol yok, onaysız gönderim yok; krediye sağlayıcı karar verir. Ayrıntı `AUTO-UPGRADE.md`.
+
+Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
