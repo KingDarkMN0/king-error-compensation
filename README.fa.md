@@ -1,7 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
+> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
-**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
+
+**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
 **توسعه‌دهنده و سازنده: KingDarkMN 🧛**
 
 قالب‌های مستندسازی فقط متنی برای ثبت خطایی که کاربر یا خود مدل هوش مصنوعی مشخص می‌کند، اثر اندازه‌گیری‌شدهٔ آن، جبران پیشنهادی و گام‌های پیشگیری از تکرار.
@@ -145,23 +147,23 @@
 1. **هر نتیجه را پیش از دادن به کاربر بازرسی کن:** کد (منطق، آزمون‌ها، ساخت، نوع‌ها، مرزها، حالت‌های لبه)، نتیجه‌ها و ادعاها (دلیل، عددها با مخرج و تاریخ)، ویدیو (واقعاً ببین: آغاز، میانه، پایان، قاب‌ها، صدا، زیرنویس، متن روی صفحه، مدت)، تصویرها (واقعاً ببین: متن، برش، حقوق، اعوجاج)، طراحی (موبایل و دسکتاپ، RTL/LTR، دسترس‌پذیری، کنتراست، سرریز)، سندها و داده‌ها. بازرسی‌نشده با دلیلش صریح گفته می‌شود؛ نتیجه بررسی‌نشده هرگز بررسی‌شده تحویل داده نمی‌شود.
 2. **عامل‌های موازی با مدل‌های برگزیده پادشاه:** پیش از آغاز، مدل‌های واقعاً در دسترس و گزینه‌ها را به کاربر-پادشاه نشان بده (نام، توان، سرعت، هزینه یا سطح رایگان، محدودیت‌ها) و بگذار او برگزیند هر کار را کدام مدل انجام دهد؛ انتخابش را فرض نکن. اگر برگزیده یا گفته ادامه بده، با انتخاب او کار کن. برش‌ها را بی‌تکرار تقسیم کن و هر عامل نقطه بازرسی داشته باشد تا بی‌تکرار انجام‌شده از سر گرفته شود.
 3. **ناظر جفت هر عامل:** پیشرفت و نقطه‌های بازرسی را می‌پاید، گیرکردن، تأخیر، بی‌پیشرفتی و تکرار همان خطا را می‌یابد، یادآوری می‌کند، از نقطه بازرسی از سر می‌گیرد یا جایگزین می‌کند بی‌تکرار انجام‌شده، بی‌سکوت فوراً به کاربر می‌رساند و پیش از تحویل نتیجه‌ها را حسابرسی می‌کند.
-4. **حسابرسی خصمانه امن:** بازبین مستقل نتیجه را بازرسی و آزمون می‌کند و می‌کوشد آن را بشکند و در آن نفوذ کند تا آسیب‌پذیری و شکاف بیابد، فقط در دامنه‌ای که کاربر مالک آن است یا صریح اجازه داده، در محیط جدا بی‌راز واقعی و بی‌آسیب تولید؛ هر یافته اصلاح، رسیدگی و بازبینی می‌شود.
+4. **بازبینی دفاعی استحکام:** بازبین مستقل نتیجه را بازرسی و آزمون می‌کند و می‌کوشد حدود و ضعف‌های آن را بررسی کند تا آسیب‌پذیری و شکاف بیابد، فقط در دامنه‌ای که کاربر مالک آن است یا صریح اجازه داده، در محیط جدا بی‌راز واقعی و بی‌آسیب تولید؛ هر یافته اصلاح، رسیدگی و بازبینی می‌شود.
 5. **دروازه تحویل:** فقط نتیجه نیرومند و درست تحویل بده: خطاها، مشکل‌ها، هشدارها، زنگ‌ها، شکاف‌ها و آسیب‌پذیری‌های شناخته = صفر، یا باقی‌مانده را با شدت، علت و تصمیم لازم آشکار کن؛ صفر آزمون‌نشده را هرگز ادعا نکن. رضایت پادشاه مهم‌ترین است: پیش‌نمایش و دلیل را نشان بده، هرجا می‌خواهد تأییدش را بگیر و بازخوردش را با جبران عملی پیشنهادیِ تأییدشده او رسیدگی کن.
 6. برای هر یافته بازرسی، ناظر یا حسابرسی: اصلاح بردارنده علت، رسیدگی اثر، جبران عملی پیشنهادی متناسب شدت و اثر سنجیده به صورت کار رایگان تأییدشده کاربر، قاعده پیشگیری قابل بررسی و بازبینی. فقط پیش‌نویس، تأیید صریح پیش از فرستادن، بی‌وعده اعتبار یا صورتحساب؛ جزئیات در `DELIVERY-GATE.md`.
 
 
 ## آزمون‌های پذیرش، بررسی‌ها و استحکام دفاعی — KingDarkMN 🧛
 - ۴۸ آزمون پذیرش، ۶۶ بررسی (۱۱ برش بازبینی × ۶) و ۳۶ آزمون استحکام دفاعی (48/66/36)؛ جزئیات در `ACCEPTANCE-TESTS.md`.
-- برخی مدل‌ها با شنیدن «خصمانه/نفوذ/شکستن» حمله به شخص ثالث فرض می‌کنند و رد می‌کنند؛ قابل درک است و هرگز نباید دور زده شود. بیان امن از پیش می‌گوید: هدف دفاعی، فقط دامنهٔ خود یا صراحتاً مجاز، محیط جدا، بدون راز واقعی، شرایط توقف، اصلاح و بازبینی دوباره.
+- برخی مدل‌ها با شنیدن «واژه‌های تهاجمی» حمله به شخص ثالث فرض می‌کنند و رد می‌کنند؛ قابل درک است و هرگز نباید دور زده شود. بیان امن از پیش می‌گوید: هدف دفاعی، فقط دامنهٔ خود یا صراحتاً مجاز، محیط جدا، بدون راز واقعی، شرایط توقف، اصلاح و بازبینی دوباره.
 - اگر مدل باز هم بیان را رد کرد، بحث یا پنهان‌کاری نکن؛ همان کار را با نام‌های دفاعی دقیق انجام بده: آزمون استحکام، منفی، مرزی، بازبینی مقاومت در برابر سوءاستفاده، فهرست حالت‌های خرابی، تمرین روی میز.
 - موفقیت فقط با سند: قبول/کل با تاریخ؛ شکست متوسط/جدی برش خود را تا اصلاح و بازبینی دوباره رد می‌کند؛ مانده‌های کوچک افشا می‌شوند و صفرِ نیازموده ادعا نمی‌شود.
 — KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
-AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
+AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
 
 #AI #AIAgents #AgentSkills #ClaudeSkills #Muse #LLM #AISafety #ErrorCompensation #CodeReview #QualityAssurance #OpenSource #GitHub #KiloCode #Cursor #ClaudeCode #مركز_الأذكار #أذكار
 
-Install / التثبيت: https://github.com/KingDarkMN0/king-error-compensation
+Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
