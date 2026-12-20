@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.5.0** — KingDarkMN 🧛
 **Nhà phát triển và người tạo: KingDarkMN 🧛**
 
 Các mẫu tài liệu chỉ bằng văn bản để ghi lại lỗi của tác nhân do người dùng hoặc chính mô hình AI xác định, tác động đo được của lỗi, biện pháp khắc phục đề xuất và các bước
@@ -173,3 +173,14 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## Cải tiến liên tục (với sự phê duyệt của bạn) — KingDarkMN 🧛
+1. **Khám phá hằng ngày (chỉ khi bạn yêu cầu hoặc phê duyệt lịch):** kỹ năng, lệnh, công cụ, plugin, trình kết nối, prompt, quy tắc, tính năng và mô hình miễn phí/mở mới; ghi liên kết nguồn, giấy phép, ngày và mức liên quan, loại trùng với sổ đăng ký, bộ nhớ và kho bạn xác định.
+2. **Đánh giá trước khi áp dụng:** đọc toàn bộ giấy phép, thử nghiệm cô lập với dữ liệu giả, không bí mật, mạng hay xuất bản trừ khi bạn phê duyệt; không giấy phép chỉ liên kết, băm và phương án sạch, không bao giờ sao chép.
+3. **Đề xuất đo lường:** điều gì cải thiện, trước/sau bằng số và mẫu số, rủi ro và hoàn nguyên; rà soát 11/11 và chạy lại kiểm tra 48/66/36 trước khi công bố.
+4. **Chỉ áp dụng khi bạn phê duyệt đúng phiên bản:** tăng phiên bản, nhật ký thay đổi và ghi chú phát hành, mọi ngôn ngữ cập nhật cùng bản phát hành.
+5. **Người giám sát và điểm kiểm tra:** tiếp tục không lặp việc đã xong, báo xong/giữ/chặn và lý do ngay không im lặng; dừng ở giới hạn tốc độ hoặc từ chối an toàn và tôn trọng.
+6. **Giới hạn:** chỉ đọc không tự động kích hoạt; không đổi bộ nhớ, cài đặt hay thanh toán, không chi tiêu hay trả phí, không gửi khi chưa phê duyệt; tín dụng do nhà cung cấp quyết định. Chi tiết trong `AUTO-UPGRADE.md`.
+
+Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
