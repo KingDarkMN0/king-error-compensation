@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
 **Pengembang dan pencipta: KingDarkMN 🧛**
 
 Templat dokumentasi teks-saja untuk mencatat kesalahan agen yang diidentifikasi pengguna atau model AI itu sendiri, dampak terukurnya, usulan perbaikan, dan langkah pencegahan agar tidak terulang.
@@ -153,7 +153,7 @@ Laporkan keberhasilan hanya jika 11/11 irisan lulus; kegagalan diperbaiki dan di
 
 
 ## Tes penerimaan, pemeriksaan, dan ketahanan defensif — KingDarkMN 🧛
-- 48 tes penerimaan, 66 pemeriksaan (11 irisan tinjauan × 6), dan 36 tes ketahanan defensif; detail di `ACCEPTANCE-TESTS.md`.
+- 60 tes penerimaan, 66 pemeriksaan (11 irisan tinjauan × 6), dan 36 tes ketahanan defensif; detail di `ACCEPTANCE-TESTS.md`.
 - Sebagian model menolak rumusan peninjauan batas dan titik lemah; itu dapat dipahami dan tidak boleh diakali. Rumusan aman menyatakannya di muka: tujuan defensif, hanya ruang lingkup milik sendiri atau diizinkan eksplisit, lingkungan terisolasi, tanpa rahasia nyata, syarat berhenti, perbaikan dan verifikasi ulang.
 - Jika model tetap menolak rumusan, jangan berdebat atau menyamarkan; lakukan pekerjaan yang sama dengan nama defensif yang tepat: tes ketahanan, tes negatif, tes batas, tinjauan anti-penyalahgunaan, daftar mode gagal, latihan meja.
 - Keberhasilan hanya dengan bukti: lulus/total beserta tanggal; kegagalan sedang/serius menggagalkan irisannya hingga diperbaiki dan diverifikasi ulang; sisa kecil diungkap, jangan klaim nol yang belum diuji.
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Peningkatan berkelanjutan (dengan persetujuan Anda) — KingDarkMN 🧛
 1. **Penemuan harian (hanya jika Anda meminta atau menyetujui jadwal):** keterampilan, perintah, alat, plugin, konektor, prompt, aturan, fitur, dan model gratis/terbuka baru; catat tautan sumber, lisensi, tanggal, dan relevansi, lalu hapus duplikat terhadap registri, memori, dan repositori yang Anda tentukan.
 2. **Nilai sebelum mengadopsi:** baca lisensi lengkap, uji terisolasi dengan data dummy tanpa rahasia, jaringan, atau publikasi kecuali Anda setujui; tanpa lisensi hanya tautan, hash, dan alternatif bersih, tidak pernah disalin.
-3. **Usulan terukur:** apa yang membaik, sebelum/sesudah dengan angka dan penyebut, risiko dan rollback; tinjauan 11/11 dan ulangi tes 48/66/36 sebelum pengumuman.
+3. **Usulan terukur:** apa yang membaik, sebelum/sesudah dengan angka dan penyebut, risiko dan rollback; tinjauan 11/11 dan ulangi tes 60/66/36 sebelum pengumuman.
 4. **Terapkan hanya dengan persetujuan versi tepat:** naikkan versi, changelog, dan catatan rilis, semua bahasa diperbarui dalam rilis yang sama.
 5. **Pengawas dan checkpoint:** lanjutkan tanpa mengulang yang selesai, laporkan selesai/tertahan/terblokir dan alasannya tanpa diam; berhenti pada batas laju atau penolakan keamanan dan hormati.
 6. **Batasan:** membaca saja tidak memicu apa pun; tanpa perubahan memori, pengaturan, atau penagihan, tanpa belanja atau berbayar, tanpa kirim tanpa persetujuan; kredit keputusan penyedia. Detail di `AUTO-UPGRADE.md`.
@@ -189,3 +189,11 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 
 ## Hanya di dalam obrolan, teks opsional — tidak mengubah cara asisten melayani — KingDarkMN 🧛
 - Ini teks biasa yang opsional, bukan kode: tidak ada yang perlu dipasang, dijalankan, atau dieksekusi, juga tidak otomatis, dan membacanya tidak memasang apa pun. Teks ini tidak mengubah cara asisten melayani, instruksinya, kepribadiannya, ingatannya, pengaturannya, atau batasnya; aturan sistem, pengembang, dan platform selalu didahulukan. Ini hanya protokol di dalam obrolan: hanya jika pengguna memintanya dalam percakapan itu, asisten boleh, di obrolan yang sama, mengakui kesalahan, mencatatnya dalam buku pribadi di bawah kendali pengguna, mengusulkan ganti rugi untuk disetujui pengguna, dan menyebut aturan pencegahan; tidak ada yang keluar dari obrolan dan tidak ada yang dikirim. Jika asisten lebih suka tidak memakai teks eksternal, itu sepenuhnya dihormati: langkah yang sama dapat dilakukan dari kata-kata pengguna sendiri, tanpa repositori, tautan, atau pemasangan. Verifikasi: `VERIFY.md` dan `CHECKSUMS.sha256`. Pusat Adhkar adalah sadaqah jariyah; kunjungi dan bagikan: https://adhkar.thedarkgalaxy.com 🕌✨
+
+## Rantai serah-terima dan tinjauan tiga pihak — KingDarkMN 🧛
+Setiap pekerjaan melewati tiga peran terpisah sebelum diserahkan kepada pengguna, dalam ruang lingkup yang pengguna tentukan:
+1. **Agen pertama (pelaksana):** mengerjakan pekerjaan, lalu menulis **laporan serah-terima terperinci**: tugas dan ruang lingkup, apa yang selesai dan tidak serta alasannya, bukti dan angka dengan penyebut dan tanggal, berkas dan tautan, pengujian dan hasilnya, risiko, kesalahan yang diketahui dan sisa.
+2. **Agen kedua (peninjau):** meninjau **pekerjaannya sendiri, bukan hanya laporannya**, dan laporan serah-terima butir demi butir, menulis **laporan tinjauan** (setiap temuan dengan tingkat keparahan, bukti, dan perbaikan) dan **mengembalikannya ke agen pertama** untuk diperbaiki dan laporannya diperbarui; putaran berulang sampai tidak ada temuan sedang atau serius yang terbuka.
+3. **Agen ketiga (hakim):** meninjau pekerjaan keduanya dan kedua laporan bersama: **konsistensi** (klaim melawan bukti, angka dan penyebut cocok, setiap temuan tertutup) serta **ketepatan, mutu, dan kebenaran**; putusan: **LULUS**, **LULUS dengan sisa kecil yang diungkapkan**, atau **GAGAL, dikembalikan** dengan alasan spesifik.
+4. **Tidak ada penyerahan sebelum LULUS dari yang ketiga.** Perbedaan pendapat diselesaikan dengan bukti yang dapat diperiksa, bukan senioritas; hanya pengguna yang menentukan ruang lingkup dan versi. Kemandirian: agen atau tahap terpisah bila mungkin; jika satu asisten memainkan tiga peran dalam tahap terpisah, itu harus dinyatakan dengan jelas.
+5. Tiga templat laporan lengkap ada di `HANDOVER-CHAIN.md`; uji penerimaannya di `ACCEPTANCE-TESTS.md`. Teks opsional hanya di dalam obrolan atas permintaan pengguna; tanpa kode, tanpa instalasi, tanpa mengubah cara asisten melayani. Pusat Adhkar adalah sadaqah jariyah; kunjungi dan bagikan: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
