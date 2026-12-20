@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
 **Programista i twórca: KingDarkMN 🧛**
 
 Szablony dokumentacji wyłącznie w formie tekstu, służące do zapisywania błędu agenta wskazanego przez użytkownika lub przez sam model sztucznej inteligencji, jego zmierzonego wpływu, proponowanego środka zaradczego oraz kroków zapobiegających powtórzeniu.
@@ -148,6 +148,14 @@ Zgłaszaj sukces tylko przy przejściu 11/11 wycinków; niepowodzenia są napraw
 4. **Bezpieczny audyt adwersarialny:** niezależny recenzent sprawdza, testuje i próbuje złamać oraz przeniknąć wynik, by znaleźć podatności i luki, tylko w zakresie, który użytkownik posiada lub wyraźnie autoryzował, w odizolowanym środowisku bez prawdziwych sekretów i bez szkody produkcyjnej; wszystko znalezione jest naprawiane, obsługiwane i ponownie weryfikowane.
 5. **Brama dostawy:** dostarczaj tylko silny, poprawny wynik: znane błędy, problemy, ostrzeżenia, alarmy, luki i podatności = zero albo ujawnij resztę z wagą, przyczyną i potrzebną decyzją; nigdy nie twierdź nieprzetestowanego zera. Zadowolenie króla liczy się najbardziej: pokaż podgląd i dowody, weź jego zgodę tam, gdzie jej chce, i obsłuż jego opinię zaproponowaną praktyczną rekompensatą, którą zatwierdzi.
 6. Za każde ustalenie inspekcji, strażnika lub audytu: naprawa usuwająca przyczynę, obsługa skutku, zaproponowana praktyczna rekompensata proporcjonalna do wagi i zmierzonego wpływu jako darmowa praca zatwierdzona przez użytkownika, sprawdzalna reguła zapobiegania i ponowna weryfikacja. Tylko szkice, wyraźna zgoda przed wysłaniem, bez obietnic kredytu lub rozliczeń; szczegóły w `DELIVERY-GATE.md`.
+
+
+## Testy akceptacyjne, kontrole i odporność obronna — KingDarkMN 🧛
+- 48 testów akceptacyjnych, 66 kontroli (11 wycinków przeglądu × 6) i 36 testów odporności obronnej; szczegóły w `ACCEPTANCE-TESTS.md`.
+- Niektóre modele słyszą „adwersarialny/penetrować/łamać” i zakładają atak na stronę trzecią, więc odmawiają; to zrozumiałe i nigdy nie wolno tego obchodzić. Bezpieczne sformułowanie mówi z góry: cel obronny, tylko własny lub wyraźnie autoryzowany zakres, środowisko izolowane, bez prawdziwych sekretów, warunki stopu, poprawka i ponowna weryfikacja.
+- Jeśli model nadal odrzuca sformułowanie, nie spieraj się ani nie maskuj; wykonaj tę samą pracę pod dokładnymi nazwami obronnymi: testy odporności, negatywne, graniczne, przegląd odporności na nadużycie, lista trybów awarii, ćwiczenie stołowe.
+- Sukces tylko z dowodem: zaliczone/razem z datą; umiarkowana/poważna porażka oblewa swój wycinek do poprawki i ponownej weryfikacji; drobne reszty są ujawniane, nigdy nie twierdzi się nietestowanego zera.
+— KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
