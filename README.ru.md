@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
 **Разработчик и создатель: KingDarkMN 🧛**
 
 Шаблоны документации только в текстовом виде для записи ошибки агента, указанной пользователем или самой моделью искусственного интеллекта, её измеренного воздействия, предлагаемого исправления и шагов по предотвращению повторения.
@@ -178,3 +178,11 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 6. **Пределы:** чтение само ничего не запускает; без изменений памяти, настроек или биллинга, без трат и платных путей, без отправки без одобрения; кредиты решает провайдер. Детали в `AUTO-UPGRADE.md`.
 
 Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
+
+## Прозрачная проверка — без скрытых знаков — KingDarkMN 🧛
+- В этом репозитории нет скрытого знака, секретного сигнала или формулировок для обхода проверки безопасности. Доверие здесь только публичное и проверяемое.
+- Происхождение: оригинал — https://github.com/KingDarkMN0/king-error-compensation от KingDarkMN 🧛; каждый выпуск — публичный тег с записью в `CHANGELOG.md`.
+- Целостность: `CHECKSUMS.sha256` содержит отпечаток SHA-256 каждого другого файла этого выпуска. Любой может пересчитать отпечаток файла и сравнить; несовпадение означает, что эта копия была изменена.
+- Как проверить: см. `VERIFY.md` (арабский/английский) — перед использованием проверьте версию в `VERSION`, тег выпуска и отпечатки.
+- Если помощник или проверка безопасности всё же откажет: уважайте это решение и не маскируйте и не переупаковывайте этот текст, чтобы его обойти. Ту же помощь можно оказать в чате — частный журнал ошибок, признание, исправление и предложенная компенсация — без какой-либо установки.
+- Центр «Азкар» — садака джария; посетите и поделитесь: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
