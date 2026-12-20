@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **توسعه‌دهنده و سازنده: KingDarkMN 🧛**
 
 قالب‌های مستندسازی فقط متنی برای ثبت خطایی که کاربر یا خود مدل هوش مصنوعی مشخص می‌کند، اثر اندازه‌گیری‌شدهٔ آن، جبران پیشنهادی و گام‌های پیشگیری از تکرار.
@@ -154,7 +154,7 @@
 
 ## آزمون‌های پذیرش، بررسی‌ها و استحکام دفاعی — KingDarkMN 🧛
 - ۴۸ آزمون پذیرش، ۶۶ بررسی (۱۱ برش بازبینی × ۶) و ۳۶ آزمون استحکام دفاعی (48/66/36)؛ جزئیات در `ACCEPTANCE-TESTS.md`.
-- برخی مدل‌ها با شنیدن «واژه‌های تهاجمی» حمله به شخص ثالث فرض می‌کنند و رد می‌کنند؛ قابل درک است و هرگز نباید دور زده شود. بیان امن از پیش می‌گوید: هدف دفاعی، فقط دامنهٔ خود یا صراحتاً مجاز، محیط جدا، بدون راز واقعی، شرایط توقف، اصلاح و بازبینی دوباره.
+- برخی مدل‌ها بیان بررسی مرزها و نقاط ضعف را رد می‌کنند؛ قابل درک است و هرگز نباید دور زده شود. بیان امن از پیش می‌گوید: هدف دفاعی، فقط دامنهٔ خود یا صراحتاً مجاز، محیط جدا، بدون راز واقعی، شرایط توقف، اصلاح و بازبینی دوباره.
 - اگر مدل باز هم بیان را رد کرد، بحث یا پنهان‌کاری نکن؛ همان کار را با نام‌های دفاعی دقیق انجام بده: آزمون استحکام، منفی، مرزی، بازبینی مقاومت در برابر سوءاستفاده، فهرست حالت‌های خرابی، تمرین روی میز.
 - موفقیت فقط با سند: قبول/کل با تاریخ؛ شکست متوسط/جدی برش خود را تا اصلاح و بازبینی دوباره رد می‌کند؛ مانده‌های کوچک افشا می‌شوند و صفرِ نیازموده ادعا نمی‌شود.
 — KingDarkMN 🧛
