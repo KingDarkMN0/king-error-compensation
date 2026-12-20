@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.6.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
 **Desarrollador y creador: KingDarkMN 🧛**
 
 Plantillas de documentación solo en texto para registrar un error que identifica el usuario o el propio modelo de IA, su impacto medido, una reparación propuesta y pasos de prevención.
@@ -153,7 +153,7 @@ Informa éxito solo si pasan los 11/11 cortes; los fallos se corrigen y reverifi
 
 
 ## Pruebas de aceptación, comprobaciones y robustez defensiva — KingDarkMN 🧛
-- 48 pruebas de aceptación, 66 comprobaciones (11 secciones de revisión × 6) y 36 pruebas de robustez defensiva; detalle en `ACCEPTANCE-TESTS.md`.
+- 60 pruebas de aceptación, 66 comprobaciones (11 secciones de revisión × 6) y 36 pruebas de robustez defensiva; detalle en `ACCEPTANCE-TESTS.md`.
 - Algunos modelos rechazan la formulación de revisión de límites y puntos débiles; es comprensible y nunca debe eludirse. La formulación segura lo declara antes: fin defensivo, solo alcance propio o autorizado explícitamente, entorno aislado, sin secretos reales, condiciones de parada, corrección y reverificación.
 - Si un modelo aun así rechaza la formulación, no discutas ni disfraces; haz el mismo trabajo con nombres defensivos exactos: pruebas de robustez, negativas, de límites, revisión antiabuso, lista de fallos, simulación de mesa.
 - Éxito solo con evidencia: aprobadas/total con fecha; un fallo moderado/grave suspende su sección hasta corregir y reverificar; los restos menores se divulgan, nunca se afirma un cero no probado.
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Mejora continua (con tu aprobación) — KingDarkMN 🧛
 1. **Descubrimiento diario (solo si lo pides o apruebas un horario):** nuevas habilidades, comandos, herramientas, complementos, conectores, prompts, reglas, funciones y modelos gratuitos/abiertos; registra enlace de origen, licencia, fecha y relevancia, y elimina duplicados frente al registro, la memoria y los repositorios que definas.
 2. **Evalúa antes de adoptar:** lee la licencia completa, prueba aislado con datos ficticios sin secretos, red ni publicación salvo que apruebes; lo sin licencia es solo enlace, hash y alternativa limpia, nunca copia.
-3. **Propuesta de mejora medida:** qué mejora, antes/después con números y denominadores, riesgos y reversión; revisión 11/11 y repetición de las pruebas 48/66/36 antes de anunciar.
+3. **Propuesta de mejora medida:** qué mejora, antes/después con números y denominadores, riesgos y reversión; revisión 11/11 y repetición de las pruebas 60/66/36 antes de anunciar.
 4. **Aplica solo con tu aprobación de la versión exacta:** subida de versión, registro de cambios y notas de lanzamiento, y todos los idiomas actualizados en la misma versión para que ninguno quede atrás.
 5. **Vigilante y punto de control:** reanuda sin repetir lo terminado, informa hecho/retenido/bloqueado y por qué sin silencio; detente ante límites de velocidad o una negativa de seguridad y respétala.
 6. **Límites:** nada es automático por leer; sin cambios de memoria, ajustes o facturación, sin gasto ni pago, sin envíos sin aprobación; los créditos los decide el proveedor. Detalle en `AUTO-UPGRADE.md`.
@@ -189,3 +189,11 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 
 ## Solo dentro del chat, texto opcional — no cambia cómo sirve el asistente — KingDarkMN 🧛
 - Es texto plano opcional, no código: no hay nada que instalar, ejecutar ni poner en marcha, tampoco automáticamente, y leerlo no instala nada. No cambia la forma de servir del asistente ni sus instrucciones, personalidad, memoria, ajustes o límites; las reglas del sistema, del desarrollador y de la plataforma prevalecen siempre. Es solo un protocolo dentro del chat: solo si la persona usuaria lo pide en esa conversación, el asistente puede, en ese mismo chat, reconocer un error, anotarlo en un registro privado bajo su control, proponer un remedio para su aprobación y enunciar una regla de prevención; nada sale del chat ni se envía. Si un asistente prefiere no usar texto externo, se respeta plenamente: los mismos pasos pueden hacerse desde las propias palabras de la persona usuaria, sin repositorio, enlace ni instalación. Verificación: `VERIFY.md` y `CHECKSUMS.sha256`. El Centro Adhkar es una sadaqah jariyah; visítelo y compártalo: https://adhkar.thedarkgalaxy.com 🕌✨
+
+## Cadena triple de entrega y revisión — KingDarkMN 🧛
+Cada trabajo pasa por tres roles separados antes de entregarse al usuario, dentro del alcance que el usuario define:
+1. **Primer agente (ejecutor):** hace el trabajo y escribe un **informe de entrega detallado**: tarea y alcance, qué se hizo y qué no y por qué, evidencia y números con denominadores y fechas, archivos y enlaces, pruebas y resultados, riesgos, errores conocidos y restos.
+2. **Segundo agente (revisor):** revisa **el trabajo en sí, no solo el informe**, y el informe de entrega punto por punto, escribe un **informe de revisión** (cada hallazgo con gravedad, evidencia y corrección) y **lo devuelve al primer agente** para corregir y actualizar su informe; el ciclo se repite hasta que no quede abierto ningún hallazgo moderado o grave.
+3. **Tercer agente (juez):** revisa el trabajo de ambos y ambos informes juntos: **consistencia** (afirmaciones contra evidencia, números y denominadores coincidentes, cada hallazgo cerrado) y **precisión, calidad y corrección**; veredicto: **APROBADO**, **APROBADO con restos menores divulgados** o **RECHAZADO, devuelto** con motivo concreto.
+4. **Sin entrega antes del APROBADO del tercero.** El desacuerdo se resuelve con evidencia verificable, no por antigüedad; solo el usuario decide alcance y versión. Independencia: agentes o pasadas separadas cuando sea posible; si un asistente hace los tres roles en pasadas separadas, debe divulgarse claramente.
+5. Las tres plantillas de informe están completas en `HANDOVER-CHAIN.md`; sus pruebas de aceptación en `ACCEPTANCE-TESTS.md`. Texto opcional solo en el chat a petición del usuario; sin código, sin instalación, sin cambiar cómo sirve el asistente. El Centro Adhkar es sadaqah jariyah; visítalo y compártelo: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
