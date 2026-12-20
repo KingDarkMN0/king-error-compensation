@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.5.0** — KingDarkMN 🧛
 **Desarrollador y creador: KingDarkMN 🧛**
 
 Plantillas de documentación solo en texto para registrar un error que identifica el usuario o el propio modelo de IA, su impacto medido, una reparación propuesta y pasos de prevención.
@@ -167,3 +167,14 @@ AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety
 Read / القراءة: https://github.com/KingDarkMN0/king-error-compensation
 Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة جارية شاركه: https://adhkar.thedarkgalaxy.com
 — KingDarkMN 🧛
+
+
+## Mejora continua (con tu aprobación) — KingDarkMN 🧛
+1. **Descubrimiento diario (solo si lo pides o apruebas un horario):** nuevas habilidades, comandos, herramientas, complementos, conectores, prompts, reglas, funciones y modelos gratuitos/abiertos; registra enlace de origen, licencia, fecha y relevancia, y elimina duplicados frente al registro, la memoria y los repositorios que definas.
+2. **Evalúa antes de adoptar:** lee la licencia completa, prueba aislado con datos ficticios sin secretos, red ni publicación salvo que apruebes; lo sin licencia es solo enlace, hash y alternativa limpia, nunca copia.
+3. **Propuesta de mejora medida:** qué mejora, antes/después con números y denominadores, riesgos y reversión; revisión 11/11 y repetición de las pruebas 48/66/36 antes de anunciar.
+4. **Aplica solo con tu aprobación de la versión exacta:** subida de versión, registro de cambios y notas de lanzamiento, y todos los idiomas actualizados en la misma versión para que ninguno quede atrás.
+5. **Vigilante y punto de control:** reanuda sin repetir lo terminado, informa hecho/retenido/bloqueado y por qué sin silencio; detente ante límites de velocidad o una negativa de seguridad y respétala.
+6. **Límites:** nada es automático por leer; sin cambios de memoria, ajustes o facturación, sin gasto ni pago, sin envíos sin aprobación; los créditos los decide el proveedor. Detalle en `AUTO-UPGRADE.md`.
+
+Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
