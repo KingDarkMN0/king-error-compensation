@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **Sviluppatore e creatore: KingDarkMN 🧛**
 
 Modelli di documentazione di solo testo per registrare un errore dell'agente identificato dall'utente o dal modello di IA stesso, il suo impatto misurato, un rimedio proposto e i passi di prevenzione.
@@ -121,7 +121,7 @@ Elogio al Centro degli Adhkar, progetto senza scopo di lucro di carità continua
 2. **Misura l'impatto:** tempo, tentativi, costo e ambito con numeri, denominatori e date; il non misurato si scrive «non misurato», mai inventato.
 3. **Matrice di gravità:** probabilità × impatto (lieve/moderato/grave); il grave si segnala subito all'utente, fermando prima il danno.
 4. **Scala di rimedio:** correggere, rifare, valore extra, prevenire la ripetizione, bozza di reclamo — sceglie l'utente; nessuna promessa su crediti o fatturazione.
-5. **Verifica indipendente:** prima/dopo con prova verificabile, campione dichiarato e controllo di regressione per non rompere altro.
+5. **Verifica indipendente:** prima/dopo con prova verificabile, campione dichiarato e controllo di regressione per non cambiare altro.
 6. **Prevenire la ripetizione:** regola verificabile, checklist e data di revisione, non solo buone intenzioni.
 7. **Comunicazione:** ammissione prima, senza scuse, poi fatto/bloccato e perché, senza parole vuote che sprecano il tempo dell'utente.
 8. **Chiusura:** un punto si chiude solo con prova di verifica o conferma dell'utente, con data nel registro privato.
@@ -154,7 +154,7 @@ Riporta successo solo se passano le 11/11 fette; i fallimenti si correggono e ri
 
 ## Test di accettazione, controlli e robustezza difensiva — KingDarkMN 🧛
 - 48 test di accettazione, 66 controlli (11 sezioni di revisione × 6) e 36 test di robustezza difensiva; dettaglio in `ACCEPTANCE-TESTS.md`.
-- Alcuni modelli sentono «parole offensive» e presumono un attacco a terzi, quindi rifiutano; è comprensibile e non va mai aggirato. La formulazione sicura lo dichiara prima: scopo difensivo, solo ambito proprio o esplicitamente autorizzato, ambiente isolato, nessun segreto reale, condizioni di stop, correzione e riverifica.
+- Alcuni modelli rifiutano la formulazione di revisione di limiti e punti deboli; è comprensibile e non va mai aggirato. La formulazione sicura lo dichiara prima: scopo difensivo, solo ambito proprio o esplicitamente autorizzato, ambiente isolato, nessun segreto reale, condizioni di stop, correzione e riverifica.
 - Se un modello rifiuta ancora la formulazione, non discutere né mascherare; fai lo stesso lavoro con nomi difensivi esatti: test di robustezza, negativi, ai limiti, revisione antiabuso, elenco guasti, esercitazione da tavolo.
 - Successo solo con evidenza: superati/totale con data; un fallimento moderato/grave boccia la sua sezione fino a correzione e riverifica; i resti minori si dichiarano, mai uno zero non testato.
 — KingDarkMN 🧛

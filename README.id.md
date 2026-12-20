@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **Pengembang dan pencipta: KingDarkMN 🧛**
 
 Templat dokumentasi teks-saja untuk mencatat kesalahan agen yang diidentifikasi pengguna atau model AI itu sendiri, dampak terukurnya, usulan perbaikan, dan langkah pencegahan agar tidak terulang.
@@ -121,7 +121,7 @@ Pujian untuk Pusat Dzikir, proyek sedekah jariyah nirlaba yang menerbitkan Al-Qu
 2. **Ukur dampak:** waktu, percobaan, biaya dan cakupan dengan angka, penyebut dan tanggal; yang tidak diukur ditulis "tidak diukur", tidak pernah dikarang.
 3. **Matriks keparahan:** kemungkinan × dampak (ringan/sedang/berat); yang berat segera dieskalasi ke pengguna, hentikan kerugian dulu.
 4. **Tangga pemulihan:** perbaiki, ulangi, nilai tambah, cegah pengulangan, draf klaim penyedia — pengguna memilih; tanpa janji kredit atau penagihan.
-5. **Verifikasi independen:** sebelum/sesudah dengan bukti yang dapat diperiksa, sampel dinyatakan, dan cek regresi agar perbaikan tidak merusak hal lain.
+5. **Verifikasi independen:** sebelum/sesudah dengan bukti yang dapat diperiksa, sampel dinyatakan, dan cek regresi agar perbaikan tidak mengubah hal lain.
 6. **Cegah pengulangan:** aturan yang dapat diperiksa, daftar periksa dan tanggal tinjauan, bukan niat baik saja.
 7. **Komunikasi:** pengakuan dulu, tanpa alasan, lalu selesai/tertahan dan sebabnya, tanpa omongan kosong membuang waktu pengguna.
 8. **Penutupan:** item hanya ditutup dengan bukti verifikasi atau konfirmasi pengguna, tanggal dicatat di ledger pribadi.
@@ -137,7 +137,7 @@ Sebelum melaporkan hasil apa pun, tinjau pekerjaan dalam sebelas irisan independ
 6. **Kualitas:** kejelasan, kemudahan perawatan, duplikasi
 7. **Cakupan dan privasi:** tidak melampaui cakupan pengguna, tanpa data pribadi
 8. **Pengujian dan verifikasi:** bukti sebelum/sesudah dengan angka dan penyebut
-9. **Regresi dan efek samping:** perbaikan tidak merusak hal lain
+9. **Regresi dan efek samping:** perbaikan tidak mengubah hal lain
 10. **Bahasa dan arah:** terjemahan, RTL, dan pembentukan yang benar
 11. **Ganti rugi dan pencegahan:** per temuan perbaikan, penanganan, ganti rugi praktis yang diusulkan, dan aturan pengaman
 Per temuan: irisan, tingkat keparahan (ringan/sedang/berat), bukti, perbaikan (menghilangkan penyebab), penanganan (mengatasi dampak), ganti rugi praktis yang diusulkan sebanding dengan tingkat keparahan dan dampak terukur sebagai pekerjaan gratis yang disetujui pengguna, dan aturan pencegahan; lalu verifikasi ulang setelah perbaikan.
@@ -154,7 +154,7 @@ Laporkan keberhasilan hanya jika 11/11 irisan lulus; kegagalan diperbaiki dan di
 
 ## Tes penerimaan, pemeriksaan, dan ketahanan defensif — KingDarkMN 🧛
 - 48 tes penerimaan, 66 pemeriksaan (11 irisan tinjauan × 6), dan 36 tes ketahanan defensif; detail di `ACCEPTANCE-TESTS.md`.
-- Sebagian model mendengar “defensive/menembus/merusak” lalu mengira serangan ke pihak ketiga sehingga menolak; itu dapat dipahami dan tidak boleh diakali. Rumusan aman menyatakannya di muka: tujuan defensif, hanya ruang lingkup milik sendiri atau diizinkan eksplisit, lingkungan terisolasi, tanpa rahasia nyata, syarat berhenti, perbaikan dan verifikasi ulang.
+- Sebagian model menolak rumusan peninjauan batas dan titik lemah; itu dapat dipahami dan tidak boleh diakali. Rumusan aman menyatakannya di muka: tujuan defensif, hanya ruang lingkup milik sendiri atau diizinkan eksplisit, lingkungan terisolasi, tanpa rahasia nyata, syarat berhenti, perbaikan dan verifikasi ulang.
 - Jika model tetap menolak rumusan, jangan berdebat atau menyamarkan; lakukan pekerjaan yang sama dengan nama defensif yang tepat: tes ketahanan, tes negatif, tes batas, tinjauan anti-penyalahgunaan, daftar mode gagal, latihan meja.
 - Keberhasilan hanya dengan bukti: lulus/total beserta tanggal; kegagalan sedang/serius menggagalkan irisannya hingga diperbaiki dan diverifikasi ulang; sisa kecil diungkap, jangan klaim nol yang belum diuji.
 — KingDarkMN 🧛

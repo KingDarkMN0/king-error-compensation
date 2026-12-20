@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **Nhà phát triển và người tạo: KingDarkMN 🧛**
 
 Các mẫu tài liệu chỉ bằng văn bản để ghi lại lỗi của tác nhân do người dùng hoặc chính mô hình AI xác định, tác động đo được của lỗi, biện pháp khắc phục đề xuất và các bước
@@ -160,7 +160,7 @@ Chỉ báo thành công khi cả 11/11 lát đều đạt; thất bại được
 
 ## Kiểm thử chấp nhận, kiểm tra và độ bền phòng thủ — KingDarkMN 🧛
 - 48 kiểm thử chấp nhận, 66 kiểm tra (11 lát rà soát × 6) và 36 kiểm thử độ bền phòng thủ; chi tiết trong `ACCEPTANCE-TESTS.md`.
-- Một số mô hình nghe “đối kháng/xâm nhập/phá” và cho là tấn công bên thứ ba nên từ chối; điều đó dễ hiểu và không bao giờ được lách. Cách diễn đạt an toàn nói trước: mục đích phòng thủ, chỉ phạm vi của mình hoặc được phép rõ ràng, môi trường cách ly, không bí mật thật, điều kiện dừng, sửa và kiểm chứng lại.
+- Một số mô hình từ chối cách diễn đạt rà soát giới hạn và điểm yếu; điều đó dễ hiểu và không bao giờ được lách. Cách diễn đạt an toàn nói trước: mục đích phòng thủ, chỉ phạm vi của mình hoặc được phép rõ ràng, môi trường cách ly, không bí mật thật, điều kiện dừng, sửa và kiểm chứng lại.
 - Nếu mô hình vẫn từ chối cách diễn đạt, đừng tranh cãi hay ngụy trang; làm cùng việc với tên phòng thủ chính xác: kiểm thử độ bền, kiểm thử âm, kiểm thử biên, rà soát chống lạm dụng, danh sách chế độ lỗi, diễn tập bàn.
 - Thành công chỉ bằng bằng chứng: đạt/tổng kèm ngày; lỗi vừa/nghiêm trọng làm lát của nó trượt đến khi sửa và kiểm chứng lại; phần còn nhỏ được công bố, không khẳng định số 0 chưa kiểm.
 — KingDarkMN 🧛

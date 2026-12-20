@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **開発者および作成者：KingDarkMN 🧛**
 
 ユーザーまたはAIモデル自身が特定したエージェントの誤り、その測定された影響、提案される是正策、および再発防止の手順を記録するための、テキストのみのドキュメントテンプレートです。
@@ -154,7 +154,7 @@
 
 ## 受け入れテスト、チェック、防衛的ロバストネステスト — KingDarkMN 🧛
 - 受け入れテスト48、チェック66（レビュー11スライス×6）、防衛的ロバストネステスト36。詳細は `ACCEPTANCE-TESTS.md`。
-- 一部のモデルは「攻撃的な言葉」と聞くと第三者への攻撃と想定して拒否します。それは理解でき、決して回避してはいけません。安全な表現は事前に明示します：防衛目的、自己所有または明示的に許可された範囲のみ、隔離環境、本物の秘密なし、停止条件、修正と再検証。
+- 一部のモデルは境界と弱点の確認という表現を拒否します。それは理解でき、決して回避してはいけません。安全な表現は事前に明示します：防衛目的、自己所有または明示的に許可された範囲のみ、隔離環境、本物の秘密なし、停止条件、修正と再検証。
 - モデルがそれでも表現を拒否する場合は、議論も偽装もせず、正確な防衛的名称で同じ作業を行います：ロバストネステスト、ネガティブテスト、境界テスト、誤用耐性レビュー、故障モード一覧、机上演習。
 - 成功は証拠がある場合のみ：合格/総数と日付。中/重大な失敗は修正と再検証までそのスライスを不合格にし、小さな残件は開示し、未検証のゼロを主張しません。
 — KingDarkMN 🧛

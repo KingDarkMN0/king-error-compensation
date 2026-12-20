@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **Ontwikkelaar en maker: KingDarkMN 🧛**
 
 Sjablonen voor documentatie, uitsluitend als tekst, om een fout van een agent vast te leggen die de gebruiker of het AI-model zelf aanwijst, de gemeten impact ervan, een voorgestelde oplossing en stappen om herhaling te voorkomen.
@@ -154,7 +154,7 @@ Meld succes alleen als alle 11/11 delen slagen; mislukkingen worden hersteld en 
 
 ## Acceptatietests, controles en defensieve robuustheid — KingDarkMN 🧛
 - 48 acceptatietests, 66 controles (11 reviewslices × 6) en 36 defensieve robuustheidstests; detail in `ACCEPTANCE-TESTS.md`.
-- Sommige modellen horen “defensive/binnendringen/breken” en veronderstellen een aanval op derden, dus weigeren ze; dat is begrijpelijk en mag nooit worden omzeild. De veilige formulering zegt vooraf: defensief doel, alleen eigen of expliciet geautoriseerde scope, geïsoleerde omgeving, geen echte geheimen, stopvoorwaarden, correctie en herverificatie.
+- Sommige modellen weigeren formuleringen over grens- en zwaktecontrole; dat is begrijpelijk en mag nooit worden omzeild. De veilige formulering zegt vooraf: defensief doel, alleen eigen of expliciet geautoriseerde scope, geïsoleerde omgeving, geen echte geheimen, stopvoorwaarden, correctie en herverificatie.
 - Weigert een model de formulering toch, ga niet discussiëren of vermommen; doe hetzelfde werk onder exacte defensieve namen: robuustheidstests, negatieve tests, grenstests, misbruikbestendigheidsreview, faalmodi-lijst, tabletop-oefening.
 - Succes alleen met bewijs: geslaagd/totaal met datum; matige/ernstige fout laat zijn slice falen tot correctie en herverificatie; kleine resten worden vermeld, nooit een ongeteste nul beweerd.
 — KingDarkMN 🧛

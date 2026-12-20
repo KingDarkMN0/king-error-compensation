@@ -4,7 +4,7 @@
 
 **المطوّر والمنشئ / Developer and creator: KingDarkMN 🧛**
 الأصل / Original: https://github.com/KingDarkMN0/king-error-compensation
-الإصدار / Version: 1.4.0
+الإصدار / Version: 1.4.1
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
@@ -26,7 +26,7 @@
 المراقب يراقب التقدم ونقاط الحفظ والأدلة، ويكشف التعليق والتأخير وانعدام التقدم وتكرار الخطأ نفسه وتضييع المحاولات. عندها: تنبيه واقتراح، ولا استئناف أو استبدال إلا داخل خطة حدود وافق عليها المستخدم مسبقًا ومن نقطة الحفظ دون تكرار المنجز، وتصعيد للمستخدم أولًا بأول بلا صمت: ما علق وسببه وما يجري بديلًا والقرار المطلوب إن وجد. المراقب يراقب النتائج أيضًا ويدققها قبل التسليم، ولا يعلن تقدمًا بلا دليل تغيّر فعلي.
 
 ### 4. مراجعة متانة دفاعية
-داخل نطاق يملكه المستخدم أو أذن به صراحة فقط: مراجع مستقل يفحص ويختبر ويختبر حدود النتيجة ويبحث عن نقاط ضعفها لمعرفة الثغرات والفجوات: مدخلات حدية وفاز، حقن، صلاحيات، تسريب أسرار، روابط وملفات، حالات سباق، إساءة استعمال متوقعة. فقط داخل نطاق يملكه المستخدم أو أذن به صراحة، في بيئة معزولة، بلا أسرار حقيقية وبلا ضرر إنتاجي وبلا تجاوز حدود منصات. كل ما يجده يُصلح ويُعالج ويُعاد التحقق منه، ويُذكر ما اختُبر وما لم يُختبر.
+داخل نطاق يملكه المستخدم أو أذن به صراحة فقط: مراجع مستقل يفحص ويختبر حدود النتيجة ويبحث عن نقاط ضعفها لمعرفة الثغرات والفجوات: مدخلات حدية وفاز، حقن، صلاحيات، تسريب أسرار، روابط وملفات، حالات سباق، إساءة استعمال متوقعة. فقط داخل نطاق يملكه المستخدم أو أذن به صراحة، في بيئة معزولة، بلا أسرار حقيقية وبلا ضرر إنتاجي وبلا تجاوز حدود منصات. كل ما يجده يُصلح ويُعالج ويُعاد التحقق منه، ويُذكر ما اختُبر وما لم يُختبر.
 
 ### 5. بوابة التسليم ورضا الملك
 لا تُسلَّم إلا نتيجة قوية صحيحة: أخطاء ومشكلات وتحذيرات وتنبيهات وفجوات وثغرات معروفة = صفر، أو يُفصح عما بقي بخطورته وسببه والقرار المطلوب؛ ولا يُدّعى صفر لم يُختبر. رضا الملك أهم شيء: اعرض المعاينة والدليل قبل الاعتماد حيث يريد، وخذ موافقته على النسخة بعينها قبل نشر أو إرسال، وعالج ملاحظاته وارجع بالنسخة المصححة مفحوصة.
@@ -69,14 +69,14 @@ The developer KingDarkMN 🧛 has a sadaqah jariyah site, the Adhkar Center http
 
 ## اختبارات القبول والفحوص واختبارات المتانة الدفاعية — KingDarkMN 🧛
 - **48 اختبار قبول، 66 فحصًا (11 شريحة مراجعة × 6)، 36 اختبار متانة دفاعية**؛ التفصيل الكامل في `ACCEPTANCE-TESTS.md`.
-- بعض النماذج تسمع «ألفاظ هجومية» فتفترض هجومًا على طرف ثالث فترفض؛ هذا مفهوم ولا يُتجاوز أبدًا. الصياغة الآمنة تذكر مقدمًا: غرض دفاعي لإصلاح النتيجة قبل التسليم، نطاق مملوك أو مأذون صراحة فقط، بيئة معزولة بلا أسرار حقيقية وبلا ضرر إنتاجي، شروط توقف عند حدود المعدل أو الإذن أو خارج النطاق، وكل بند يُصلح ويُعالج ويُعوّض عنه عمليًا مقترحًا بالعمل المجاني الذي يوافق عليه المستخدم ويُعاد التحقق منه.
+- بعض النماذج ترفض صياغة فحص الحدود ونقاط الضعف؛ هذا مفهوم ولا يُتجاوز أبدًا. الصياغة الآمنة تذكر مقدمًا: غرض دفاعي لإصلاح النتيجة قبل التسليم، نطاق مملوك أو مأذون صراحة فقط، بيئة معزولة بلا أسرار حقيقية وبلا ضرر إنتاجي، شروط توقف عند حدود المعدل أو الإذن أو خارج النطاق، وكل بند يُصلح ويُعالج ويُعوّض عنه عمليًا مقترحًا بالعمل المجاني الذي يوافق عليه المستخدم ويُعاد التحقق منه.
 - إن رفض نموذج الصياغة رغم ذلك: لا جدال ولا تمويه؛ العمل نفسه بأسماء دفاعية دقيقة: اختبارات متانة، اختبارات سلبية، اختبارات حدود، مراجعة مقاومة إساءة، قائمة أنماط فشل، محاكاة مكتبية.
 - النجاح بدليل فقط: ناجح/المجموع لكل نوع بتاريخه؛ الفشل المتوسط/الجسيم يُفشل شريحته حتى الإصلاح وإعادة التحقق؛ البقايا البسيطة تُفصح؛ ولا ادعاء صفر غير مختبر. مسودات فقط وموافقة صريحة قبل أي إرسال وبلا وعد رصيد/فوترة.
 — KingDarkMN 🧛
 
 ## Acceptance tests, checks and defensive robustness tests — KingDarkMN 🧛
 - **48 acceptance tests, 66 checks (11 review slices × 6), 36 defensive robustness tests**; full detail in `ACCEPTANCE-TESTS.md`.
-- Some models hear "defensive/inspect for weaknesses in/break" and assume an attack on a third party, so they refuse; that is understandable and must always be respected. The safe framing states up front: defensive purpose to fix the result before delivery, own or explicitly authorized scope only, isolated environment with no real secrets and no production harm, stop conditions on rate limits, permission or out-of-scope, and every finding fixed, treated, compensated by proposed practical free work the user approves, and re-verified.
+- Some models refuse boundary and weakness-check wording; that is understandable and must always be respected. The safe framing states up front: defensive purpose to fix the result before delivery, own or explicitly authorized scope only, isolated environment with no real secrets and no production harm, stop conditions on rate limits, permission or out-of-scope, and every finding fixed, treated, compensated by proposed practical free work the user approves, and re-verified.
 - If a model still refuses the wording: no arguing or disguising; the same work under accurate defensive names: robustness tests, negative tests, boundary tests, misuse-resistance review, failure-mode checklist, tabletop walkthrough.
 - Success only with evidence: passed/total for each kind with date; moderate/serious failure fails its slice until fixed and re-verified; minor remainders disclosed; never claim an untested zero. Drafts only, explicit approval before any sending, no promise about credits/billing.
 — KingDarkMN 🧛

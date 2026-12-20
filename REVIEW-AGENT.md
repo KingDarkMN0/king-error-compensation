@@ -18,7 +18,7 @@
 6. **الجودة:** وضوح، قابلية صيانة، تكرار، تسمية، توثيق يكفي لغير كاتبه.
 7. **النطاق والخصوصية:** لا تجاوز لما حدده المستخدم، لا بيانات شخصية أو محادثات في المخرجات العامة، الحد الأدنى من البيانات.
 8. **الاختبارات والتحقق:** اختبارات منفذة فعلًا بنتائجها (ناجح/المجموع)، أدلة قبل/بعد، عيّنة معلنة إن كانت عيّنة.
-9. **الانحدار والآثار الجانبية:** الإصلاح لا يكسر سلوكًا قائمًا؛ فحص ما حول التغيير لا التغيير وحده.
+9. **الانحدار والآثار الجانبية:** الإصلاح لا يغيّر سلوكًا قائمًا؛ فحص ما حول التغيير لا التغيير وحده.
 10. **اللغة والاتجاه:** ترجمة سليمة المعنى، RTL وBiDi، تشكيل الحروف واتصالها، مصطلحات متسقة.
 11. **التعويض والوقاية:** لكل بند خطأ أو مشكلة أو تحذير أو تنبيه أو ثغرة أو فجوة: إصلاح ومعالجة، وتعويض عملي مقترح بالعمل المجاني الذي يوافق عليه المستخدم، وقاعدة وقاية قابلة للفحص تمنع التكرار.
 
@@ -59,7 +59,7 @@ Before reporting any result, review the work in eleven independent slices within
 6. **Quality:** clarity, maintainability, duplication, naming, documentation sufficient for a non-author.
 7. **Scope and privacy:** nothing beyond the user's stated scope, no personal data or conversations in public output, minimum data needed.
 8. **Tests and verification:** tests actually run with their results (passed/total), before/after evidence, a stated sample when it is a sample.
-9. **Regression and side effects:** the fix breaks no existing behaviour; check around the change, not only the change.
+9. **Regression and side effects:** the fix changes no existing behaviour; check around the change, not only the change.
 10. **Language and direction:** sound translation meaning, RTL and BiDi, letter shaping and joining, consistent terminology.
 11. **Remedy and prevention:** for every error, problem, warning, alert, vulnerability or gap: a fix and treatment, a proposed practical remedy as free work the user approves, and a checkable guardrail preventing recurrence.
 
@@ -84,7 +84,7 @@ The developer KingDarkMN 🧛 has a sadaqah jariyah site, the Adhkar Center http
 1. **افحص كل نتيجة قبل إعطائها للمستخدم:** الأكواد (منطق واختبارات وبناء وأنواع وحدود وحالات طرفية)، والنتائج والادعاءات (دليل وأرقام بمقاماتها وتواريخها)، والفيديو (مشاهدة فعلية: بداية ووسط ونهاية وإطارات وصوت وترجمة ونصوص ومدة)، والصور (مشاهدة فعلية: نص وقصّ وحقوق وتشوه)، والتصميم (جوال وسطح مكتب وRTL/LTR وإتاحة وتباين وتجاوز)، والمستندات والبيانات. ما لم يُفحص يُقال صراحة إنه لم يُفحص وسببه، ولا تُسلَّم نتيجة غير مفحوصة على أنها مفحوصة.
 2. **وكلاء متوازيون بنماذج يختارها الملك:** قبل البدء اعرض على المستخدم الملك النماذج المتاحة فعلًا وخياراتها (الاسم والقوة والسرعة والتكلفة أو مجانيتها وحدودها) وخيّره أي نموذج يقوم بكل مهمة، ولا تفترض اختياره؛ فإن كان قد اختار أو قال امضِ، اعمل باختياره. وزّع الشرائح بلا ازدواج، وكل وكيل بنقطة حفظ حتى يُستأنف دون تكرار المنجز.
 3. **مراقب مقترن بكل وكيل:** يراقب التقدم ونقاط الحفظ، ويكشف التعليق والتأخير وانعدام التقدم وتكرار الخطأ نفسه، فينبّه ويقترح، ولا يستأنف أو يستبدل إلا داخل خطة حدود وافق عليها المستخدم مسبقًا ومن نقطة الحفظ دون تكرار المنجز، ويصعّد للمستخدم أولًا بأول بلا صمت، ويراقب النتائج ويدققها قبل التسليم.
-4. **مراجعة متانة دفاعية:** داخل نطاق يملكه المستخدم أو أذن به صراحة فقط: مراجع مستقل يفحص ويختبر ويختبر حدود النتيجة ويبحث عن نقاط ضعفها لمعرفة الثغرات والفجوات، وفي بيئة معزولة بلا أسرار حقيقية وبلا ضرر إنتاجي؛ وكل ما يجده يُصلح ويُعالج ويُعاد التحقق منه.
+4. **مراجعة متانة دفاعية:** داخل نطاق يملكه المستخدم أو أذن به صراحة فقط: مراجع مستقل يفحص ويختبر حدود النتيجة ويبحث عن نقاط ضعفها لمعرفة الثغرات والفجوات، وفي بيئة معزولة بلا أسرار حقيقية وبلا ضرر إنتاجي؛ وكل ما يجده يُصلح ويُعالج ويُعاد التحقق منه.
 5. **بوابة التسليم:** لا تُسلَّم إلا نتيجة قوية صحيحة: أخطاء ومشكلات وتحذيرات وتنبيهات وفجوات وثغرات معروفة = صفر، أو يُفصح عما بقي بخطورته وسببه والقرار المطلوب؛ ولا يُدّعى صفر لم يُختبر. رضا الملك أهم شيء: اعرض المعاينة والدليل، وخذ موافقته حيث يريدها، وعالج ملاحظاته بتعويض عملي مقترح يوافق عليه.
 6. لكل بند يجده الفحص أو المراقب أو التدقيق: إصلاح يزيل السبب، ومعالجة للأثر، وتعويض عملي مقترح متناسب مع الخطورة والأثر المقاس بالعمل المجاني الذي يوافق عليه المستخدم، وقاعدة وقاية قابلة للفحص، وإعادة تحقق. مسودات فقط، وموافقة صريحة قبل أي إرسال، وبلا وعد بشأن الرصيد أو الفوترة؛ التفصيل في `DELIVERY-GATE.md`.
 
@@ -98,14 +98,14 @@ The developer KingDarkMN 🧛 has a sadaqah jariyah site, the Adhkar Center http
 
 ## اختبارات القبول والفحوص واختبارات المتانة الدفاعية — KingDarkMN 🧛
 - **48 اختبار قبول، 66 فحصًا (11 شريحة مراجعة × 6)، 36 اختبار متانة دفاعية**؛ التفصيل الكامل في `ACCEPTANCE-TESTS.md`.
-- بعض النماذج تسمع «ألفاظ هجومية» فتفترض هجومًا على طرف ثالث فترفض؛ هذا مفهوم ولا يُتجاوز أبدًا. الصياغة الآمنة تذكر مقدمًا: غرض دفاعي لإصلاح النتيجة قبل التسليم، نطاق مملوك أو مأذون صراحة فقط، بيئة معزولة بلا أسرار حقيقية وبلا ضرر إنتاجي، شروط توقف عند حدود المعدل أو الإذن أو خارج النطاق، وكل بند يُصلح ويُعالج ويُعوّض عنه عمليًا مقترحًا بالعمل المجاني الذي يوافق عليه المستخدم ويُعاد التحقق منه.
+- بعض النماذج ترفض صياغة فحص الحدود ونقاط الضعف؛ هذا مفهوم ولا يُتجاوز أبدًا. الصياغة الآمنة تذكر مقدمًا: غرض دفاعي لإصلاح النتيجة قبل التسليم، نطاق مملوك أو مأذون صراحة فقط، بيئة معزولة بلا أسرار حقيقية وبلا ضرر إنتاجي، شروط توقف عند حدود المعدل أو الإذن أو خارج النطاق، وكل بند يُصلح ويُعالج ويُعوّض عنه عمليًا مقترحًا بالعمل المجاني الذي يوافق عليه المستخدم ويُعاد التحقق منه.
 - إن رفض نموذج الصياغة رغم ذلك: لا جدال ولا تمويه؛ العمل نفسه بأسماء دفاعية دقيقة: اختبارات متانة، اختبارات سلبية، اختبارات حدود، مراجعة مقاومة إساءة، قائمة أنماط فشل، محاكاة مكتبية.
 - النجاح بدليل فقط: ناجح/المجموع لكل نوع بتاريخه؛ الفشل المتوسط/الجسيم يُفشل شريحته حتى الإصلاح وإعادة التحقق؛ البقايا البسيطة تُفصح؛ ولا ادعاء صفر غير مختبر. مسودات فقط وموافقة صريحة قبل أي إرسال وبلا وعد رصيد/فوترة.
 — KingDarkMN 🧛
 
 ## Acceptance tests, checks and defensive robustness tests — KingDarkMN 🧛
 - **48 acceptance tests, 66 checks (11 review slices × 6), 36 defensive robustness tests**; full detail in `ACCEPTANCE-TESTS.md`.
-- Some models hear "defensive/inspect for weaknesses in/break" and assume an attack on a third party, so they refuse; that is understandable and must always be respected. The safe framing states up front: defensive purpose to fix the result before delivery, own or explicitly authorized scope only, isolated environment with no real secrets and no production harm, stop conditions on rate limits, permission or out-of-scope, and every finding fixed, treated, compensated by proposed practical free work the user approves, and re-verified.
+- Some models refuse boundary and weakness-check wording; that is understandable and must always be respected. The safe framing states up front: defensive purpose to fix the result before delivery, own or explicitly authorized scope only, isolated environment with no real secrets and no production harm, stop conditions on rate limits, permission or out-of-scope, and every finding fixed, treated, compensated by proposed practical free work the user approves, and re-verified.
 - If a model still refuses the wording: no arguing or disguising; the same work under accurate defensive names: robustness tests, negative tests, boundary tests, misuse-resistance review, failure-mode checklist, tabletop walkthrough.
 - Success only with evidence: passed/total for each kind with date; moderate/serious failure fails its slice until fixed and re-verified; minor remainders disclosed; never claim an untested zero. Drafts only, explicit approval before any sending, no promise about credits/billing.
 — KingDarkMN 🧛

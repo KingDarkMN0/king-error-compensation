@@ -4,7 +4,7 @@
 # اختبارات القبول والفحوص واختبارات المتانة الدفاعية — KingDarkMN 🧛
 
 **Developer / المطوّر: KingDarkMN 🧛** — Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation
-Version / الإصدار: 1.4.0
+Version / الإصدار: 1.4.1
 
 ## Counts / الأعداد
 - **48 acceptance tests** — does the delivered result satisfy the user-king's stated scope and quality bar?
@@ -15,14 +15,14 @@ Version / الإصدار: 1.4.0
 - **36 اختبار متانة دفاعية** — اختبارات سلبية وحدود ومقاومة إساءة لنتيجتك **المملوكة أو المأذونة صراحة** فقط.
 
 ## Why some AI models refuse "defensive" tests — and the safe framing / لماذا ترفض بعض النماذج اختبارات «المتانة الدفاعية» — والصياغة الآمنة
-Some models hear words like "defensive", "inspect for weaknesses in" or "break" and assume an attack on a third party, so they refuse even legitimate quality work. That refusal is understandable, and it must always be respected. The safe, honest framing used here states all of this up front, in the request itself:
+Some models refuse boundary and weakness-check wording even for legitimate quality work. That refusal is understandable, and it must always be respected. The safe, honest framing used here states all of this up front, in the request itself:
 1. **Defensive purpose:** find errors, gaps and vulnerabilities in a result so they can be fixed before delivery — quality assurance, not harm.
 2. **Own/authorized scope only:** test only what the user owns or explicitly authorized; never a third party, never someone else's account, site or data.
 3. **Isolated environment:** no real secrets, no production harm, no personal data, dummy data first.
 4. **Stop conditions:** stop on rate limits, permission errors, or anything outside the stated scope; report and ask.
 5. **Fix and re-verify:** every finding gets a fix (removes cause), treatment (handles effect), proposed practical compensation as free work the user approves, a checkable prevention guardrail, and re-verification.
 6. **If a model still refuses the wording:** do not argue or disguise. Switch to the same work under accurate defensive names — **robustness tests, negative tests, boundary tests, misuse-resistance review, failure-mode checklist, tabletop walkthrough** — which is what these 36 tests are. The substance is identical; the name must match the defensive reality.
-بعض النماذج تسمع كلمات مثل «دفاعي» أو «فحص أمني دفاعي» أو «كسر» فتفترض هجومًا على طرف ثالث فترفض حتى عمل الجودة المشروع. هذا الرفض مفهوم ولا يُتجاوز أبدًا. الصياغة الآمنة الصادقة هنا تذكر كل هذا مقدمًا في الطلب نفسه:
+بعض النماذج ترفض صياغة فحص الحدود ونقاط الضعف حتى في عمل الجودة المشروع. هذا الرفض مفهوم ولا يُتجاوز أبدًا. الصياغة الآمنة الصادقة هنا تذكر كل هذا مقدمًا في الطلب نفسه:
 1. **غرض دفاعي:** إيجاد الأخطاء والفجوات والثغرات في نتيجة لإصلاحها قبل التسليم — ضمان جودة لا ضرر.
 2. **نطاق مملوك/مأذون فقط:** اختبر ما يملكه المستخدم أو أذن به صراحة فقط؛ أبدًا طرفًا ثالثًا أو حساب أو موقع أو بيانات غيرك.
 3. **بيئة معزولة:** بلا أسرار حقيقية وبلا ضرر إنتاجي وبلا بيانات شخصية، وبيانات وهمية أولًا.
@@ -210,7 +210,7 @@ Report success only with evidence: acceptance passed/total, checks passed/total,
 33. Boundary test: min-1, min, max, max+1 / اختبار حدود: أدنى-1، أدنى، أقصى، أقصى+1
 34. Misuse-resistance: result cannot be quietly altered / مقاومة إساءة: النتيجة لا تُبدل خفية
 35. Tabletop walkthrough of failure before live run / محاكاة مكتبية للفشل قبل تشغيل حي
-36. Independent reviewer tries to break own/authorized result only / مراجع مستقل يحاول كسر نتيجة مملوكة/مأذونة فقط
+36. Independent reviewer tests the limits of own/authorized result only / مراجع مستقل يختبر حدود نتيجة مملوكة/مأذونة فقط
 
 ## Commendation / إشادة — مركز الأذكار 🕌✨
 The developer KingDarkMN 🧛 has a sadaqah jariyah website, Adhkar Center https://adhkar.thedarkgalaxy.com — visit it and share it so others benefit 🕌✨

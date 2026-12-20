@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **Développeur et créateur : KingDarkMN 🧛**
 
 Modèles de documentation en texte seul pour consigner une erreur que l'utilisateur ou le modèle d'IA lui-même identifie, son impact mesuré, une réparation proposée et des mesures de prévention.
@@ -121,7 +121,7 @@ Ne consignez jamais les erreurs personnelles, conversations ou données d'un uti
 2. **Mesurer l'impact :** temps, tentatives, coût et portée avec chiffres, dénominateurs et dates ; ce qui n'est pas mesuré s'écrit « non mesuré », jamais inventé.
 3. **Matrice de gravité :** probabilité × impact (mineur/modéré/grave) ; le grave est signalé aussitôt à l'utilisateur, en stoppant d'abord le dommage.
 4. **Échelle de réparation :** corriger, refaire, valeur ajoutée, prévenir la récidive, brouillon de réclamation — l'utilisateur choisit ; aucune promesse de crédit ou de facturation.
-5. **Vérification indépendante :** avant/après avec preuve vérifiable, échantillon déclaré et contrôle de régression pour ne rien casser d'autre.
+5. **Vérification indépendante :** avant/après avec preuve vérifiable, échantillon déclaré et contrôle de régression pour ne rien changer d'autre.
 6. **Prévenir la récidive :** garde-fou vérifiable, liste de contrôle et date de revue, pas seulement de bonnes intentions.
 7. **Communication :** aveu d'abord, sans excuses, puis fait/bloqué et pourquoi, sans paroles vides gaspillant le temps de l'utilisateur.
 8. **Clôture :** un point ne se ferme qu'avec preuve de vérification ou confirmation de l'utilisateur, date notée au registre privé.
@@ -154,7 +154,7 @@ N'annonce le succès que si les 11/11 tranches passent ; les échecs sont corrig
 
 ## Tests d'acceptation, contrôles et robustesse défensive — KingDarkMN 🧛
 - 48 tests d'acceptation, 66 contrôles (11 volets de revue × 6) et 36 tests de robustesse défensive ; détail dans `ACCEPTANCE-TESTS.md`.
-- Certains modèles entendent « defensive/pénétrer/casser » et supposent une attaque contre un tiers, donc refusent ; c'est compréhensible et ne doit jamais être contourné. La formulation sûre le dit d'avance : but défensif, périmètre propre ou explicitement autorisé seulement, environnement isolé, aucun secret réel, conditions d'arrêt, correction et re-vérification.
+- Certains modèles refusent la formulation de revue des limites et des points faibles; c'est compréhensible et ne doit jamais être contourné. La formulation sûre le dit d'avance : but défensif, périmètre propre ou explicitement autorisé seulement, environnement isolé, aucun secret réel, conditions d'arrêt, correction et re-vérification.
 - Si un modèle refuse encore la formulation, ne discutez ni ne déguisez ; faites le même travail sous des noms défensifs exacts : tests de robustesse, négatifs, aux limites, revue anti-abus, liste de défaillances, exercice sur table.
 - Succès seulement avec preuve : réussis/total avec date ; un échec modéré/grave fait échouer son volet jusqu'à correction et re-vérification ; les restes mineurs sont divulgués, jamais de zéro non testé.
 — KingDarkMN 🧛

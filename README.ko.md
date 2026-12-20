@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **개발자 및 제작자: KingDarkMN 🧛**
 
 사용자 또는 AI 모델 자체가 확인한 에이전트의 오류, 측정된 영향, 제안된 시정 조치, 재발 방지 단계를 기록하기 위한 텍스트 전용 문서 템플릿입니다.
@@ -154,7 +154,7 @@
 
 ## 수용 테스트, 검사 및 방어적 견고성 테스트 — KingDarkMN 🧛
 - 수용 테스트 48개, 검사 66개(검토 슬라이스 11×6), 방어적 견고성 테스트 36개; 자세한 내용은 `ACCEPTANCE-TESTS.md`.
-- 일부 모델은 “공격적인 단어”를 듣고 제3자 공격으로 가정해 거부합니다. 이해할 수 있으며 절대 우회해서는 안 됩니다. 안전한 표현은 미리 밝힙니다: 방어 목적, 본인 소유 또는 명시적 승인 범위만, 격리 환경, 실제 비밀 없음, 중단 조건, 수정과 재검증.
+- 일부 모델은 경계와 약점 점검 표현을 거부합니다. 이해할 수 있으며 절대 우회해서는 안 됩니다. 안전한 표현은 미리 밝힙니다: 방어 목적, 본인 소유 또는 명시적 승인 범위만, 격리 환경, 실제 비밀 없음, 중단 조건, 수정과 재검증.
 - 모델이 그래도 표현을 거부하면 논쟁하거나 위장하지 말고 정확한 방어 명칭으로 같은 작업을 하세요: 견고성 테스트, 부정 테스트, 경계 테스트, 오용 저항 검토, 실패 모드 목록, 탁상 연습.
 - 성공은 증거가 있을 때만: 통과/전체와 날짜. 중간/심각 실패는 수정·재검증까지 해당 슬라이스를 실패로 하고, 사소한 잔여는 공개하며, 검증 안 된 0을 주장하지 않습니다.
 — KingDarkMN 🧛
