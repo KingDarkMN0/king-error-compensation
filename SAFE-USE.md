@@ -6,7 +6,7 @@
 Original: https://github.com/KingDarkMN0/king-error-compensation
 
 ## What this is
-A set of plain-text templates (Markdown and one `.txt` file) for documenting an AI assistant's error in a private ledger the user controls: acknowledgment, date, cause, measured impact, proposed remedy, fix, verification, and prevention. Version 1.4.1, in 22 languages.
+A set of plain-text templates (Markdown and one `.txt` file) for documenting an AI assistant's error in a private ledger the user controls: acknowledgment, date, cause, measured impact, proposed remedy, fix, verification, and prevention. Version 1.5.0, in 22 languages.
 
 ## What this is not
 - Not software: no code, scripts, executables, installers, or dependencies. Nothing runs.
