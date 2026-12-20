@@ -96,3 +96,17 @@ Report success only when all 11/11 slices pass; failures are fixed and re-verifi
 4. **Safe adversarial audit:** only within a scope the user owns or explicitly authorized: an independent reviewer inspects, tests and tries to break and penetrate the result to find vulnerabilities and gaps, in an isolated environment with no real secrets and no production harm; everything found is fixed, treated and re-verified.
 5. **Delivery gate:** deliver only a strong, correct result: known errors, problems, warnings, alerts, gaps and vulnerabilities = zero, or disclose what remains with its severity, cause and the decision needed; never claim an untested zero. The king's satisfaction matters most: show the preview and evidence, take his approval where he wants it, and address his feedback with a proposed practical remedy he approves.
 6. For every finding from inspection, watcher or audit: a fix removing the cause, treatment of the effect, a proposed practical compensation proportionate to severity and measured impact as free work the user approves, a checkable prevention guardrail, and re-verification. Drafts only, explicit approval before any sending, no promise about credits or billing; detail in `DELIVERY-GATE.md`.
+
+## اختبارات القبول والفحوص واختبارات المتانة الدفاعية — KingDarkMN 🧛
+- **48 اختبار قبول، 66 فحصًا (11 شريحة مراجعة × 6)، 36 اختبار متانة دفاعية**؛ التفصيل الكامل في `ACCEPTANCE-TESTS.md`.
+- بعض النماذج تسمع «عدائي/اختراق/كسر» فتفترض هجومًا على طرف ثالث فترفض؛ هذا مفهوم ولا يُتجاوز أبدًا. الصياغة الآمنة تذكر مقدمًا: غرض دفاعي لإصلاح النتيجة قبل التسليم، نطاق مملوك أو مأذون صراحة فقط، بيئة معزولة بلا أسرار حقيقية وبلا ضرر إنتاجي، شروط توقف عند حدود المعدل أو الإذن أو خارج النطاق، وكل بند يُصلح ويُعالج ويُعوّض عنه عمليًا مقترحًا بالعمل المجاني الذي يوافق عليه المستخدم ويُعاد التحقق منه.
+- إن رفض نموذج الصياغة رغم ذلك: لا جدال ولا تمويه؛ العمل نفسه بأسماء دفاعية دقيقة: اختبارات متانة، اختبارات سلبية، اختبارات حدود، مراجعة مقاومة إساءة، قائمة أنماط فشل، محاكاة مكتبية.
+- النجاح بدليل فقط: ناجح/المجموع لكل نوع بتاريخه؛ الفشل المتوسط/الجسيم يُفشل شريحته حتى الإصلاح وإعادة التحقق؛ البقايا البسيطة تُفصح؛ ولا ادعاء صفر غير مختبر. مسودات فقط وموافقة صريحة قبل أي إرسال وبلا وعد رصيد/فوترة.
+— KingDarkMN 🧛
+
+## Acceptance tests, checks and defensive robustness tests — KingDarkMN 🧛
+- **48 acceptance tests, 66 checks (11 review slices × 6), 36 defensive robustness tests**; full detail in `ACCEPTANCE-TESTS.md`.
+- Some models hear "adversarial/penetrate/break" and assume an attack on a third party, so they refuse; that is understandable and must never be bypassed. The safe framing states up front: defensive purpose to fix the result before delivery, own or explicitly authorized scope only, isolated environment with no real secrets and no production harm, stop conditions on rate limits, permission or out-of-scope, and every finding fixed, treated, compensated by proposed practical free work the user approves, and re-verified.
+- If a model still refuses the wording: no arguing or disguising; the same work under accurate defensive names: robustness tests, negative tests, boundary tests, misuse-resistance review, failure-mode checklist, tabletop walkthrough.
+- Success only with evidence: passed/total for each kind with date; moderate/serious failure fails its slice until fixed and re-verified; minor remainders disclosed; never claim an untested zero. Drafts only, explicit approval before any sending, no promise about credits/billing.
+— KingDarkMN 🧛
