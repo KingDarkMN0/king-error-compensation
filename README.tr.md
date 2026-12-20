@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.1.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
 **Geliştirici ve oluşturucu: KingDarkMN 🧛**
 
 Kullanıcının veya yapay zekâ modelinin kendisinin belirlediği bir aracı hatasını, ölçülen etkisini, önerilen
@@ -10,7 +10,7 @@ içeren belgeleme şablonları.
 
 Orijinal: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
-Diller: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
+Diller: [العربية/English](README.md) · [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
 
 ## İçindekiler
 - `START-HERE.md` — KingDarkMN 🧛
@@ -22,6 +22,7 @@ Diller: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](R
 - `DEEP-METHOD.md` — deep method / المنهج العميق
 - `CHANGELOG.md` — changelog / سجل التغييرات
 - `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
+- `DELIVERY-GATE.md` — delivery gate, watcher, model choice / بوابة التسليم والمراقب واختيار النماذج
 - `SECURITY.md`, `LICENSE`
 
 ## Kullanım
@@ -147,6 +148,14 @@ Herhangi bir sonuç bildirmeden önce işi, kullanıcının belirlediği kapsamd
 11. **Telafi ve önleme:** bulgu başına düzeltme, işlem, önerilen pratik telafi ve koruma kuralı
 Bulgu başına: dilim, önem (hafif/orta/ağır), kanıt, düzeltme (nedeni giderir), işlem (etkiyle başa çıkar), önem ve ölçülen etkiyle orantılı, kullanıcının onayladığı ücretsiz iş olarak önerilen pratik telafi ve önleme kuralı; sonra düzeltme sonrası yeniden doğrulama.
 Başarıyı yalnızca 11/11 dilim geçerse bildir; başarısızlıklar düzeltilir ve yeniden doğrulanır, gerçekten neyin çalışıp çalışmadığı dürüstçe söylenir. Yalnızca taslaklar, göndermeden önce açık onay, kredi veya faturalandırma vaadi yok. Ayrıntı `REVIEW-AGENT.md` içinde. — KingDarkMN 🧛
+
+## Teslim kapısı: her sonucu denetle, kralın seçtiği modellerde paralel ajanlar ve bir gözcü — kralın memnuniyeti önce — KingDarkMN 🧛
+1. **Her sonucu kullanıcıya vermeden önce denetle:** kod (mantık, testler, derleme, tipler, sınırlar, uç durumlar), sonuçlar ve iddialar (kanıt, paydaları ve tarihleriyle sayılar), video (gerçekten izle: başlangıç, orta, son, kareler, ses, altyazı, ekran yazısı, süre), görseller (gerçekten bak: yazı, kırpma, haklar, bozulma), tasarım (mobil ve masaüstü, RTL/LTR, erişilebilirlik, karşıtlık, taşma), belgeler ve veri. Denetlenmeyen, nedeniyle birlikte açıkça denetlenmedi diye söylenir; denetlenmemiş sonuç asla denetlenmiş gibi teslim edilmez.
+2. **Kralın seçtiği modellerde paralel ajanlar:** başlamadan önce kullanıcı-krala gerçekten kullanılabilir modelleri ve seçenekleri göster (ad, güç, hız, ücret veya ücretsiz sınır, limitler) ve her işi hangi modelin yapacağını onun seçmesine bırak; seçimini varsayma. Zaten seçtiyse ya da devam dediyse onun seçimiyle çalış. Dilimleri yinelemeden böl, her ajanda biteni yinelemeden sürdürmek için kontrol noktası olsun.
+3. **Her ajana eş bir gözcü:** ilerlemeyi ve kontrol noktalarını izler, takılmayı, gecikmeyi, ilerlemesizliği ve aynı hatanın yinelenmesini yakalar, uyarır, biteni yinelemeden kontrol noktasından sürdürür veya değiştirir, sessiz kalmadan hemen kullanıcıya yükseltir ve teslimden önce sonuçları denetler.
+4. **Güvenli karşıt denetim:** bağımsız bir gözden geçiren, açıkları ve boşlukları bulmak için sonucu denetler, test eder, kırmaya ve sızmaya çalışır; yalnızca kullanıcının sahip olduğu ya da açıkça izin verdiği kapsamda, gerçek sırlar olmadan ve üretime zarar vermeden yalıtılmış ortamda; bulunan her şey düzeltilir, ele alınır ve yeniden doğrulanır.
+5. **Teslim kapısı:** yalnızca güçlü ve doğru sonuç teslim et: bilinen hatalar, sorunlar, uyarılar, alarmlar, boşluklar ve açıklar = sıfır, ya da kalanı ağırlığı, nedeni ve gereken kararla açıkla; test edilmemiş sıfırı asla iddia etme. Kralın memnuniyeti en önemlisidir: önizleme ve kanıtı göster, istediği yerde onayını al ve geri bildirimini onayladığı önerilen pratik telafiyle ele al.
+6. Denetim, gözcü veya karşıt denetimin her bulgusu için: nedeni kaldıran düzeltme, etkinin ele alınması, ağırlık ve ölçülen etkiye orantılı, kullanıcının onayladığı ücretsiz iş olarak önerilen pratik telafi, denetlenebilir önleme kuralı ve yeniden doğrulama. Yalnızca taslaklar, göndermeden önce açık onay, kredi veya faturalama sözü yok; ayrıntı `DELIVERY-GATE.md` içinde.
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
