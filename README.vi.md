@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.1.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
 **Nhà phát triển và người tạo: KingDarkMN 🧛**
 
 Các mẫu tài liệu chỉ bằng văn bản để ghi lại lỗi của tác nhân do người dùng hoặc chính mô hình AI xác định, tác động đo được của lỗi, biện pháp khắc phục đề xuất và các bước
@@ -9,7 +9,7 @@ ngăn ngừa lặp lại.
 
 Bản gốc: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
-Ngôn ngữ: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
+Ngôn ngữ: [العربية/English](README.md) · [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
 
 ## Nội dung
 - `START-HERE.md` — KingDarkMN 🧛
@@ -21,6 +21,7 @@ Ngôn ngữ: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [
 - `DEEP-METHOD.md` — deep method / المنهج العميق
 - `CHANGELOG.md` — changelog / سجل التغييرات
 - `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
+- `DELIVERY-GATE.md` — delivery gate, watcher, model choice / بوابة التسليم والمراقب واختيار النماذج
 - `SECURITY.md`, `LICENSE`
 
 ## Cách dùng
@@ -145,6 +146,14 @@ Trước khi báo cáo bất kỳ kết quả nào, hãy rà soát công việc 
 11. **Bồi thường và phòng ngừa:** mỗi phát hiện có sửa chữa, xử lý, bồi thường thực tế đề xuất và quy tắc bảo vệ
 Mỗi phát hiện: lát, mức độ (nhẹ/vừa/nặng), bằng chứng, sửa chữa (loại bỏ nguyên nhân), xử lý (đối phó tác động), bồi thường thực tế đề xuất tương xứng mức độ và tác động đo được dưới dạng công việc miễn phí người dùng phê duyệt, và quy tắc phòng ngừa; rồi xác minh lại sau sửa chữa.
 Chỉ báo thành công khi cả 11/11 lát đều đạt; thất bại được sửa và xác minh lại, và điều thực sự đã chạy hay chưa được nói trung thực. Chỉ bản nháp, phê duyệt rõ ràng trước khi gửi, không hứa tín dụng hay thanh toán. Chi tiết trong `REVIEW-AGENT.md`. — KingDarkMN 🧛
+
+## Cổng bàn giao: kiểm tra mọi kết quả, tác nhân song song trên mô hình vua chọn, và người giám sát — sự hài lòng của vua trước nhất — KingDarkMN 🧛
+1. **Kiểm tra mọi kết quả trước khi đưa cho người dùng:** mã (logic, kiểm thử, build, kiểu, giới hạn, trường hợp biên), kết quả và khẳng định (bằng chứng, số có mẫu số và ngày), video (thật sự xem: đầu, giữa, cuối, khung hình, âm thanh, phụ đề, chữ trên màn hình, thời lượng), hình ảnh (thật sự xem: chữ, cắt, quyền, méo), thiết kế (di động và máy tính, RTL/LTR, khả năng tiếp cận, tương phản, tràn), tài liệu và dữ liệu. Điều chưa kiểm tra phải nói rõ là chưa kiểm tra kèm lý do; kết quả chưa kiểm tra không bao giờ giao như đã kiểm tra.
+2. **Tác nhân song song trên mô hình vua chọn:** trước khi bắt đầu, cho người dùng-vua xem các mô hình thật sự có sẵn và lựa chọn (tên, sức mạnh, tốc độ, chi phí hoặc mức miễn phí, giới hạn) và để vua chọn mô hình nào làm việc nào; đừng giả định lựa chọn của vua. Nếu vua đã chọn hoặc nói tiếp tục, làm theo lựa chọn ấy. Chia lát không trùng lặp, mỗi tác nhân có điểm kiểm tra để tiếp tục mà không lặp việc đã xong.
+3. **Người giám sát ghép với mỗi tác nhân:** theo dõi tiến độ và điểm kiểm tra, phát hiện treo, chậm, không tiến triển và cùng lỗi lặp lại, nhắc, tiếp tục hoặc thay từ điểm kiểm tra mà không lặp việc đã xong, báo ngay cho người dùng không im lặng, và kiểm toán kết quả trước bàn giao.
+4. **Kiểm toán đối kháng an toàn:** người rà soát độc lập kiểm tra, thử và cố phá vỡ, thâm nhập kết quả để tìm lỗ hổng và khoảng trống, chỉ trong phạm vi người dùng sở hữu hoặc cho phép rõ ràng, trong môi trường cách ly không bí mật thật và không hại sản xuất; mọi thứ tìm thấy đều sửa, xử lý và kiểm chứng lại.
+5. **Cổng bàn giao:** chỉ giao kết quả mạnh và đúng: lỗi, vấn đề, cảnh báo, báo động, khoảng trống và lỗ hổng đã biết = không, hoặc tiết lộ phần còn lại với mức độ, nguyên nhân và quyết định cần thiết; không bao giờ khẳng định số không chưa thử. Sự hài lòng của vua quan trọng nhất: cho xem bản xem trước và bằng chứng, lấy phê duyệt nơi vua muốn, và xử lý phản hồi của vua bằng bồi thường thực tế đề xuất mà vua phê duyệt.
+6. Với mỗi phát hiện của kiểm tra, giám sát hay kiểm toán: sửa chữa loại bỏ nguyên nhân, xử lý tác động, bồi thường thực tế đề xuất tương xứng mức độ và tác động đo được dưới dạng việc miễn phí người dùng phê duyệt, quy tắc phòng ngừa kiểm tra được, và kiểm chứng lại. Chỉ bản nháp, phê duyệt rõ ràng trước khi gửi, không hứa tín dụng hay thanh toán; chi tiết trong `DELIVERY-GATE.md`.
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders

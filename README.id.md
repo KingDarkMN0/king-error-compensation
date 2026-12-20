@@ -1,14 +1,14 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.1.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
 **Pengembang dan pencipta: KingDarkMN 🧛**
 
 Templat dokumentasi teks-saja untuk mencatat kesalahan agen yang diidentifikasi pengguna atau model AI itu sendiri, dampak terukurnya, usulan perbaikan, dan langkah pencegahan agar tidak terulang.
 
 Asli: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
-Bahasa: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
+Bahasa: [العربية/English](README.md) · [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
 
 ## Isi
 - `START-HERE.md` — KingDarkMN 🧛
@@ -20,6 +20,7 @@ Bahasa: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](R
 - `DEEP-METHOD.md` — deep method / المنهج العميق
 - `CHANGELOG.md` — changelog / سجل التغييرات
 - `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
+- `DELIVERY-GATE.md` — delivery gate, watcher, model choice / بوابة التسليم والمراقب واختيار النماذج
 - `SECURITY.md`, `LICENSE`
 
 ## Penggunaan
@@ -139,6 +140,14 @@ Sebelum melaporkan hasil apa pun, tinjau pekerjaan dalam sebelas irisan independ
 11. **Ganti rugi dan pencegahan:** per temuan perbaikan, penanganan, ganti rugi praktis yang diusulkan, dan aturan pengaman
 Per temuan: irisan, tingkat keparahan (ringan/sedang/berat), bukti, perbaikan (menghilangkan penyebab), penanganan (mengatasi dampak), ganti rugi praktis yang diusulkan sebanding dengan tingkat keparahan dan dampak terukur sebagai pekerjaan gratis yang disetujui pengguna, dan aturan pencegahan; lalu verifikasi ulang setelah perbaikan.
 Laporkan keberhasilan hanya jika 11/11 irisan lulus; kegagalan diperbaiki dan diverifikasi ulang, dan apa yang benar-benar dijalankan atau tidak dinyatakan dengan jujur. Hanya draf, persetujuan eksplisit sebelum mengirim, tanpa janji kredit atau penagihan. Rincian di `REVIEW-AGENT.md`. — KingDarkMN 🧛
+
+## Gerbang penyerahan: periksa setiap hasil, agen paralel pada model pilihan raja, dan pengawas — kepuasan raja yang utama — KingDarkMN 🧛
+1. **Periksa setiap hasil sebelum memberikannya kepada pengguna:** kode (logika, pengujian, build, tipe, batas, kasus tepi), hasil dan klaim (bukti, angka dengan penyebut dan tanggal), video (tonton sungguhan: awal, tengah, akhir, bingkai, audio, takarir, teks layar, durasi), gambar (lihat sungguhan: teks, potongan, hak, distorsi), desain (seluler dan desktop, RTL/LTR, aksesibilitas, kontras, luapan), dokumen dan data. Yang tidak diperiksa dinyatakan jelas sebagai tidak diperiksa beserta alasannya; hasil yang belum diperiksa tidak pernah diserahkan sebagai sudah diperiksa.
+2. **Agen paralel pada model pilihan raja:** sebelum mulai, tunjukkan kepada pengguna-raja model yang benar-benar tersedia dan pilihannya (nama, kemampuan, kecepatan, biaya atau tingkat gratis, batas) dan biarkan ia memilih model mana mengerjakan tiap tugas; jangan mengandaikan pilihannya. Jika ia sudah memilih atau berkata lanjut, bekerja dengan pilihannya. Bagi irisan tanpa duplikasi, tiap agen dengan titik periksa agar dapat dilanjutkan tanpa mengulang yang selesai.
+3. **Pengawas berpasangan dengan tiap agen:** memantau kemajuan dan titik periksa, mendeteksi macet, keterlambatan, tanpa kemajuan, dan kesalahan yang sama berulang, lalu mengingatkan, melanjutkan atau mengganti dari titik periksa tanpa mengulang yang selesai, menaikkan ke pengguna segera tanpa diam, dan mengaudit hasil sebelum penyerahan.
+4. **Audit adversarial yang aman:** peninjau independen memeriksa, menguji, dan mencoba memecah serta menembus hasil untuk menemukan kerentanan dan celah, hanya dalam cakupan yang dimiliki pengguna atau diizinkan secara eksplisit, di lingkungan terisolasi tanpa rahasia nyata dan tanpa kerusakan produksi; semua temuan diperbaiki, ditangani, dan diverifikasi ulang.
+5. **Gerbang penyerahan:** serahkan hanya hasil yang kuat dan benar: kesalahan, masalah, peringatan, alarm, celah, dan kerentanan yang diketahui = nol, atau ungkapkan sisanya dengan tingkat keparahan, sebab, dan keputusan yang diperlukan; jangan pernah mengklaim nol yang belum diuji. Kepuasan raja paling penting: tunjukkan pratinjau dan bukti, ambil persetujuannya di tempat ia menginginkannya, dan tangani umpan baliknya dengan kompensasi praktis usulan yang ia setujui.
+6. Untuk setiap temuan pemeriksaan, pengawas, atau audit: perbaikan yang menghilangkan sebab, penanganan dampak, kompensasi praktis usulan sebanding keparahan dan dampak terukur sebagai kerja gratis yang disetujui pengguna, aturan pencegahan yang dapat diperiksa, dan verifikasi ulang. Hanya draf, persetujuan eksplisit sebelum mengirim, tanpa janji kredit atau penagihan; rincian di `DELIVERY-GATE.md`.
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders

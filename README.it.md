@@ -1,14 +1,14 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.1.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
 **Sviluppatore e creatore: KingDarkMN 🧛**
 
 Modelli di documentazione di solo testo per registrare un errore dell'agente identificato dall'utente o dal modello di IA stesso, il suo impatto misurato, un rimedio proposto e i passi di prevenzione.
 
 Originale: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
-Lingue: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
+Lingue: [العربية/English](README.md) · [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
 
 ## Contenuti
 - `START-HERE.md` — KingDarkMN 🧛
@@ -20,6 +20,7 @@ Lingue: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](R
 - `DEEP-METHOD.md` — deep method / المنهج العميق
 - `CHANGELOG.md` — changelog / سجل التغييرات
 - `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
+- `DELIVERY-GATE.md` — delivery gate, watcher, model choice / بوابة التسليم والمراقب واختيار النماذج
 - `SECURITY.md`, `LICENSE`
 
 ## Uso
@@ -139,6 +140,14 @@ Prima di riportare un risultato, revisiona il lavoro in undici fette indipendent
 11. **Riparazione e prevenzione:** per rilievo, correzione, trattamento, riparazione pratica proposta e regola di protezione
 Per rilievo: fetta, gravità (lieve/moderata/grave), prova, correzione (rimuove la causa), trattamento (gestisce l'effetto), compensazione pratica proposta proporzionata a gravità e impatto misurato come lavoro gratuito approvato dall'utente, e regola di prevenzione; poi riverifica dopo la correzione.
 Riporta successo solo se passano le 11/11 fette; i fallimenti si correggono e riverificano, e ciò che è davvero girato o no si dice onestamente. Solo bozze, approvazione esplicita prima dell'invio, nessuna promessa su crediti o fatturazione. Dettaglio in `REVIEW-AGENT.md`. — KingDarkMN 🧛
+
+## Cancello di consegna: ispezionare ogni risultato, agenti paralleli sui modelli scelti dal re e un guardiano — la soddisfazione del re prima di tutto — KingDarkMN 🧛
+1. **Ispeziona ogni risultato prima di darlo all'utente:** codice (logica, test, build, tipi, limiti, casi limite), risultati e affermazioni (prove, numeri con denominatori e date), video (guardalo davvero: inizio, mezzo, fine, fotogrammi, audio, sottotitoli, testo sullo schermo, durata), immagini (guardale davvero: testo, ritaglio, diritti, distorsione), design (mobile e desktop, RTL/LTR, accessibilità, contrasto, traboccamento), documenti e dati. Ciò che non è stato ispezionato va detto chiaramente come non ispezionato, con il motivo; un risultato non controllato non viene mai consegnato come controllato.
+2. **Agenti paralleli sui modelli scelti dal re:** prima di iniziare, mostra all'utente-re i modelli realmente disponibili e le opzioni (nome, capacità, velocità, costo o livello gratuito, limiti) e lascia che scelga quale modello fa ogni compito; non presumere la sua scelta. Se ha già scelto o ha detto di continuare, lavora con la sua scelta. Dividi le fette senza duplicazioni, ogni agente con punto di controllo per riprendere senza ripetere il fatto.
+3. **Un guardiano abbinato a ogni agente:** monitora progresso e punti di controllo, rileva blocchi, ritardi, assenza di progresso e lo stesso errore ripetuto, sollecita, riprende o sostituisce dal punto di controllo senza ripetere il completato, scala subito all'utente senza silenzio e controlla i risultati prima della consegna.
+4. **Audit avversariale sicuro:** un revisore indipendente ispeziona, testa e prova a rompere e penetrare il risultato per trovare vulnerabilità e lacune, solo in un ambito che l'utente possiede o ha autorizzato esplicitamente, in ambiente isolato senza segreti reali né danni alla produzione; tutto ciò che si trova viene corretto, trattato e riverificato.
+5. **Cancello di consegna:** consegna solo un risultato forte e corretto: errori, problemi, avvisi, allerte, lacune e vulnerabilità noti = zero, oppure rivela ciò che resta con gravità, causa e decisione necessaria; non affermare mai uno zero non testato. La soddisfazione del re conta più di tutto: mostra anteprima e prove, prendi la sua approvazione dove la vuole e tratta il suo riscontro con una compensazione pratica proposta che lui approva.
+6. Per ogni rilievo di ispezione, guardiano o audit: correzione che rimuove la causa, trattamento dell'effetto, compensazione pratica proposta proporzionale a gravità e impatto misurato come lavoro gratuito approvato dall'utente, regola di prevenzione verificabile e riverifica. Solo bozze, approvazione esplicita prima di inviare, nessuna promessa su crediti o fatturazione; dettaglio in `DELIVERY-GATE.md`.
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders

@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.1.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
 **Desarrollador y creador: KingDarkMN 🧛**
 
 Plantillas de documentación solo en texto para registrar un error que identifica el usuario o el propio modelo de IA, su impacto medido, una reparación propuesta y pasos de prevención.
@@ -20,6 +20,7 @@ Idiomas: [العربية/English](README.md) · [中文](README.zh-CN.md) · [�
 - `DEEP-METHOD.md` — deep method / المنهج العميق
 - `CHANGELOG.md` — changelog / سجل التغييرات
 - `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
+- `DELIVERY-GATE.md` — delivery gate, watcher, model choice / بوابة التسليم والمراقب واختيار النماذج
 - `SECURITY.md`, `LICENSE`
 
 ## Uso
@@ -139,6 +140,14 @@ Antes de informar cualquier resultado, revisa el trabajo en once cortes independ
 11. **Reparación y prevención:** por hallazgo, corrección, tratamiento, reparación práctica propuesta y regla de protección
 Por cada hallazgo: corte, gravedad (leve/moderada/grave), evidencia, corrección (elimina la causa), tratamiento (atiende el efecto), compensación práctica propuesta proporcional a la gravedad y al impacto medido como trabajo gratuito que el usuario aprueba, y regla de prevención; luego reverificación tras corregir.
 Informa éxito solo si pasan los 11/11 cortes; los fallos se corrigen y reverifican, y se dice con honestidad qué se ejecutó y qué no. Solo borradores, aprobación explícita antes de enviar, sin promesas de crédito ni facturación. Detalle en `REVIEW-AGENT.md`. — KingDarkMN 🧛
+
+## Puerta de entrega: inspeccionar cada resultado, agentes paralelos con los modelos que elija el rey y un vigilante — la satisfacción del rey primero — KingDarkMN 🧛
+1. **Inspecciona cada resultado antes de entregarlo al usuario:** código (lógica, pruebas, compilación, tipos, límites, casos extremos), resultados y afirmaciones (evidencia, números con denominadores y fechas), vídeo (míralo de verdad: inicio, medio, fin, fotogramas, audio, subtítulos, texto en pantalla, duración), imágenes (míralas de verdad: texto, recorte, derechos, distorsión), diseño (móvil y escritorio, RTL/LTR, accesibilidad, contraste, desbordamiento), documentos y datos. Lo no inspeccionado se dice claramente como no inspeccionado, con su motivo; un resultado sin revisar nunca se entrega como revisado.
+2. **Agentes paralelos con los modelos que elija el rey:** antes de empezar, muestra al usuario-rey los modelos realmente disponibles y sus opciones (nombre, capacidad, velocidad, coste o nivel gratuito, límites) y deja que elija qué modelo hace cada tarea; no supongas su elección. Si ya eligió o dijo que sigas, trabaja con su elección. Reparte porciones sin duplicar, cada agente con punto de control para reanudar sin repetir lo hecho.
+3. **Un vigilante emparejado con cada agente:** vigila el progreso y los puntos de control, detecta cuelgues, retrasos, falta de progreso y el mismo error repetido, avisa, reanuda o sustituye desde el punto de control sin repetir lo terminado, escala al usuario al momento sin silencio y audita los resultados antes de entregar.
+4. **Auditoría adversarial segura:** un revisor independiente inspecciona, prueba e intenta romper y penetrar el resultado para hallar vulnerabilidades y huecos, solo en un ámbito que el usuario posee o autorizó explícitamente, en entorno aislado sin secretos reales ni daño a producción; todo lo hallado se corrige, se trata y se reverifica.
+5. **Puerta de entrega:** entrega solo un resultado fuerte y correcto: errores, problemas, advertencias, alertas, huecos y vulnerabilidades conocidos = cero, o revela lo que queda con su gravedad, causa y decisión necesaria; nunca afirmes un cero sin probar. La satisfacción del rey es lo más importante: muestra la vista previa y la evidencia, toma su aprobación donde la quiera y atiende su respuesta con una compensación práctica propuesta que él apruebe.
+6. Por cada hallazgo de inspección, vigilante o auditoría: corrección que elimina la causa, tratamiento del efecto, compensación práctica propuesta proporcional a la gravedad y al impacto medido como trabajo gratuito que el usuario aprueba, regla de prevención comprobable y reverificación. Solo borradores, aprobación explícita antes de enviar, sin promesas de crédito o facturación; detalle en `DELIVERY-GATE.md`.
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders

@@ -5,6 +5,14 @@
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
+## v1.2.0 — 2026-12-20 — بوابة التسليم والمراقب واختيار النماذج / Delivery gate, watcher, model choice
+- فحص كل نتيجة قبل تسليمها: أكواد ونتائج وفيديو وصور وتصميم ومستندات وبيانات، وما لم يُفحص يُقال صراحة.
+- وكلاء متوازيون بنماذج يختارها الملك بعد عرض النماذج المتاحة وخياراتها، ومراقب مقترن ضد التعليق والتأخير وتكرار الأخطاء.
+- تدقيق عدائي آمن داخل نطاق مأذون معزول، وبوابة تسليم: صفر معروف أو إفصاح بالباقي، ورضا الملك أولًا.
+- تُرجم القسم كاملًا إلى اللغات الـ22، وأُنشئ `DELIVERY-GATE.md` بالعربية والإنجليزية.
+- Inspect every result before delivery (code, results, video, images, design, documents, data); parallel agents on models the king chooses after seeing available options; a paired watcher against hanging, delay and repeated errors; safe authorized adversarial audit; delivery gate of known-zero or disclosed remainder, king's satisfaction first. Translated in full into all 22 languages, with `DELIVERY-GATE.md` in Arabic and English.
+— KingDarkMN 🧛
+
 ## v1.1.0 — 2026-12-20 — تقوية واكتشاف ونشر بكل اللغات / Strengthening, discovery, all-language publishing
 - كلمات مفتاحية وهاشتاقات وموضوعات GitHub للانتشار في مواقع التواصل وGitHub (`KEYWORDS.md`)، وقسم كلمات مفتاحية في كل README وSKILL.
 - منشورات جاهزة للنشر بـ22 لغة (`PROMO-POSTS.md`) بعنوان المهارة بكل لغة ورابطي المستودع ومركز الأذكار والهاشتاقات.
