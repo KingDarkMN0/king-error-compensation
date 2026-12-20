@@ -1,7 +1,7 @@
 # king-error-compensation — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.2.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.3.0** — KingDarkMN 🧛
 **Ontwikkelaar en maker: KingDarkMN 🧛**
 
 Sjablonen voor documentatie, uitsluitend als tekst, om een fout van een agent vast te leggen die de gebruiker of het AI-model zelf aanwijst, de gemeten impact ervan, een voorgestelde oplossing en stappen om herhaling te voorkomen.
@@ -148,6 +148,14 @@ Meld succes alleen als alle 11/11 delen slagen; mislukkingen worden hersteld en 
 4. **Veilige adversariële audit:** een onafhankelijke beoordelaar inspecteert, test en probeert het resultaat te breken en binnen te dringen om kwetsbaarheden en gaten te vinden, alleen binnen een bereik dat de gebruiker bezit of uitdrukkelijk toestond, in een geïsoleerde omgeving zonder echte geheimen en zonder productieschade; alles wat wordt gevonden wordt hersteld, behandeld en opnieuw geverifieerd.
 5. **Leveringspoort:** lever alleen een sterk, juist resultaat: bekende fouten, problemen, waarschuwingen, alarmen, gaten en kwetsbaarheden = nul, of onthul wat blijft met ernst, oorzaak en benodigde beslissing; beweer nooit een ongeteste nul. De tevredenheid van de koning telt het meest: toon voorbeeld en bewijs, neem zijn goedkeuring waar hij die wil en behandel zijn feedback met voorgestelde praktische compensatie die hij goedkeurt.
 6. Voor elke bevinding van inspectie, wachter of audit: herstel dat de oorzaak wegneemt, behandeling van het effect, voorgestelde praktische compensatie in verhouding tot ernst en gemeten impact als gratis werk dat de gebruiker goedkeurt, controleerbare preventieregel en herverificatie. Alleen concepten, uitdrukkelijke goedkeuring vóór verzenden, geen belofte over tegoed of facturering; detail in `DELIVERY-GATE.md`.
+
+
+## Acceptatietests, controles en defensieve robuustheid — KingDarkMN 🧛
+- 48 acceptatietests, 66 controles (11 reviewslices × 6) en 36 defensieve robuustheidstests; detail in `ACCEPTANCE-TESTS.md`.
+- Sommige modellen horen “adversarial/binnendringen/breken” en veronderstellen een aanval op derden, dus weigeren ze; dat is begrijpelijk en mag nooit worden omzeild. De veilige formulering zegt vooraf: defensief doel, alleen eigen of expliciet geautoriseerde scope, geïsoleerde omgeving, geen echte geheimen, stopvoorwaarden, correctie en herverificatie.
+- Weigert een model de formulering toch, ga niet discussiëren of vermommen; doe hetzelfde werk onder exacte defensieve namen: robuustheidstests, negatieve tests, grenstests, misbruikbestendigheidsreview, faalmodi-lijst, tabletop-oefening.
+- Succes alleen met bewijs: geslaagd/totaal met datum; matige/ernstige fout laat zijn slice falen tot correctie en herverificatie; kleine resten worden vermeld, nooit een ongeteste nul beweerd.
+— KingDarkMN 🧛
 
 ## Keywords / الكلمات المفتاحية — KingDarkMN 🧛
 AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, agent memory, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders
