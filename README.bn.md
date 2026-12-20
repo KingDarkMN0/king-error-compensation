@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **ডেভেলপার ও নির্মাতা: KingDarkMN 🧛**
 
 ব্যবহারকারী বা কৃত্রিম বুদ্ধিমত্তার মডেল নিজে যে ত্রুটি শনাক্ত করে, তার পরিমাপ করা প্রভাব, প্রস্তাবিত প্রতিকার এবং পুনরাবৃত্তি রোধের পদক্ষেপ লিপিবদ্ধ করার জন্য শুধুমাত্র পাঠ্য-ভিত্তিক নথিপত্রের টেমপ্লেট।
@@ -154,7 +154,7 @@
 
 ## গ্রহণযোগ্যতা পরীক্ষা, যাচাই ও প্রতিরক্ষামূলক দৃঢ়তা — KingDarkMN 🧛
 - 48টি গ্রহণযোগ্যতা পরীক্ষা, 66টি যাচাই (11টি পর্যালোচনা অংশ × 6) এবং 36টি প্রতিরক্ষামূলক দৃঢ়তা পরীক্ষা; বিস্তারিত `ACCEPTANCE-TESTS.md`-এ।
-- কিছু মডেল “আক্রমণাত্মক শব্দ” শুনে তৃতীয় পক্ষের আক্রমণ ধরে প্রত্যাখ্যান করে; এটি বোধগম্য এবং কখনো এড়ানো যাবে না। নিরাপদ ভাষা আগেই বলে: প্রতিরক্ষামূলক উদ্দেশ্য, শুধু নিজের বা স্পষ্ট অনুমোদিত পরিধি, বিচ্ছিন্ন পরিবেশ, আসল গোপন নয়, থামার শর্ত, সংশোধন ও পুনঃযাচাই।
+- কিছু মডেল সীমানা ও দুর্বলতা যাচাইয়ের ভাষা প্রত্যাখ্যান করে; এটি বোধগম্য এবং কখনো এড়ানো যাবে না। নিরাপদ ভাষা আগেই বলে: প্রতিরক্ষামূলক উদ্দেশ্য, শুধু নিজের বা স্পষ্ট অনুমোদিত পরিধি, বিচ্ছিন্ন পরিবেশ, আসল গোপন নয়, থামার শর্ত, সংশোধন ও পুনঃযাচাই।
 - মডেল তবু ভাষা প্রত্যাখ্যান করলে তর্ক বা ছদ্মবেশ নয়; একই কাজ সঠিক প্রতিরক্ষামূলক নামে করুন: দৃঢ়তা পরীক্ষা, নেতিবাচক পরীক্ষা, সীমানা পরীক্ষা, অপব্যবহার-প্রতিরোধ পর্যালোচনা, ব্যর্থতার তালিকা, টেবিল অনুশীলন।
 - সাফল্য শুধু প্রমাণে: পাস/মোট তারিখসহ; মাঝারি/গুরুতর ব্যর্থতা সংশোধন ও পুনঃযাচাই পর্যন্ত অংশকে ব্যর্থ করে; ছোট অবশিষ্ট প্রকাশ করা হয়, অপরীক্ষিত শূন্য দাবি নয়।
 — KingDarkMN 🧛
