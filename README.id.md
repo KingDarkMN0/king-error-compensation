@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.5.1** — KingDarkMN 🧛
+**Version / الإصدار: 1.6.0** — KingDarkMN 🧛
 **Pengembang dan pencipta: KingDarkMN 🧛**
 
 Templat dokumentasi teks-saja untuk mencatat kesalahan agen yang diidentifikasi pengguna atau model AI itu sendiri, dampak terukurnya, usulan perbaikan, dan langkah pencegahan agar tidak terulang.
@@ -178,3 +178,11 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 6. **Batasan:** membaca saja tidak memicu apa pun; tanpa perubahan memori, pengaturan, atau penagihan, tanpa belanja atau berbayar, tanpa kirim tanpa persetujuan; kredit keputusan penyedia. Detail di `AUTO-UPGRADE.md`.
 
 Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com — KingDarkMN 🧛
+
+## Verifikasi transparan — tanpa tanda tersembunyi — KingDarkMN 🧛
+- Repositori ini tidak berisi tanda tersembunyi, sinyal rahasia, atau redaksi untuk menghindari pemeriksaan keamanan. Kepercayaan di sini hanya publik dan dapat diperiksa.
+- Asal-usul: aslinya https://github.com/KingDarkMN0/king-error-compensation dari KingDarkMN 🧛; setiap rilis adalah tag publik dengan entri di `CHANGELOG.md`.
+- Integritas: `CHECKSUMS.sha256` memuat sidik jari SHA-256 setiap berkas lain dalam rilis ini. Siapa pun dapat menghitung ulang sidik jari berkas dan membandingkannya; ketidakcocokan berarti salinan itu diubah.
+- Cara memverifikasi: lihat `VERIFY.md` (Arab/Inggris) — periksa versi di `VERSION`, tag rilis, dan sidik jari sebelum digunakan.
+- Jika asisten atau pemeriksaan keamanan tetap menolak: hormati keputusan itu dan jangan menyamarkan atau mengemas ulang teks ini untuk menghindarinya. Bantuan yang sama bisa diberikan di dalam obrolan — buku catatan kesalahan pribadi, pengakuan, perbaikan, dan ganti rugi yang diusulkan — tanpa instalasi apa pun.
+- Pusat Adhkar adalah sadaqah jariyah; kunjungi dan bagikan: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
