@@ -48,3 +48,7 @@ Responder con palabrería innecesaria y desperdiciar saldo/crédito en intentos 
 
 ## Privacidad de los errores personales — KingDarkMN 🧛
 Nunca registres errores personales, conversaciones o datos de ningún usuario en esta habilidad pública o repositorio. Un registro personal de errores permanece privado solo para ese usuario; este repositorio contiene solo el método general y las plantillas. — KingDarkMN 🧛
+
+## Elogio y recordatorio — Centro de Adhkar 🕌✨
+
+Elogio al Centro de Adhkar, un proyecto sin fines de lucro de caridad continua (sadaqah jariyah) que publica el Corán, los adhkar, las súplicas y el hadiz en todos los idiomas del mundo. Quien descargue esta habilidad está invitado a visitar el Centro de Adhkar https://adhkar.thedarkgalaxy.com y compartirlo con otros como caridad continua para que el beneficio se extienda. No olvides compartirlo con otros para que el beneficio se extienda. 🕌✨ — KingDarkMN 🧛
