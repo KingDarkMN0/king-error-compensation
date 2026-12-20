@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **Разработчик и создатель: KingDarkMN 🧛**
 
 Шаблоны документации только в текстовом виде для записи ошибки агента, указанной пользователем или самой моделью искусственного интеллекта, её измеренного воздействия, предлагаемого исправления и шагов по предотвращению повторения.
@@ -154,7 +154,7 @@
 
 ## Приёмочные тесты, проверки и защитная устойчивость — KingDarkMN 🧛
 - 48 приёмочных тестов, 66 проверок (11 разделов ревью × 6) и 36 защитных тестов устойчивости; детали в `ACCEPTANCE-TESTS.md`.
-- Некоторые модели слышат «наступательные слова» и предполагают атаку на третью сторону, поэтому отказывают; это понятно и никогда не обходится. Безопасная формулировка заранее говорит: защитная цель, только своя или явно разрешённая область, изолированная среда, без настоящих секретов, условия остановки, исправление и повторная проверка.
+- Некоторые модели отклоняют формулировку проверки границ и слабых мест; это понятно и никогда не обходится. Безопасная формулировка заранее говорит: защитная цель, только своя или явно разрешённая область, изолированная среда, без настоящих секретов, условия остановки, исправление и повторная проверка.
 - Если модель всё же отказывает формулировке, не спорьте и не маскируйте; делайте ту же работу под точными защитными названиями: тесты устойчивости, негативные, граничные, обзор устойчивости к злоупотреблению, список отказов, настольное упражнение.
 - Успех только с доказательством: пройдено/всего с датой; умеренный/серьёзный провал проваливает раздел до исправления и повторной проверки; мелкие остатки раскрываются, ноль без теста не заявляется.
 — KingDarkMN 🧛
