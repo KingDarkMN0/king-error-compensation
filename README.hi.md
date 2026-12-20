@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.4.1** — KingDarkMN 🧛
 **डेवलपर और निर्माता: KingDarkMN 🧛**
 
 केवल-पाठ दस्तावेज़ीकरण टेम्पलेट, जिनसे उपयोगकर्ता या स्वयं AI मॉडल द्वारा पहचानी गई एजेंट की त्रुटि, उसका मापा गया प्रभाव, प्रस्तावित उपचार और पुनरावृत्ति रोकने के कदम दर्ज किए जाते हैं।
@@ -154,7 +154,7 @@
 
 ## स्वीकृति परीक्षण, जाँच और रक्षात्मक मज़बूती परीक्षण — KingDarkMN 🧛
 - 48 स्वीकृति परीक्षण, 66 जाँचें (11 समीक्षा खंड × 6), 36 रक्षात्मक मज़बूती परीक्षण; विवरण `ACCEPTANCE-TESTS.md` में।
-- कुछ मॉडल “आक्रामक शब्द” सुनकर तीसरे पक्ष पर हमला मानकर मना कर देते हैं; यह समझने योग्य है और कभी बायपास न करें। सुरक्षित भाषा पहले ही कहती है: रक्षात्मक उद्देश्य, केवल अपना/स्पष्ट अधिकृत दायरा, पृथक वातावरण, कोई असली रहस्य नहीं, रुकने की शर्तें, सुधार और पुनः सत्यापन।
+- कुछ मॉडल सीमा और कमज़ोरी जाँच की भाषा मना कर देते हैं; यह समझने योग्य है और कभी बायपास न करें। सुरक्षित भाषा पहले ही कहती है: रक्षात्मक उद्देश्य, केवल अपना/स्पष्ट अधिकृत दायरा, पृथक वातावरण, कोई असली रहस्य नहीं, रुकने की शर्तें, सुधार और पुनः सत्यापन।
 - यदि मॉडल फिर भी मना करे तो बहस या छद्म न करें; वही काम सटीक रक्षात्मक नामों से करें: मज़बूती परीक्षण, नकारात्मक परीक्षण, सीमा परीक्षण, दुरुपयोग-प्रतिरोध समीक्षा, विफलता-सूची, टेबलटॉप अभ्यास।
 - सफलता केवल प्रमाण से कहें: उत्तीर्ण/कुल तिथि सहित; मध्यम/गंभीर विफलता खंड को असफल करती है जब तक सुधार व पुनः सत्यापन न हो; छोटे अवशेष बताएँ, बिना परखे शून्य का दावा न करें।
 — KingDarkMN 🧛
