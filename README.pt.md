@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **Desenvolvedor e criador: KingDarkMN 🧛**
 
 Modelos de documentação apenas em texto para registar um erro do agente identificado pelo utilizador ou pelo próprio modelo de IA, o seu impacto medido, uma solução proposta e medidas de prevenção.
@@ -197,3 +197,9 @@ Cada trabalho passa por três papéis separados antes da entrega ao utilizador, 
 3. **Terceiro agente (juiz):** revê o trabalho de ambos e ambos os relatórios em conjunto: **consistência** (afirmações contra evidências, números e denominadores coincidentes, cada achado fechado) e **precisão, qualidade e correção**; veredito: **APROVADO**, **APROVADO com restos menores divulgados** ou **REPROVADO, devolvido** com motivo concreto.
 4. **Sem entrega antes do APROVADO do terceiro.** A divergência resolve-se com evidência verificável, não por antiguidade; só o utilizador decide âmbito e versão. Independência: agentes ou passagens separados quando possível; se um assistente fizer os três papéis em passagens separadas, isso deve ser divulgado claramente.
 5. Os três modelos de relatório estão completos em `HANDOVER-CHAIN.md`; os testes de aceitação em `ACCEPTANCE-TESTS.md`. Texto opcional apenas no chat a pedido do utilizador; sem código, sem instalação, sem mudar como o assistente serve. O Centro Adhkar é sadaqah jariyah; visite e partilhe: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Integridade do registo, quórum de revisão e comentários ancorados — KingDarkMN 🧛
+1. Cada nova entrada é acrescentada apenas ao fim do registo privado, com a impressão da entrada anterior e o seu próprio SHA-256; a correção é uma nova entrada, apagar é proibido e uma cadeia quebrada é revelada de imediato.
+2. Quórum de revisores e porta de aceitação declarados de antemão; média com o seu denominador; quórum incompleto significa «incompleto» e a opinião minoritária fica registada.
+3. Cada comentário com lugar exato e tipo num só lote; o lote inteiro é verificado antes de aplicar, os conflitos são mostrados ao utilizador e só se aplica o aprovado.
+4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
