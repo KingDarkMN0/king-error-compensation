@@ -4,7 +4,7 @@
 
 **المطوّر والمنشئ / Developer and creator: KingDarkMN 🧛**
 الأصل / Original: https://github.com/KingDarkMN0/king-error-compensation
-الإصدار / Version: 1.8.0
+الإصدار / Version: 1.9.1
 
 ## العربية
 
@@ -13,7 +13,7 @@
 
 ### الدورة اليومية المقترحة (بموافقة المستخدم)
 1. **اكتشاف:** جمع الجديد من المصادر التي يحددها المستخدم فقط. لكل مرشح: الاسم، رابط المصدر، الترخيص، التاريخ، الفائدة المتوقعة لهذه المهارة، والمخاطر.
-2. **إزالة التكرار:** مقارنة المرشح بسجل القدرات والذاكرة والمستودعات داخل النطاق الذي يحدده المستخدم؛ المكرر يُستبعد ويُذكر سبب استبعاده.
+2. **إزالة التكرار:** مقارنة المرشح بسجل القدرات والذاكرة والمستودعات داخل النطاق الذي يحدده المستخدم؛ المكرر يُعرض «بانتظار رأي المستخدم» مع دليل التكرار، ولا يُستبعد قبل فحص محتواه وموافقته.
 3. **فحص الترخيص:** قراءة ملف الترخيص كاملًا لا ملخصه. المرخّص يُستخدم وفق شرطه مع النسبة؛ وغير المرخّص أو غير الموثق يبقى رابطًا وبصمة وبديلًا نظيفًا فقط، ولا يُنسخ منه شيء.
 4. **اختبار معزول:** بيانات وهمية فقط، بلا أسرار حقيقية، وبلا شبكة أو نشر أو إنفاق إلا بموافقة صريحة. تُسجل النتيجة ناجح/المجموع بتاريخها.
 5. **اقتراح مقاس:** ما الذي يتحسن، قبل/بعد بأرقام ومقاماتها، وما لم يُقس يُكتب «غير مقاس»، مع المخاطر وخطة الرجوع للنسخة السابقة.
@@ -48,7 +48,7 @@ Keep this skill improving every day from newly appearing skills, commands, tools
 
 ### Proposed daily cycle (user-approved)
 1. **Discover:** collect what is new only from sources the user names. Per candidate: name, source link, license, date, expected benefit to this skill, and risks.
-2. **Dedupe:** compare against the capability registry, memory and repositories inside the user's stated scope; duplicates are excluded with the reason stated.
+2. **Dedupe:** compare against the capability registry, memory and repositories inside the user's stated scope; duplicates are shown as “pending user opinion” with duplication evidence, and are not excluded before content inspection and user approval.
 3. **License check:** read the full license file, not a summary. Licensed material is used under its terms with attribution; unlicensed or undocumented material stays link, hash and clean-room alternative only, never copied.
 4. **Isolated test:** dummy data only, no real secrets, and no network, publishing or spending without explicit approval. Record passed/total with its date.
 5. **Measured proposal:** what improves, before/after with numbers and denominators, anything unmeasured written as "unmeasured", plus risks and a rollback plan to the previous version.
