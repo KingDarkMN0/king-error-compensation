@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
 **ผู้พัฒนาและผู้สร้าง: KingDarkMN 🧛**
 
 แม่แบบเอกสารที่เป็นข้อความเท่านั้น สำหรับบันทึกข้อผิดพลาดของตัวแทนที่ผู้ใช้หรือแบบจำลองปัญญาประดิษฐ์เองระบุ ผลกระทบที่วัดได้ของข้อผิดพลาดนั้น วิธีแก้ไขที่เสนอ และขั้นตอนป้องกันการเกิดซ้ำ
@@ -203,3 +203,9 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 2. องค์ประชุมผู้ตรวจและเกณฑ์ยอมรับประกาศล่วงหน้า ค่าเฉลี่ยพร้อมตัวส่วน องค์ประชุมไม่ครบหมายถึง «ไม่สมบูรณ์» และบันทึกความเห็นส่วนน้อย
 3. ทุกข้อเสนอแนะมีตำแหน่งและชนิดที่แน่นอนในชุดเดียว ตรวจทั้งชุดก่อนใช้ แสดงข้อขัดแย้งแก่ผู้ใช้ และใช้เฉพาะที่อนุมัติ
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## ประตูใกล้ธรรมาภิบาลและประตูรูปแบบทางเลือก — KingDarkMN 🧛
+1. **รายการอนุญาตก่อนลงมือ:** ก่อนการชดเชยภายนอกใด ๆ (เผยแพร่/รวม/ข้อความ/ลบ) ต้องมีรายการชัดเจนของการกระทำ เป้าหมาย และขอบเขต ที่ผู้ตัดสินใจหรือผู้ใช้ที่รับผิดชอบซึ่งเขาระบุชื่ออนุมัติ สิ่งที่ไม่อยู่ในรายการจะไม่ทำและคงอยู่ «รอความเห็นของผู้ตัดสินใจ» — ไม่มีสิ่งใดถูกตัดออกโดยไม่ตรวจเนื้อหาและความเห็นของผู้ตัดสินใจ
+2. **จุดบันทึก การย้อนกลับ และการตรวจสอบ:** ก่อนการเปลี่ยนแปลง ให้มีจุดบันทึกและแผนย้อนกลับเป็นลายลักษณ์อักษรในรายการ แต่ละรายการมีแหล่งที่มา สถานะใบอนุญาต หลักฐานการตรวจ และลายนิ้วมือของรายการก่อนหน้า ตัวเลขมีตัวส่วนเสมอ และสิ่งที่ยังไม่ตรวจคงรออยู่ ไม่ใช่อนุมัติหรือตัดออก
+3. **การคัดแยกความรุนแรงและองค์ประชุมตามสัดส่วน:** ข้อผิดพลาดทุกอย่างถูกจัดเป็นวิกฤต/สูง/กลาง/ต่ำ และวิกฤตจะยกระดับทันที การอนุมัติสุดท้ายหรือสาธารณะต้องใช้ส่วนทบทวนที่มีชื่อและผ่าน 11 ส่วนสำหรับวิกฤต/สูง 5 ส่วนสำหรับกลาง และ 3 ส่วนสำหรับต่ำ และส่วนที่ไม่ผ่านจะขวางสถานะสุดท้ายจนกว่าจะแก้และตรวจซ้ำ
+4. รายละเอียดใน `GOVERNANCE-ADJACENT.md` ประตูรูปแบบทางเลือก `governance_gate.py` (เฉพาะไลบรารีมาตรฐาน ไม่มีเครือข่าย ไม่มีสิ่งใดทำงานอัตโนมัติ) พร้อมการทดสอบแยก `test_governance_gate.py` ผ่าน 123/123 — ตรวจรูปแบบและความสอดคล้องของรายการ ไม่ใช่ความจริงของข้ออ้าง และใบอนุญาตที่จำกัดหรือไม่ทราบผ่านได้เพียงในฐานะแนวคิด ศูนย์อัซการเป็นศอดะเกาะฮ์ญาริยะฮ์ เยี่ยมชมและแบ่งปัน: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
