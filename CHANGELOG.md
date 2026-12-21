@@ -7,6 +7,15 @@
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
+## v1.8.0 — 2026-12-21 — سلامة السجل ونصاب المراجعة والملاحظات المرساة / Ledger integrity, review quorum and anchored feedback
+- ملف جديد `LEDGER-INTEGRITY.md` (عربي/إنجليزي): سجل إلحاقي بسلسلة بصمات SHA-256 (`prev`/`hash`، تصحيح بقيد جديد، حذف ممنوع، كسر السلسلة يُفصح عنه)، نصاب مراجعة وبوابة قبول مقيسة بمتوسط بمقامه ورأي أقلية مدوَّن، ملاحظات مرساة دفعة واحدة تُفحص كاملة قبل التطبيق، ووقاية إعدادات واجهات (مهلة/إعادة محدودة/احترام حد المعدل/لا مفاتيح في النصوص).
+- قسم مترجم في اللغات الـ22 كلها (21/21 README وSKILL.md)، وحقلا بصمة القيد السابق والنصاب في قالب مرشح `AUTO-UPGRADE.md`، وبصمات `CHECKSUMS.sha256` أُعيد توليدها شاملة الملف الجديد.
+- أفكار عامة من مصادر مفتوحة أُعيدت صياغتها من الصفر بلا نسخ كود أو نص، روابطها وتراخيصها في `LEDGER-INTEGRITY.md`؛ اختبارات قبول/فحوص/متانة باقية 60/66/36 كما هي.
+- New `LEDGER-INTEGRITY.md` (Arabic/English): append-only SHA-256 fingerprint-chained ledger (`prev`/`hash`, correction by new entry, deletion forbidden, broken chain disclosed), review quorum with a measured acceptance gate, mean with denominator and recorded minority view, anchored feedback checked as a whole batch before applying, and API-configuration prevention (timeout, bounded retries, rate-limit respect, no keys in texts).
+- Translated section in all 22 languages (21/21 READMEs and SKILL.md), previous-entry fingerprint and quorum fields in the `AUTO-UPGRADE.md` candidate template, and `CHECKSUMS.sha256` regenerated including the new file.
+- General ideas from open sources rewritten from scratch with no code or text copied; links and licenses in `LEDGER-INTEGRITY.md`; acceptance/checks/robustness counts unchanged at 60/66/36.
+— KingDarkMN 🧛
+
 ## v1.7.0 — 2026-12-20 — سلسلة التسليم والمراجعة الثلاثية / Triple handover-and-review chain
 - قسم جديد بكل اللغات الـ22 (21/21 README وSKILL.md): الوكيل الأول ينجز ويكتب تقرير تسليم مفصلًا، الثاني يراجع العمل نفسه وتقرير التسليم ويكتب تقرير مراجعة ويرجعه للأول للإصلاح في حلقة حتى لا بند متوسط/جسيم مفتوح، الثالث يراجع عملهما وتقريريهما واتساقهما ودقتهما وجودتهما وصحتهما ويحكم ناجح/ناجح ببقايا بسيطة مفصح عنها/فاشل يُرجع؛ لا تسليم قبل حكم الثالث بالناجح.
 - ملف جديد `HANDOVER-CHAIN.md` (عربي/إنجليزي): لماذا السلسلة، الأدوار، قواعد الاستقلال والخلاف بالدليل، وقوالب التقارير الثلاثة كاملة ومثال مصغر؛ وإشارات إليه في TEMPLATES وSTART-HERE وSAFE-USE وVERIFY وDELIVERY-GATE وREVIEW-AGENT.
