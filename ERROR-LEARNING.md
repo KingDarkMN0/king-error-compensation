@@ -4,7 +4,7 @@
 
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
 Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation
-Version / الإصدار: 1.9.0
+Version / الإصدار: 1.9.1
 
 Attribution: any use of this skill, repository, or prompt names the repository, skills, and prompt of KingDarkMN 🧛 with the original link, under CC BY 4.0 for texts (see `LICENSE`). No personal errors, chats, personal data, or secrets belong in this public text or any copy of it; the ledger and the lessons index stay private under the user's control.
 
@@ -14,7 +14,7 @@ Attribution: any use of this skill, repository, or prompt names the repository, 
 قبل قبول أي قيد في السجل الخاص يُفحص ببوابتين:
 - **deny (رفض القيد):** ينقصه وصف الخطأ، أو التعويض/الإصلاح، أو منع التكرار؛ أو يكرر بصمة قيد سابق؛ أو بلا تاريخ/وقت؛ أو يدّعي اكتمالًا بلا دليل قابل للفحص.
 - **warn (تحذير لا يمنع القبول بعد الإفصاح):** تعويض غامض، أو غير مذكور أنه مجاني، أو أرقام بلا مقامات، أو خطورة غير مسندة، أو درس غير مصنّف فئةً.
-القيد المرفوض يُعاد لكاتبه بسبب محدد ويُصلح ثم يُعاد فحصه؛ لا يُحذف ولا يُخفى. فكرة عامة (قواعد deny/warn) أُعيدت صياغتها من الصفر بلا نسخ كود أو نص.
+القيد المرفوض يُعاد لكاتبه بسبب محدد ويُصلح ثم يُعاد فحصه؛ لا يُحذف ولا يُخفى. deny يعني «غير مكتمل ولا يُغلق» فقط، ويجوز قيد مؤقت عاجل موثق فورًا بمهلة استكمال معلنة حتى لا يتعطل تسجيل خطأ جسيم قبل معرفة علاجه؛ والحشو («سيتم لاحقًا»، N/A) كالنقص. فكرة عامة (قواعد deny/warn) أُعيدت صياغتها من الصفر بلا نسخ كود أو نص.
 
 ### 2) حارس التعليق (hang guard)
 - لكل فحص أو عمل طويل: مهلة معلنة قبل البدء، ونقطة حفظ، ودليل تقدم قابل للقياس (عدد بمقامه، ملف، نتيجة).
@@ -31,6 +31,7 @@ Attribution: any use of this skill, repository, or prompt names the repository, 
 فهرس خاص يتحكم به المستخدم، كل درس فيه: الفئة، عدّاد التكرار، الأولوية P1/P2/P3، آخر تاريخ، الدرس بجملة، قاعدة الوقاية، وفحص يثبت عدم التكرار.
 - قبل أي مهمة: تُسترجع دروس الفئات المشابهة وتُطبق قاعدة الوقاية بدل إعادة الخطأ.
 - كل خطأ جديد يدخل الفهرس بفئته؛ تكرار الفئة يرفع العدّاد والأولوية ويُفصح عنه للمستخدم.
+- الفهرس خاص بالمستخدم وحده: يراه ويعدّله ويحذفه ويصدّره، وإلغاء الموافقة يوقف الحفظ المستقبلي ويحذف المحفوظ بطلبه؛ تُحفظ فئات ودروس مجردة بأدنى بيانات، بلا أسرار ولا محادثات ولا بيانات شخصية، ولا تُنشر بصمات قيود حقيقية علنًا.
 - لا حفظ دائم إلا بطلب المستخدم وموافقته حيث يدعمه المنتج؛ وبلا ذاكرة دائمة يعمل الفهرس داخل المحادثة أو في ملف خاص يملكه المستخدم.
 - عناوين هيكلية وقوالب ليست حوادث ولا تُحسب في العدّاد، وفئة «أخرى» لا تُعامل كتكرار خطأ ولا ترفع أولوية حتى تُصنّف فئة حقيقية.
 - قالب درس: `الفئة | التكرار n/N | الأولوية | الدرس | قاعدة الوقاية | فحص عدم التكرار | آخر تاريخ`.
@@ -52,7 +53,7 @@ Attribution: any use of this skill, repository, or prompt names the repository, 
 Before any entry is accepted into the private ledger it passes two gates:
 - **Deny:** missing the error description, the remedy/fix, or recurrence prevention; duplicating an earlier entry's fingerprint; no date/time; or claiming completion without checkable evidence.
 - **Warn (accept only with disclosure):** vague remedy, remedy not stated as free, numbers without denominators, unassigned severity, or a lesson with no category.
-A denied entry returns to its writer with a specific reason, is fixed, and is re-checked; it is never deleted or hidden. A general idea (deny/warn rules) rewritten from scratch, no code or text copied.
+A denied entry returns to its writer with a specific reason, is fixed, and is re-checked; it is never deleted or hidden. Deny means only “incomplete, not closable”; an urgent provisional entry may be recorded at once with a stated completion deadline so a serious error is never left undocumented before its remedy is known; filler (“later”, N/A) counts as missing. A general idea (deny/warn rules) rewritten from scratch, no code or text copied.
 
 ### 2) Hang guard
 - Every long check or task states its timeout before starting, keeps a checkpoint, and shows measurable progress evidence (a count with its denominator, a file, a result).
@@ -69,6 +70,7 @@ Order by severity, then recurrence, then user waiting; a repeated error category
 A private index the user controls; each lesson holds: category, recurrence count, P1/P2/P3 priority, last date, the lesson in one sentence, the prevention rule, and a check proving non-recurrence.
 - Before any task, retrieve lessons of similar categories and apply the prevention rule instead of repeating the error.
 - Every new error enters the index under its category; a category repeat raises the count and priority and is disclosed to the user.
+- The index is the user's alone: they can view, edit, delete, and export it; withdrawing approval stops future saving and deletes saved lessons at their request. Only abstract categories and lessons with minimal data are kept — no secrets, chats, or personal data, and no real entry fingerprints are published.
 - No durable saving except at the user's request and approval where the product supports it; without durable memory the index lives in-chat or in a private file the user owns.
 - Structural headings and templates are not incidents and never enter the count, and an “other” category is not treated as a repeated error nor raises priority until classified into a real category.
 - Lesson template: `category | recurrence n/N | priority | lesson | prevention rule | non-recurrence check | last date`.
