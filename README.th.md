@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **ผู้พัฒนาและผู้สร้าง: KingDarkMN 🧛**
 
 แม่แบบเอกสารที่เป็นข้อความเท่านั้น สำหรับบันทึกข้อผิดพลาดของตัวแทนที่ผู้ใช้หรือแบบจำลองปัญญาประดิษฐ์เองระบุ ผลกระทบที่วัดได้ของข้อผิดพลาดนั้น วิธีแก้ไขที่เสนอ และขั้นตอนป้องกันการเกิดซ้ำ
@@ -197,3 +197,9 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 3. **เอเจนต์ที่สาม (ผู้ตัดสิน):** ตรวจสอบงานของทั้งสองและรายงานทั้งสองร่วมกัน: **ความสอดคล้อง** (คำกล่าวเทียบหลักฐาน ตัวเลขและตัวหารตรงกัน ทุกข้อปิดแล้ว) และ**ความถูกต้อง คุณภาพ และความชอบธรรม** คำตัดสิน: **ผ่าน** **ผ่านโดยมีส่วนเหลือเล็กน้อยที่เปิดเผย** หรือ**ไม่ผ่าน ส่งกลับ**พร้อมเหตุผลเฉพาะ
 4. **ไม่มีการส่งมอบก่อนคำว่า ผ่าน จากฝ่ายที่สาม** ความเห็นต่างตัดสินด้วยหลักฐานที่ตรวจสอบได้ ไม่ใช่อาวุโส ผู้ใช้เท่านั้นกำหนดขอบเขตและรุ่น ความเป็นอิสระ: เอเจนต์หรือรอบแยกกันเมื่อทำได้ หากผู้ช่วยคนเดียวทำสามบทบาทในรอบแยกกัน ต้องเปิดเผยอย่างชัดเจน
 5. แบบรายงานทั้งสามอยู่ครบใน `HANDOVER-CHAIN.md` การทดสอบการยอมรับอยู่ใน `ACCEPTANCE-TESTS.md` ข้อความทางเลือกเฉพาะในแชทตามคำขอของผู้ใช้ ไม่มีโค้ด ไม่มีการติดตั้ง ไม่เปลี่ยนวิธีให้บริการของผู้ช่วย ศูนย์อัซการ์เป็นศอดะเกาะฮ์ญาริยะฮ์ เยี่ยมชมและแบ่งปัน: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## ความสมบูรณ์ของบันทึก องค์ประชุมการตรวจ และข้อเสนอแนะที่มีจุดยึด — KingDarkMN 🧛
+1. รายการใหม่ทุกครั้งเพิ่มที่ท้ายบัญชีส่วนตัวเท่านั้น พร้อมลายนิ้วมือของรายการก่อนหน้าและ SHA-256 ของตนเอง การแก้ไขคือรายการใหม่ ห้ามลบ และโซ่ที่ขาดจะเปิดเผยทันที
+2. องค์ประชุมผู้ตรวจและเกณฑ์ยอมรับประกาศล่วงหน้า ค่าเฉลี่ยพร้อมตัวส่วน องค์ประชุมไม่ครบหมายถึง «ไม่สมบูรณ์» และบันทึกความเห็นส่วนน้อย
+3. ทุกข้อเสนอแนะมีตำแหน่งและชนิดที่แน่นอนในชุดเดียว ตรวจทั้งชุดก่อนใช้ แสดงข้อขัดแย้งแก่ผู้ใช้ และใช้เฉพาะที่อนุมัติ
+4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
