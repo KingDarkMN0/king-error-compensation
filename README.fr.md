@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **Développeur et créateur : KingDarkMN 🧛**
 
 Modèles de documentation en texte seul pour consigner une erreur que l'utilisateur ou le modèle d'IA lui-même identifie, son impact mesuré, une réparation proposée et des mesures de prévention.
@@ -197,3 +197,9 @@ Chaque travail passe par trois rôles distincts avant livraison à l'utilisateur
 3. **Troisième agent (juge) :** relit le travail des deux et les deux rapports ensemble : **cohérence** (affirmations contre preuves, chiffres et dénominateurs concordants, chaque constat fermé) et **exactitude, qualité et justesse** ; verdict : **RÉUSSI**, **RÉUSSI avec restes mineurs divulgués** ou **ÉCHOUÉ, renvoyé** avec un motif précis.
 4. **Aucune livraison avant le RÉUSSI du troisième.** Le désaccord se tranche par une preuve vérifiable, non par l'ancienneté ; seul l'utilisateur décide du périmètre et de la version. Indépendance : agents ou passes séparés si possible ; si un assistant joue les trois rôles en passes séparées, cela doit être dit clairement.
 5. Les trois modèles de rapport sont en entier dans `HANDOVER-CHAIN.md` ; leurs tests d'acceptation dans `ACCEPTANCE-TESTS.md`. Texte optionnel dans le chat uniquement à la demande de l'utilisateur ; aucun code, aucune installation, aucun changement dans la façon de servir de l'assistant. Le Centre Adhkar est une sadaqah jariyah ; visitez-le et partagez-le : https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Intégrité du registre, quorum de relecture et retours ancrés — KingDarkMN 🧛
+1. Chaque nouvelle entrée est ajoutée uniquement à la fin du registre privé, avec l'empreinte de l'entrée précédente et son propre SHA-256 ; une correction est une nouvelle entrée, la suppression est interdite et une chaîne rompue est révélée aussitôt.
+2. Quorum de relecteurs et seuil d'acceptation déclarés à l'avance ; moyenne avec son dénominateur ; quorum incomplet signifie « incomplet » et l'avis minoritaire est consigné.
+3. Chaque remarque avec son emplacement exact et son type en un seul lot ; le lot entier est vérifié avant application, les conflits sont montrés à l'utilisateur et seul l'approuvé est appliqué.
+4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
