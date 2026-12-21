@@ -1,10 +1,10 @@
 # Verify — provenance and integrity / التحقق — المصدر والسلامة — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
 Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation
-Version / النسخة: 1.9.1 (see `VERSION`)
+Version / النسخة: 1.10.0 (see `VERSION`)
 
 ## No hidden marks / لا علامات مخفية
 
@@ -91,4 +91,4 @@ Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah ja
 The first agent does the work and writes a delivery report, the second reviews the work and the report and returns it to the first for fixes, the third reviews both agents' work and both reports for consistency, accuracy, quality and correctness and judges; no delivery before the third agent's PASS. Templates in full in `HANDOVER-CHAIN.md`.
 مركز الأذكار صدقة جارية، زره وشاركه: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
-- Error-learning memory, deny/warn gate, hang guard, P1/P2/P3 triage, and no exclusion without thorough inspection and user approval: see `ERROR-LEARNING.md` (Arabic/English), v1.9.1. / ذاكرة تعلّم الأخطاء وبوابة deny/warn وحارس التعليق وفرز P1/P2/P3 ولا استبعاد دون فحص دقيق وموافقة المستخدم: انظر `ERROR-LEARNING.md` (عربي/إنجليزي)، v1.9.1. — KingDarkMN 🧛
+- Error-learning memory, deny/warn gate, hang guard, P1/P2/P3 triage, and no exclusion without thorough inspection and user approval: see `ERROR-LEARNING.md` (Arabic/English), v1.10.0. / ذاكرة تعلّم الأخطاء وبوابة deny/warn وحارس التعليق وفرز P1/P2/P3 ولا استبعاد دون فحص دقيق وموافقة المستخدم: انظر `ERROR-LEARNING.md` (عربي/إنجليزي)، v1.10.0. — KingDarkMN 🧛
