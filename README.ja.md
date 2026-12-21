@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **開発者および作成者：KingDarkMN 🧛**
 
 ユーザーまたはAIモデル自身が特定したエージェントの誤り、その測定された影響、提案される是正策、および再発防止の手順を記録するための、テキストのみのドキュメントテンプレートです。
@@ -197,3 +197,9 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 3. **第三エージェント（判定者）:** 両者の作業と両報告書を合わせてレビューします。**整合性**（主張と証拠、数字と分母の一致、全指摘の終了）と**正確さ・品質・正しさ**を確認し、判定します。**合格**、**開示された小さな残件付き合格**、または**不合格・具体的理由で差し戻し**。
 4. **第三者の合格前に引き渡しはありません。**意見の相違は年功ではなく検証可能な証拠で解決します。範囲と版を決めるのはユーザーだけです。独立性：可能な限り別エージェントまたは別パス。一人のアシスタントが三役を別パスで行う場合は、その旨を明確に開示しなければなりません。
 5. 三つの報告書テンプレートは `HANDOVER-CHAIN.md` に全文、受け入れテストは `ACCEPTANCE-TESTS.md` にあります。ユーザーの求めがある場合のみチャット内の任意テキストです。コードもインストールも、アシスタントの対応方法の変更もありません。アズカール・センターはサダカ・ジャーリヤです。訪れて共有してください：https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## 台帳の完全性、レビュー定足数、アンカー付きフィードバック — KingDarkMN 🧛
+1. 新しい記録は非公開台帳の末尾にのみ追加され、前記録の指紋と自身のSHA-256を持ちます。修正は新しい記録であり、削除は禁止、鎖の破損は直ちに開示されます。
+2. レビュー定足数と受入基準は事前に宣言され、平均は分母付きで示されます。定足数不足は「未完了」を意味し、少数意見も記録されます。
+3. 各指摘は正確な場所と種類を付けて一括で集められ、適用前に全体が確認され、競合はユーザーに示され、承認されたものだけが適用されます。
+4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
