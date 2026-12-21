@@ -1,6 +1,6 @@
 # Keywords & Discovery — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 Developer / المطوّر: KingDarkMN 🧛
 Original: https://github.com/KingDarkMN0/king-error-compensation
@@ -49,4 +49,4 @@ delivery gate, pre-delivery inspection, video QA, image QA, design QA, parallel 
 #DeliveryGate #VideoQA #ImageQA #DesignQA #ParallelAgents #AgentWatcher #DefensiveAudit #بوابة_التسليم #فحص_الجودة
 — KingDarkMN 🧛
 
-Version / الإصدار: 1.8.0 — KingDarkMN 🧛
+Version / الإصدار: 1.9.0 — KingDarkMN 🧛
