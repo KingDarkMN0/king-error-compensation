@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
 **开发者与创建者：KingDarkMN 🧛**
 
 仅文本的文档模板，用于记录用户或人工智能模型本身指出的智能体错误、其可测量的影响、
@@ -158,7 +158,7 @@ KingDarkMN 🧛 的署名和原始链接。
 
 
 ## 验收测试、检查与防御性稳健测试 — KingDarkMN 🧛
-- 60项验收测试、66项检查（11个审查切片×6）、36项防御性稳健测试，详见 `ACCEPTANCE-TESTS.md`。
+- 72项验收测试、66项检查（11个审查切片×6）、36项防御性稳健测试，详见 `ACCEPTANCE-TESTS.md`。
 - 有些模型会拒绝边界与弱点检查的措辞；这可以理解，绝不绕过。安全表述事先说明：防御目的、仅限自有或明确授权范围、隔离环境、无真实秘密、停止条件、修复并重新验证。
 - 若模型仍拒绝该措辞，不要争辩或伪装；改用准确的防御名称做同一工作：稳健测试、负面测试、边界测试、抗误用审查、故障模式清单、桌面推演。
 - 只有凭证据才报告成功：通过/总数并注明日期；中/严重失败使该切片失败直至修复复验；轻微余项公开披露，绝不声称未测的零。
@@ -177,7 +177,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## 持续升级（经用户批准） — KingDarkMN 🧛
 1. **每日发现（仅在您要求或批准计划时）：**新的技能、命令、工具、插件、连接器、提示词、规则、功能和免费/开源模型；记录来源链接、许可证、日期和相关性，并与您指定范围内的注册表、记忆和仓库去重。
 2. **采用前评估：**完整阅读许可证，用虚拟数据隔离测试，无秘密、无网络、无发布（除非您批准）；无许可证材料仅保留链接、哈希和干净室替代方案，绝不复制。
-3. **可测量的升级提案：**改进什么、前后对比数字及分母、风险和回滚；宣布前完成 11/11 审查并重跑 60/66/36 测试。
+3. **可测量的升级提案：**改进什么、前后对比数字及分母、风险和回滚；宣布前完成 11/11 审查并重跑 72/66/36 测试。
 4. **仅经您批准确切版本后应用：**提升版本号、更新日志和发布说明，所有语言在同一版本更新，无一落后。
 5. **观察者和检查点：**恢复时不重复已完成工作，第一时间报告完成/搁置/受阻及原因，不沉默；遇到速率限制或安全拒绝时停止并尊重它。
 6. **限制：**仅阅读不会自动发生任何事；不更改记忆、设置或计费，不支出、不付费，未经批准不发送；额度由提供商决定。详见 `AUTO-UPGRADE.md`。
@@ -208,3 +208,11 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 2. 评审法定人数和接受门槛预先声明；平均分带分母；人数不足意味着“未完成”，少数意见也会记录。
 3. 每条意见都带确切位置和类型，整批收集；应用前检查整批，冲突展示给用户，只应用已批准的内容。
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## 错误学习记忆及其门禁——未经检查和用户批准不得排除 — KingDarkMN 🧛
+1. **deny/warn 台账门禁：**缺少错误、补救或防复发说明，或与先前指纹重复的条目一律拒绝（deny）；补救含糊、未说明免费或数字无分母时警告（warn）。条目完整后才接受。
+2. **挂起守护（hang guard）：**每个长检查或任务都有明示超时和检查点；超时且无可测进展则快速失败，并立即告知用户卡在哪里、原因和下一步——绝不沉默，绝不从零重来。
+3. **P1/P2/P3 分级：**按严重程度、复发和用户等待排序：P1 严重、重复或阻塞用户，P2 中等，P3 轻微；错误类别复发会提升其优先级。
+4. **错误学习记忆：**由用户控制的私人索引按类别、复发次数、优先级、教训和预防规则分类每个错误，并在类似任务前调取教训，避免重犯。任何公开文本不含个人错误；持久保存仅在用户请求和批准且产品支持时进行。
+5. **未经彻底检查和用户批准不得排除：**排除任何事物前先读其实际内容而非仅看名称，核查来源和许可，安全测试可测试者；仅按名称筛选只是排序，结果以“待用户意见”呈现并附数字、分母和类别，未检查者明说未检查及其分母，用户决定前不称任何事物被排除或拒绝。
+6. `ERROR-LEARNING.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
