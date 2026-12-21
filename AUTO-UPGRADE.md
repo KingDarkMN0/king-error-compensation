@@ -4,7 +4,7 @@
 
 **المطوّر والمنشئ / Developer and creator: KingDarkMN 🧛**
 الأصل / Original: https://github.com/KingDarkMN0/king-error-compensation
-الإصدار / Version: 1.7.0
+الإصدار / Version: 1.8.0
 
 ## العربية
 
@@ -32,6 +32,7 @@
 | الفائدة لهذه المهارة | |
 | نتيجة الاختبار المعزول ناجح/المجموع | |
 | قرار المستخدم | اعتماد / تأجيل / استبعاد وسببه |
+| بصمة القيد السابق ونصاب المراجعة | `prev` + نصاب/بوابة معلنة (انظر `LEDGER-INTEGRITY.md`) |
 
 ### حدود لا تتغير
 - القراءة وحدها لا تجلب ولا تثبّت ولا تغيّر ذاكرة أو إعدادات أو فوترة أو رصيدًا أو حدودًا.
@@ -66,6 +67,7 @@ Keep this skill improving every day from newly appearing skills, commands, tools
 | Benefit to this skill | |
 | Isolated test result passed/total | |
 | User decision | adopt / defer / exclude, with reason |
+| Previous-entry fingerprint and review quorum | `prev` + declared quorum/gate (see `LEDGER-INTEGRITY.md`) |
 
 ### Limits that do not change
 - Reading alone fetches nothing, installs nothing, and changes no memory, settings, billing, credits or limits.

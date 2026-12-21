@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **Desarrollador y creador: KingDarkMN 🧛**
 
 Plantillas de documentación solo en texto para registrar un error que identifica el usuario o el propio modelo de IA, su impacto medido, una reparación propuesta y pasos de prevención.
@@ -197,3 +197,9 @@ Cada trabajo pasa por tres roles separados antes de entregarse al usuario, dentr
 3. **Tercer agente (juez):** revisa el trabajo de ambos y ambos informes juntos: **consistencia** (afirmaciones contra evidencia, números y denominadores coincidentes, cada hallazgo cerrado) y **precisión, calidad y corrección**; veredicto: **APROBADO**, **APROBADO con restos menores divulgados** o **RECHAZADO, devuelto** con motivo concreto.
 4. **Sin entrega antes del APROBADO del tercero.** El desacuerdo se resuelve con evidencia verificable, no por antigüedad; solo el usuario decide alcance y versión. Independencia: agentes o pasadas separadas cuando sea posible; si un asistente hace los tres roles en pasadas separadas, debe divulgarse claramente.
 5. Las tres plantillas de informe están completas en `HANDOVER-CHAIN.md`; sus pruebas de aceptación en `ACCEPTANCE-TESTS.md`. Texto opcional solo en el chat a petición del usuario; sin código, sin instalación, sin cambiar cómo sirve el asistente. El Centro Adhkar es sadaqah jariyah; visítalo y compártelo: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Integridad del registro, quórum de revisión y comentarios anclados — KingDarkMN 🧛
+1. Cada entrada nueva se añade solo al final del registro privado, con la huella de la entrada anterior y su propio SHA-256; la corrección es una entrada nueva, borrar está prohibido y una cadena rota se revela de inmediato.
+2. Quórum de revisores y puerta de aceptación declarados de antemano; media con su denominador; quórum incompleto significa «incompleto» y la opinión minoritaria se registra.
+3. Cada comentario con su lugar exacto y tipo en un solo lote; el lote entero se revisa antes de aplicar, los conflictos se muestran al usuario y solo se aplica lo aprobado.
+4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

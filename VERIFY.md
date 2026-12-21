@@ -4,7 +4,7 @@
 
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
 Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation
-Version / النسخة: 1.7.0 (see `VERSION`)
+Version / النسخة: 1.8.0 (see `VERSION`)
 
 ## No hidden marks / لا علامات مخفية
 

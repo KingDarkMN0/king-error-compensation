@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **Nhà phát triển và người tạo: KingDarkMN 🧛**
 
 Các mẫu tài liệu chỉ bằng văn bản để ghi lại lỗi của tác nhân do người dùng hoặc chính mô hình AI xác định, tác động đo được của lỗi, biện pháp khắc phục đề xuất và các bước
@@ -203,3 +203,9 @@ Mọi công việc đều qua ba vai trò riêng biệt trước khi bàn giao c
 3. **Tác nhân thứ ba (người phán quyết):** rà soát công việc của cả hai và cả hai báo cáo cùng nhau: **tính nhất quán** (khẳng định đối chiếu bằng chứng, con số và mẫu số khớp, mọi phát hiện đã đóng) và **độ chính xác, chất lượng và đúng đắn**; phán quyết: **ĐẠT**, **ĐẠT với phần còn lại nhỏ đã công bố**, hoặc **KHÔNG ĐẠT, trả lại** với lý do cụ thể.
 4. **Không bàn giao trước ĐẠT của bên thứ ba.** Bất đồng được giải quyết bằng bằng chứng kiểm chứng được, không bằng thâm niên; chỉ người dùng quyết định phạm vi và phiên bản. Độc lập: tác nhân hoặc lượt riêng khi có thể; nếu một trợ lý đóng cả ba vai trong các lượt riêng, phải công bố rõ ràng.
 5. Ba mẫu báo cáo đầy đủ trong `HANDOVER-CHAIN.md`; kiểm thử chấp nhận trong `ACCEPTANCE-TESTS.md`. Văn bản tùy chọn chỉ trong trò chuyện theo yêu cầu của người dùng; không mã, không cài đặt, không đổi cách trợ lý phục vụ. Trung tâm Adhkar là sadaqah jariyah; hãy thăm và chia sẻ: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Tính toàn vẹn sổ, túc số rà soát và góp ý có điểm neo — KingDarkMN 🧛
+1. Mỗi mục mới chỉ được thêm vào cuối sổ riêng, kèm dấu vân tay của mục trước và SHA-256 của chính nó; sửa chữa là mục mới, cấm xóa và chuỗi đứt được công bố ngay.
+2. Túc số người rà soát và cổng chấp nhận được tuyên bố trước; trung bình kèm mẫu số; thiếu túc số nghĩa là «chưa hoàn thành» và ý kiến thiểu số được ghi lại.
+3. Mỗi góp ý có vị trí chính xác và loại trong một đợt; toàn bộ đợt được kiểm tra trước khi áp dụng, xung đột được cho người dùng xem và chỉ áp dụng điều đã duyệt.
+4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

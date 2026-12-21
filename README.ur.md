@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **ڈویلپر اور تخلیق کار: KingDarkMN 🧛**
 
 صرف متنی دستاویزاتی سانچے، صارف یا خود مصنوعی ذہانت کے ماڈل کی نشاندہی کردہ ایجنٹ کی غلطی، اس کے
@@ -203,3 +203,9 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 3. **تیسرا ایجنٹ (منصف):** دونوں کے کام اور دونوں رپورٹوں کا اکٹھا جائزہ لیتا ہے: **ہم آہنگی** (دعوے بمقابلہ ثبوت، اعداد و مخرج کا میل، ہر نکتہ بند) اور **درستگی، معیار اور صحت**؛ فیصلہ: **کامیاب**، **ظاہر کردہ چھوٹی باقیات سمیت کامیاب**، یا **ناکام، مخصوص وجہ سے واپس**۔
 4. **تیسرے کی کامیابی سے پہلے حوالگی نہیں۔** اختلاف قابلِ جانچ ثبوت سے حل ہوتا ہے، سینیارٹی سے نہیں؛ دائرہ اور نسخہ صرف صارف طے کرتا ہے۔ آزادی: جہاں ممکن الگ ایجنٹ یا مراحل؛ ایک معاون تینوں کردار الگ مراحل میں کرے تو یہ واضح بتانا لازم ہے۔
 5. تینوں رپورٹ سانچے مکمل `HANDOVER-CHAIN.md` میں ہیں؛ قبولیت آزمائشیں `ACCEPTANCE-TESTS.md` میں۔ صرف صارف کی درخواست پر گفتگو کے اندر اختیاری متن؛ کوئی کوڈ، تنصیب یا معاون کی خدمت کے طریقے میں تبدیلی نہیں۔ مرکز اذکار صدقہ جاریہ ہے؛ دیکھیں اور بانٹیں: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## کھاتے کی سالمیت، جائزہ کورم اور لنگر بند رائے — KingDarkMN 🧛
+1. ہر نیا اندراج صرف نجی کھاتے کے آخر میں شامل ہوتا ہے، پچھلے اندراج کے فنگر پرنٹ اور اپنے SHA-256 کے ساتھ؛ تصحیح نیا اندراج ہے، حذف ممنوع ہے اور ٹوٹی زنجیر فوراً ظاہر کی جاتی ہے۔
+2. جائزہ کاروں کا کورم اور قبولیت کا دروازہ پہلے سے اعلان شدہ؛ اوسط مخرج سمیت؛ کورم کم ہو تو «نامکمل» اور اقلیتی رائے درج رہتی ہے۔
+3. ہر رائے درست جگہ اور قسم سمیت ایک بیچ میں؛ لاگو کرنے سے پہلے پورا بیچ جانچا جاتا ہے، تصادم صارف کو دکھایا جاتا ہے اور صرف منظور شدہ لاگو ہوتا ہے۔
+4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

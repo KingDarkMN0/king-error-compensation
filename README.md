@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
 
 Text-only documentation templates for recording an agent error identified by the user or by the AI model itself, its measured impact, a proposed remedy, and prevention steps.
@@ -370,3 +370,15 @@ Every piece of work passes through three separate roles before delivery to the u
 3. **Third agent (judge):** reviews both agents' work and both reports together: **consistency** (claims against evidence, numbers and denominators matching, every review finding closed), and **accuracy, quality and correctness**, then judges: **PASS**, **PASS with disclosed minor remainders**, or **FAIL, returned** with a specific reason.
 4. **No delivery before the third agent's PASS.** Disagreement is settled by checkable evidence, not seniority; only the user decides scope and approves the version. Independence: separate agents or passes where possible; if one assistant plays all three roles in separate passes, that must be disclosed plainly.
 5. The three report templates are in full in `HANDOVER-CHAIN.md`; their acceptance tests are in `ACCEPTANCE-TESTS.md`. Optional in-chat text only at the user's request; no code, no installation, no change to how the assistant serves. Adhkar Center is a sadaqah jariyah; visit and share it: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## سلامة السجل ونصاب المراجعة والملاحظات المرساة — KingDarkMN 🧛
+1. **سجل إلحاقي بسلسلة بصمات:** كل قيد جديد في نهاية السجل الخاص فقط، يحمل بصمة القيد السابق وبصمته SHA-256؛ التصحيح قيد جديد لا يمس القديم، والحذف ممنوع، وكسر السلسلة يُفصح عنه فورًا.
+2. **نصاب وبوابة مقيسة:** نصاب مراجعين وبوابة قبول معلنان مسبقًا، متوسط الدرجات بمقامه، ونقص النصاب يعني «غير مكتمل» لا نجاحًا ضمنيًا، ورأي الأقلية يُدوَّن.
+3. **ملاحظات مرساة دفعة واحدة:** كل ملاحظة بموضعها الدقيق ونوعها، تُفحص الدفعة كاملة قبل التطبيق، والتعارض يُعرض على المستخدم، ولا يُطبَّق إلا المعتمد.
+4. التفاصيل والقوالب ومصادر الأفكار في `LEDGER-INTEGRITY.md`. نص اختياري داخل المحادثة فقط بطلب المستخدم، لا كود ولا تثبيت. مركز الأذكار صدقة جارية، زره وشاركه: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Ledger integrity, review quorum and anchored feedback — KingDarkMN 🧛
+1. **Append-only fingerprint-chained ledger:** each new entry goes at the end of the private ledger only, carrying the previous entry's fingerprint and its own SHA-256; a correction is a new entry that never touches the old one, deletion is forbidden, and a broken chain is disclosed at once.
+2. **Quorum and measured gate:** reviewer quorum and acceptance gate declared in advance, mean score with its denominator, shortfall of quorum means "incomplete" never an implied pass, and the minority view is recorded.
+3. **Anchored feedback in one batch:** every note with its exact place and type, the whole batch checked before applying, conflicts shown to the user, and only what is approved is applied.
+4. Details, templates and idea sources are in `LEDGER-INTEGRITY.md`. Optional in-chat text only at the user's request; no code, no installation. Adhkar Center is a sadaqah jariyah; visit and share it: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

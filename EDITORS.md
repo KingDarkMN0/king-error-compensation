@@ -202,4 +202,4 @@ Report success only when all 11/11 slices pass; failures are fixed and re-verifi
 - Success only with evidence: passed/total for each kind with date; moderate/serious failure fails its slice until fixed and re-verified; minor remainders disclosed; never claim an untested zero. Drafts only, explicit approval before any sending, no promise about credits/billing.
 — KingDarkMN 🧛
 
-Version / الإصدار: 1.7.0 — KingDarkMN 🧛
+Version / الإصدار: 1.8.0 — KingDarkMN 🧛

@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **개발자 및 제작자: KingDarkMN 🧛**
 
 사용자 또는 AI 모델 자체가 확인한 에이전트의 오류, 측정된 영향, 제안된 시정 조치, 재발 방지 단계를 기록하기 위한 텍스트 전용 문서 템플릿입니다.
@@ -197,3 +197,9 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 3. **세 번째 에이전트(판정자):** 두 사람의 작업과 두 보고서를 함께 검토합니다: **일관성**(주장 대 증거, 숫자와 분모 일치, 모든 지적 종료)과 **정확성·품질·올바름**; 판정: **합격**, **공개된 작은 잔여 사항이 있는 합격**, 또는 **불합격, 구체적 사유로 반환**.
 4. **세 번째의 합격 전에는 전달하지 않습니다.** 이견은 연차가 아니라 검증 가능한 증거로 해결합니다; 범위와 버전은 사용자만 정합니다. 독립성: 가능한 한 별도 에이전트나 단계; 한 도우미가 세 역할을 별도 단계로 수행하면 이를 분명히 밝혀야 합니다.
 5. 세 보고서 양식은 `HANDOVER-CHAIN.md`에 전문이, 인수 테스트는 `ACCEPTANCE-TESTS.md`에 있습니다. 사용자 요청 시에만 채팅 내 선택 텍스트이며, 코드·설치·도우미의 서비스 방식 변경은 없습니다. 아즈카르 센터는 사다카 자리야입니다; 방문하고 공유하세요: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## 장부 무결성, 검토 정족수, 앵커 피드백 — KingDarkMN 🧛
+1. 새 항목은 비공개 장부의 끝에만 추가되며 이전 항목의 지문과 자체 SHA-256을 가집니다. 수정은 새 항목이고 삭제는 금지되며, 사슬이 끊기면 즉시 공개됩니다.
+2. 검토 정족수와 수용 기준은 미리 선언되고 평균은 분모와 함께 표시됩니다. 정족수 부족은 «미완료»를 뜻하고 소수 의견도 기록됩니다.
+3. 각 의견은 정확한 위치와 유형을 붙여 한 묶음으로 모이고, 적용 전에 전체를 확인하며, 충돌은 사용자에게 보여주고 승인된 것만 적용합니다.
+4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

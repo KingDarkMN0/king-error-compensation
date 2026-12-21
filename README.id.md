@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **Pengembang dan pencipta: KingDarkMN 🧛**
 
 Templat dokumentasi teks-saja untuk mencatat kesalahan agen yang diidentifikasi pengguna atau model AI itu sendiri, dampak terukurnya, usulan perbaikan, dan langkah pencegahan agar tidak terulang.
@@ -197,3 +197,9 @@ Setiap pekerjaan melewati tiga peran terpisah sebelum diserahkan kepada pengguna
 3. **Agen ketiga (hakim):** meninjau pekerjaan keduanya dan kedua laporan bersama: **konsistensi** (klaim melawan bukti, angka dan penyebut cocok, setiap temuan tertutup) serta **ketepatan, mutu, dan kebenaran**; putusan: **LULUS**, **LULUS dengan sisa kecil yang diungkapkan**, atau **GAGAL, dikembalikan** dengan alasan spesifik.
 4. **Tidak ada penyerahan sebelum LULUS dari yang ketiga.** Perbedaan pendapat diselesaikan dengan bukti yang dapat diperiksa, bukan senioritas; hanya pengguna yang menentukan ruang lingkup dan versi. Kemandirian: agen atau tahap terpisah bila mungkin; jika satu asisten memainkan tiga peran dalam tahap terpisah, itu harus dinyatakan dengan jelas.
 5. Tiga templat laporan lengkap ada di `HANDOVER-CHAIN.md`; uji penerimaannya di `ACCEPTANCE-TESTS.md`. Teks opsional hanya di dalam obrolan atas permintaan pengguna; tanpa kode, tanpa instalasi, tanpa mengubah cara asisten melayani. Pusat Adhkar adalah sadaqah jariyah; kunjungi dan bagikan: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Integritas buku catatan, kuorum tinjauan, dan umpan balik berjangkar — KingDarkMN 🧛
+1. Setiap entri baru ditambahkan hanya di akhir buku catatan pribadi, dengan sidik jari entri sebelumnya dan SHA-256-nya sendiri; koreksi adalah entri baru, penghapusan dilarang, dan rantai yang putus diungkap segera.
+2. Kuorum peninjau dan gerbang penerimaan dinyatakan di muka; rata-rata dengan penyebutnya; kuorum kurang berarti «belum lengkap» dan pendapat minoritas dicatat.
+3. Setiap catatan dengan tempat tepat dan jenisnya dalam satu batch; seluruh batch diperiksa sebelum diterapkan, konflik ditunjukkan kepada pengguna, dan hanya yang disetujui yang diterapkan.
+4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

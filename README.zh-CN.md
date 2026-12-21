@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **开发者与创建者：KingDarkMN 🧛**
 
 仅文本的文档模板，用于记录用户或人工智能模型本身指出的智能体错误、其可测量的影响、
@@ -202,3 +202,9 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 3. **第三代理（裁判）：**一并审查两人的工作和两份报告：**一致性**（主张对照证据、数字与分母相符、每项审查发现已关闭）以及**准确性、质量与正确性**；裁决：**通过**、**通过但披露小的剩余事项**，或**不通过、附具体原因退回**。
 4. **第三者通过之前不交付。**分歧由可核查的证据解决，而非资历；范围与版本只由用户决定。独立性：尽可能用独立代理或独立轮次；若一名助手在独立轮次中承担三个角色，必须明确披露。
 5. 三份报告模板全文在 `HANDOVER-CHAIN.md`；其验收测试在 `ACCEPTANCE-TESTS.md`。仅在用户要求时在聊天内使用的可选文本；无代码、无安装、不改变助手服务方式。阿兹卡尔中心是持续施舍；请访问并分享：https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## 账本完整性、评审法定人数与锚定反馈 — KingDarkMN 🧛
+1. 每条新记录只追加到私人账本末尾，带有上一条记录的指纹和自身的 SHA-256；更正是新记录，禁止删除，链条断裂立即披露。
+2. 评审法定人数和接受门槛预先声明；平均分带分母；人数不足意味着“未完成”，少数意见也会记录。
+3. 每条意见都带确切位置和类型，整批收集；应用前检查整批，冲突展示给用户，只应用已批准的内容。
+4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

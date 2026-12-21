@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **डेवलपर और निर्माता: KingDarkMN 🧛**
 
 केवल-पाठ दस्तावेज़ीकरण टेम्पलेट, जिनसे उपयोगकर्ता या स्वयं AI मॉडल द्वारा पहचानी गई एजेंट की त्रुटि, उसका मापा गया प्रभाव, प्रस्तावित उपचार और पुनरावृत्ति रोकने के कदम दर्ज किए जाते हैं।
@@ -197,3 +197,9 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 3. **तीसरा एजेंट (निर्णायक):** दोनों का काम और दोनों रिपोर्ट साथ समीक्षा करता है: **संगति** (दावे बनाम प्रमाण, संख्याओं व हरों का मेल, हर समीक्षा बिंदु बंद) और **सटीकता, गुणवत्ता व शुद्धता**; निर्णय: **उत्तीर्ण**, **घोषित छोटे शेष सहित उत्तीर्ण**, या **अनुत्तीर्ण, विशिष्ट कारण से लौटाया**।
 4. **तीसरे के उत्तीर्ण से पहले सौंपना नहीं।** असहमति जाँच-योग्य प्रमाण से सुलझती है, वरिष्ठता से नहीं; दायरा और संस्करण केवल उपयोगकर्ता तय करता है। स्वतंत्रता: जहाँ संभव अलग एजेंट या चरण; एक सहायक तीनों भूमिकाएँ अलग चरणों में करे तो यह स्पष्ट कहना होगा।
 5. तीनों रिपोर्ट टेम्पलेट पूर्ण रूप से `HANDOVER-CHAIN.md` में हैं; स्वीकृति परीक्षण `ACCEPTANCE-TESTS.md` में। केवल उपयोगकर्ता के अनुरोध पर चैट के भीतर वैकल्पिक पाठ; कोई कोड, इंस्टॉल या सहायक की सेवा-पद्धति में बदलाव नहीं। अज़कार केंद्र सदक़ा-ए-जारिया है; देखें और साझा करें: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## खाता अखंडता, समीक्षा कोरम और लंगरबद्ध प्रतिक्रिया — KingDarkMN 🧛
+1. हर नई प्रविष्टि केवल निजी खाते के अंत में जुड़ती है, पिछली प्रविष्टि के फिंगरप्रिंट और अपने SHA-256 के साथ; सुधार नई प्रविष्टि है, हटाना वर्जित है और टूटी श्रृंखला तुरंत बताई जाती है।
+2. समीक्षक कोरम और स्वीकृति द्वार पहले से घोषित; औसत हर सहित; कोरम कम हो तो «अधूरा», अल्पमत दर्ज रहता है।
+3. हर टिप्पणी सटीक स्थान और प्रकार सहित एक बैच में; लागू करने से पहले पूरा बैच जाँचा जाता है, टकराव उपयोगकर्ता को दिखाया जाता है, केवल स्वीकृत लागू होता है।
+4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **توسعه‌دهنده و سازنده: KingDarkMN 🧛**
 
 قالب‌های مستندسازی فقط متنی برای ثبت خطایی که کاربر یا خود مدل هوش مصنوعی مشخص می‌کند، اثر اندازه‌گیری‌شدهٔ آن، جبران پیشنهادی و گام‌های پیشگیری از تکرار.
@@ -197,3 +197,9 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 3. **عامل سوم (داور):** کار هر دو و هر دو گزارش را با هم بازبینی می‌کند: **سازگاری** (ادعاها در برابر شواهد، تطابق اعداد و مخرج‌ها، بسته‌شدن هر یافته) و **دقت، کیفیت و درستی**؛ حکم: **قبول**، **قبول با باقی‌مانده‌های جزئی افشاشده**، یا **رد و بازگشت** با دلیل مشخص.
 4. **بدون قبول سومی تحویلی نیست.** اختلاف با شاهد قابل بررسی حل می‌شود نه با سابقه؛ محدوده و نسخه را فقط کاربر تعیین می‌کند. استقلال: عامل‌ها یا گذرهای جدا هرجا ممکن؛ اگر یک دستیار هر سه نقش را در گذرهای جدا انجام دهد باید صریح گفته شود.
 5. قالب‌های سه گزارش کامل در `HANDOVER-CHAIN.md` و آزمون‌های پذیرش آن‌ها در `ACCEPTANCE-TESTS.md` است. متن اختیاری فقط داخل گفتگو به درخواست کاربر؛ بدون کد، بدون نصب، بدون تغییر شیوه خدمت دستیار. مرکز اذکار صدقه جاریه است؛ ببینید و به اشتراک بگذارید: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## یکپارچگی دفتر، حد نصاب بازبینی و بازخورد لنگردار — KingDarkMN 🧛
+1. هر ثبت تازه فقط در پایان دفتر خصوصی افزوده می‌شود، با اثر انگشت ثبت پیشین و SHA-256 خودش؛ اصلاح ثبت تازه است، حذف ممنوع است و گسست زنجیره بی‌درنگ آشکار می‌شود.
+2. حد نصاب بازبینان و دروازه پذیرش از پیش اعلام می‌شود؛ میانگین با مخرجش؛ کمبود نصاب یعنی «ناتمام» و نظر اقلیت ثبت می‌شود.
+3. هر یادداشت با جای دقیق و نوعش در یک دسته؛ همه دسته پیش از اعمال بررسی می‌شود، تعارض به کاربر نشان داده می‌شود و فقط تأییدشده اعمال می‌شود.
+4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
