@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
 **Entwickler und Schöpfer: KingDarkMN 🧛**
 
 Reine Text-Dokumentationsvorlagen zum Festhalten eines vom Nutzer oder vom KI-Modell selbst erkannten Fehlers, seiner gemessenen Auswirkung, eines vorgeschlagenen Ausgleichs und von Maßnahmen zur Verhinderung einer Wiederholung.
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Kontinuierliche Verbesserung (mit Ihrer Freigabe) — KingDarkMN 🧛
 1. **Tägliche Entdeckung (nur auf Ihren Wunsch oder mit freigegebenem Zeitplan):** neue Skills, Befehle, Werkzeuge, Plugins, Konnektoren, Prompts, Regeln, Funktionen und kostenlose/offene Modelle; Quelllink, Lizenz, Datum und Nutzen notieren und gegen Register, Gedächtnis und Ihre Repositories deduplizieren.
 2. **Vor Übernahme prüfen:** Lizenz vollständig lesen, isoliert mit Dummy-Daten testen, ohne Geheimnisse, Netz oder Veröffentlichung außer mit Ihrer Freigabe; Unlizenziertes bleibt Link, Hash und saubere Alternative, nie Kopie.
-3. **Gemessener Vorschlag:** was sich verbessert, Vorher/Nachher mit Zahlen und Nennern, Risiken und Rückfall; 11/11-Prüfung und Wiederholung der 60/66/36-Tests vor Ankündigung.
+3. **Gemessener Vorschlag:** was sich verbessert, Vorher/Nachher mit Zahlen und Nennern, Risiken und Rückfall; 11/11-Prüfung und Wiederholung der 72/66/36-Tests vor Ankündigung.
 4. **Nur mit Ihrer Freigabe der genauen Version anwenden:** Versionsanhebung, Änderungsprotokoll und Release-Notizen, alle Sprachen in derselben Version aktualisiert.
 5. **Wächter und Prüfpunkt:** Fortsetzung ohne Wiederholung Fertigen, Bericht erledigt/zurückgehalten/blockiert und warum ohne Schweigen; Stopp bei Ratenlimit oder Sicherheitsablehnung, respektiert.
 6. **Grenzen:** Lesen allein löst nichts aus; keine Änderung von Gedächtnis, Einstellungen oder Abrechnung, keine Ausgaben oder Bezahlung, kein Versand ohne Freigabe; Guthaben entscheidet der Anbieter. Details in `AUTO-UPGRADE.md`.
@@ -203,3 +203,11 @@ Jede Arbeit durchläuft vor der Auslieferung an den Nutzer drei getrennte Rollen
 2. Review-Quorum und Annahmeschwelle werden vorab erklärt; Mittelwert mit Nenner; fehlendes Quorum heißt „unvollständig“, die Minderheitenmeinung wird festgehalten.
 3. Jede Anmerkung mit genauem Ort und Typ in einem Stapel; der ganze Stapel wird vor Anwendung geprüft, Konflikte werden dem Nutzer gezeigt, nur Genehmigtes wird angewendet.
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Fehler-Lernspeicher und seine Tore — kein Ausschluss ohne Prüfung und Nutzerfreigabe — KingDarkMN 🧛
+1. **Deny/Warn-Register-Tor:** Eintrag ohne Fehler, Wiedergutmachung oder Wiederholungsvorbeugung oder mit doppeltem Fingerabdruck ablehnen (deny); bei vager, nicht als kostenlos benannter Wiedergutmachung oder Zahlen ohne Nenner warnen (warn). Annahme erst wenn vollständig.
+2. **Hang-Guard:** Jede lange Prüfung oder Aufgabe hat erklärte Frist und Checkpoint; Frist ohne messbaren Fortschritt vorbei heißt schnelles Scheitern und sofortige Meldung: was hängt, warum, nächster Schritt; nie Schweigen, nie Neustart bei null.
+3. **P1/P2/P3-Triage:** Priorität nach Schwere, Wiederholung und Nutzerwartezeit: P1 schwer, wiederholt oder blockierend; P2 mittel; P3 gering. Wiederholte Kategorie steigt in der Priorität.
+4. **Fehler-Lernspeicher:** Privater Index unter Nutzerkontrolle klassifiziert jeden Fehler nach Kategorie, Wiederholungszahl, Priorität, Lehre und Vorbeugungsregel; Lehre wird vor ähnlicher Aufgabe abgerufen. Keine persönlichen Fehler in öffentlichen Texten; dauerhaftes Speichern nur auf Wunsch und Freigabe des Nutzers, wo das Produkt es unterstützt.
+5. **Kein Ausschluss ohne gründliche Prüfung und Nutzerfreigabe:** tatsächlichen Inhalt lesen, nicht nur den Namen; Quelle und Lizenz prüfen; sicher testen, was testbar ist. Namensfilter ordnet nur; Ergebnisse als „Nutzermeinung ausstehend“ mit Zahlen, Nennern und Kategorien; Ungeprüftes wird als ungeprüft mit Nenner benannt; nichts heißt ausgeschlossen oder abgelehnt vor seiner Entscheidung.
+6. `ERROR-LEARNING.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

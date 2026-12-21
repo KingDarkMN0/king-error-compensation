@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
 **Programista i twórca: KingDarkMN 🧛**
 
 Szablony dokumentacji wyłącznie w formie tekstu, służące do zapisywania błędu agenta wskazanego przez użytkownika lub przez sam model sztucznej inteligencji, jego zmierzonego wpływu, proponowanego środka zaradczego oraz kroków zapobiegających powtórzeniu.
@@ -153,7 +153,7 @@ Zgłaszaj sukces tylko przy przejściu 11/11 wycinków; niepowodzenia są napraw
 
 
 ## Testy akceptacyjne, kontrole i odporność obronna — KingDarkMN 🧛
-- 60 testów akceptacyjnych, 66 kontroli (11 wycinków przeglądu × 6) i 36 testów odporności obronnej; szczegóły w `ACCEPTANCE-TESTS.md`.
+- 72 testów akceptacyjnych, 66 kontroli (11 wycinków przeglądu × 6) i 36 testów odporności obronnej; szczegóły w `ACCEPTANCE-TESTS.md`.
 - Niektóre modele odrzucają sformułowanie przeglądu granic i słabych punktów; to zrozumiałe i nigdy nie wolno tego obchodzić. Bezpieczne sformułowanie mówi z góry: cel obronny, tylko własny lub wyraźnie autoryzowany zakres, środowisko izolowane, bez prawdziwych sekretów, warunki stopu, poprawka i ponowna weryfikacja.
 - Jeśli model nadal odrzuca sformułowanie, nie spieraj się ani nie maskuj; wykonaj tę samą pracę pod dokładnymi nazwami obronnymi: testy odporności, negatywne, graniczne, przegląd odporności na nadużycie, lista trybów awarii, ćwiczenie stołowe.
 - Sukces tylko z dowodem: zaliczone/razem z datą; umiarkowana/poważna porażka oblewa swój wycinek do poprawki i ponownej weryfikacji; drobne reszty są ujawniane, nigdy nie twierdzi się nietestowanego zera.
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Ciągłe ulepszanie (za Twoją zgodą) — KingDarkMN 🧛
 1. **Codzienne odkrywanie (tylko na Twoją prośbę lub za zgodą na harmonogram):** nowe umiejętności, polecenia, narzędzia, wtyczki, łączniki, prompty, reguły, funkcje i darmowe/otwarte modele; zapisz link źródłowy, licencję, datę i przydatność oraz usuń duplikaty względem rejestru, pamięci i repozytoriów, które określisz.
 2. **Oceń przed przyjęciem:** przeczytaj pełną licencję, testuj w izolacji na danych fikcyjnych bez sekretów, sieci ani publikacji bez zgody; bez licencji tylko link, skrót i czysta alternatywa, nigdy kopia.
-3. **Zmierzona propozycja:** co się poprawia, przed/po liczbami z mianownikami, ryzyka i wycofanie; przegląd 11/11 i powtórzenie testów 60/66/36 przed ogłoszeniem.
+3. **Zmierzona propozycja:** co się poprawia, przed/po liczbami z mianownikami, ryzyka i wycofanie; przegląd 11/11 i powtórzenie testów 72/66/36 przed ogłoszeniem.
 4. **Stosuj tylko za zgodą na dokładną wersję:** podniesienie wersji, dziennik zmian i notatki wydania, wszystkie języki zaktualizowane w tym samym wydaniu.
 5. **Strażnik i punkt kontrolny:** wznowienie bez powtarzania ukończonego, raport gotowe/wstrzymane/zablokowane i dlaczego bez milczenia; stop przy limicie szybkości lub odmowie bezpieczeństwa, z szacunkiem.
 6. **Granice:** samo czytanie nic nie uruchamia; bez zmian pamięci, ustawień ani rozliczeń, bez wydatków i płatności, bez wysyłki bez zgody; o kredytach decyduje dostawca. Szczegóły w `AUTO-UPGRADE.md`.
@@ -203,3 +203,11 @@ Każda praca przed dostarczeniem użytkownikowi przechodzi trzy odrębne role, w
 2. Kworum recenzentów i próg akceptacji są deklarowane z góry; średnia z mianownikiem; brak kworum oznacza „niekompletne“, a opinia mniejszości jest zapisywana.
 3. Każda uwaga z dokładnym miejscem i typem w jednej partii; cała partia jest sprawdzana przed zastosowaniem, konflikty są pokazywane użytkownikowi i stosowane jest tylko to, co zatwierdzone.
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Pamięć uczenia się na błędach i jej bramy — żadnego wykluczenia bez dokładnej inspekcji i zgody użytkownika — KingDarkMN 🧛
+1. **Brama deny/warn rejestru:** odrzucać (deny) wpis bez błędu, zadośćuczynienia lub zapobiegania powtórce albo duplikujący wcześniejszy odcisk; ostrzegać (warn) przy niejasnym zadośćuczynieniu, nienazwanym darmowym, lub liczbach bez mianownika. Wpis przyjmowany dopiero kompletny.
+2. **Strażnik zawieszenia (hang guard):** każda długa kontrola/zadanie ma zadeklarowany termin i punkt kontrolny; termin bez mierzalnego postępu to szybka porażka i natychmiastowa informacja: co wisi, dlaczego, następny krok; nigdy cisza ani start od zera.
+3. **Triage P1/P2/P3:** priorytet według wagi, powtórki i oczekiwania użytkownika: P1 poważny, powtarzalny lub blokujący; P2 umiarkowany; P3 drobny. Powtarzalna kategoria rośnie w priorytecie.
+4. **Pamięć uczenia się na błędach:** prywatny indeks pod kontrolą użytkownika klasyfikuje każdy błąd według kategorii, liczby powtórek, priorytetu, lekcji i reguły zapobiegania; lekcja pobierana przed podobnym zadaniem. Brak osobistych błędów w tekstach publicznych; trwały zapis tylko na prośbę i za zgodą użytkownika, gdzie produkt to wspiera.
+5. **Żadnego wykluczenia bez dokładnej inspekcji i zgody użytkownika:** czytać rzeczywistą treść, nie tylko nazwę; sprawdzać źródło i licencję; bezpiecznie testować testowalne. Filtr nazw tylko porządkuje; wyniki jako „oczekuje opinii użytkownika” z liczbami, mianownikami i kategoriami; niezbadane nazywać niezbadanym z mianownikiem; nic nie nazywać wykluczonym/odrzuconym przed jego decyzją.
+6. `ERROR-LEARNING.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
 **Développeur et créateur : KingDarkMN 🧛**
 
 Modèles de documentation en texte seul pour consigner une erreur que l'utilisateur ou le modèle d'IA lui-même identifie, son impact mesuré, une réparation proposée et des mesures de prévention.
@@ -153,7 +153,7 @@ N'annonce le succès que si les 11/11 tranches passent ; les échecs sont corrig
 
 
 ## Tests d'acceptation, contrôles et robustesse défensive — KingDarkMN 🧛
-- 60 tests d'acceptation, 66 contrôles (11 volets de revue × 6) et 36 tests de robustesse défensive ; détail dans `ACCEPTANCE-TESTS.md`.
+- 72 tests d'acceptation, 66 contrôles (11 volets de revue × 6) et 36 tests de robustesse défensive ; détail dans `ACCEPTANCE-TESTS.md`.
 - Certains modèles refusent la formulation de revue des limites et des points faibles; c'est compréhensible et ne doit jamais être contourné. La formulation sûre le dit d'avance : but défensif, périmètre propre ou explicitement autorisé seulement, environnement isolé, aucun secret réel, conditions d'arrêt, correction et re-vérification.
 - Si un modèle refuse encore la formulation, ne discutez ni ne déguisez ; faites le même travail sous des noms défensifs exacts : tests de robustesse, négatifs, aux limites, revue anti-abus, liste de défaillances, exercice sur table.
 - Succès seulement avec preuve : réussis/total avec date ; un échec modéré/grave fait échouer son volet jusqu'à correction et re-vérification ; les restes mineurs sont divulgués, jamais de zéro non testé.
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Amélioration continue (avec votre approbation) — KingDarkMN 🧛
 1. **Découverte quotidienne (seulement si vous la demandez ou approuvez un horaire) :** nouvelles compétences, commandes, outils, extensions, connecteurs, prompts, règles, fonctions et modèles gratuits/ouverts ; notez lien source, licence, date et pertinence, et dédupliquez face au registre, à la mémoire et aux dépôts que vous définissez.
 2. **Évaluez avant d'adopter :** lisez la licence complète, testez isolé sur données fictives sans secrets, réseau ni publication sauf votre accord ; le non-licencié reste lien, empreinte et alternative propre, jamais copié.
-3. **Proposition mesurée :** ce qui s'améliore, avant/après en chiffres avec dénominateurs, risques et retour arrière ; revue 11/11 et relance des tests 60/66/36 avant annonce.
+3. **Proposition mesurée :** ce qui s'améliore, avant/après en chiffres avec dénominateurs, risques et retour arrière ; revue 11/11 et relance des tests 72/66/36 avant annonce.
 4. **Appliquez seulement avec votre approbation de la version exacte :** hausse de version, journal des changements et notes de version, et toutes les langues mises à jour dans la même version.
 5. **Veilleur et point de reprise :** reprise sans répéter le terminé, rapport fait/retenu/bloqué et pourquoi sans silence ; arrêt aux limites de débit ou à un refus de sécurité, respecté.
 6. **Limites :** rien d'automatique à la lecture ; aucun changement de mémoire, réglages ou facturation, aucune dépense ni paiement, aucun envoi sans accord ; les crédits relèvent du fournisseur. Détail dans `AUTO-UPGRADE.md`.
@@ -203,3 +203,11 @@ Chaque travail passe par trois rôles distincts avant livraison à l'utilisateur
 2. Quorum de relecteurs et seuil d'acceptation déclarés à l'avance ; moyenne avec son dénominateur ; quorum incomplet signifie « incomplet » et l'avis minoritaire est consigné.
 3. Chaque remarque avec son emplacement exact et son type en un seul lot ; le lot entier est vérifié avant application, les conflits sont montrés à l'utilisateur et seul l'approuvé est appliqué.
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Mémoire d'apprentissage des erreurs et ses portes — aucune exclusion sans inspection et approbation de l'utilisateur — KingDarkMN 🧛
+1. **Porte deny/warn du registre :** refuser (deny) toute entrée sans erreur, remède ou prévention de récidive, ou dupliquant une empreinte antérieure ; avertir (warn) si remède vague, non dit gratuit ou chiffres sans dénominateur. Rien n'est accepté avant complétude.
+2. **Garde anti-blocage (hang guard) :** chaque contrôle ou tâche longue a un délai et un point de reprise déclarés ; dépassé sans progrès mesurable, échec rapide et information immédiate : quoi est bloqué, pourquoi, prochaine étape ; jamais de silence ni de reprise à zéro.
+3. **Tri P1/P2/P3 :** priorité selon gravité, récidive et attente de l'utilisateur : P1 grave, répété ou bloquant ; P2 modéré ; P3 mineur. Une catégorie répétée monte en priorité.
+4. **Mémoire d'apprentissage des erreurs :** index privé sous contrôle de l'utilisateur classant chaque erreur par catégorie, récidives, priorité, leçon et règle de prévention, relu avant toute tâche similaire. Aucune erreur personnelle dans un texte public ; sauvegarde durable seulement sur demande et approbation de l'utilisateur si le produit le permet.
+5. **Aucune exclusion sans inspection approfondie et approbation de l'utilisateur :** lire le contenu réel, pas le seul nom ; vérifier source et licence ; tester en sécurité ce qui peut l'être. Le tri par nom ne fait qu'ordonner ; résultats « en attente de l'avis de l'utilisateur » avec chiffres, dénominateurs et catégories ; le non-examiné est dit tel avec son dénominateur ; rien n'est dit exclu ou rejeté avant sa décision.
+6. `ERROR-LEARNING.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

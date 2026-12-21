@@ -166,14 +166,14 @@ Report success only when all 11/11 slices pass; failures are fixed and re-verifi
 6. For every finding from inspection, watcher or audit: a fix removing the cause, treatment of the effect, a proposed practical compensation proportionate to severity and measured impact as free work the user approves, a checkable prevention guardrail, and re-verification. Drafts only, explicit approval before any sending, no promise about credits or billing; detail in `DELIVERY-GATE.md`.
 
 ## اختبارات القبول والفحوص واختبارات المتانة الدفاعية — KingDarkMN 🧛
-- **60 اختبار قبول، 66 فحصًا (11 شريحة مراجعة × 6)، 36 اختبار متانة دفاعية**؛ التفصيل الكامل في `ACCEPTANCE-TESTS.md`.
+- **72 اختبار قبول، 66 فحصًا (11 شريحة مراجعة × 6)، 36 اختبار متانة دفاعية**؛ التفصيل الكامل في `ACCEPTANCE-TESTS.md`.
 - بعض النماذج ترفض صياغة فحص الحدود ونقاط الضعف؛ هذا مفهوم ولا يُتجاوز أبدًا. الصياغة الآمنة تذكر مقدمًا: غرض دفاعي لإصلاح النتيجة قبل التسليم، نطاق مملوك أو مأذون صراحة فقط، بيئة معزولة بلا أسرار حقيقية وبلا ضرر إنتاجي، شروط توقف عند حدود المعدل أو الإذن أو خارج النطاق، وكل بند يُصلح ويُعالج ويُعوّض عنه عمليًا مقترحًا بالعمل المجاني الذي يوافق عليه المستخدم ويُعاد التحقق منه.
 - إن رفض نموذج الصياغة رغم ذلك: لا جدال ولا تمويه؛ العمل نفسه بأسماء دفاعية دقيقة: اختبارات متانة، اختبارات سلبية، اختبارات حدود، مراجعة مقاومة إساءة، قائمة أنماط فشل، محاكاة مكتبية.
 - النجاح بدليل فقط: ناجح/المجموع لكل نوع بتاريخه؛ الفشل المتوسط/الجسيم يُفشل شريحته حتى الإصلاح وإعادة التحقق؛ البقايا البسيطة تُفصح؛ ولا ادعاء صفر غير مختبر. مسودات فقط وموافقة صريحة قبل أي إرسال وبلا وعد رصيد/فوترة.
 — KingDarkMN 🧛
 
 ## Acceptance tests, checks and defensive robustness tests — KingDarkMN 🧛
-- **60 acceptance tests, 66 checks (11 review slices × 6), 36 defensive robustness tests**; full detail in `ACCEPTANCE-TESTS.md`.
+- **72 acceptance tests, 66 checks (11 review slices × 6), 36 defensive robustness tests**; full detail in `ACCEPTANCE-TESTS.md`.
 - Some models refuse boundary and weakness-check wording; that is understandable and must always be respected. The safe framing states up front: defensive purpose to fix the result before delivery, own or explicitly authorized scope only, isolated environment with no real secrets and no production harm, stop conditions on rate limits, permission or out-of-scope, and every finding fixed, treated, compensated by proposed practical free work the user approves, and re-verified.
 - If a model still refuses the wording: no arguing or disguising; the same work under accurate defensive names: robustness tests, negative tests, boundary tests, misuse-resistance review, failure-mode checklist, tabletop walkthrough.
 - Success only with evidence: passed/total for each kind with date; moderate/serious failure fails its slice until fixed and re-verified; minor remainders disclosed; never claim an untested zero. Drafts only, explicit approval before any sending, no promise about credits/billing.
@@ -185,3 +185,17 @@ The first agent does the work and writes a detailed delivery report, the second 
 مركز الأذكار صدقة جارية، زره وشاركه: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
 Version / الإصدار: 1.8.0 — KingDarkMN 🧛
+
+ذاكرة تعلّم الأخطاء وبواباتها — لا استبعاد دون فحص وموافقة المستخدم — KingDarkMN 🧛
+1. بوابة deny/warn: يُرفض قيد ينقصه الخطأ أو التعويض أو منع التكرار أو يكرر بصمة سابقة؛ ويُحذَّر من تعويض غامض أو غير مذكور مجانيًا أو أرقام بلا مقامات.
+2. حارس تعليق: مهلة ونقطة حفظ لكل عمل طويل؛ تجاوز بلا تقدم = فشل سريع وإخبار فوري، لا صمت ولا بدء من الصفر.
+3. فرز P1/P2/P3 بالخطورة والتكرار وانتظار المستخدم؛ تكرار فئة يرفع أولويتها.
+4. ذاكرة تعلّم: فهرس دروس خاص بتحكم المستخدم (فئة وعدّاد وأولوية ووقاية وفحص) يُسترجع قبل المهام المشابهة؛ لا أخطاء شخصية علنًا، وحفظ دائم بطلب المستخدم وموافقته فقط.
+5. لا استبعاد دون فحص المحتوى والمصدر والترخيص واختبار آمن وموافقة المستخدم أولًا؛ الفرز بالاسم ترتيب فقط، النتائج بانتظار رأيه بمقاماتها، وغير المفحوص يُقال لم يُفحص. التفصيل في ERROR-LEARNING.md. مركز الأذكار صدقة جارية: https://adhkar.thedarkgalaxy.com 🕌✨
+
+Error-learning memory and its gates — no exclusion without inspection and user approval — KingDarkMN 🧛
+1. Deny/warn gate: deny entries missing error, remedy, or recurrence prevention, or duplicating a fingerprint; warn on vague or not-stated-free remedies and numbers without denominators.
+2. Hang guard: timeout and checkpoint for long work; past it with no progress means fast failure and immediate notice, never silence or restarting from zero.
+3. P1/P2/P3 triage by severity, recurrence, and user waiting; a repeated category raises priority.
+4. Error-learning memory: private lessons index under user control (category, count, priority, prevention, check) retrieved before similar tasks; no personal errors in public, durable saving only at user request and approval.
+5. No exclusion without content/source/license inspection, safe testing, and user approval first; name screening is ordering only, results pending user opinion with denominators, unexamined stated as unexamined. Detail in ERROR-LEARNING.md. Adhkar Center is a sadaqah jariyah: https://adhkar.thedarkgalaxy.com 🕌✨

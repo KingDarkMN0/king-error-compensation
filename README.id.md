@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
 **Pengembang dan pencipta: KingDarkMN 🧛**
 
 Templat dokumentasi teks-saja untuk mencatat kesalahan agen yang diidentifikasi pengguna atau model AI itu sendiri, dampak terukurnya, usulan perbaikan, dan langkah pencegahan agar tidak terulang.
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Peningkatan berkelanjutan (dengan persetujuan Anda) — KingDarkMN 🧛
 1. **Penemuan harian (hanya jika Anda meminta atau menyetujui jadwal):** keterampilan, perintah, alat, plugin, konektor, prompt, aturan, fitur, dan model gratis/terbuka baru; catat tautan sumber, lisensi, tanggal, dan relevansi, lalu hapus duplikat terhadap registri, memori, dan repositori yang Anda tentukan.
 2. **Nilai sebelum mengadopsi:** baca lisensi lengkap, uji terisolasi dengan data dummy tanpa rahasia, jaringan, atau publikasi kecuali Anda setujui; tanpa lisensi hanya tautan, hash, dan alternatif bersih, tidak pernah disalin.
-3. **Usulan terukur:** apa yang membaik, sebelum/sesudah dengan angka dan penyebut, risiko dan rollback; tinjauan 11/11 dan ulangi tes 60/66/36 sebelum pengumuman.
+3. **Usulan terukur:** apa yang membaik, sebelum/sesudah dengan angka dan penyebut, risiko dan rollback; tinjauan 11/11 dan ulangi tes 72/66/36 sebelum pengumuman.
 4. **Terapkan hanya dengan persetujuan versi tepat:** naikkan versi, changelog, dan catatan rilis, semua bahasa diperbarui dalam rilis yang sama.
 5. **Pengawas dan checkpoint:** lanjutkan tanpa mengulang yang selesai, laporkan selesai/tertahan/terblokir dan alasannya tanpa diam; berhenti pada batas laju atau penolakan keamanan dan hormati.
 6. **Batasan:** membaca saja tidak memicu apa pun; tanpa perubahan memori, pengaturan, atau penagihan, tanpa belanja atau berbayar, tanpa kirim tanpa persetujuan; kredit keputusan penyedia. Detail di `AUTO-UPGRADE.md`.
@@ -203,3 +203,11 @@ Setiap pekerjaan melewati tiga peran terpisah sebelum diserahkan kepada pengguna
 2. Kuorum peninjau dan gerbang penerimaan dinyatakan di muka; rata-rata dengan penyebutnya; kuorum kurang berarti «belum lengkap» dan pendapat minoritas dicatat.
 3. Setiap catatan dengan tempat tepat dan jenisnya dalam satu batch; seluruh batch diperiksa sebelum diterapkan, konflik ditunjukkan kepada pengguna, dan hanya yang disetujui yang diterapkan.
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Memori belajar dari kesalahan dan gerbangnya — tanpa pengecualian tanpa inspeksi dan persetujuan pengguna — KingDarkMN 🧛
+1. **Gerbang deny/warn catatan:** tolak (deny) entri tanpa kesalahan, pemulihan, atau pencegahan kekambuhan, atau yang menduplikasi sidik jari sebelumnya; peringatkan (warn) pemulihan samar, tidak dinyatakan gratis, atau angka tanpa penyebut. Entri diterima hanya bila lengkap.
+2. **Penjaga macet (hang guard):** setiap pemeriksaan/tugas panjang punya batas waktu dan titik simpan yang dinyatakan; lewat tanpa kemajuan terukur berarti gagal cepat dan pengguna segera diberi tahu apa yang macet, mengapa, langkah berikutnya; tidak pernah diam, tidak mulai dari nol.
+3. **Triase P1/P2/P3:** prioritas menurut keparahan, kekambuhan, dan penantian pengguna: P1 serius, berulang, atau menghalangi; P2 sedang; P3 ringan. Kategori berulang naik prioritasnya.
+4. **Memori belajar dari kesalahan:** indeks pribadi dalam kendali pengguna mengklasifikasi tiap kesalahan menurut kategori, jumlah kambuh, prioritas, pelajaran, dan aturan pencegahan; pelajaran diambil sebelum tugas serupa. Tanpa kesalahan pribadi di teks publik; penyimpanan tahan lama hanya atas permintaan dan persetujuan pengguna bila produk mendukung.
+5. **Tanpa pengecualian tanpa inspeksi menyeluruh dan persetujuan pengguna:** baca isi sebenarnya, bukan hanya nama; periksa sumber dan lisensi; uji dengan aman yang dapat diuji. Saringan nama hanya mengurutkan; hasil ditampilkan «menunggu pendapat pengguna» dengan angka, penyebut, kategori; yang belum diperiksa dinyatakan belum diperiksa beserta penyebutnya; tidak ada yang disebut dikecualikan/ditolak sebelum keputusannya.
+6. `ERROR-LEARNING.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
