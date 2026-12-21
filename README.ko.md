@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
 **개발자 및 제작자: KingDarkMN 🧛**
 
 사용자 또는 AI 모델 자체가 확인한 에이전트의 오류, 측정된 영향, 제안된 시정 조치, 재발 방지 단계를 기록하기 위한 텍스트 전용 문서 템플릿입니다.
@@ -153,7 +153,7 @@
 
 
 ## 수용 테스트, 검사 및 방어적 견고성 테스트 — KingDarkMN 🧛
-- 수용 테스트 60개, 검사 66개(검토 슬라이스 11×6), 방어적 견고성 테스트 36개; 자세한 내용은 `ACCEPTANCE-TESTS.md`.
+- 수용 테스트 72개, 검사 66개(검토 슬라이스 11×6), 방어적 견고성 테스트 36개; 자세한 내용은 `ACCEPTANCE-TESTS.md`.
 - 일부 모델은 경계와 약점 점검 표현을 거부합니다. 이해할 수 있으며 절대 우회해서는 안 됩니다. 안전한 표현은 미리 밝힙니다: 방어 목적, 본인 소유 또는 명시적 승인 범위만, 격리 환경, 실제 비밀 없음, 중단 조건, 수정과 재검증.
 - 모델이 그래도 표현을 거부하면 논쟁하거나 위장하지 말고 정확한 방어 명칭으로 같은 작업을 하세요: 견고성 테스트, 부정 테스트, 경계 테스트, 오용 저항 검토, 실패 모드 목록, 탁상 연습.
 - 성공은 증거가 있을 때만: 통과/전체와 날짜. 중간/심각 실패는 수정·재검증까지 해당 슬라이스를 실패로 하고, 사소한 잔여는 공개하며, 검증 안 된 0을 주장하지 않습니다.
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## 지속적 개선(사용자 승인 시) — KingDarkMN 🧛
 1. **일일 발견(요청하거나 일정을 승인한 경우에만):** 새로운 스킬, 명령, 도구, 플러그인, 커넥터, 프롬프트, 규칙, 기능, 무료/오픈 모델. 출처 링크, 라이선스, 날짜, 관련성을 기록하고 지정한 범위의 레지스트리, 메모리, 저장소와 중복을 제거합니다.
 2. **채택 전 평가:** 라이선스 전문을 읽고, 더미 데이터로 격리 테스트하며, 승인 없이는 비밀·네트워크·게시 없음. 무라이선스는 링크, 해시, 클린룸 대안만, 절대 복사하지 않음.
-3. **측정된 제안:** 무엇이 개선되는지, 전후 수치와 분모, 위험과 롤백. 발표 전 11/11 검토와 60/66/36 테스트 재실행.
+3. **측정된 제안:** 무엇이 개선되는지, 전후 수치와 분모, 위험과 롤백. 발표 전 11/11 검토와 72/66/36 테스트 재실행.
 4. **정확한 버전을 승인한 경우에만 적용:** 버전 인상, 변경 로그, 릴리스 노트, 모든 언어를 같은 릴리스에서 업데이트해 뒤처짐 없음.
 5. **감시자와 체크포인트:** 완료분을 반복하지 않고 재개, 완료/보류/차단과 이유를 침묵 없이 즉시 보고. 속도 제한이나 안전 거부 시 중단하고 존중.
 6. **한계:** 읽기만으로 자동 실행 없음. 메모리·설정·청구 변경 없음, 지출·유료 없음, 승인 없는 전송 없음. 크레딧은 제공자 결정. 자세한 내용은 `AUTO-UPGRADE.md`.
@@ -203,3 +203,11 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 2. 검토 정족수와 수용 기준은 미리 선언되고 평균은 분모와 함께 표시됩니다. 정족수 부족은 «미완료»를 뜻하고 소수 의견도 기록됩니다.
 3. 각 의견은 정확한 위치와 유형을 붙여 한 묶음으로 모이고, 적용 전에 전체를 확인하며, 충돌은 사용자에게 보여주고 승인된 것만 적용합니다.
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## 오류 학습 메모리와 그 게이트 — 검사와 사용자 승인 없는 제외 없음 — KingDarkMN 🧛
+1. **deny/warn 원장 게이트:** 오류·구제·재발 방지가 없거나 이전 지문과 중복되는 항목은 거부(deny); 모호한 구제, 무료라고 밝히지 않은 구제, 분모 없는 숫자에는 경고(warn). 완전해질 때까지 수용하지 않는다.
+2. **행 가드(hang guard):** 긴 검사·작업마다 명시된 기한과 체크포인트; 측정 가능한 진전 없이 기한을 넘기면 빠르게 실패하고 무엇이 멈췄는지, 왜인지, 다음 단계를 즉시 알린다. 침묵도 처음부터 재시작도 없다.
+3. **P1/P2/P3 분류:** 심각도·재발·사용자 대기로 우선순위: P1 심각·반복·차단, P2 보통, P3 경미. 반복 범주는 우선순위가 오른다.
+4. **오류 학습 메모리:** 사용자 통제 비공개 색인이 각 오류를 범주·재발 횟수·우선순위·교훈·예방 규칙으로 분류하고 유사 작업 전에 교훈을 꺼낸다. 공개 문구에 개인 오류 없음; 지속 저장은 제품이 지원하고 사용자가 요청·승인할 때만.
+5. **철저한 검사와 사용자 승인 없는 제외 없음:** 이름만이 아니라 실제 내용을 읽고 출처와 라이선스를 확인하며 안전하게 시험할 수 있는 것은 시험한다. 이름 선별은 순서 정하기일 뿐; 결과는 숫자·분모·범주와 함께 “사용자 의견 대기”로 보이고, 미검사는 분모와 함께 미검사라고 밝히며, 결정 전에는 무엇도 제외·거부라 부르지 않는다.
+6. `ERROR-LEARNING.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
