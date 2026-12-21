@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
 **توسعه‌دهنده و سازنده: KingDarkMN 🧛**
 
 قالب‌های مستندسازی فقط متنی برای ثبت خطایی که کاربر یا خود مدل هوش مصنوعی مشخص می‌کند، اثر اندازه‌گیری‌شدهٔ آن، جبران پیشنهادی و گام‌های پیشگیری از تکرار.
@@ -203,3 +203,9 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 2. حد نصاب بازبینان و دروازه پذیرش از پیش اعلام می‌شود؛ میانگین با مخرجش؛ کمبود نصاب یعنی «ناتمام» و نظر اقلیت ثبت می‌شود.
 3. هر یادداشت با جای دقیق و نوعش در یک دسته؛ همه دسته پیش از اعمال بررسی می‌شود، تعارض به کاربر نشان داده می‌شود و فقط تأییدشده اعمال می‌شود.
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## دروازه‌های نزدیک به حکمرانی و دروازه شکل اختیاری — KingDarkMN 🧛
+1. **فهرست اجازه پیش از اقدام:** پیش از هر اقدام جبرانی بیرونی (انتشار/ادغام/پیام/حذف) فهرست صریح اقدام، هدف و دامنه که تصمیم‌گیرنده یا کاربر مسئولی که او نام برده تأیید کرده باشد؛ آنچه در فهرست نیست انجام نمی‌شود و «در انتظار نظر تصمیم‌گیرنده» می‌ماند — هیچ چیز بدون بررسی محتوا و نظر تصمیم‌گیرنده کنار گذاشته نمی‌شود.
+2. **نقطه حفظ، بازگشت و حسابرسی:** پیش از تغییر، نقطه حفظ و برنامه بازگشت مکتوب در مدخل؛ هر مدخل منبع، وضعیت مجوز، شاهد بررسی و اثر انگشت مدخل پیشین را دارد، اعداد همیشه با مخرج‌هایشان، و بررسی‌نشده در انتظار می‌ماند، نه تأییدشده و نه کنارگذاشته.
+3. **دسته‌بندی شدت و نصاب متناسب:** هر خطا بحرانی/بالا/متوسط/پایین دسته‌بندی می‌شود و بحرانی فوراً ارجاع می‌شود؛ تأیید نهایی یا عمومی برای بحرانی/بالا 11 بخش بازبینی نام‌دار موفق، برای متوسط 5 و برای پایین 3 می‌خواهد، و هر بخش ناموفق تا اصلاح و بازبینی دوباره وضعیت نهایی را متوقف می‌کند.
+4. جزئیات در `GOVERNANCE-ADJACENT.md`؛ دروازه شکل اختیاری `governance_gate.py` (فقط کتابخانه استاندارد، بدون شبکه، هیچ چیز خودکار اجرا نمی‌شود) با آزمون جدا `test_governance_gate.py` موفق 123/123 — شکل و سازگاری مدخل را می‌سنجد نه درستی ادعاهایش را، و مجوز محدود یا ناشناخته فقط به‌صورت ایده می‌گذرد. مرکز اذکار صدقه جاریه است؛ ببینید و به اشتراک بگذارید: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
