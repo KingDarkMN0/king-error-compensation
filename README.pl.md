@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **Programista i twórca: KingDarkMN 🧛**
 
 Szablony dokumentacji wyłącznie w formie tekstu, służące do zapisywania błędu agenta wskazanego przez użytkownika lub przez sam model sztucznej inteligencji, jego zmierzonego wpływu, proponowanego środka zaradczego oraz kroków zapobiegających powtórzeniu.
@@ -197,3 +197,9 @@ Każda praca przed dostarczeniem użytkownikowi przechodzi trzy odrębne role, w
 3. **Trzeci agent (sędzia):** przegląda pracę obojga i oba raporty razem: **spójność** (twierdzenia wobec dowodów, zgodne liczby i mianowniki, każde ustalenie zamknięte) oraz **dokładność, jakość i poprawność**; werdykt: **ZALICZONE**, **ZALICZONE z ujawnionymi drobnymi pozostałościami** albo **NIEZALICZONE, zwrócone** z konkretnym powodem.
 4. **Brak dostawy przed ZALICZONE trzeciego.** Spór rozstrzyga sprawdzalny dowód, nie staż; tylko użytkownik decyduje o zakresie i wersji. Niezależność: odrębni agenci lub przebiegi, gdzie to możliwe; jeśli jeden asystent pełni trzy role w odrębnych przebiegach, trzeba to jasno ujawnić.
 5. Trzy szablony raportów są w całości w `HANDOVER-CHAIN.md`; ich testy akceptacyjne w `ACCEPTANCE-TESTS.md`. Opcjonalny tekst tylko w czacie na prośbę użytkownika; bez kodu, instalacji i zmiany sposobu obsługi przez asystenta. Centrum Adhkar to sadaqah jariyah; odwiedź i udostępnij: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Integralność rejestru, kworum przeglądu i zakotwiczone uwagi — KingDarkMN 🧛
+1. Każdy nowy wpis jest dodawany tylko na końcu prywatnego rejestru, z odciskiem poprzedniego wpisu i własnym SHA-256; korekta jest nowym wpisem, usuwanie jest zabronione, a przerwany łańcuch jest ujawniany od razu.
+2. Kworum recenzentów i próg akceptacji są deklarowane z góry; średnia z mianownikiem; brak kworum oznacza „niekompletne“, a opinia mniejszości jest zapisywana.
+3. Każda uwaga z dokładnym miejscem i typem w jednej partii; cała partia jest sprawdzana przed zastosowaniem, konflikty są pokazywane użytkownikowi i stosowane jest tylko to, co zatwierdzone.
+4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
