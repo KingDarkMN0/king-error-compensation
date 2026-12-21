@@ -251,6 +251,6 @@ Report success only when all 11/11 slices pass; failures are fixed and re-verifi
 The first agent does the work and writes a delivery report, the second reviews the work and the report and returns it to the first for fixes, the third reviews both agents' work and both reports for consistency, accuracy, quality and correctness and judges; no delivery before the third agent's PASS. Templates in full in `HANDOVER-CHAIN.md`.
 مركز الأذكار صدقة جارية، زره وشاركه: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
-Version / الإصدار: 1.9.0 — KingDarkMN 🧛
+Version / الإصدار: 1.9.1 — KingDarkMN 🧛
 
-- Error-learning memory, deny/warn gate, hang guard, P1/P2/P3 triage, and no exclusion without thorough inspection and user approval: see `ERROR-LEARNING.md` (Arabic/English), v1.9.0. / ذاكرة تعلّم الأخطاء وبوابة deny/warn وحارس التعليق وفرز P1/P2/P3 ولا استبعاد دون فحص دقيق وموافقة المستخدم: انظر `ERROR-LEARNING.md` (عربي/إنجليزي)، v1.9.0. — KingDarkMN 🧛
+- Error-learning memory, deny/warn gate, hang guard, P1/P2/P3 triage, and no exclusion without thorough inspection and user approval: see `ERROR-LEARNING.md` (Arabic/English), v1.9.1. / ذاكرة تعلّم الأخطاء وبوابة deny/warn وحارس التعليق وفرز P1/P2/P3 ولا استبعاد دون فحص دقيق وموافقة المستخدم: انظر `ERROR-LEARNING.md` (عربي/إنجليزي)، v1.9.1. — KingDarkMN 🧛

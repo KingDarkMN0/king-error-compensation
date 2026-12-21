@@ -7,6 +7,11 @@
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
+## v1.9.1 — 2026-12-21 — إصلاحات مراجعة 11 شريحة / Eleven-slice review fixes
+- توحيد تذييلات الإصدار في كل الملفات ومنشورات PROMO-POSTS الـ22 إلى v1.9.1، وإصلاح تعارض الاستبعاد في AUTO-UPGRADE (المكرر بانتظار رأي المستخدم لا مستبعد)، وتوضيح deny: غير مكتمل ولا يُغلق مع قيد مؤقت عاجل بمهلة استكمال والحشو كالنقص، وحقوق المستخدم في فهرس الدروس (رؤية/تعديل/حذف/تصدير وإلغاء موافقة). البصمات أُعيد توليدها 44/44.
+- Version footers unified across all files and the 22 PROMO-POSTS to v1.9.1; AUTO-UPGRADE exclusion conflict fixed (duplicates pending user opinion, not excluded); deny clarified as incomplete/not closable with an urgent provisional entry and filler counting as missing; user rights over the lessons index (view/edit/delete/export, withdraw approval). Checksums regenerated 44/44.
+— KingDarkMN 🧛
+
 ## v1.9.0 — 2026-12-21 — ذاكرة تعلّم الأخطاء وبواباتها ولا استبعاد دون فحص وموافقة / Error-learning memory, its gates, no exclusion without inspection and approval
 - ملف جديد `ERROR-LEARNING.md` (عربي/إنجليزي): بوابة deny/warn على قيد السجل (رفض ناقص الخطأ/التعويض/منع التكرار أو مكرر البصمة، تحذير من تعويض غامض أو غير مذكور مجانيًا)، حارس تعليق بمهلة ونقطة حفظ وفشل سريع معلن بلا صمت، فرز P1/P2/P3 بالخطورة والتكرار وانتظار المستخدم، ذاكرة تعلّم أخطاء بفهرس دروس خاص (فئة وعدّاد تكرار وأولوية ووقاية وفحص) يُسترجع قبل المهام المشابهة، وقاعدة لا استبعاد دون فحص دقيق بالمحتوى والمصدر والترخيص واختبار آمن وموافقة المستخدم أولًا (الفرز بالاسم ترتيب فقط، النتائج بانتظار رأي المستخدم بمقاماتها، غير المفحوص يُقال لم يُفحص).
 - قسم مترجم في اللغات الـ22 كلها (21/21 README وSKILL.md)، و12 اختبار قبول جديدًا (61–72) فالأعداد الآن 72 قبول + 66 فحصًا + 36 متانة دفاعية، وإشارات إلى الملف الجديد في TEMPLATES وSTART-HERE وSAFE-USE وVERIFY، وبصمات `CHECKSUMS.sha256` أُعيد توليدها شاملة الملف الجديد.
