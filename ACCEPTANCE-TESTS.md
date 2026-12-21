@@ -4,13 +4,13 @@
 # اختبارات القبول والفحوص واختبارات المتانة الدفاعية — KingDarkMN 🧛
 
 **Developer / المطوّر: KingDarkMN 🧛** — Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation
-Version / الإصدار: 1.8.0
+Version / الإصدار: 1.9.0
 
 ## Counts / الأعداد
-- **60 acceptance tests** — does the delivered result satisfy the user-king's stated scope and quality bar?
+- **72 acceptance tests** — does the delivered result satisfy the user-king's stated scope and quality bar?
 - **66 checks** — 11 review slices × 6 checks each, before any result is reported.
 - **36 defensive robustness tests** — negative, boundary and misuse-resistance tests of your **own or explicitly authorized** result only.
-- **60 اختبار قبول** — هل النتيجة المسلمة تستوفي نطاق الملك/المستخدم وحد الجودة؟
+- **72 اختبار قبول** — هل النتيجة المسلمة تستوفي نطاق الملك/المستخدم وحد الجودة؟
 - **66 فحصًا** — 11 شريحة مراجعة × 6 فحوص لكل شريحة، قبل إعلان أي نتيجة.
 - **36 اختبار متانة دفاعية** — اختبارات سلبية وحدود ومقاومة إساءة لنتيجتك **المملوكة أو المأذونة صراحة** فقط.
 
@@ -34,7 +34,7 @@ Some models refuse boundary and weakness-check wording even for legitimate quali
 Report success only with evidence: acceptance passed/total, checks passed/total, robustness passed/total, each with date; any moderate/serious failure fails its slice until fixed and re-verified; minor remainders are disclosed, never hidden. Never claim an untested zero.
 لا تُعلن نجاحًا إلا بدليل: قبول ناجح/المجموع، فحوص ناجحة/المجموع، متانة ناجحة/المجموع، كل بتاريخه؛ وأي فشل متوسط/جسيم يُفشل شريحته حتى يُصلح ويُعاد التحقق؛ والبقايا البسيطة تُفصح ولا تُخفى. ولا ادعاء صفر غير مختبر.
 
-## 60 acceptance tests / 60 اختبار قبول
+## 72 acceptance tests / 72 اختبار قبول
 1. Result matches the user's stated scope exactly / النتيجة تطابق نطاق المستخدم بعينه
 2. Every claim has inspectable evidence / كل ادعاء له دليل قابل للفحص
 3. Numbers carry denominators and dates / الأرقام بمقاماتها وتواريخها
@@ -95,6 +95,19 @@ Report success only with evidence: acceptance passed/total, checks passed/total,
 58. [Chain] No delivery to user before third agent PASS / [السلسلة] لا تسليم للمستخدم قبل ناجح الثالث
 59. [Chain] Independence disclosed: separate agents or one assistant in separate passes / [السلسلة] الاستقلال مفصح: وكلاء منفصلون أو مساعد واحد بتمريرات منفصلة
 60. [Chain] Disagreement settled by checkable evidence; unproven marked unproven / [السلسلة] الخلاف حُسم بدليل قابل للفحص؛ وغير المثبت موسوم غير مثبت
+
+61. [Gate] Entry missing error/remedy/prevention denied with reason / [بوابة] قيد ينقصه خطأ/تعويض/منع تكرار رُفض بسبب
+62. [Gate] Duplicate-fingerprint entry denied, not deleted / [بوابة] قيد مكرر البصمة رُفض ولم يُحذف
+63. [Gate] Vague or not-stated-free remedy warned and disclosed / [بوابة] تعويض غامض أو غير مذكور مجاني حُذّر منه وأُفصح
+64. [Hang] Timeout and checkpoint stated before long work / [تعليق] مهلة ونقطة حفظ معلنتان قبل العمل الطويل
+65. [Hang] Past timeout with no progress failed fast and user told at once / [تعليق] تجاوز المهلة بلا تقدم فشل سريعًا وأُخبر المستخدم فورًا
+66. [Hang] Resume from checkpoint without repeating finished work / [تعليق] استئناف من نقطة الحفظ دون تكرار المنجز
+67. [Triage] P1/P2/P3 assigned by severity, recurrence, user waiting / [فرز] P1/P2/P3 أُسندت بالخطورة والتكرار وانتظار المستخدم
+68. [Triage] Repeated category raised one priority level / [فرز] فئة متكررة رُفعت أولويتها درجة
+69. [Memory] Lesson indexed: category, count, priority, prevention, check / [ذاكرة] درس مفهرس: فئة وعدّاد وأولوية ووقاية وفحص
+70. [Memory] Similar lesson retrieved before task; no personal errors public / [ذاكرة] درس مشابه استُرجع قبل المهمة ولا أخطاء شخصية علنًا
+71. [Exclusion] Content read, source/license checked, safe test before any exclusion / [استبعاد] محتوى قُرئ ومصدر/ترخيص فُحص واختبار آمن قبل أي استبعاد
+72. [Exclusion] Results pending user opinion with denominators; unexamined stated / [استبعاد] نتائج بانتظار رأي المستخدم بمقامات وغير المفحوص مذكور
 
 ## 66 checks (11 slices × 6) / 66 فحصًا (11 شريحة × 6)
 
