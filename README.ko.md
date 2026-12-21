@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
 **개발자 및 제작자: KingDarkMN 🧛**
 
 사용자 또는 AI 모델 자체가 확인한 에이전트의 오류, 측정된 영향, 제안된 시정 조치, 재발 방지 단계를 기록하기 위한 텍스트 전용 문서 템플릿입니다.
@@ -203,3 +203,9 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 2. 검토 정족수와 수용 기준은 미리 선언되고 평균은 분모와 함께 표시됩니다. 정족수 부족은 «미완료»를 뜻하고 소수 의견도 기록됩니다.
 3. 각 의견은 정확한 위치와 유형을 붙여 한 묶음으로 모이고, 적용 전에 전체를 확인하며, 충돌은 사용자에게 보여주고 승인된 것만 적용합니다.
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## 거버넌스 인접 게이트와 선택적 형식 게이트 — KingDarkMN 🧛
+1. **행동 전 허용 목록:** 외부 보상 조치(게시/병합/메시지/삭제) 전에 조치·대상·범위의 명시적 허용 목록을 의사결정자나 그가 지명한 책임 있는 사용자가 승인합니다. 목록에 없는 것은 실행하지 않고 «의사결정자의 의견 대기»로 남기며, 내용 검사와 의사결정자의 의견 없이는 아무것도 제외하지 않습니다.
+2. **체크포인트·롤백·감사:** 변경 전에 항목에 체크포인트와 서면 롤백 계획을 적습니다. 각 항목은 출처, 라이선스 상태, 검사 증거, 이전 항목의 지문을 지니고, 숫자는 항상 분모와 함께 제시하며, 검사되지 않은 것은 승인도 제외도 아닌 대기로 남습니다.
+3. **심각도 분류와 비례 정족수:** 모든 오류를 치명/높음/중간/낮음으로 분류하고 치명적인 것은 즉시 상향 보고합니다. 최종 또는 공개 승인에는 치명/높음에 통과한 이름 있는 검토 조각 11개, 중간에 5개, 낮음에 3개가 필요하고, 실패한 조각은 수정과 재검증까지 최종 상태를 막습니다.
+4. 자세한 내용은 `GOVERNANCE-ADJACENT.md`에 있습니다. 선택적 형식 게이트 `governance_gate.py`(표준 라이브러리만, 네트워크 없음, 자동 실행 없음)와 격리 테스트 `test_governance_gate.py`는 123/123 통과했습니다 — 항목의 형식과 일관성을 검사할 뿐 주장의 진실은 아니며, 제한되거나 알 수 없는 라이선스는 아이디어로만 통과합니다. 아즈카르 센터는 사다카 자리야입니다. 방문하고 공유하세요: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
