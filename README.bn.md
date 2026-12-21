@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **ডেভেলপার ও নির্মাতা: KingDarkMN 🧛**
 
 ব্যবহারকারী বা কৃত্রিম বুদ্ধিমত্তার মডেল নিজে যে ত্রুটি শনাক্ত করে, তার পরিমাপ করা প্রভাব, প্রস্তাবিত প্রতিকার এবং পুনরাবৃত্তি রোধের পদক্ষেপ লিপিবদ্ধ করার জন্য শুধুমাত্র পাঠ্য-ভিত্তিক নথিপত্রের টেমপ্লেট।
@@ -197,3 +197,9 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 3. **তৃতীয় এজেন্ট (বিচারক):** দুজনের কাজ ও দুটি প্রতিবেদন একসাথে পর্যালোচনা করে: **সামঞ্জস্য** (দাবি বনাম প্রমাণ, সংখ্যা ও হরের মিল, প্রতিটি পর্যালোচনা পয়েন্ট বন্ধ), এবং **নির্ভুলতা, মান ও সঠিকতা**; তারপর রায়: **পাস**, **প্রকাশিত ছোট অবশিষ্টাংশসহ পাস**, বা **ফেল, নির্দিষ্ট কারণে ফেরত**।
 4. **তৃতীয়ের পাস ছাড়া সরবরাহ নয়।** মতভেদ যাচাইযোগ্য প্রমাণে মেটে, জ্যেষ্ঠতায় নয়; পরিধি ও সংস্করণ অনুমোদন শুধু ব্যবহারকারীর। স্বাধীনতা: সম্ভব হলে পৃথক এজেন্ট বা ধাপ; এক সহকারী তিন ভূমিকা করলে তা স্পষ্টভাবে জানাতে হবে।
 5. তিনটি প্রতিবেদনের টেমপ্লেট পূর্ণভাবে `HANDOVER-CHAIN.md`-এ; গ্রহণযোগ্যতা পরীক্ষা `ACCEPTANCE-TESTS.md`-এ। শুধু ব্যবহারকারীর অনুরোধে চ্যাটের ভিতরে ঐচ্ছিক পাঠ্য; কোনো কোড, ইনস্টল বা সহকারীর সেবা পদ্ধতিতে পরিবর্তন নয়। আযকার কেন্দ্র সাদাকায়ে জারিয়া; দেখুন ও শেয়ার করুন: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## খাতার অখণ্ডতা, পর্যালোচনা কোরাম ও নোঙর করা মতামত — KingDarkMN 🧛
+1. প্রতিটি নতুন এন্ট্রি ব্যক্তিগত খাতার শেষে যোগ হয়, আগের এন্ট্রির ফিঙ্গারপ্রিন্ট ও নিজের SHA-256 সহ; সংশোধন নতুন এন্ট্রি, মুছে ফেলা নিষিদ্ধ, শৃঙ্খল ভাঙলে সঙ্গে সঙ্গে জানানো হয়।
+2. পর্যালোচক কোরাম ও গ্রহণ-দ্বার আগেই ঘোষিত; গড় স্কোর হরসহ; কোরাম কম হলে «অসম্পূর্ণ», সংখ্যালঘু মত লিপিবদ্ধ থাকে।
+3. প্রতিটি মতামত সঠিক স্থান ও ধরনসহ এক ব্যাচে; প্রয়োগের আগে পুরো ব্যাচ যাচাই, দ্বন্দ্ব ব্যবহারকারীকে দেখানো হয়, শুধু অনুমোদিতই প্রয়োগ হয়।
+4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
