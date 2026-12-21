@@ -4,7 +4,7 @@
 
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
 Original: https://github.com/KingDarkMN0/king-error-compensation
-Version / الإصدار: 1.8.0
+Version / الإصدار: 1.9.1
 
 ## لماذا هذه السلسلة؟ / Why this chain?
 - لأن منجز العمل لا يرى كل أخطائه، ولأن تقريرًا بلا مراجعة مستقلة قد يدّعي ما لا دليل عليه، ولأن مراجعًا واحدًا قد يخطئ أو يفوّت تناقضًا بين العمل والتقرير.
