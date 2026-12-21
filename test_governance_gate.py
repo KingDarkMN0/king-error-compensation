@@ -406,12 +406,9 @@ JSON_CASES = [
      True, []),
     ("JSON non-text", 123, False, ["json:not-text"]),
     ("JSON deep nesting rejected not raised",
-     '{"a":' * 5000 + "1" + "}" * 5000, False, "TOO-DEEP"),
-    # Python 3.11+ C JSON parser handles deep nesting without RecursionError;
-    # skip json:too-deep check on those versions — entry:too-deep still applies.
+     '{"a":' * 5000 + "1" + "}" * 5000, False, ["entry:too-deep"]),
     ("JSON parser-deep nesting rejected not raised",
-     '{"a":' * 50000 + "1" + "}" * 50000, False,
-     "TOO-DEEP"),  # accept either entry:too-deep or json:too-deep
+     '{"a":' * 50000 + "1" + "}" * 50000, False, ["json:too-deep"]),
     ("JSON oversized rejected", " " * 1000001, False, ["json:too-large"]),
     ("JSON invalid bytes rejected not raised", b"\xff\xfe{", False,
      ["json:invalid:UnicodeDecodeError"]),
@@ -427,12 +424,7 @@ if __name__ == "__main__":
         print(f"{'PASS' if ok else 'FAIL'} {name}: {got}")
     for name, text, public, expected in JSON_CASES:
         got = validate_json(text, public=public)
-        # TOO-DEEP sentinel: accept either entry:too-deep or json:too-deep
-        # (behavior varies by Python version and C extension build)
-        if expected == "TOO-DEEP":
-            ok = bool(got) and all("too-deep" in e for e in got)
-        else:
-            ok = got == expected
+        ok = got == expected
         passed += ok
         print(f"{'PASS' if ok else 'FAIL'} {name}: {got}")
     print(f"{passed}/{total}")
