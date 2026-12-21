@@ -49,4 +49,4 @@ delivery gate, pre-delivery inspection, video QA, image QA, design QA, parallel 
 #DeliveryGate #VideoQA #ImageQA #DesignQA #ParallelAgents #AgentWatcher #DefensiveAudit #بوابة_التسليم #فحص_الجودة
 — KingDarkMN 🧛
 
-Version / الإصدار: 1.7.0 — KingDarkMN 🧛
+Version / الإصدار: 1.8.0 — KingDarkMN 🧛
