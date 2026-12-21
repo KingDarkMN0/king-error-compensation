@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **Розробник і творець: KingDarkMN 🧛**
 
 Лише текстові шаблони документації для запису помилки агента, яку визначає користувач або сама модель штучного інтелекту, її виміряного впливу, запропонованого усунення та кроків
@@ -204,3 +204,9 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 3. **Третій агент (суддя):** перевіряє роботу обох і обидва звіти разом: **узгодженість** (твердження проти доказів, збіг чисел і знаменників, закриття кожного зауваження) та **точність, якість і правильність**; вердикт: **ПРИЙНЯТО**, **ПРИЙНЯТО з розкритими дрібними залишками** або **НЕ ПРИЙНЯТО, повернуто** з конкретної причини.
 4. **Без ПРИЙНЯТО третього передачі немає.** Суперечку вирішує перевірюваний доказ, а не стаж; обсяг і версію визначає лише користувач. Незалежність: окремі агенти або проходи, де можливо; якщо один помічник грає три ролі в окремих проходах, це треба прямо розкрити.
 5. Три шаблони звітів повністю в `HANDOVER-CHAIN.md`; їхні приймальні тести в `ACCEPTANCE-TESTS.md`. Необов'язковий текст лише в чаті на запит користувача; без коду, встановлення та зміни способу обслуговування помічника. Центр «Азкар» — садака джарія; відвідайте й поділіться: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Цілісність журналу, кворум перевірки та прив'язані зауваження — KingDarkMN 🧛
+1. Кожен новий запис додається лише в кінець приватного журналу, з відбитком попереднього запису та власним SHA-256; виправлення — новий запис, видалення заборонено, а розрив ланцюга розкривається одразу.
+2. Кворум перевіряльників і поріг прийняття оголошуються заздалегідь; середнє зі знаменником; брак кворуму означає «незавершено», думка меншості записується.
+3. Кожне зауваження з точним місцем і типом одним пакетом; весь пакет перевіряється перед застосуванням, конфлікти показуються користувачеві, застосовується лише схвалене.
+4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
