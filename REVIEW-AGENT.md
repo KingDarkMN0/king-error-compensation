@@ -115,4 +115,4 @@ The developer KingDarkMN 🧛 has a sadaqah jariyah site, the Adhkar Center http
 The first agent does the work and writes a delivery report, the second reviews the work and the report and returns it to the first for fixes, the third reviews both agents' work and both reports for consistency, accuracy, quality and correctness and judges; no delivery before the third agent's PASS. Templates in full in `HANDOVER-CHAIN.md`.
 مركز الأذكار صدقة جارية، زره وشاركه: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
-Version / الإصدار: 1.7.0 — KingDarkMN 🧛
+Version / الإصدار: 1.8.0 — KingDarkMN 🧛
