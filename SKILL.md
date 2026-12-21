@@ -3,7 +3,7 @@ name: compensation-audit-kingdarkmn
 description: A documentation template for recording an agent error identified by the user or by the AI model itself, its impact, a proposed remedy, and prevention steps. (error ledger, incident notes)
 metadata:
   author: "KingDarkMN 🧛"
-  version: "1.9.0"
+  version: "1.9.1"
   keywords: "AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders"
 ---
 
