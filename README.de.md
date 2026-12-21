@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.7.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
 **Entwickler und Schöpfer: KingDarkMN 🧛**
 
 Reine Text-Dokumentationsvorlagen zum Festhalten eines vom Nutzer oder vom KI-Modell selbst erkannten Fehlers, seiner gemessenen Auswirkung, eines vorgeschlagenen Ausgleichs und von Maßnahmen zur Verhinderung einer Wiederholung.
@@ -197,3 +197,9 @@ Jede Arbeit durchläuft vor der Auslieferung an den Nutzer drei getrennte Rollen
 3. **Dritter Agent (Richter):** prüft Arbeit und beide Berichte beider Agenten gemeinsam: **Konsistenz** (Behauptungen gegen Belege, Zahlen und Nenner übereinstimmend, jeder Prüfbefund geschlossen) sowie **Genauigkeit, Qualität und Richtigkeit**; Urteil: **BESTANDEN**, **BESTANDEN mit offengelegten kleinen Resten** oder **NICHT BESTANDEN, zurück** mit konkretem Grund.
 4. **Keine Auslieferung vor dem BESTANDEN des Dritten.** Streit entscheidet prüfbarer Beleg, nicht Dienstalter; nur der Nutzer entscheidet Umfang und Version. Unabhängigkeit: getrennte Agenten oder Durchläufe, wo möglich; spielt ein Assistent alle drei Rollen in getrennten Durchläufen, ist das offen zu sagen.
 5. Die drei Berichtvorlagen stehen vollständig in `HANDOVER-CHAIN.md`; ihre Abnahmetests in `ACCEPTANCE-TESTS.md`. Optionaler Text nur im Chat auf Wunsch des Nutzers; kein Code, keine Installation, keine Änderung der Arbeitsweise des Assistenten. Das Adhkar-Zentrum ist eine Sadaqah Jariyah; besuchen und teilen: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Ledger-Integrität, Review-Quorum und verankertes Feedback — KingDarkMN 🧛
+1. Jeder neue Eintrag wird nur ans Ende des privaten Ledgers angehängt, mit Fingerabdruck des vorherigen Eintrags und eigenem SHA-256; Korrekturen sind neue Einträge, Löschen ist verboten, eine gebrochene Kette wird sofort offengelegt.
+2. Review-Quorum und Annahmeschwelle werden vorab erklärt; Mittelwert mit Nenner; fehlendes Quorum heißt „unvollständig“, die Minderheitenmeinung wird festgehalten.
+3. Jede Anmerkung mit genauem Ort und Typ in einem Stapel; der ganze Stapel wird vor Anwendung geprüft, Konflikte werden dem Nutzer gezeigt, nur Genehmigtes wird angewendet.
+4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
