@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is plain-text documentation and templates only. It contains no code, scripts, or executables, and there is nothing to install or run. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.8.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
 **Sviluppatore e creatore: KingDarkMN 🧛**
 
 Modelli di documentazione di solo testo per registrare un errore dell'agente identificato dall'utente o dal modello di IA stesso, il suo impatto misurato, un rimedio proposto e i passi di prevenzione.
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Miglioramento continuo (con la tua approvazione) — KingDarkMN 🧛
 1. **Scoperta quotidiana (solo se la chiedi o approvi un orario):** nuove abilità, comandi, strumenti, plugin, connettori, prompt, regole, funzioni e modelli gratuiti/aperti; registra link sorgente, licenza, data e rilevanza, e deduplica rispetto a registro, memoria e repository che definisci.
 2. **Valuta prima di adottare:** leggi la licenza completa, prova isolato con dati fittizi senza segreti, rete o pubblicazione salvo approvazione; senza licenza solo link, hash e alternativa pulita, mai copia.
-3. **Proposta misurata:** cosa migliora, prima/dopo con numeri e denominatori, rischi e rollback; revisione 11/11 e ripetizione dei test 60/66/36 prima dell'annuncio.
+3. **Proposta misurata:** cosa migliora, prima/dopo con numeri e denominatori, rischi e rollback; revisione 11/11 e ripetizione dei test 72/66/36 prima dell'annuncio.
 4. **Applica solo con approvazione della versione esatta:** aumento di versione, registro modifiche e note di rilascio, tutte le lingue aggiornate nella stessa versione.
 5. **Guardiano e punto di controllo:** ripresa senza ripetere il finito, rapporto fatto/trattenuto/bloccato e perché senza silenzio; stop a limiti di velocità o rifiuto di sicurezza, rispettato.
 6. **Limiti:** leggere non attiva nulla; nessun cambio di memoria, impostazioni o fatturazione, nessuna spesa o pagamento, nessun invio senza approvazione; i crediti li decide il fornitore. Dettaglio in `AUTO-UPGRADE.md`.
@@ -203,3 +203,11 @@ Ogni lavoro passa per tre ruoli separati prima della consegna all'utente, nell'a
 2. Quorum dei revisori e soglia di accettazione dichiarati in anticipo; media con il suo denominatore; quorum insufficiente significa «incompleto» e l'opinione di minoranza è registrata.
 3. Ogni nota con luogo esatto e tipo in un unico lotto; l'intero lotto è controllato prima dell'applicazione, i conflitti sono mostrati all'utente e si applica solo l'approvato.
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Memoria di apprendimento dagli errori e le sue porte — nessuna esclusione senza ispezione e approvazione dell'utente — KingDarkMN 🧛
+1. **Porta deny/warn del registro:** negare (deny) voci senza errore, rimedio o prevenzione della ricorrenza, o duplicate di un'impronta precedente; avvisare (warn) per rimedio vago, non dichiarato gratuito o numeri senza denominatore. Accettata solo se completa.
+2. **Guardia anti-blocco (hang guard):** ogni controllo o compito lungo ha scadenza e checkpoint dichiarati; scaduta senza progresso misurabile, fallisce in fretta e avvisa subito l'utente: cosa è bloccato, perché, prossimo passo; mai silenzio né ripartenza da zero.
+3. **Triage P1/P2/P3:** priorità per gravità, ricorrenza e attesa dell'utente: P1 grave, ripetuto o bloccante; P2 moderato; P3 minore. Una categoria ripetuta sale di priorità.
+4. **Memoria di apprendimento dagli errori:** indice privato sotto controllo dell'utente classifica ogni errore per categoria, ricorrenze, priorità, lezione e regola di prevenzione, recuperata prima di compiti simili. Nessun errore personale in testi pubblici; salvataggio duraturo solo su richiesta e approvazione dell'utente dove il prodotto lo supporta.
+5. **Nessuna esclusione senza ispezione accurata e approvazione dell'utente:** leggere il contenuto reale, non solo il nome; verificare fonte e licenza; provare in sicurezza il provabile. Il filtro per nome ordina soltanto; risultati «in attesa del parere dell'utente» con numeri, denominatori e categorie; il non esaminato è detto tale col denominatore; nulla è detto escluso o respinto prima della sua decisione.
+6. `ERROR-LEARNING.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
