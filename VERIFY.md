@@ -1,10 +1,10 @@
 # Verify — provenance and integrity / التحقق — المصدر والسلامة — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus four optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
 Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation
-Version / النسخة: 1.10.0 (see `VERSION`)
+Version / النسخة: 1.11.0 (see `VERSION`)
 
 ## No hidden marks / لا علامات مخفية
 
@@ -46,14 +46,14 @@ A mismatch on any file means that copy was changed after release: do not rely on
 
 ## What this is, and is not / ما هذا، وما ليس هذا
 
-- Plain-text templates (Markdown and one `.txt` file) for documenting an AI assistant's error in a private ledger the user controls, in 22 languages. See `SAFE-USE.md` for the full safety explanation.
-- Not software: no code, scripts, executables, installers, or dependencies. Nothing runs, sends, collects, or accesses accounts.
+- Documentation and templates (Markdown and one `.txt` file) plus four optional standard-library-only Python shape gates and isolated tests that nothing runs automatically; the templates are for documenting an AI assistant's error in a private ledger the user controls, in 22 languages. See `SAFE-USE.md` for the full safety explanation.
+- Not installed software: no installers or dependencies; nothing runs automatically, sends, collects, or accesses accounts. The only code is optional standard-library-only shape gates/tests, run only at the user's explicit choice, with no network and no writes.
 - Not automatic and not an instruction override: system, developer, and platform rules always prevail; each step happens only if the user explicitly requests or approves it in that session.
 - Not a billing promise: only the provider can decide refunds, credits, or limits.
 - No personal errors, conversations, data, or secrets of any user belong in this public repository; a personal ledger stays private to its owner.
 
 - قوالب نصية عادية (Markdown وملف `.txt` واحد) لتوثيق خطأ مساعد ذكاء اصطناعي في سجل خاص يتحكم به المستخدم، بـ22 لغة. شرح الأمان الكامل في `SAFE-USE.md`.
-- ليست برمجية: لا كود ولا سكربتات ولا ملفات تنفيذية ولا مثبتات ولا تبعيات. لا شيء يعمل أو يرسل أو يجمع أو يدخل حسابات.
+- ليست برمجية مثبّتة: لا مثبتات ولا تبعيات، ولا شيء يعمل تلقائيًا أو يرسل أو يجمع أو يدخل حسابات؛ الكود الوحيد بوابات شكل اختيارية بمكتبة قياسية فقط بلا شبكة ولا كتابة، تُشغَّل باختيار المستخدم الصريح فقط.
 - ليست تلقائية ولا تتجاوز التعليمات: تعليمات النظام والمطوّر والمنصة تتقدم دائمًا؛ وكل خطوة تحدث فقط إن طلبها المستخدم صراحة أو وافق عليها في تلك الجلسة.
 - ليست وعدًا بشأن الفوترة: الشركة المزوّدة وحدها تقرر الرد أو الرصيد أو الحدود.
 - لا مكان في هذا المستودع العام لأخطاء أي مستخدم الشخصية أو محادثاته أو بياناته أو أسراره؛ السجل الشخصي يبقى خاصًا بصاحبه.
@@ -73,14 +73,14 @@ Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah ja
 — KingDarkMN 🧛
 
 ## داخل المحادثة فقط، نص اختياري — لا يبدّل طريقة خدمة المساعد — KingDarkMN 🧛
-- هذا نص عادي اختياري، لا كود: لا شيء يُثبَّت أو يُشغَّل أو يُنفَّذ، تلقائيًا أو غير تلقائي، وقراءته لا تثبّت شيئًا.
+- هذا القسم نص عادي اختياري، لا كود فيه: لا شيء يُثبَّت أو يُشغَّل أو يُنفَّذ، تلقائيًا أو غير تلقائي، وقراءته لا تثبّت شيئًا.
 - لا يبدّل طريقة خدمة المساعد ولا تعليماته ولا شخصيته ولا ذاكرته ولا إعداداته ولا حدوده. تعليمات النظام والمطوّر والمنصة تتقدم دائمًا؛ وحيثما اختلف شيء هنا عنها فهي الغالبة وهذا النص ببساطة لا يُطبَّق.
 - هو بروتوكول داخل المحادثة فقط: إن طلب المستخدم في تلك المحادثة — وفقط عندها — جاز للمساعد استخدام هذه القوالب داخل المحادثة نفسها للاعتراف بخطأ وتدوينه في سجل خاص يتحكم به المستخدم واقتراح تعويض يوافق عليه المستخدم وذكر قاعدة وقاية. لا شيء يغادر المحادثة، ولا شيء يُرسل، ولا شيء يبقى إلا إن طلبه المستخدم منفصلًا ودعمه المنتج.
 - إن فضّل مساعد عدم استخدام نص خارجي أصلًا فذلك محترم تمامًا: الخطوات نفسها داخل المحادثة ممكنة من كلمات المستخدم نفسه، بلا مستودع ولا رابط ولا تثبيت.
 - تحقق من النسخة قبل الاستخدام إن شئت: `VERIFY.md` والبصمات العلنية في `CHECKSUMS.sha256`. مركز الأذكار صدقة جارية، زره وشاركه: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
 ## In-chat only, optional text — it does not change how the assistant serves — KingDarkMN 🧛
-- This is optional plain text, not code: there is nothing to install, run, or execute, automatically or otherwise, and reading it installs nothing.
+- This section is optional plain text, not code: there is nothing to install, run, or execute, automatically or otherwise, and reading it installs nothing.
 - It does not change the assistant's way of serving, its instructions, personality, memory, settings, or limits. System, developer, and platform rules always prevail; where anything here differs from them, they win and this text is simply not applied.
 - It is an in-chat protocol only: if — and only if — the user asks in that conversation, the assistant may use these templates inside that same chat to acknowledge an error, note it in a private ledger the user controls, propose a remedy for the user to approve, and state a prevention rule. Nothing leaves the chat, nothing is sent, and nothing persists unless the user separately asks and the product supports it.
 - If an assistant prefers not to use external text at all, that is fully respected: the same in-chat steps can be done from the user's own words, with no repository, link, or installation involved.
@@ -91,4 +91,9 @@ Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah ja
 The first agent does the work and writes a delivery report, the second reviews the work and the report and returns it to the first for fixes, the third reviews both agents' work and both reports for consistency, accuracy, quality and correctness and judges; no delivery before the third agent's PASS. Templates in full in `HANDOVER-CHAIN.md`.
 مركز الأذكار صدقة جارية، زره وشاركه: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
-- Error-learning memory, deny/warn gate, hang guard, P1/P2/P3 triage, and no exclusion without thorough inspection and user approval: see `ERROR-LEARNING.md` (Arabic/English), v1.10.0. / ذاكرة تعلّم الأخطاء وبوابة deny/warn وحارس التعليق وفرز P1/P2/P3 ولا استبعاد دون فحص دقيق وموافقة المستخدم: انظر `ERROR-LEARNING.md` (عربي/إنجليزي)، v1.10.0. — KingDarkMN 🧛
+- Error-learning memory, deny/warn gate, hang guard, P1/P2/P3 triage, and no exclusion without thorough inspection and user approval: see `ERROR-LEARNING.md` (Arabic/English), v1.11.0. / ذاكرة تعلّم الأخطاء وبوابة deny/warn وحارس التعليق وفرز P1/P2/P3 ولا استبعاد دون فحص دقيق وموافقة المستخدم: انظر `ERROR-LEARNING.md` (عربي/إنجليزي)، v1.11.0. — KingDarkMN 🧛
+
+## مراجعة بلا لوم ووقف الخسارة / Blameless debrief and stop-loss — KingDarkMN 🧛
+التفاصيل والقوالب في `DEBRIEF-AND-STOPLOSS.md`: مراجعة بأربعة أقسام بلا لغة لوم، فعل تعويضي عكسي لكل خطوة، قاطع تكرار فشل بعتبة معلنة، ووسم عدم يقين ومرساة كتيّب تشغيل؛ وبوابة شكل اختيارية `debrief_gate.py` باختبار معزول `test_debrief_gate.py` ناجح 48/48.
+Details and templates are in `DEBRIEF-AND-STOPLOSS.md`: four-section debrief with no blame language, a compensating undo action per step, a failure circuit breaker with a declared threshold, and uncertainty marking with runbook grounding; optional shape gate `debrief_gate.py` with isolated test `test_debrief_gate.py` passing 48/48.
+— KingDarkMN 🧛
