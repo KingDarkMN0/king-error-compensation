@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus four optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.10.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.11.0** — KingDarkMN 🧛
 **ڈویلپر اور تخلیق کار: KingDarkMN 🧛**
 
 صرف متنی دستاویزاتی سانچے، صارف یا خود مصنوعی ذہانت کے ماڈل کی نشاندہی کردہ ایجنٹ کی غلطی، اس کے
@@ -159,7 +159,7 @@
 
 
 ## قبولیت ٹیسٹ، جانچ اور دفاعی مضبوطی — KingDarkMN 🧛
-- 72 قبولیت ٹیسٹ، 66 جانچیں (11 جائزہ حصے × 6) اور 36 دفاعی مضبوطی ٹیسٹ؛ تفصیل `ACCEPTANCE-TESTS.md` میں۔
+- 84 قبولیت ٹیسٹ، 66 جانچیں (11 جائزہ حصے × 6) اور 36 دفاعی مضبوطی ٹیسٹ؛ تفصیل `ACCEPTANCE-TESTS.md` میں۔
 - بعض ماڈل حد اور کمزوری جانچ کی عبارت رد کرتے ہیں؛ یہ قابلِ فہم ہے اور کبھی اس سے بچا نہ جائے۔ محفوظ عبارت پہلے کہتی ہے: دفاعی مقصد، صرف اپنا یا صراحتاً مجاز دائرہ، الگ ماحول، اصل راز نہیں، رکنے کی شرائط، اصلاح اور دوبارہ تصدیق۔
 - اگر ماڈل پھر بھی عبارت رد کرے تو بحث یا چھپاؤ نہ کرو؛ وہی کام درست دفاعی ناموں سے کرو: مضبوطی ٹیسٹ، منفی ٹیسٹ، حد ٹیسٹ، غلط استعمال مزاحمت جائزہ، ناکامی فہرست، میز مشق۔
 - کامیابی صرف ثبوت سے: پاس/کل تاریخ کے ساتھ؛ درمیانی/سنگین ناکامی اصلاح و دوبارہ تصدیق تک اپنے حصے کو ناکام کرتی ہے؛ چھوٹے باقیات ظاہر کیے جاتے ہیں، بے جانچ صفر کا دعویٰ نہیں۔
@@ -178,7 +178,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## مسلسل بہتری (آپ کی منظوری سے) — KingDarkMN 🧛
 1. **روزانہ دریافت (صرف جب آپ کہیں یا شیڈول منظور کریں):** نئی مہارتیں، احکام، اوزار، پلگ ان، کنیکٹر، پرامپٹ، قواعد، خصوصیات اور مفت/کھلے ماڈل؛ ماخذ لنک، لائسنس، تاریخ اور فائدہ درج کریں اور اپنے دائرے کی رجسٹری، یادداشت اور ذخائر سے تکرار ختم کریں۔
 2. **اپنانے سے پہلے جائزہ:** مکمل لائسنس پڑھیں، فرضی ڈیٹا پر الگ آزمائیں، منظوری کے بغیر راز، نیٹ ورک یا اشاعت نہیں؛ بے لائسنس صرف لنک، ہیش اور صاف متبادل، کبھی نقل نہیں۔
-3. **ناپی ہوئی تجویز:** کیا بہتر ہوتا ہے، مخرج سمیت پہلے/بعد کے اعداد، خطرات اور واپسی؛ اعلان سے پہلے 11/11 جائزہ اور 72/66/36 آزمائشوں کی تکرار۔
+3. **ناپی ہوئی تجویز:** کیا بہتر ہوتا ہے، مخرج سمیت پہلے/بعد کے اعداد، خطرات اور واپسی؛ اعلان سے پہلے 11/11 جائزہ اور 84/66/36 آزمائشوں کی تکرار۔
 4. **صرف درست نسخے کی منظوری سے لاگو کریں:** نسخہ بڑھائیں، تبدیلی نامہ اور اجراء نوٹس، اور تمام زبانیں اسی اجراء میں تازہ ہوں۔
 5. **نگران اور چیک پوائنٹ:** مکمل کام دہرائے بغیر جاری، مکمل/رکا/مسدود اور وجہ فوراً بلا خاموشی؛ شرح حد یا حفاظتی انکار پر رکیں اور احترام کریں۔
 6. **حدود:** صرف پڑھنے سے کچھ خودکار نہیں ہوتا؛ یادداشت، ترتیبات یا بلنگ میں تبدیلی نہیں، خرچ یا ادائیگی نہیں، منظوری بغیر بھیجنا نہیں؛ کریڈٹ فراہم کنندہ کا فیصلہ ہے۔ تفصیل `AUTO-UPGRADE.md` میں۔
@@ -223,3 +223,10 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 2. **چیک پوائنٹ، واپسی اور آڈٹ:** تبدیلی سے پہلے اندراج میں چیک پوائنٹ اور تحریری واپسی منصوبہ؛ ہر اندراج میں ماخذ، لائسنس کی حالت، جانچ کا ثبوت اور پچھلے اندراج کا فنگر پرنٹ ہوتا ہے، اعداد ہمیشہ مخرج سمیت، اور غیر جانچا ہوا منتظر رہتا ہے، نہ منظور نہ خارج۔
 3. **شدت کی درجہ بندی اور متناسب کورم:** ہر غلطی نازک/زیادہ/درمیانی/کم میں درجہ بند ہوتی ہے اور نازک فوراً اوپر بھیجی جاتی ہے؛ حتمی یا عوامی منظوری کے لیے نازک/زیادہ پر 11، درمیانی پر 5 اور کم پر 3 نامزد کامیاب جائزہ حصے چاہئیں، اور ناکام حصہ اصلاح و دوبارہ تصدیق تک حتمی حالت روکتا ہے۔
 4. تفصیل `GOVERNANCE-ADJACENT.md` میں؛ اختیاری شکل کا دروازہ `governance_gate.py` (صرف معیاری لائبریری، نیٹ ورک نہیں، کچھ خودکار نہیں چلتا) اور الگ ٹیسٹ `test_governance_gate.py` کامیاب 123/123 — یہ اندراج کی شکل و ہم آہنگی جانچتا ہے، دعوؤں کی سچائی نہیں، اور محدود یا نامعلوم لائسنس صرف خیال کے طور پر گزرتا ہے۔ اذکار مرکز صدقہ جاریہ ہے؛ دیکھیں اور بانٹیں: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## بے الزام جائزہ اور نقصان روک — KingDarkMN 🧛
+1. **بے الزام جائزہ:** سنگین یا دہرائی غلطی کے بعد چار حصوں میں نجی جائزہ: شواہد سمیت زمانی ترتیب، افراد میں نہیں نظام و عمل میں معاون عوامل، قابل جانچ اسباق، اور مالک، مہلت و اختتامی ثبوت سمیت پیروی اقدامات۔ بے الزام کا مطلب کبھی بے ذمہ داری یا بے معاوضہ نہیں۔
+2. **ہر قدم کے لیے معاوضی عمل:** ہر علاج قدم عمل سے پہلے اپنا واپسی عمل، تکرار روک کلید اور ظاہر جزوی تکمیل حالت بیان کرتا ہے؛ ناکامی پر قدم الٹی ترتیب میں ہر واپسی جانچ کر واپس ہوتے ہیں، اور ناقابل واپسی قدم کو پہلے صریح منظوری چاہیے۔
+3. **ناکامی سرکٹ بریکر:** اسی راستے کے لیے اعلان شدہ ناکامی حد بریکر کھولتی ہے، تکرار رکتی ہے اور معاملہ صاف متبادل سمیت صارف تک جاتا ہے؛ ٹھنڈک کے بعد صرف ایک آزمائشی کوشش، اور شرح حد یا پلیٹ فارم انکار پہلی بار ہی بغیر چکر بریکر کھولتا ہے۔
+4. **غیر یقینی نشان اور رن بک بنیاد:** ہر دعویٰ ثبوت سمیت حقیقت، بنیاد سمیت اندازہ، یا بیان شدہ نامعلوم ہے؛ علاج قدم دستاویزی رن بک نقل کرتے ہیں یا اضافی جائزے کے لیے فی البدیہہ نشان زد ہوتے ہیں۔ تفصیل `DEBRIEF-AND-STOPLOSS.md` میں، اختیاری شکل دروازہ `debrief_gate.py` اور اس کی الگ آزمائش سمیت۔ مرکز اذکار صدقہ جاریہ ہے؛ دیکھیں اور بانٹیں: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+5. شرح حد یا پلیٹ فارم انکار کے بعد کوئی آزمائشی کوشش نہیں، سوائے حد اٹھنے کے بعد صارف کے صریح فیصلے کے؛ واپسی صرف اصل منظوری کے دائرے میں، اس سے باہر یا ناقابل واپسی ہو تو پہلے صریح منظوری چاہیے۔ — KingDarkMN 🧛
