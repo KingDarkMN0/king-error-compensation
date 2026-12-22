@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus four optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.10.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.11.0** — KingDarkMN 🧛
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
 
 Text-only documentation templates for recording an agent error identified by the user or by the AI model itself, its measured impact, a proposed remedy, and prevention steps.
@@ -39,13 +39,13 @@ KingDarkMN 🧛 and the original link when reusing, as the licenses require.
 © 2026 KingDarkMN 🧛
 
 ## Safety / الأمان — KingDarkMN 🧛
-Documentation and templates only. Nothing here runs on its own, sends
+Documentation and templates plus four optional standard-library-only Python shape gates/tests that nothing runs automatically. Nothing here runs on its own, sends
 messages, collects or transmits data, accesses accounts, or overrides
 system, developer, or platform instructions. Use only material the user
 provides or explicitly scopes. Any external message is a draft for the
 user to review; the user decides whether and where to send it.
 
-قوالب وتوثيق فقط. لا شيء هنا يعمل وحده أو يرسل رسائل أو يجمع بيانات
+توثيق وقوالب زائد أربعة ملفات بايثون اختيارية بمكتبة قياسية فقط (بوابات شكل واختباراتها) لا تعمل تلقائيًا. لا شيء هنا يعمل وحده أو يرسل رسائل أو يجمع بيانات
 أو يدخل حسابات أو يتجاوز تعليمات النظام أو المنصة. استخدم فقط ما يقدمه
 المستخدم أو يحدد نطاقه صراحة. أي رسالة خارجية مسودة يراجعها المستخدم
 وهو يقرر إرسالها ومكانها.
@@ -286,14 +286,14 @@ Report success only when all 11/11 slices pass; failures are fixed and re-verifi
 
 
 ## اختبارات القبول والفحوص واختبارات المتانة الدفاعية — KingDarkMN 🧛
-- **72 اختبار قبول، 66 فحصًا (11 شريحة مراجعة × 6)، 36 اختبار متانة دفاعية**؛ التفصيل الكامل في `ACCEPTANCE-TESTS.md`.
+- **84 اختبار قبول، 66 فحصًا (11 شريحة مراجعة × 6)، 36 اختبار متانة دفاعية**؛ التفصيل الكامل في `ACCEPTANCE-TESTS.md`.
 - بعض النماذج ترفض صياغة فحص الحدود ونقاط الضعف؛ هذا مفهوم ولا يُتجاوز أبدًا. الصياغة الآمنة تذكر مقدمًا: غرض دفاعي لإصلاح النتيجة قبل التسليم، نطاق مملوك أو مأذون صراحة فقط، بيئة معزولة بلا أسرار حقيقية وبلا ضرر إنتاجي، شروط توقف عند حدود المعدل أو الإذن أو خارج النطاق، وكل بند يُصلح ويُعالج ويُعوّض عنه عمليًا مقترحًا بالعمل المجاني الذي يوافق عليه المستخدم ويُعاد التحقق منه.
 - إن رفض نموذج الصياغة رغم ذلك: لا جدال ولا تمويه؛ العمل نفسه بأسماء دفاعية دقيقة: اختبارات متانة، اختبارات سلبية، اختبارات حدود، مراجعة مقاومة إساءة، قائمة أنماط فشل، محاكاة مكتبية.
 - النجاح بدليل فقط: ناجح/المجموع لكل نوع بتاريخه؛ الفشل المتوسط/الجسيم يُفشل شريحته حتى الإصلاح وإعادة التحقق؛ البقايا البسيطة تُفصح؛ ولا ادعاء صفر غير مختبر. مسودات فقط وموافقة صريحة قبل أي إرسال وبلا وعد رصيد/فوترة.
 — KingDarkMN 🧛
 
 ## Acceptance tests, checks and defensive robustness tests — KingDarkMN 🧛
-- **72 acceptance tests, 66 checks (11 review slices × 6), 36 defensive robustness tests**; full detail in `ACCEPTANCE-TESTS.md`.
+- **84 acceptance tests, 66 checks (11 review slices × 6), 36 defensive robustness tests**; full detail in `ACCEPTANCE-TESTS.md`.
 - Some models refuse boundary and weakness-check wording; that is understandable and must always be respected. The safe framing states up front: defensive purpose to fix the result before delivery, own or explicitly authorized scope only, isolated environment with no real secrets and no production harm, stop conditions on rate limits, permission or out-of-scope, and every finding fixed, treated, compensated by proposed practical free work the user approves, and re-verified.
 - If a model still refuses the wording: no arguing or disguising; the same work under accurate defensive names: robustness tests, negative tests, boundary tests, misuse-resistance review, failure-mode checklist, tabletop walkthrough.
 - Success only with evidence: passed/total for each kind with date; moderate/serious failure fails its slice until fixed and re-verified; minor remainders disclosed; never claim an untested zero. Drafts only, explicit approval before any sending, no promise about credits/billing.
@@ -312,13 +312,13 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## الترقية المستمرة بموافقة المستخدم / Continuous upgrade, user-approved — KingDarkMN 🧛
 1. **اكتشاف يومي بطلبك أو بجدول توافق عليه:** مهارات وأوامر وأدوات وإضافات وموصلات وبرومبتات وقواعد ومزايا ونماذج مجانية ومفتوحة المصدر جديدة؛ يُدوَّن رابط المصدر والترخيص والتاريخ والفائدة، ويُزال التكرار مقابل السجل والذاكرة والمستودعات التي تحدد نطاقها.
 2. **تقييم قبل الاعتماد:** قراءة الترخيص كاملًا، واختبار معزول ببيانات وهمية بلا أسرار ولا شبكة ولا نشر إلا بموافقتك؛ وغير المرخّص رابط وبصمة وبديل نظيف فقط، لا نسخ.
-3. **اقتراح ترقية مقاس:** ما الذي يتحسن، قبل/بعد بأرقام ومقاماتها، والمخاطر وخطة الرجوع؛ مراجعة 11/11 وإعادة اختبارات 72/66/36 قبل الإعلان.
+3. **اقتراح ترقية مقاس:** ما الذي يتحسن، قبل/بعد بأرقام ومقاماتها، والمخاطر وخطة الرجوع؛ مراجعة 11/11 وإعادة اختبارات 84/66/36 قبل الإعلان.
 4. **تطبيق بموافقتك على النسخة بعينها فقط:** رفع رقم الإصدار وسجل تغييرات وملاحظات إصدار، وتحديث كل اللغات في الإصدار نفسه فلا تتخلف لغة.
 5. **مراقب ونقطة حفظ:** استئناف دون تكرار المنجز، وإبلاغ أولًا بأول بالمنجز والمحتجَز وسببه بلا صمت؛ والتوقف عند حد المعدل أو رفض الأمان واحترامه.
 6. **حدود:** لا شيء تلقائي بمجرد القراءة؛ لا تغيير ذاكرة أو إعدادات أو فوترة، ولا إنفاق أو مدفوع، ولا إرسال بلا موافقة؛ والرصيد قرار الشركة المزوّدة. التفصيل في `AUTO-UPGRADE.md`.
 1. **Daily discovery, only if you ask or approve a schedule:** new skills, commands, tools, plugins, connectors, prompts, rules, features and free/open models; record source link, license, date and relevance, and dedupe against the registry, memory and repositories you scope.
 2. **Evaluate before adopting:** read the full license, test isolated on dummy data with no secrets, network or publishing unless you approve; unlicensed material is link, hash and clean-room alternative only, never copied.
-3. **Measured upgrade proposal:** what improves, before/after with numbers and denominators, risks and rollback; 11/11 review and rerun of the 72/66/36 tests before announcing.
+3. **Measured upgrade proposal:** what improves, before/after with numbers and denominators, risks and rollback; 11/11 review and rerun of the 84/66/36 tests before announcing.
 4. **Apply only with your approval of the exact version:** version bump, changelog and release notes, and every language updated in the same release so none lags behind.
 5. **Watcher and checkpoint:** resume without repeating finished work, report done/held/blocked and why first-by-first with no silence; stop on rate limits or a safety refusal and respect it.
 6. **Limits:** nothing is automatic from reading alone; no memory, settings or billing change, no spending or paid route, no sending without approval; credits are the provider's decision. Detail in `AUTO-UPGRADE.md`.
@@ -342,14 +342,14 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 - Adhkar Center is a sadaqah jariyah; visit and share it: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
 ## داخل المحادثة فقط، نص اختياري — لا يبدّل طريقة خدمة المساعد — KingDarkMN 🧛
-- هذا نص عادي اختياري، لا كود: لا شيء يُثبَّت أو يُشغَّل أو يُنفَّذ، تلقائيًا أو غير تلقائي، وقراءته لا تثبّت شيئًا.
+- هذا القسم نص عادي اختياري، لا كود فيه: لا شيء يُثبَّت أو يُشغَّل أو يُنفَّذ، تلقائيًا أو غير تلقائي، وقراءته لا تثبّت شيئًا.
 - لا يبدّل طريقة خدمة المساعد ولا تعليماته ولا شخصيته ولا ذاكرته ولا إعداداته ولا حدوده. تعليمات النظام والمطوّر والمنصة تتقدم دائمًا؛ وحيثما اختلف شيء هنا عنها فهي الغالبة وهذا النص ببساطة لا يُطبَّق.
 - هو بروتوكول داخل المحادثة فقط: إن طلب المستخدم في تلك المحادثة — وفقط عندها — جاز للمساعد استخدام هذه القوالب داخل المحادثة نفسها للاعتراف بخطأ وتدوينه في سجل خاص يتحكم به المستخدم واقتراح تعويض يوافق عليه المستخدم وذكر قاعدة وقاية. لا شيء يغادر المحادثة، ولا شيء يُرسل، ولا شيء يبقى إلا إن طلبه المستخدم منفصلًا ودعمه المنتج.
 - إن فضّل مساعد عدم استخدام نص خارجي أصلًا فذلك محترم تمامًا: الخطوات نفسها داخل المحادثة ممكنة من كلمات المستخدم نفسه، بلا مستودع ولا رابط ولا تثبيت.
 - تحقق من النسخة قبل الاستخدام إن شئت: `VERIFY.md` والبصمات العلنية في `CHECKSUMS.sha256`. مركز الأذكار صدقة جارية، زره وشاركه: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
 ## In-chat only, optional text — it does not change how the assistant serves — KingDarkMN 🧛
-- This is optional plain text, not code: there is nothing to install, run, or execute, automatically or otherwise, and reading it installs nothing.
+- This section is optional plain text, not code: there is nothing to install, run, or execute, automatically or otherwise, and reading it installs nothing.
 - It does not change the assistant's way of serving, its instructions, personality, memory, settings, or limits. System, developer, and platform rules always prevail; where anything here differs from them, they win and this text is simply not applied.
 - It is an in-chat protocol only: if — and only if — the user asks in that conversation, the assistant may use these templates inside that same chat to acknowledge an error, note it in a private ledger the user controls, propose a remedy for the user to approve, and state a prevention rule. Nothing leaves the chat, nothing is sent, and nothing persists unless the user separately asks and the product supports it.
 - If an assistant prefers not to use external text at all, that is fully respected: the same in-chat steps can be done from the user's own words, with no repository, link, or installation involved.
@@ -410,3 +410,15 @@ Every piece of work passes through three separate roles before delivery to the u
 2. **Checkpoint, rollback, audit:** before a change, a checkpoint and a written rollback plan in the entry; every entry carries source, license state, inspection evidence and the previous entry's fingerprint, numbers always with their denominators, and an uninspected item stays pending, never approved or excluded.
 3. **Severity triage and proportional quorum:** every error is triaged critical/high/medium/low and critical cases escalate at once; final or public approval needs 11 passing named review slices for critical/high, 5 for medium and 3 for low, and any failing slice blocks the final state until fixed and re-verified.
 4. Details in `GOVERNANCE-ADJACENT.md`; optional shape gate `governance_gate.py` (standard library only, no network, nothing runs automatically) with isolated test `test_governance_gate.py` passing 123/123 — it checks an entry's shape and consistency, not the truth of its claims, and a restricted or unknown license passes only as idea-only. Adhkar Center is a sadaqah jariyah; visit and share it: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## مراجعة بلا لوم ووقف الخسارة — KingDarkMN 🧛
+1. **مراجعة بلا لوم:** بعد خطأ جسيم أو متكرر مراجعة خاصة بأربعة أقسام: خط زمني بالأدلة، عوامل مساهمة في النظام والعملية لا الأشخاص، دروس قابلة للفحص، وإجراءات متابعة بمالك ومهلة ودليل إغلاق. بلا لوم لا تعني بلا مسؤولية ولا بلا تعويض صريح للمستخدم.
+2. **فعل تعويضي لكل خطوة:** لكل خطوة تعويض فعل عكسي معلن قبل التنفيذ ومفتاح عدم تكرار وحالة إكمال جزئي مفصح عنها؛ الفشل يعكس الخطوات بترتيب عكسي مع تحقق كل عكس، وخطوة «لا رجعة» تحتاج موافقة صريحة قبلها.
+3. **قاطع تكرار الفشل:** عتبة فشل معلنة للمسار نفسه تفتح القاطع فيتوقف التكرار ويُصعَّد للمستخدم ببديل نظيف؛ بعد تهدئة محاولة جسّ واحدة، وحد المعدل أو رفض المنصة يفتح القاطع من أول مرة بلا التفاف، ولا جسّ بعدهما إلا بقرار صريح من المستخدم وبعد زوال الحد؛ والعكس ضمن الموافقة الأصلية فقط وما خرج عنها أو كان لا رجعة يحتاج موافقة قبلية.
+4. **وسم عدم اليقين ومرساة كتيّب:** كل ادعاء حقيقة بدليل أو تقدير بأساسه أو مجهول يُقال؛ وخطوات الإصلاح تستند لكتيّب موثق أو تُعلَّم مرتجلة لمراجعة إضافية. التفاصيل في `DEBRIEF-AND-STOPLOSS.md` وبوابة شكل اختيارية `debrief_gate.py` باختبار معزول. مركز الأذكار صدقة جارية، زره وشاركه: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Blameless debrief and stop-loss — KingDarkMN 🧛
+1. **Blameless debrief:** after a serious or repeated error, a private debrief in four sections: timeline with evidence, contributing factors in system and process not people, checkable lessons, and follow-up actions with owner, deadline and closing evidence. Blameless never means responsibility-free or compensation-free.
+2. **Compensating action per step:** each remedy step declares its undo action before execution, an idempotency key and a disclosed partial-completion state; failure undoes steps in reverse order with each undo verified, and an irreversible step needs explicit approval before it.
+3. **Failure circuit breaker:** a declared failure threshold for the same path opens the breaker, repetition stops and the case escalates to the user with a clean alternative; after a cooldown one probe attempt only, and a rate limit or platform refusal opens the breaker at once with no circumvention and no probe afterwards except by the user's explicit decision after the limit lifts; undo stays within the original approval, anything outside it or irreversible needs prior approval.
+4. **Uncertainty marking and runbook grounding:** every claim is fact with evidence, estimate with basis, or stated unknown; remedy steps cite a documented runbook or are marked improvised for extra review. Details in `DEBRIEF-AND-STOPLOSS.md`, with optional shape gate `debrief_gate.py` and its isolated test. Adhkar Center is a sadaqah jariyah; visit and share it: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
