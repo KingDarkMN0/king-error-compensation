@@ -1,4 +1,4 @@
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus four optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus six optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 # بوابات مجاورة للحوكمة في دورة التعويض عن الأخطاء — KingDarkMN 🧛
 
@@ -6,7 +6,7 @@
 > الاستخدام: KingDarkMN 🧛.
 > **المطوّر والمنشئ / Developer and creator: KingDarkMN 🧛**
 > الأصل / Original: https://github.com/KingDarkMN0/king-error-compensation
-> الإصدار / Version: 1.11.0
+> الإصدار / Version: 1.12.0
 > أفكار فقط بصياغة أصلية، لا كود ولا نص منسوخ من أي أصل. اعتمدها صاحب
 > القرار للنشر بعد مراجعة متناسبة مع الخطورة (انظر G5). لا استبعاد أي بند
 > دون فحص محتوى ورأي صاحب القرار؛ ما لم يُفحص أو لم يُحسم يبقى «بانتظار
