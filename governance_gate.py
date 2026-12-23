@@ -1,4 +1,4 @@
-"""Governance-adjacent gate for error-compensation entries (v1.11.0).
+"""Governance-adjacent gate for error-compensation entries (v1.12.0).
 
 Original stdlib-only validator, no network, no writes. Ideas only, in
 original wording; no upstream code or text copied.
