@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Isolated test for debrief_gate.py — KingDarkMN 🧛
-Version: 1.11.0
+Version: 1.12.0
 Dummy data only, no network, no writes. Run: python3 test_debrief_gate.py
 License: Apache-2.0 (code). Attribution: KingDarkMN 🧛
 """
