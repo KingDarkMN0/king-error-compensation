@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Optional shape gate for a blameless-debrief entry — KingDarkMN 🧛
-Version: 1.11.0
+Version: 1.12.0
 
 Standard library only, no network, no writes; nothing runs this
 automatically. It checks the shape and consistency of a debrief entry
