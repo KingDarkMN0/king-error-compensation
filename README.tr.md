@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus four optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus six optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.11.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.12.0** — KingDarkMN 🧛
 **Geliştirici ve oluşturucu: KingDarkMN 🧛**
 
 Kullanıcının veya yapay zekâ modelinin kendisinin belirlediği bir aracı hatasını, ölçülen etkisini, önerilen
@@ -161,7 +161,7 @@ Başarıyı yalnızca 11/11 dilim geçerse bildir; başarısızlıklar düzeltil
 
 
 ## Kabul testleri, kontroller ve savunmacı dayanıklılık — KingDarkMN 🧛
-- 84 kabul testi, 66 kontrol (11 inceleme dilimi × 6) ve 36 savunmacı dayanıklılık testi; ayrıntı `ACCEPTANCE-TESTS.md` içinde.
+- 96 kabul testi, 66 kontrol (11 inceleme dilimi × 6) ve 36 savunmacı dayanıklılık testi; ayrıntı `ACCEPTANCE-TESTS.md` içinde.
 - Bazı modeller sınır ve zayıf nokta incelemesi ifadesini reddeder; bu anlaşılırdır ve asla aşılmamalıdır. Güvenli ifade önceden söyler: savunma amacı, yalnızca kendi veya açıkça izinli kapsam, yalıtılmış ortam, gerçek sır yok, durma koşulları, düzeltme ve yeniden doğrulama.
 - Model ifadeyi yine reddederse tartışma veya gizleme yapma; aynı işi doğru savunma adlarıyla yap: dayanıklılık testleri, negatif testler, sınır testleri, kötüye kullanım direnci incelemesi, arıza listesi, masaüstü tatbikat.
 - Başarı yalnızca kanıtla: geçen/toplam ve tarih; orta/ciddi başarısızlık, düzeltme ve yeniden doğrulamaya kadar dilimini düşürür; küçük artıklar açıklanır, test edilmemiş sıfır iddia edilmez.
@@ -180,7 +180,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Sürekli iyileştirme (onayınızla) — KingDarkMN 🧛
 1. **Günlük keşif (yalnızca isterseniz veya bir programı onaylarsanız):** yeni beceriler, komutlar, araçlar, eklentiler, bağlayıcılar, istemler, kurallar, özellikler ve ücretsiz/açık modeller; kaynak bağlantısı, lisans, tarih ve yararı kaydedin, belirlediğiniz kayıt, bellek ve depolarla yinelenenleri ayıklayın.
 2. **Benimsemeden önce değerlendirin:** lisansın tamamını okuyun, sahte veriyle yalıtılmış test edin, onayınız olmadan sır, ağ veya yayın yok; lisanssız olan yalnızca bağlantı, özet ve temiz alternatif, asla kopya değil.
-3. **Ölçülmüş öneri:** neyin iyileştiği, paydalarıyla önce/sonra sayıları, riskler ve geri dönüş; duyurudan önce 11/11 inceleme ve 84/66/36 testlerinin tekrarı.
+3. **Ölçülmüş öneri:** neyin iyileştiği, paydalarıyla önce/sonra sayıları, riskler ve geri dönüş; duyurudan önce 11/11 inceleme ve 96/66/36 testlerinin tekrarı.
 4. **Yalnızca tam sürümü onaylarsanız uygulayın:** sürüm yükseltme, değişiklik günlüğü ve sürüm notları, tüm diller aynı sürümde güncellenir.
 5. **Gözcü ve denetim noktası:** biteni tekrarlamadan sürdürme, yapıldı/bekletildi/engellendi ve nedeni sessiz kalmadan bildirme; hız sınırında veya güvenlik reddinde durma ve saygı.
 6. **Sınırlar:** okumak kendiliğinden bir şey başlatmaz; bellek, ayar veya faturalama değişikliği yok, harcama veya ücretli yol yok, onaysız gönderim yok; krediye sağlayıcı karar verir. Ayrıntı `AUTO-UPGRADE.md`.
@@ -232,3 +232,8 @@ Her iş, kullanıcının belirlediği kapsamda, kullanıcıya teslimden önce ü
 3. **Arıza devre kesicisi:** aynı yol için bildirilmiş arıza eşiği kesiciyi açar, yineleme durur ve durum temiz alternatifle kullanıcıya yükselir; soğuma sonrası yalnızca bir yoklama denemesi, hız sınırı veya platform reddi kesiciyi dolanmadan ilk seferde açar.
 4. **Belirsizlik işareti ve runbook dayanağı:** her iddia kanıtlı olgu, dayanaklı tahmin veya belirtilmiş bilinmeyendir; çare adımları belgeli runbook alıntılar ya da ek inceleme için doğaçlama işaretlenir. Ayrıntılar `DEBRIEF-AND-STOPLOSS.md` içinde, isteğe bağlı biçim kapısı `debrief_gate.py` ve yalıtılmış testiyle. Adhkar Merkezi bir sadaka-i cariyedir; ziyaret edin ve paylaşın: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 5. Hız sınırı veya platform reddi sonrası, sınır kalktıktan sonra kullanıcının açık kararı dışında yoklama denemesi yok; geri alma yalnızca özgün onay kapsamında, dışında veya geri alınamazsa önceden açık onay gerekir. — KingDarkMN 🧛
+
+## Kanıt ve denetim kapısı — KingDarkMN 🧛
+1. Göndermeden önce dış, yinelenen veya eksik alıcı işaretlenir ve açıklanır; bir hatayı kapatmak en az iki bağımsız kanıt katmanının uzlaşmasını ister, tek katman «henüz kanıtlanmadı» demektir, uzlaşmazlık açıklanır.
+2. Denetlenebilir kural kitabı modelden önce sınıflandırır, ilk eşleşme kural kimliğiyle karar verir ve «belirsiz» açıkça söylenir; kurulum sayısı asla güven kanıtı değildir, kimlik bilgisi hırsızlığı veya sızdırma dili taşıyan aday beceri silinmeden ve engellenmeden karar vericinin görüşünü bekleyerek işaretli kalır; gerçek gizli değer veya enjeksiyon dili taşıyan taslak insan incelemesine kadar benimsemeyi durdurur, alan adı anmak sızıntı değildir.
+3. Her inceleme dilimi açıklanan ilgi eşiğinde en az bağlamı alır, tutulan paydasıyla sayılır; Arapça arama kopyası özgünü asla değiştirmez. Ayrıntı `EVIDENCE-AND-AUDIT-GATE.md`, isteğe bağlı kapı `evidence_gate.py`, test 64/64. Adhkar Merkezi sadaka-i cariyedir; ziyaret edin ve paylaşın: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
