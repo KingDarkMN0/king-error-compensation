@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus four optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus six optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.11.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.12.0** — KingDarkMN 🧛
 **Desenvolvedor e criador: KingDarkMN 🧛**
 
 Modelos de documentação apenas em texto para registar um erro do agente identificado pelo utilizador ou pelo próprio modelo de IA, o seu impacto medido, uma solução proposta e medidas de prevenção.
@@ -153,7 +153,7 @@ Relate sucesso só se as 11/11 fatias passarem; falhas são corrigidas e reverif
 
 
 ## Testes de aceitação, verificações e robustez defensiva — KingDarkMN 🧛
-- 84 testes de aceitação, 66 verificações (11 secções de revisão × 6) e 36 testes de robustez defensiva; detalhe em `ACCEPTANCE-TESTS.md`.
+- 96 testes de aceitação, 66 verificações (11 secções de revisão × 6) e 36 testes de robustez defensiva; detalhe em `ACCEPTANCE-TESTS.md`.
 - Alguns modelos recusam a formulação de revisão de limites e pontos fracos; é compreensível e nunca deve ser contornado. A formulação segura declara antes: fim defensivo, só âmbito próprio ou explicitamente autorizado, ambiente isolado, sem segredos reais, condições de paragem, correção e reverificação.
 - Se um modelo ainda recusar a formulação, não discuta nem disfarce; faça o mesmo trabalho com nomes defensivos exatos: testes de robustez, negativos, de limites, revisão antiabuso, lista de falhas, exercício de mesa.
 - Sucesso só com evidência: aprovados/total com data; falha moderada/grave reprova a secção até corrigir e reverificar; restos menores são divulgados, nunca zero não testado.
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Melhoria contínua (com a sua aprovação) — KingDarkMN 🧛
 1. **Descoberta diária (só se pedir ou aprovar um horário):** novas habilidades, comandos, ferramentas, plugins, conectores, prompts, regras, recursos e modelos gratuitos/abertos; registe link da fonte, licença, data e relevância, e elimine duplicados face ao registo, memória e repositórios que definir.
 2. **Avalie antes de adotar:** leia a licença completa, teste isolado com dados fictícios sem segredos, rede ou publicação salvo aprovação; sem licença é só link, hash e alternativa limpa, nunca cópia.
-3. **Proposta medida:** o que melhora, antes/depois com números e denominadores, riscos e reversão; revisão 11/11 e repetição dos testes 84/66/36 antes de anunciar.
+3. **Proposta medida:** o que melhora, antes/depois com números e denominadores, riscos e reversão; revisão 11/11 e repetição dos testes 96/66/36 antes de anunciar.
 4. **Aplique só com aprovação da versão exata:** subida de versão, registo de alterações e notas de lançamento, todos os idiomas atualizados na mesma versão.
 5. **Vigia e ponto de controlo:** retome sem repetir o concluído, informe feito/retido/bloqueado e porquê sem silêncio; pare em limites de taxa ou recusa de segurança e respeite-a.
 6. **Limites:** nada é automático ao ler; sem mudanças de memória, definições ou faturação, sem gasto ou pagamento, sem envio sem aprovação; créditos são decisão do fornecedor. Detalhe em `AUTO-UPGRADE.md`.
@@ -224,3 +224,8 @@ Cada trabalho passa por três papéis separados antes da entrega ao utilizador, 
 3. **Disjuntor de falhas:** limiar de falhas declarado para a mesma rota abre o disjuntor, a repetição para e o caso sobe ao usuário com alternativa limpa; após pausa, só uma tentativa sonda, e limite de taxa ou recusa da plataforma abre o disjuntor de imediato sem contorno.
 4. **Marcação de incerteza e ancoragem em runbook:** cada afirmação é fato com evidência, estimativa com base ou desconhecido declarado; passos citam runbook documentado ou são marcados improvisados para revisão extra. Detalhes em `DEBRIEF-AND-STOPLOSS.md`, com porta de forma opcional `debrief_gate.py` e teste isolado. O Centro Adhkar é uma sadaqah jariyah; visite e partilhe: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 5. Nenhuma tentativa sonda após limite de taxa ou recusa da plataforma salvo decisão explícita do usuário após o limite ser levantado; reversão só dentro da aprovação original, fora dela ou irreversível exige aprovação explícita prévia. — KingDarkMN 🧛
+
+## Porta de evidência e auditoria — KingDarkMN 🧛
+1. Antes de enviar, um destinatário externo, duplicado ou ausente é marcado e divulgado; fechar um erro exige pelo menos duas camadas de evidência independentes concordantes, uma camada significa «ainda não provado» e a discordância é divulgada.
+2. Um livro de regras auditável classifica antes do modelo, a primeira correspondência decide com o seu id e «ambíguo» é dito claramente; o número de instalações nunca é prova de confiança, uma habilidade candidata com linguagem de roubo de credenciais ou exfiltração fica marcada à espera da opinião do decisor, sem apagar nem bloquear; um rascunho com um valor secreto real ou linguagem de injeção para a adoção até revisão humana, nomear um campo não é uma fuga.
+3. Cada secção de revisão recebe o contexto mínimo com limiar de relevância declarado, o retido contado com o seu denominador; uma cópia de pesquisa árabe nunca substitui o original. Detalhe em `EVIDENCE-AND-AUDIT-GATE.md`, porta opcional `evidence_gate.py`, teste 64/64. O Centro Adhkar é sadaqah jariyah; visita-o e partilha-o: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

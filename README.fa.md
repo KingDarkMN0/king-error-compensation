@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus four optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus six optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.11.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.12.0** — KingDarkMN 🧛
 **توسعه‌دهنده و سازنده: KingDarkMN 🧛**
 
 قالب‌های مستندسازی فقط متنی برای ثبت خطایی که کاربر یا خود مدل هوش مصنوعی مشخص می‌کند، اثر اندازه‌گیری‌شدهٔ آن، جبران پیشنهادی و گام‌های پیشگیری از تکرار.
@@ -153,7 +153,7 @@
 
 
 ## آزمون‌های پذیرش، بررسی‌ها و استحکام دفاعی — KingDarkMN 🧛
-- ۸۴ آزمون پذیرش، ۶۶ بررسی (۱۱ برش بازبینی × ۶) و ۳۶ آزمون استحکام دفاعی (84/66/36)؛ جزئیات در `ACCEPTANCE-TESTS.md`.
+- ۹۶ آزمون پذیرش، ۶۶ بررسی (۱۱ برش بازبینی × ۶) و ۳۶ آزمون استحکام دفاعی (96/66/36)؛ جزئیات در `ACCEPTANCE-TESTS.md`.
 - برخی مدل‌ها بیان بررسی مرزها و نقاط ضعف را رد می‌کنند؛ قابل درک است و هرگز نباید دور زده شود. بیان امن از پیش می‌گوید: هدف دفاعی، فقط دامنهٔ خود یا صراحتاً مجاز، محیط جدا، بدون راز واقعی، شرایط توقف، اصلاح و بازبینی دوباره.
 - اگر مدل باز هم بیان را رد کرد، بحث یا پنهان‌کاری نکن؛ همان کار را با نام‌های دفاعی دقیق انجام بده: آزمون استحکام، منفی، مرزی، بازبینی مقاومت در برابر سوءاستفاده، فهرست حالت‌های خرابی، تمرین روی میز.
 - موفقیت فقط با سند: قبول/کل با تاریخ؛ شکست متوسط/جدی برش خود را تا اصلاح و بازبینی دوباره رد می‌کند؛ مانده‌های کوچک افشا می‌شوند و صفرِ نیازموده ادعا نمی‌شود.
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## بهبود مستمر (با تأیید شما) — KingDarkMN 🧛
 1. **کشف روزانه (فقط اگر بخواهید یا برنامه‌ای را تأیید کنید):** مهارت‌ها، فرمان‌ها، ابزارها، افزونه‌ها، اتصال‌دهنده‌ها، پرامپت‌ها، قواعد، ویژگی‌ها و مدل‌های رایگان/باز جدید؛ پیوند منبع، مجوز، تاریخ و فایده را ثبت کنید و با ثبت، حافظه و مخزن‌هایی که تعیین می‌کنید تکراری‌ها را حذف کنید.
 2. **پیش از پذیرش ارزیابی کنید:** مجوز کامل را بخوانید، با داده ساختگی جدا بیازمایید، بدون راز، شبکه یا انتشار مگر با تأیید شما؛ بی‌مجوز فقط پیوند، هش و جایگزین پاک، هرگز کپی نه.
-3. **پیشنهاد سنجیده:** چه چیزی بهتر می‌شود، پیش/پس با عدد و مخرج، خطرها و بازگشت؛ بازبینی 11/11 و تکرار آزمون‌های 84/66/36 پیش از اعلام.
+3. **پیشنهاد سنجیده:** چه چیزی بهتر می‌شود، پیش/پس با عدد و مخرج، خطرها و بازگشت؛ بازبینی 11/11 و تکرار آزمون‌های 96/66/36 پیش از اعلام.
 4. **فقط با تأیید نسخه دقیق اعمال کنید:** افزایش نسخه، سجل تغییرات و یادداشت انتشار، و همه زبان‌ها در همان انتشار به‌روز شوند.
 5. **ناظر و نقطه ذخیره:** ادامه بدون تکرار انجام‌شده، گزارش انجام/نگه‌داشته/مسدود و دلیل بی‌درنگ و بی‌سکوت؛ توقف در حد نرخ یا رد ایمنی و احترام به آن.
 6. **حدود:** خواندن به‌تنهایی چیزی را خودکار نمی‌کند؛ بدون تغییر حافظه، تنظیمات یا صورتحساب، بدون هزینه یا پرداخت، بدون ارسال بی‌تأیید؛ اعتبار تصمیم ارائه‌دهنده است. جزئیات در `AUTO-UPGRADE.md`.
@@ -224,3 +224,8 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 3. **قطع‌کننده تکرار شکست:** آستانه شکست اعلام‌شده برای همان مسیر قطع‌کننده را باز می‌کند، تکرار متوقف و پرونده با جایگزین پاک به کاربر ارجاع می‌شود؛ پس از خنک‌شدن فقط یک تلاش آزمایشی، و محدودیت نرخ یا رد سکو از نخستین بار قطع‌کننده را بدون دور زدن باز می‌کند.
 4. **نشانه‌گذاری عدم قطعیت و تکیه بر کتابچه:** هر ادعا واقعیت با سند، برآورد با مبنا، یا ناشناخته اعلام‌شده است؛ گام‌های جبران کتابچه مستند را نقل می‌کنند یا برای بازبینی بیشتر بداهه نشانه می‌خورند. جزئیات در `DEBRIEF-AND-STOPLOSS.md` با دروازه شکل اختیاری `debrief_gate.py` و آزمون جداافتاده‌اش. مرکز اذکار صدقه جاریه است؛ ببینید و به اشتراک بگذارید: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 5. پس از محدودیت نرخ یا رد سکو هیچ تلاش آزمایشی نیست مگر با تصمیم صریح کاربر پس از برداشته‌شدن محدودیت؛ بازگشت فقط در محدوده تأیید اصلی، و بیرون از آن یا برگشت‌ناپذیر نیازمند تأیید صریح پیشین است. — KingDarkMN 🧛
+
+## دروازه شواهد و ممیزی — KingDarkMN 🧛
+1. پیش از ارسال، گیرنده بیرونی/تکراری/غایب علامت‌گذاری و افشا می‌شود؛ بستن خطا دست‌کم دو لایه شاهد مستقل هم‌نظر می‌خواهد، یک لایه یعنی «هنوز ثابت نشده» و اختلاف افشا می‌شود.
+2. کتاب قواعد قابل ممیزی پیش از مدل طبقه‌بندی می‌کند، نخستین تطابق با شناسه‌اش تصمیم می‌گیرد و «مبهم» صریح گفته می‌شود؛ شمار نصب هرگز دلیل اعتماد نیست، مهارت نامزد با عبارت سرقت اعتبار/نشت بدون حذف یا مسدودسازی در انتظار نظر تصمیم‌گیر علامت می‌خورد؛ پیش‌نویس دارای مقدار راز واقعی یا عبارت تزریق تا بازبینی انسانی پذیرش را متوقف می‌کند، نام‌بردن از یک فیلد نشت نیست.
+3. هر برش بازبینی کمترین زمینه لازم را با آستانه ارتباط اعلام‌شده می‌گیرد و نگه‌داشته‌شده با مخرج شمرده می‌شود؛ نسخه جست‌وجوی عربی هرگز جای اصل را نمی‌گیرد. جزئیات در `EVIDENCE-AND-AUDIT-GATE.md`، دروازه اختیاری `evidence_gate.py`، آزمون 64/64. مرکز اذکار صدقه جاریه است؛ ببینید و به اشتراک بگذارید: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

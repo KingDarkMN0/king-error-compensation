@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus four optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus six optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.11.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.12.0** — KingDarkMN 🧛
 **Разработчик и создатель: KingDarkMN 🧛**
 
 Шаблоны документации только в текстовом виде для записи ошибки агента, указанной пользователем или самой моделью искусственного интеллекта, её измеренного воздействия, предлагаемого исправления и шагов по предотвращению повторения.
@@ -153,7 +153,7 @@
 
 
 ## Приёмочные тесты, проверки и защитная устойчивость — KingDarkMN 🧛
-- 84 приёмочных тестов, 66 проверок (11 разделов ревью × 6) и 36 защитных тестов устойчивости; детали в `ACCEPTANCE-TESTS.md`.
+- 96 приёмочных тестов, 66 проверок (11 разделов ревью × 6) и 36 защитных тестов устойчивости; детали в `ACCEPTANCE-TESTS.md`.
 - Некоторые модели отклоняют формулировку проверки границ и слабых мест; это понятно и никогда не обходится. Безопасная формулировка заранее говорит: защитная цель, только своя или явно разрешённая область, изолированная среда, без настоящих секретов, условия остановки, исправление и повторная проверка.
 - Если модель всё же отказывает формулировке, не спорьте и не маскируйте; делайте ту же работу под точными защитными названиями: тесты устойчивости, негативные, граничные, обзор устойчивости к злоупотреблению, список отказов, настольное упражнение.
 - Успех только с доказательством: пройдено/всего с датой; умеренный/серьёзный провал проваливает раздел до исправления и повторной проверки; мелкие остатки раскрываются, ноль без теста не заявляется.
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Непрерывное улучшение (с вашего одобрения) — KingDarkMN 🧛
 1. **Ежедневный поиск (только по вашему запросу или одобренному расписанию):** новые навыки, команды, инструменты, плагины, коннекторы, промпты, правила, функции и бесплатные/открытые модели; записывайте ссылку на источник, лицензию, дату и пользу, убирайте дубли по реестру, памяти и репозиториям вашего объёма.
 2. **Оценка перед принятием:** прочитайте лицензию полностью, тестируйте изолированно на фиктивных данных без секретов, сети и публикации без вашего одобрения; нелицензионное — только ссылка, хеш и чистая альтернатива, никогда копия.
-3. **Измеренное предложение:** что улучшается, до/после цифрами со знаменателями, риски и откат; обзор 11/11 и повтор тестов 84/66/36 до объявления.
+3. **Измеренное предложение:** что улучшается, до/после цифрами со знаменателями, риски и откат; обзор 11/11 и повтор тестов 96/66/36 до объявления.
 4. **Применять только с вашего одобрения точной версии:** повышение версии, журнал изменений и заметки выпуска, все языки обновлены в одном выпуске.
 5. **Наблюдатель и контрольная точка:** продолжение без повтора готового, отчёт сделано/удержано/заблокировано и почему без молчания; стоп при лимите скорости или отказе безопасности, с уважением к нему.
 6. **Пределы:** чтение само ничего не запускает; без изменений памяти, настроек или биллинга, без трат и платных путей, без отправки без одобрения; кредиты решает провайдер. Детали в `AUTO-UPGRADE.md`.
@@ -224,3 +224,8 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 3. **Автомат отказов:** объявленный порог отказов для того же пути открывает автомат, повторение прекращается, и случай поднимается пользователю с чистой альтернативой; после остывания только одна пробная попытка, а лимит скорости или отказ платформы открывает автомат сразу без обхода.
 4. **Метка неопределённости и опора на ранбук:** каждое утверждение — факт с доказательством, оценка с основанием или названное неизвестное; шаги цитируют документированный ранбук или помечены импровизированными для дополнительной проверки. Детали в `DEBRIEF-AND-STOPLOSS.md`, с необязательными воротами формы `debrief_gate.py` и изолированным тестом. Центр Азкар — садака джария; посетите и поделитесь: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 5. Никакой пробной попытки после лимита скорости или отказа платформы, кроме явного решения пользователя после снятия лимита; отмена только в объёме исходного одобрения, вне его или необратимая требует явного одобрения заранее. — KingDarkMN 🧛
+
+## Ворота доказательств и аудита — KingDarkMN 🧛
+1. Перед отправкой внешний, повторный или отсутствующий получатель помечается и раскрывается; закрытие ошибки требует не менее двух согласных независимых слоёв доказательств, один слой значит «ещё не доказано», разногласие раскрывается.
+2. Проверяемая книга правил классифицирует до модели, первое совпадение решает со своим id, а «неоднозначно» говорится прямо; число установок никогда не доказательство доверия, кандидатный навык с языком кражи учётных данных или эксфильтрации остаётся помеченным в ожидании мнения решающего, без удаления и блокировки; черновик с настоящим секретным значением или языком внедрения останавливает принятие до человеческого обзора, называние поля не утечка.
+3. Каждый раздел обзора получает минимальный контекст при заявленном пороге релевантности, удержанное считается со знаменателем; арабская поисковая копия никогда не заменяет оригинал. Детали в `EVIDENCE-AND-AUDIT-GATE.md`, необязательные ворота `evidence_gate.py`, тест 64/64. Центр Азкар — садака джария; посетите и поделитесь: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
