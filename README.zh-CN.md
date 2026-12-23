@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus four optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus six optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.11.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.12.0** — KingDarkMN 🧛
 **开发者与创建者：KingDarkMN 🧛**
 
 仅文本的文档模板，用于记录用户或人工智能模型本身指出的智能体错误、其可测量的影响、
@@ -158,7 +158,7 @@ KingDarkMN 🧛 的署名和原始链接。
 
 
 ## 验收测试、检查与防御性稳健测试 — KingDarkMN 🧛
-- 84项验收测试、66项检查（11个审查切片×6）、36项防御性稳健测试，详见 `ACCEPTANCE-TESTS.md`。
+- 96项验收测试、66项检查（11个审查切片×6）、36项防御性稳健测试，详见 `ACCEPTANCE-TESTS.md`。
 - 有些模型会拒绝边界与弱点检查的措辞；这可以理解，绝不绕过。安全表述事先说明：防御目的、仅限自有或明确授权范围、隔离环境、无真实秘密、停止条件、修复并重新验证。
 - 若模型仍拒绝该措辞，不要争辩或伪装；改用准确的防御名称做同一工作：稳健测试、负面测试、边界测试、抗误用审查、故障模式清单、桌面推演。
 - 只有凭证据才报告成功：通过/总数并注明日期；中/严重失败使该切片失败直至修复复验；轻微余项公开披露，绝不声称未测的零。
@@ -177,7 +177,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## 持续升级（经用户批准） — KingDarkMN 🧛
 1. **每日发现（仅在您要求或批准计划时）：**新的技能、命令、工具、插件、连接器、提示词、规则、功能和免费/开源模型；记录来源链接、许可证、日期和相关性，并与您指定范围内的注册表、记忆和仓库去重。
 2. **采用前评估：**完整阅读许可证，用虚拟数据隔离测试，无秘密、无网络、无发布（除非您批准）；无许可证材料仅保留链接、哈希和干净室替代方案，绝不复制。
-3. **可测量的升级提案：**改进什么、前后对比数字及分母、风险和回滚；宣布前完成 11/11 审查并重跑 84/66/36 测试。
+3. **可测量的升级提案：**改进什么、前后对比数字及分母、风险和回滚；宣布前完成 11/11 审查并重跑 96/66/36 测试。
 4. **仅经您批准确切版本后应用：**提升版本号、更新日志和发布说明，所有语言在同一版本更新，无一落后。
 5. **观察者和检查点：**恢复时不重复已完成工作，第一时间报告完成/搁置/受阻及原因，不沉默；遇到速率限制或安全拒绝时停止并尊重它。
 6. **限制：**仅阅读不会自动发生任何事；不更改记忆、设置或计费，不支出、不付费，未经批准不发送；额度由提供商决定。详见 `AUTO-UPGRADE.md`。
@@ -229,3 +229,8 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 3. **失败断路器：**同一路径已声明的失败阈值打开断路器，重复停止，案件带干净替代方案升级给用户；冷却后仅一次探针尝试，速率限制或平台拒绝在第一次即打开断路器，不得绕过。
 4. **不确定性标记与运行手册依据：**每个主张是带证据的事实、带依据的估计，或明示的未知；补救步骤引用有记录的运行手册，或标记为即兴以便额外审查。详情见 `DEBRIEF-AND-STOPLOSS.md`，附可选形状门 `debrief_gate.py` 及其隔离测试。Adhkar 中心是持续施舍；请访问并分享：https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 5. 速率限制或平台拒绝后不得探针尝试，除非限制解除后用户明确决定；撤销仅在原批准范围内，超出范围或不可逆须事先明确批准。 — KingDarkMN 🧛
+
+## 证据与审计门 — KingDarkMN 🧛
+1. 发送前，外部、重复或缺失的收件人会被标记并披露；关闭一个错误需要至少两个独立证据层一致，一层意味着「尚未证明」，不一致会被披露。
+2. 可审计的规则手册在模型之前分类，第一个匹配以其规则编号决定，「含糊」会明确说出；安装量永远不是信任证据，带有凭据窃取或外泄措辞的候选技能会被标记为等待决策者意见，不删除不封锁；含有真实秘密值或注入措辞的草稿会暂停采用直至人工审查，仅提及字段名不是泄漏。
+3. 每个审查切片在声明的相关性阈值下获得最少上下文，被保留的会连同分母计数；阿拉伯语搜索副本永不替代原文。详情见 `EVIDENCE-AND-AUDIT-GATE.md`，可选门 `evidence_gate.py`，测试 64/64。Adhkar 中心是持续施舍；请访问并分享：https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
