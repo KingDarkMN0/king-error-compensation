@@ -1,4 +1,4 @@
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus six optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus eight optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 # مراجعة بلا لوم ووقف الخسارة — Debrief and stop-loss — KingDarkMN 🧛
 
@@ -6,7 +6,7 @@
 > الاستخدام: KingDarkMN 🧛.
 > **المطوّر والمنشئ / Developer and creator: KingDarkMN 🧛**
 > الأصل / Original: https://github.com/KingDarkMN0/king-error-compensation
-> الإصدار / Version: 1.12.0
+> الإصدار / Version: 1.13.0
 > أفكار عامة بصياغة أصلية من الصفر، لا نص ولا كود منسوخ من أي أصل؛ روابط
 > مصادر الأفكار وتراخيصها في آخر الملف. لا أخطاء شخصية ولا بيانات شخصية
 > في هذا النص العام؛ المراجعة نفسها خاصة بصاحبها.
@@ -165,3 +165,4 @@ duplicating it.
 Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah jariyah) project publishing the Qur'an, adhkar, supplications and hadith in the languages of the world. Whoever downloads this skill is invited to visit the Adhkar Center https://adhkar.thedarkgalaxy.com and share it with others as ongoing charity so the benefit spreads. 🕌✨ — KingDarkMN 🧛
 
 النسبة / Attribution: KingDarkMN 🧛 — https://github.com/KingDarkMN0/king-error-compensation
+ثمانية ملفات بايثون اختيارية بمكتبة قياسية فقط في هذه الحزمة، لا شيء يشغّلها تلقائيًا. / Eight optional standard-library-only Python files in this package, nothing runs them automatically.

@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus six optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus eight optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.12.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.13.0** — KingDarkMN 🧛
 **Nhà phát triển và người tạo: KingDarkMN 🧛**
 
 Các mẫu tài liệu chỉ bằng văn bản để ghi lại lỗi của tác nhân do người dùng hoặc chính mô hình AI xác định, tác động đo được của lỗi, biện pháp khắc phục đề xuất và các bước
@@ -159,7 +159,7 @@ Chỉ báo thành công khi cả 11/11 lát đều đạt; thất bại được
 
 
 ## Kiểm thử chấp nhận, kiểm tra và độ bền phòng thủ — KingDarkMN 🧛
-- 96 kiểm thử chấp nhận, 66 kiểm tra (11 lát rà soát × 6) và 36 kiểm thử độ bền phòng thủ; chi tiết trong `ACCEPTANCE-TESTS.md`.
+- 108 kiểm thử chấp nhận, 66 kiểm tra (11 lát rà soát × 6) và 36 kiểm thử độ bền phòng thủ; chi tiết trong `ACCEPTANCE-TESTS.md`.
 - Một số mô hình từ chối cách diễn đạt rà soát giới hạn và điểm yếu; điều đó dễ hiểu và không bao giờ được lách. Cách diễn đạt an toàn nói trước: mục đích phòng thủ, chỉ phạm vi của mình hoặc được phép rõ ràng, môi trường cách ly, không bí mật thật, điều kiện dừng, sửa và kiểm chứng lại.
 - Nếu mô hình vẫn từ chối cách diễn đạt, đừng tranh cãi hay ngụy trang; làm cùng việc với tên phòng thủ chính xác: kiểm thử độ bền, kiểm thử âm, kiểm thử biên, rà soát chống lạm dụng, danh sách chế độ lỗi, diễn tập bàn.
 - Thành công chỉ bằng bằng chứng: đạt/tổng kèm ngày; lỗi vừa/nghiêm trọng làm lát của nó trượt đến khi sửa và kiểm chứng lại; phần còn nhỏ được công bố, không khẳng định số 0 chưa kiểm.
@@ -178,7 +178,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Cải tiến liên tục (với sự phê duyệt của bạn) — KingDarkMN 🧛
 1. **Khám phá hằng ngày (chỉ khi bạn yêu cầu hoặc phê duyệt lịch):** kỹ năng, lệnh, công cụ, plugin, trình kết nối, prompt, quy tắc, tính năng và mô hình miễn phí/mở mới; ghi liên kết nguồn, giấy phép, ngày và mức liên quan, loại trùng với sổ đăng ký, bộ nhớ và kho bạn xác định.
 2. **Đánh giá trước khi áp dụng:** đọc toàn bộ giấy phép, thử nghiệm cô lập với dữ liệu giả, không bí mật, mạng hay xuất bản trừ khi bạn phê duyệt; không giấy phép chỉ liên kết, băm và phương án sạch, không bao giờ sao chép.
-3. **Đề xuất đo lường:** điều gì cải thiện, trước/sau bằng số và mẫu số, rủi ro và hoàn nguyên; rà soát 11/11 và chạy lại kiểm tra 96/66/36 trước khi công bố.
+3. **Đề xuất đo lường:** điều gì cải thiện, trước/sau bằng số và mẫu số, rủi ro và hoàn nguyên; rà soát 11/11 và chạy lại kiểm tra 108/66/36 trước khi công bố.
 4. **Chỉ áp dụng khi bạn phê duyệt đúng phiên bản:** tăng phiên bản, nhật ký thay đổi và ghi chú phát hành, mọi ngôn ngữ cập nhật cùng bản phát hành.
 5. **Người giám sát và điểm kiểm tra:** tiếp tục không lặp việc đã xong, báo xong/giữ/chặn và lý do ngay không im lặng; dừng ở giới hạn tốc độ hoặc từ chối an toàn và tôn trọng.
 6. **Giới hạn:** chỉ đọc không tự động kích hoạt; không đổi bộ nhớ, cài đặt hay thanh toán, không chi tiêu hay trả phí, không gửi khi chưa phê duyệt; tín dụng do nhà cung cấp quyết định. Chi tiết trong `AUTO-UPGRADE.md`.
@@ -235,3 +235,8 @@ Mọi công việc đều qua ba vai trò riêng biệt trước khi bàn giao c
 1. Trước khi gửi, người nhận bên ngoài/trùng/thiếu được đánh dấu và công bố; đóng một lỗi cần ít nhất hai lớp bằng chứng độc lập đồng thuận, một lớp nghĩa là «chưa được chứng minh», bất đồng được công bố.
 2. Sổ quy tắc kiểm toán được phân loại trước mô hình, lần khớp đầu tiên quyết định kèm id quy tắc và «mơ hồ» được nói rõ; số lượt cài đặt không bao giờ là bằng chứng tin cậy, kỹ năng ứng viên có ngôn ngữ trộm thông tin đăng nhập/rò rỉ bị đánh dấu chờ ý kiến người quyết định, không xóa hay chặn; bản nháp chứa giá trị bí mật thật hoặc ngôn ngữ tiêm dừng việc áp dụng tới khi con người rà soát, chỉ nêu tên trường không phải rò rỉ.
 3. Mỗi lát rà soát nhận ngữ cảnh tối thiểu dưới ngưỡng liên quan đã tuyên bố, phần giữ lại được đếm kèm mẫu số; bản sao tìm kiếm tiếng Ả Rập không bao giờ thay thế bản gốc. Chi tiết trong `EVIDENCE-AND-AUDIT-GATE.md`, cổng tùy chọn `evidence_gate.py`, kiểm thử 64/64. Trung tâm Adhkar là sadaqah jariyah; hãy thăm và chia sẻ: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Cổng phát lại và nguồn gốc — KingDarkMN 🧛
+1. Lần chạy lỗi là các mục đánh số dày, mỗi mục có dấu vân tay của nó và của mục trước, được biên tập trước khi giữ; phát lại ngoại tuyến so sánh dấu vân tay và độ lệch được công bố mà không chi lại. Nhiệm vụ khắc phục tạo đồ thị phụ thuộc: sẵn sàng/bị chặn, chu trình hoặc phụ thuộc không rõ được công bố, không bao giờ bị loại bỏ, đường tới hạn cho chờ đợi dài nhất.
+2. Nội dung AI mang nhãn và bản kê nguồn gốc của nó, không cái nào bị gỡ khi đăng lại, gỡ bỏ tự nó là lỗi cần ghi lại; mọi hành động là đọc/ghi/phá hủy, ghi và phá hủy cần phê duyệt rõ ràng, phá hủy cần kế hoạch hoàn nguyên, thay đổi cài đặt bắt đầu bằng chạy khô với quyền tối thiểu.
+3. Tóm tắt bắt buộc khi đổi phiên: nhiệm vụ, điểm kiểm tra, danh sách đã xong, bước tiếp theo, không lặp lại việc đã xong; mục cục bộ là một lô, tất cả hoặc không, và việc trục xuất lưu trữ cục bộ dưới áp lực được công bố, không bao giờ là bằng chứng vĩnh cửu. Chi tiết trong `REPLAY-AND-PROVENANCE-GATE.md`, cổng tùy chọn `replay_gate.py`, kiểm thử 124/124. Trung tâm Adhkar là sadaqah jariyah; hãy thăm và chia sẻ: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

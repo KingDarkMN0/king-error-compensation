@@ -1,11 +1,11 @@
 # Compatibility — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus six optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus eight optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 **Developer and creator: KingDarkMN 🧛**
 Original: https://github.com/KingDarkMN0/king-error-compensation
 
-The documentation files are plain Markdown text, alongside six optional standard-library-only Python shape gates and their isolated tests. It works as reading material with any AI
+The documentation files are plain Markdown text, alongside eight optional standard-library-only Python shape gates and their isolated tests. It works as reading material with any AI
 model or assistant the user chooses, including models from OpenAI,
 Anthropic, Google, Meta, Microsoft, xAI, Mistral, Alibaba, DeepSeek,
 and any other AI company or open model, because nothing here depends on
@@ -51,13 +51,13 @@ Sublime Text, and any other): the user may share the text block in
 
 Documentation files are plain Markdown with a clear heading order, descriptive link text, and no meaning carried by emoji or colour alone, so screen readers and text-only tools can read them. Tables keep a header row. If a product renders Markdown poorly, `PROMPT.txt` carries the same method in plain text.
 
-ملفات التوثيق Markdown عادي، إضافة إلى ستة ملفات بايثون اختيارية بمكتبة قياسية فقط (بوابات شكل واختباراتها) بترتيب عناوين واضح ونص روابط وصفي، ولا معنى تحمله الرموز التعبيرية أو الألوان وحدها، فتقرأها قارئات الشاشة وأدوات النص فقط. الجداول لها صف عناوين. وإن عرض منتج Markdown بصورة ضعيفة، فملف `PROMPT.txt` يحمل الطريقة نفسها نصًا عاديًا.
+ملفات التوثيق Markdown عادي، إضافة إلى ثمانية ملفات بايثون اختيارية بمكتبة قياسية فقط (بوابات شكل واختباراتها) بترتيب عناوين واضح ونص روابط وصفي، ولا معنى تحمله الرموز التعبيرية أو الألوان وحدها، فتقرأها قارئات الشاشة وأدوات النص فقط. الجداول لها صف عناوين. وإن عرض منتج Markdown بصورة ضعيفة، فملف `PROMPT.txt` يحمل الطريقة نفسها نصًا عاديًا.
 
 ## Safety / الأمان — KingDarkMN 🧛
 
-Documentation and templates plus six optional standard-library-only Python shape gates/tests that nothing runs automatically. Nothing here runs on its own, sends messages, collects or transmits data, accesses accounts, spends money, or overrides system, developer, or platform instructions. Use only material the user provides or explicitly scopes. Any external message is a draft for the user to review; the user decides whether and where to send it. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits.
+Documentation and templates plus eight optional standard-library-only Python shape gates/tests that nothing runs automatically. Nothing here runs on its own, sends messages, collects or transmits data, accesses accounts, spends money, or overrides system, developer, or platform instructions. Use only material the user provides or explicitly scopes. Any external message is a draft for the user to review; the user decides whether and where to send it. This template makes no promise about billing, credits, or tokens; only the provider can decide refunds or credits.
 
-توثيق وقوالب زائد ستة ملفات بايثون اختيارية بمكتبة قياسية فقط (بوابات شكل واختباراتها) لا تعمل تلقائيًا. لا شيء هنا يعمل وحده أو يرسل رسائل أو يجمع بيانات أو يدخل حسابات أو ينفق مالًا أو يتجاوز تعليمات النظام أو المنصة. استخدم فقط ما يقدمه المستخدم أو يحدد نطاقه صراحة. أي رسالة خارجية مسودة يراجعها المستخدم وهو يقرر إرسالها ومكانها. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد.
+توثيق وقوالب زائد ثمانية ملفات بايثون اختيارية بمكتبة قياسية فقط (بوابات شكل واختباراتها) لا تعمل تلقائيًا. لا شيء هنا يعمل وحده أو يرسل رسائل أو يجمع بيانات أو يدخل حسابات أو ينفق مالًا أو يتجاوز تعليمات النظام أو المنصة. استخدم فقط ما يقدمه المستخدم أو يحدد نطاقه صراحة. أي رسالة خارجية مسودة يراجعها المستخدم وهو يقرر إرسالها ومكانها. هذه القوالب لا تعد بشيء بشأن الفوترة أو الرصيد أو التوكن؛ الشركة المزوّدة وحدها تقرر الرد أو الرصيد.
 — KingDarkMN 🧛
 
 ## Attribution and privacy / النسبة والخصوصية — KingDarkMN 🧛
@@ -179,17 +179,17 @@ Report success only when all 11/11 slices pass; failures are fixed and re-verifi
 6. For every finding from inspection, watcher or audit: a fix removing the cause, treatment of the effect, a proposed practical compensation proportionate to severity and measured impact as free work the user approves, a checkable prevention guardrail, and re-verification. Drafts only, explicit approval before any sending, no promise about credits or billing; detail in `DELIVERY-GATE.md`.
 
 ## اختبارات القبول والفحوص واختبارات المتانة الدفاعية — KingDarkMN 🧛
-- **96 اختبار قبول، 66 فحصًا (11 شريحة مراجعة × 6)، 36 اختبار متانة دفاعية**؛ التفصيل الكامل في `ACCEPTANCE-TESTS.md`.
+- **108 اختبار قبول، 66 فحصًا (11 شريحة مراجعة × 6)، 36 اختبار متانة دفاعية**؛ التفصيل الكامل في `ACCEPTANCE-TESTS.md`.
 - بعض النماذج ترفض صياغة فحص الحدود ونقاط الضعف؛ هذا مفهوم ولا يُتجاوز أبدًا. الصياغة الآمنة تذكر مقدمًا: غرض دفاعي لإصلاح النتيجة قبل التسليم، نطاق مملوك أو مأذون صراحة فقط، بيئة معزولة بلا أسرار حقيقية وبلا ضرر إنتاجي، شروط توقف عند حدود المعدل أو الإذن أو خارج النطاق، وكل بند يُصلح ويُعالج ويُعوّض عنه عمليًا مقترحًا بالعمل المجاني الذي يوافق عليه المستخدم ويُعاد التحقق منه.
 - إن رفض نموذج الصياغة رغم ذلك: لا جدال ولا تمويه؛ العمل نفسه بأسماء دفاعية دقيقة: اختبارات متانة، اختبارات سلبية، اختبارات حدود، مراجعة مقاومة إساءة، قائمة أنماط فشل، محاكاة مكتبية.
 - النجاح بدليل فقط: ناجح/المجموع لكل نوع بتاريخه؛ الفشل المتوسط/الجسيم يُفشل شريحته حتى الإصلاح وإعادة التحقق؛ البقايا البسيطة تُفصح؛ ولا ادعاء صفر غير مختبر. مسودات فقط وموافقة صريحة قبل أي إرسال وبلا وعد رصيد/فوترة.
 — KingDarkMN 🧛
 
 ## Acceptance tests, checks and defensive robustness tests — KingDarkMN 🧛
-- **96 acceptance tests, 66 checks (11 review slices × 6), 36 defensive robustness tests**; full detail in `ACCEPTANCE-TESTS.md`.
+- **108 acceptance tests, 66 checks (11 review slices × 6), 36 defensive robustness tests**; full detail in `ACCEPTANCE-TESTS.md`.
 - Some models refuse boundary and weakness-check wording; that is understandable and must always be respected. The safe framing states up front: defensive purpose to fix the result before delivery, own or explicitly authorized scope only, isolated environment with no real secrets and no production harm, stop conditions on rate limits, permission or out-of-scope, and every finding fixed, treated, compensated by proposed practical free work the user approves, and re-verified.
 - If a model still refuses the wording: no arguing or disguising; the same work under accurate defensive names: robustness tests, negative tests, boundary tests, misuse-resistance review, failure-mode checklist, tabletop walkthrough.
 - Success only with evidence: passed/total for each kind with date; moderate/serious failure fails its slice until fixed and re-verified; minor remainders disclosed; never claim an untested zero. Drafts only, explicit approval before any sending, no promise about credits/billing.
 — KingDarkMN 🧛
 
-Version / الإصدار: 1.12.0 — KingDarkMN 🧛
+Version / الإصدار: 1.13.0 — KingDarkMN 🧛

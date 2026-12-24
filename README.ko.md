@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus six optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus eight optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.12.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.13.0** — KingDarkMN 🧛
 **개발자 및 제작자: KingDarkMN 🧛**
 
 사용자 또는 AI 모델 자체가 확인한 에이전트의 오류, 측정된 영향, 제안된 시정 조치, 재발 방지 단계를 기록하기 위한 텍스트 전용 문서 템플릿입니다.
@@ -153,7 +153,7 @@
 
 
 ## 수용 테스트, 검사 및 방어적 견고성 테스트 — KingDarkMN 🧛
-- 수용 테스트 96개, 검사 66개(검토 슬라이스 11×6), 방어적 견고성 테스트 36개; 자세한 내용은 `ACCEPTANCE-TESTS.md`.
+- 수용 테스트 108개, 검사 66개(검토 슬라이스 11×6), 방어적 견고성 테스트 36개; 자세한 내용은 `ACCEPTANCE-TESTS.md`.
 - 일부 모델은 경계와 약점 점검 표현을 거부합니다. 이해할 수 있으며 절대 우회해서는 안 됩니다. 안전한 표현은 미리 밝힙니다: 방어 목적, 본인 소유 또는 명시적 승인 범위만, 격리 환경, 실제 비밀 없음, 중단 조건, 수정과 재검증.
 - 모델이 그래도 표현을 거부하면 논쟁하거나 위장하지 말고 정확한 방어 명칭으로 같은 작업을 하세요: 견고성 테스트, 부정 테스트, 경계 테스트, 오용 저항 검토, 실패 모드 목록, 탁상 연습.
 - 성공은 증거가 있을 때만: 통과/전체와 날짜. 중간/심각 실패는 수정·재검증까지 해당 슬라이스를 실패로 하고, 사소한 잔여는 공개하며, 검증 안 된 0을 주장하지 않습니다.
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## 지속적 개선(사용자 승인 시) — KingDarkMN 🧛
 1. **일일 발견(요청하거나 일정을 승인한 경우에만):** 새로운 스킬, 명령, 도구, 플러그인, 커넥터, 프롬프트, 규칙, 기능, 무료/오픈 모델. 출처 링크, 라이선스, 날짜, 관련성을 기록하고 지정한 범위의 레지스트리, 메모리, 저장소와 중복을 제거합니다.
 2. **채택 전 평가:** 라이선스 전문을 읽고, 더미 데이터로 격리 테스트하며, 승인 없이는 비밀·네트워크·게시 없음. 무라이선스는 링크, 해시, 클린룸 대안만, 절대 복사하지 않음.
-3. **측정된 제안:** 무엇이 개선되는지, 전후 수치와 분모, 위험과 롤백. 발표 전 11/11 검토와 96/66/36 테스트 재실행.
+3. **측정된 제안:** 무엇이 개선되는지, 전후 수치와 분모, 위험과 롤백. 발표 전 11/11 검토와 108/66/36 테스트 재실행.
 4. **정확한 버전을 승인한 경우에만 적용:** 버전 인상, 변경 로그, 릴리스 노트, 모든 언어를 같은 릴리스에서 업데이트해 뒤처짐 없음.
 5. **감시자와 체크포인트:** 완료분을 반복하지 않고 재개, 완료/보류/차단과 이유를 침묵 없이 즉시 보고. 속도 제한이나 안전 거부 시 중단하고 존중.
 6. **한계:** 읽기만으로 자동 실행 없음. 메모리·설정·청구 변경 없음, 지출·유료 없음, 승인 없는 전송 없음. 크레딧은 제공자 결정. 자세한 내용은 `AUTO-UPGRADE.md`.
@@ -229,3 +229,8 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 1. 보내기 전에 외부/중복/누락 수신자를 표시하고 공개한다. 오류를 닫으려면 독립적인 증거 층 최소 두 개가 일치해야 하며, 한 층은 «아직 증명되지 않음», 불일치는 공개된다.
 2. 감사 가능한 규칙집이 모델보다 먼저 분류하고 첫 일치가 그 ID로 결정하며 «모호함»은 분명히 말한다. 설치 수는 결코 신뢰의 증거가 아니고, 자격 증명 도난/유출 표현이 있는 후보 스킬은 삭제나 차단 없이 결정권자 의견 대기로 표시된다. 실제 비밀 값이나 주입 표현이 있는 초안은 인간 검토까지 채택을 멈추며, 필드 이름 언급만은 유출이 아니다.
 3. 각 검토 슬라이스는 선언된 관련성 임계값으로 최소 맥락을 받고, 보류된 것은 분모와 함께 센다. 아랍어 검색 사본은 원본을 절대 대체하지 않는다. 자세한 내용은 `EVIDENCE-AND-AUDIT-GATE.md`, 선택 게이트 `evidence_gate.py`, 테스트 64/64. 아드카르 센터는 사다카 자리야입니다. 방문해 공유하세요: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## 리플레이 및 출처 게이트 — KingDarkMN 🧛
+1. 오류 실행은 조밀하게 번호 매긴 항목이며 각각 자신과 이전 항목의 지문을 갖고 보관 전에 가려진다. 오프라인 리플레이는 지문을 비교하고 편차는 다시 쓰지 않고 공개된다. 구제 작업은 의존 그래프를 이룬다: 준비됨/막힘, 순환이나 알 수 없는 의존은 공개되고 버려지지 않으며 가장 긴 대기의 임계 경로.
+2. AI 콘텐츠는 라벨과 출처 매니페스트를 지니고 재게시 때 어느 것도 제거되지 않으며 제거 자체가 기록할 오류다. 모든 동작은 읽기/쓰기/파괴적이며 쓰기와 파괴적은 명시적 승인, 파괴적은 롤백 계획, 설정 변경은 최소 권한 드라이런으로 시작한다.
+3. 세션 변경 시 필수 브리프: 작업, 체크포인트, 완료 목록, 다음 단계, 완료 작업 반복 없음. 로컬 항목은 배치로 전부 아니면 전무이며 압박 속 로컬 저장소 퇴출은 공개되고 영속의 증거가 결코 아니다. 자세한 내용은 `REPLAY-AND-PROVENANCE-GATE.md`, 선택 게이트 `replay_gate.py`, 테스트 124/124. 아드카르 센터는 사다카 자리야입니다. 방문해 공유하세요: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
