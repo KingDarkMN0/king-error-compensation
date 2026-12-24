@@ -2,12 +2,12 @@
 # Standard library only. No network, no writes, nothing runs it automatically.
 # It checks the shape and consistency of an evidence/audit record, never the
 # truth of its claims. Malformed input is reported as a problem, never raised.
-# Version: 1.12.0
+# Version: 1.13.0
 # Original: https://github.com/KingDarkMN0/king-error-compensation
 import re
 import unicodedata
 
-VERSION = "1.12.0"
+VERSION = "1.13.0"
 _MAX_TEXT = 20000
 _MAX_PATTERN = 200
 
