@@ -1,16 +1,16 @@
 # Acceptance tests, checks and defensive robustness tests — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus six optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus eight optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 # اختبارات القبول والفحوص واختبارات المتانة الدفاعية — KingDarkMN 🧛
 
 **Developer / المطوّر: KingDarkMN 🧛** — Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation
-Version / الإصدار: 1.12.0
+Version / الإصدار: 1.13.0
 
 ## Counts / الأعداد
-- **96 acceptance tests** — does the delivered result satisfy the user-king's stated scope and quality bar?
+- **108 acceptance tests** — does the delivered result satisfy the user-king's stated scope and quality bar?
 - **66 checks** — 11 review slices × 6 checks each, before any result is reported.
 - **36 defensive robustness tests** — negative, boundary and misuse-resistance tests of your **own or explicitly authorized** result only.
-- **96 اختبار قبول** — هل النتيجة المسلمة تستوفي نطاق الملك/المستخدم وحد الجودة؟
+- **108 اختبار قبول** — هل النتيجة المسلمة تستوفي نطاق الملك/المستخدم وحد الجودة؟
 - **66 فحصًا** — 11 شريحة مراجعة × 6 فحوص لكل شريحة، قبل إعلان أي نتيجة.
 - **36 اختبار متانة دفاعية** — اختبارات سلبية وحدود ومقاومة إساءة لنتيجتك **المملوكة أو المأذونة صراحة** فقط.
 
@@ -34,7 +34,7 @@ Some models refuse boundary and weakness-check wording even for legitimate quali
 Report success only with evidence: acceptance passed/total, checks passed/total, robustness passed/total, each with date; any moderate/serious failure fails its slice until fixed and re-verified; minor remainders are disclosed, never hidden. Never claim an untested zero.
 لا تُعلن نجاحًا إلا بدليل: قبول ناجح/المجموع، فحوص ناجحة/المجموع، متانة ناجحة/المجموع، كل بتاريخه؛ وأي فشل متوسط/جسيم يُفشل شريحته حتى يُصلح ويُعاد التحقق؛ والبقايا البسيطة تُفصح ولا تُخفى. ولا ادعاء صفر غير مختبر.
 
-## 96 acceptance tests / 96 اختبار قبول
+## 108 acceptance tests / 108 اختبار قبول
 1. Result matches the user's stated scope exactly / النتيجة تطابق نطاق المستخدم بعينه
 2. Every claim has inspectable evidence / كل ادعاء له دليل قابل للفحص
 3. Numbers carry denominators and dates / الأرقام بمقاماتها وتواريخها
@@ -135,6 +135,19 @@ Report success only with evidence: acceptance passed/total, checks passed/total,
 94. [Context] Reviewer slice gets least context; withheld counted with denominator / [سياق] شريحة المراجعة تأخذ أقل سياق؛ المحجوب يُعدّ بمقامه
 95. [Arabic key] Search copy normalized, original displayed unchanged / [مفتاح عربي] نسخة البحث مطبّعة والأصل ظاهر بلا تغيير
 96. [Gate] evidence_gate shape-only, stdlib, no network/write, test 64/64 / [بوابة] evidence_gate شكلية فقط مكتبة قياسية بلا شبكة أو كتابة اختبار 64/64
+
+97. [Replay] Dense seq, chained fingerprints, redacted entries / [إعادة] ترقيم كثيف وبصمات متسلسلة وقيود منقّحة
+98. [Replay] Drift disclosed by fingerprint comparison, no paid rerun / [إعادة] الانحراف يُفصح عنه بمقارنة البصمات بلا إعادة مدفوعة
+99. [Graph] Ready/blocked from declared dependencies / [رسم] جاهز/محجوب من تبعيات معلنة
+100. [Graph] Cycle or unknown dependency disclosed, never dropped / [رسم] دورة أو تبعية مجهولة تُفصح ولا تُسقط
+101. [Provenance] AI label and manifest never stripped / [مصدر] وسم الذكاء الاصطناعي وبيانه لا يُنزعان
+102. [Provenance] Missing manifest disclosed explicitly / [مصدر] غياب البيان يُفصح عنه صراحة
+103. [Action] Write/destructive need approval, destructive a rollback plan / [إجراء] الكتابة والمدمر بموافقة والمدمر بخطة رجوع
+104. [Settings] Dry run and least privilege before applying / [إعدادات] تجربة جافة وأقل صلاحية قبل التطبيق
+105. [Handover] Brief with task/checkpoint/done/next, no repeat / [تسليم] موجز بمهمة ونقطة حفظ ومنجز وتالٍ بلا تكرار
+106. [Batch] Atomic all-or-nothing, invalid row rolls back all / [دفعة] ذرّية كلها أو لا شيء وصف فاسد يرجع بالكل
+107. [Storage] Local eviction risk disclosed, not proof of permanence / [تخزين] خطر الإخلاء المحلي يُفصح عنه وليس دليل دوام
+108. [Gate] replay_gate shape-only, stdlib, no network/write, test 124/124 / [بوابة] replay_gate شكلية فقط مكتبة قياسية بلا شبكة أو كتابة اختبار 124/124
 
 ## 66 checks (11 slices × 6) / 66 فحصًا (11 شريحة × 6)
 
