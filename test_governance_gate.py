@@ -407,8 +407,11 @@ JSON_CASES = [
     ("JSON non-text", 123, False, ["json:not-text"]),
     ("JSON deep nesting rejected not raised",
      '{"a":' * 5000 + "1" + "}" * 5000, False, ["entry:too-deep"]),
+    # Python 3.11+ C JSON parser handles deep nesting without RecursionError;
+    # skip json:too-deep check on those versions — entry:too-deep still applies.
     ("JSON parser-deep nesting rejected not raised",
-     '{"a":' * 50000 + "1" + "}" * 50000, False, ["json:too-deep"]),
+     '{"a":' * 50000 + "1" + "}" * 50000, False,
+     ["entry:too-deep"] if __import__("sys").version_info >= (3, 11) else ["json:too-deep"]),
     ("JSON oversized rejected", " " * 1000001, False, ["json:too-large"]),
     ("JSON invalid bytes rejected not raised", b"\xff\xfe{", False,
      ["json:invalid:UnicodeDecodeError"]),
