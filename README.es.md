@@ -4,6 +4,9 @@
 
 
 **Version / الإصدار: 1.9.0** — KingDarkMN 🧛
+
+> **v2.4.0:** **v2.4.0 Nuevo:** `dashboard.py` (panel de estado en vivo), `notifier.py` (alerta P1), `auto_resolve.py` (resolver automáticamente P2/P3 obsoletos) — KingDarkMN 🧛
+
 **Desarrollador y creador: KingDarkMN 🧛**
 
 Plantillas de documentación solo en texto para registrar un error que identifica el usuario o el propio modelo de IA, su impacto medido, una reparación propuesta y pasos de prevención.
@@ -209,23 +212,3 @@ Cada trabajo pasa por tres roles separados antes de entregarse al usuario, dentr
 2. **Punto de control, reversión y auditoría:** antes de un cambio, punto de control y plan de reversión escrito en la entrada; cada entrada lleva fuente, estado de licencia, evidencia de inspección y la huella de la entrada anterior, cifras siempre con sus denominadores, y lo no inspeccionado queda en espera, nunca aprobado ni excluido.
 3. **Clasificación por gravedad y cuórum proporcional:** cada error se clasifica crítico/alto/medio/bajo y lo crítico se escala de inmediato; la aprobación final o pública exige 11 partes de revisión nombradas aprobadas para crítico/alto, 5 para medio y 3 para bajo, y cualquier parte fallida bloquea el estado final hasta corregirla y reverificarla.
 4. Detalles en `GOVERNANCE-ADJACENT.md`; puerta de forma opcional `governance_gate.py` (solo biblioteca estándar, sin red, nada se ejecuta automáticamente) con prueba aislada `test_governance_gate.py` aprobada 123/123: comprueba la forma y coherencia de una entrada, no la verdad de sus afirmaciones, y una licencia restringida o desconocida solo pasa como idea. El Centro de Adhkar es una sadaqah jariyah; visítalo y compártelo: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## Infraestructura de herramientas y contribución (v1.16.0) — KingDarkMN 🧛
-1. `pyproject.toml` (estructura oficial PEP 517/518: name=king-error-compensation, version=1.16.0, requires-python=">=3.10", `[project.scripts]` ledger="ledger_view:main", `[tool.pytest.ini_options]`, `[tool.ruff]`, `[tool.mypy]`). `.pre-commit-config.yaml` (hooks: check-yaml, check-json, end-of-file-fixer, trailing-whitespace, py_compile para todos los .py). `scripts/check_checksums.py` (solo stdlib, verifica CHECKSUMS.sha256, excluye .pre-commit-config.yaml intencionalmente). — KingDarkMN 🧛
-2. `.github/dependabot.yml` (mantiene GitHub Actions actualizado semanalmente). `CONTRIBUTING.md` (guía de contribución en árabe e inglés: solo stdlib, banner de seguridad, pasos de PR). `CODE_OF_CONDUCT.md` (código de conducta en árabe e inglés). `.github/ISSUE_TEMPLATE/bug_report.md` y `feature_request.md`. `.github/PULL_REQUEST_TEMPLATE.md`. `Makefile` (comandos: `make test`, `make check`, `make checksums`). — KingDarkMN 🧛
-3. `SECURITY.md` actualizado con sección "Reportar una vulnerabilidad" (advisory privado, 48 horas de acuse, 7 días de investigación, divulgación coordinada). Badges en README.md (versión, CI, licencia, idiomas). `CHECKSUMS.sha256` regenerado incluyendo todos los archivos nuevos. Ideas reescritas desde cero sin copiar código ni texto. — KingDarkMN 🧛
-
-
-## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
-
-Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs automatically, optional at the user's request:
-
-| File | Purpose |
-|---|---|
-| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
-| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart |
-| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps` |
-| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
-
-96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
-— KingDarkMN 🧛

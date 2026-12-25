@@ -4,6 +4,9 @@
 
 
 **Version / الإصدار: 1.9.0** — KingDarkMN 🧛
+
+> **v2.4.0:** **v2.4.0 नया:** `dashboard.py` (लाइव टर्मिनल डैशबोर्ड), `notifier.py` (P1 अलर्ट), `auto_resolve.py` (पुराने P2/P3 ऑटो-रिज़ॉल्व) — KingDarkMN 🧛
+
 **डेवलपर और निर्माता: KingDarkMN 🧛**
 
 केवल-पाठ दस्तावेज़ीकरण टेम्पलेट, जिनसे उपयोगकर्ता या स्वयं AI मॉडल द्वारा पहचानी गई एजेंट की त्रुटि, उसका मापा गया प्रभाव, प्रस्तावित उपचार और पुनरावृत्ति रोकने के कदम दर्ज किए जाते हैं।
@@ -209,23 +212,3 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 2. **चेकपॉइंट, वापसी और लेखापरीक्षा:** बदलाव से पहले प्रविष्टि में चेकपॉइंट और लिखित वापसी योजना; हर प्रविष्टि में स्रोत, लाइसेंस स्थिति, निरीक्षण प्रमाण और पिछली प्रविष्टि का फ़िंगरप्रिंट होता है, संख्याएँ हमेशा हर सहित, और अनिरीक्षित प्रतीक्षारत रहता है, न स्वीकृत न बाहर।
 3. **गंभीरता छँटाई और आनुपातिक कोरम:** हर त्रुटि गंभीर/उच्च/मध्यम/निम्न में छाँटी जाती है और गंभीर तुरंत ऊपर भेजी जाती है; अंतिम या सार्वजनिक स्वीकृति के लिए गंभीर/उच्च हेतु 11, मध्यम हेतु 5 और निम्न हेतु 3 नामित सफल समीक्षा-खंड चाहिए, और असफल खंड सुधार व पुनः सत्यापन तक अंतिम स्थिति रोकता है।
 4. विवरण `GOVERNANCE-ADJACENT.md` में; वैकल्पिक आकार-द्वार `governance_gate.py` (केवल मानक पुस्तकालय, कोई नेटवर्क नहीं, कुछ भी स्वतः नहीं चलता) और पृथक परीक्षण `test_governance_gate.py` 123/123 सफल — यह प्रविष्टि का आकार और संगति जाँचता है, दावों की सत्यता नहीं, और प्रतिबंधित या अज्ञात लाइसेंस केवल विचार के रूप में पास होता है। अज़कार केंद्र सदक़ा जारिया है; देखें और साझा करें: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## टूलिंग और योगदान अवसंरचना (v1.16.0) — KingDarkMN 🧛
-1. `pyproject.toml` (आधिकारिक PEP 517/518 संरचना: name=king-error-compensation, version=1.16.0, requires-python=">=3.10", `[project.scripts]` ledger="ledger_view:main", `[tool.pytest.ini_options]`, `[tool.ruff]`, `[tool.mypy]`). `.pre-commit-config.yaml` (hooks: check-yaml, check-json, end-of-file-fixer, trailing-whitespace, py_compile सभी .py फ़ाइलों के लिए). `scripts/check_checksums.py` (केवल stdlib, CHECKSUMS.sha256 सत्यापित करता है). — KingDarkMN 🧛
-2. `.github/dependabot.yml` (GitHub Actions को साप्ताहिक अपडेट रखता है). `CONTRIBUTING.md` (अरबी और अंग्रेज़ी में योगदान गाइड). `CODE_OF_CONDUCT.md` (आचार संहिता). `.github/ISSUE_TEMPLATE/bug_report.md` और `feature_request.md`. `.github/PULL_REQUEST_TEMPLATE.md`. `Makefile` (कमांड: `make test`, `make check`, `make checksums`). — KingDarkMN 🧛
-3. `SECURITY.md` में "भेद्यता रिपोर्टिंग" अनुभाग जोड़ा गया (निजी advisory, 48 घंटे में स्वीकृति, 7 दिन जांच, समन्वित प्रकटीकरण). README.md में badges (संस्करण, CI, लाइसेंस, भाषाएँ). `CHECKSUMS.sha256` पुनर्जनित। — KingDarkMN 🧛
-
-
-## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
-
-Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs automatically, optional at the user's request:
-
-| File | Purpose |
-|---|---|
-| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
-| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart |
-| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps` |
-| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
-
-96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
-— KingDarkMN 🧛

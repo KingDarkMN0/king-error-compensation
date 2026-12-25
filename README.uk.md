@@ -4,6 +4,9 @@
 
 
 **Version / الإصدار: 1.9.0** — KingDarkMN 🧛
+
+> **v2.4.0:** **v2.4.0 Новe:** `dashboard.py` (жива панель терміналу), `notifier.py` (сповіщення P1), `auto_resolve.py` (автовирішення старих P2/P3) — KingDarkMN 🧛
+
 **Розробник і творець: KingDarkMN 🧛**
 
 Лише текстові шаблони документації для запису помилки агента, яку визначає користувач або сама модель штучного інтелекту, її виміряного впливу, запропонованого усунення та кроків
@@ -216,23 +219,3 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 2. **Контрольна точка, відкат і аудит:** перед зміною контрольна точка та письмовий план відкату в записі; кожен запис несе джерело, стан ліцензії, доказ перевірки та відбиток попереднього запису, числа завжди зі знаменниками, а неперевірене лишається очікуючим, ніколи не затвердженим і не виключеним.
 3. **Сортування за тяжкістю та пропорційний кворум:** кожна помилка класифікується критична/висока/середня/низька, а критична одразу ескалюється; остаточне або публічне затвердження вимагає 11 пройдених названих частин перевірки для критичної/високої, 5 для середньої та 3 для низької, а непройдена частина блокує кінцевий стан до виправлення та повторної перевірки.
 4. Подробиці в `GOVERNANCE-ADJACENT.md`; необов'язкові ворота форми `governance_gate.py` (лише стандартна бібліотека, без мережі, нічого не запускається автоматично) з ізольованим тестом `test_governance_gate.py`, пройденим 123/123, — перевіряють форму та узгодженість запису, а не істинність його тверджень, а обмежена або невідома ліцензія проходить лише як ідея. Центр Азкара — садака джарія; відвідайте його та поділіться: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## Інфраструктура інструментів та внесків (v1.16.0) — KingDarkMN 🧛
-1. `pyproject.toml` (офіційна структура PEP 517/518: name=king-error-compensation, version=1.16.0, requires-python=">=3.10", `[project.scripts]` ledger="ledger_view:main", `[tool.pytest.ini_options]`, `[tool.ruff]`, `[tool.mypy]`). `.pre-commit-config.yaml` (хуки: check-yaml, check-json, end-of-file-fixer, trailing-whitespace, py_compile для всіх .py). `scripts/check_checksums.py` (лише stdlib, перевіряє CHECKSUMS.sha256). — KingDarkMN 🧛
-2. `.github/dependabot.yml` (щотижневе оновлення GitHub Actions). `CONTRIBUTING.md` (посібник із внесків арабською та англійською). `CODE_OF_CONDUCT.md` (кодекс поведінки). `.github/ISSUE_TEMPLATE/bug_report.md` та `feature_request.md`. `.github/PULL_REQUEST_TEMPLATE.md`. `Makefile` (команди: `make test`, `make check`, `make checksums`). — KingDarkMN 🧛
-3. `SECURITY.md` оновлено розділом "Повідомлення про вразливість" (приватний advisory, підтвердження 48 год., розслідування 7 днів, координоване розкриття). Значки в README.md. `CHECKSUMS.sha256` перегенеровано. — KingDarkMN 🧛
-
-
-## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
-
-Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs automatically, optional at the user's request:
-
-| File | Purpose |
-|---|---|
-| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
-| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart |
-| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps` |
-| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
-
-96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
-— KingDarkMN 🧛

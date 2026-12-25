@@ -4,6 +4,9 @@
 
 
 **Version / الإصدار: 1.9.0** — KingDarkMN 🧛
+
+> **v2.4.0:** **v2.4.0 Baru:** `dashboard.py` (dasbor terminal langsung), `notifier.py` (peringatan P1), `auto_resolve.py` (penyelesaian otomatis P2/P3 lama) — KingDarkMN 🧛
+
 **Pengembang dan pencipta: KingDarkMN 🧛**
 
 Templat dokumentasi teks-saja untuk mencatat kesalahan agen yang diidentifikasi pengguna atau model AI itu sendiri, dampak terukurnya, usulan perbaikan, dan langkah pencegahan agar tidak terulang.
@@ -209,23 +212,3 @@ Setiap pekerjaan melewati tiga peran terpisah sebelum diserahkan kepada pengguna
 2. **Titik simpan, pengembalian, audit:** sebelum perubahan, titik simpan dan rencana pengembalian tertulis dalam entri; setiap entri membawa sumber, status lisensi, bukti pemeriksaan, dan sidik jari entri sebelumnya, angka selalu dengan penyebutnya, dan yang belum diperiksa tetap menunggu, tidak disetujui dan tidak dikecualikan.
 3. **Triage tingkat keparahan dan kuorum proporsional:** setiap kesalahan ditriage kritis/tinggi/sedang/rendah dan yang kritis segera dieskalasi; persetujuan akhir atau publik membutuhkan 11 irisan tinjauan bernama yang lulus untuk kritis/tinggi, 5 untuk sedang, dan 3 untuk rendah, dan irisan yang gagal menghalangi keadaan akhir sampai diperbaiki dan diverifikasi ulang.
 4. Rincian di `GOVERNANCE-ADJACENT.md`; gerbang bentuk opsional `governance_gate.py` (hanya pustaka standar, tanpa jaringan, tidak ada yang berjalan otomatis) dengan uji terisolasi `test_governance_gate.py` lulus 123/123 — ia memeriksa bentuk dan konsistensi entri, bukan kebenaran klaimnya, dan lisensi terbatas atau tidak dikenal hanya lulus sebagai ide. Pusat Adhkar adalah sadaqah jariyah; kunjungi dan bagikan: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## Infrastruktur Alat dan Kontribusi (v1.16.0) — KingDarkMN 🧛
-1. `pyproject.toml` (struktur resmi PEP 517/518: name=king-error-compensation, version=1.16.0, requires-python=">=3.10", `[project.scripts]` ledger="ledger_view:main", `[tool.pytest.ini_options]`, `[tool.ruff]`, `[tool.mypy]`). `.pre-commit-config.yaml` (hooks: check-yaml, check-json, end-of-file-fixer, trailing-whitespace, py_compile untuk semua .py). `scripts/check_checksums.py` (hanya stdlib, memverifikasi CHECKSUMS.sha256). — KingDarkMN 🧛
-2. `.github/dependabot.yml` (menjaga GitHub Actions tetap terbaru mingguan). `CONTRIBUTING.md` (panduan kontribusi dalam bahasa Arab dan Inggris). `CODE_OF_CONDUCT.md` (kode etik). `.github/ISSUE_TEMPLATE/bug_report.md` dan `feature_request.md`. `.github/PULL_REQUEST_TEMPLATE.md`. `Makefile` (perintah: `make test`, `make check`, `make checksums`). — KingDarkMN 🧛
-3. `SECURITY.md` diperbarui dengan bagian "Melaporkan Kerentanan" (advisory privat, pengakuan 48 jam, investigasi 7 hari, pengungkapan terkoordinasi). Badge di README.md (versi, CI, lisensi, bahasa). `CHECKSUMS.sha256` diregenerasi. — KingDarkMN 🧛
-
-
-## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
-
-Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs automatically, optional at the user's request:
-
-| File | Purpose |
-|---|---|
-| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
-| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart |
-| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps` |
-| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
-
-96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
-— KingDarkMN 🧛
