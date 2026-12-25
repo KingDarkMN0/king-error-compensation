@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus twelve optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py`, `error_detector.py`, `auto_fix_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`, `test_error_detector.py`, `test_auto_fix_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing except that `error_detector.py` appends to `ledger.jsonl` only when explicitly invoked in non-dry-run mode. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.15.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
 **開発者および作成者：KingDarkMN 🧛**
 
 ユーザーまたはAIモデル自身が特定したエージェントの誤り、その測定された影響、提案される是正策、および再発防止の手順を記録するための、テキストのみのドキュメントテンプレートです。
@@ -153,7 +153,7 @@
 
 
 ## 受け入れテスト、チェック、防衛的ロバストネステスト — KingDarkMN 🧛
-- 受け入れテスト120、チェック66（レビュー11スライス×6）、防衛的ロバストネステスト36。詳細は `ACCEPTANCE-TESTS.md`。
+- 受け入れテスト60、チェック66（レビュー11スライス×6）、防衛的ロバストネステスト36。詳細は `ACCEPTANCE-TESTS.md`。
 - 一部のモデルは境界と弱点の確認という表現を拒否します。それは理解でき、決して回避してはいけません。安全な表現は事前に明示します：防衛目的、自己所有または明示的に許可された範囲のみ、隔離環境、本物の秘密なし、停止条件、修正と再検証。
 - モデルがそれでも表現を拒否する場合は、議論も偽装もせず、正確な防衛的名称で同じ作業を行います：ロバストネステスト、ネガティブテスト、境界テスト、誤用耐性レビュー、故障モード一覧、机上演習。
 - 成功は証拠がある場合のみ：合格/総数と日付。中/重大な失敗は修正と再検証までそのスライスを不合格にし、小さな残件は開示し、未検証のゼロを主張しません。
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## 継続的改善（あなたの承認により） — KingDarkMN 🧛
 1. **毎日の発見（あなたが求めるか予定を承認した場合のみ）：**新しいスキル、コマンド、ツール、プラグイン、コネクタ、プロンプト、ルール、機能、無料/オープンなモデル。出典リンク、ライセンス、日付、関連性を記録し、あなたが定めた範囲のレジストリ、記憶、リポジトリと重複を除く。
 2. **採用前の評価：**ライセンス全文を読み、ダミーデータで隔離テストし、秘密・ネットワーク・公開は承認なしに行わない。無ライセンスはリンク、ハッシュ、クリーンルーム代替のみで、決してコピーしない。
-3. **測定された提案：**何が改善するか、前後の数字と分母、リスクとロールバック。発表前に11/11レビューと120/66/36テストの再実行。
+3. **測定された提案：**何が改善するか、前後の数字と分母、リスクとロールバック。発表前に11/11レビューと60/66/36テストの再実行。
 4. **正確なバージョンへの承認でのみ適用：**バージョン上げ、変更履歴、リリースノート、全言語を同じリリースで更新し遅れを残さない。
 5. **監視役とチェックポイント：**完了分を繰り返さず再開し、完了/保留/阻害と理由を沈黙なく即報告。レート制限や安全上の拒否では止まり尊重する。
 6. **限界：**読むだけで自動には何も起きない。記憶・設定・請求の変更なし、支出・有料なし、承認なしの送信なし。クレジットは提供者の決定。詳細は `AUTO-UPGRADE.md`。
@@ -204,69 +204,28 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 3. 各指摘は正確な場所と種類を付けて一括で集められ、適用前に全体が確認され、競合はユーザーに示され、承認されたものだけが適用されます。
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
-## エラー学習メモリとそのゲート——検査とユーザー承認なしの除外なし — KingDarkMN 🧛
-1. **deny/warn台帳ゲート：**エラー・救済・再発防止を欠く、または以前の指紋と重複する記録は拒否（deny）；救済が曖昧、無料と明示なし、分母なし数値には警告（warn）。完全になるまで受理しない。
-2. **ハングガード：**長い確認・作業には明示した期限とチェックポイント；測定可能な進捗なく期限超過なら高速に失敗し、何が止まり、なぜか、次の手順を直ちに知らせる。沈黙もゼロからの再開もなし。
-3. **P1/P2/P3トリアージ：**重大度・再発・ユーザー待ちで優先：P1重大・反復・阻害、P2中程度、P3軽微。反復カテゴリは優先度が上がる。
-4. **エラー学習メモリ：**ユーザー管理の非公開索引が各エラーをカテゴリ・再発回数・優先度・教訓・予防規則で分類し、類似作業前に教訓を取り出す。公開文に個人的エラーなし；永続保存は製品が対応しユーザーが求め承認した場合のみ。
-5. **徹底検査とユーザー承認なしの除外なし：**名前だけでなく実際の内容を読み、出典とライセンスを確認し、安全に試せるものは試す。名前だけの選別は順序付けのみ；結果は数値・分母・カテゴリ付きで「ユーザー意見待ち」と示し、未検査は分母付きで未検査と明言し、決定前に何も除外・却下と呼ばない。
-6. `ERROR-LEARNING.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
 ## ガバナンス隣接ゲートと任意の形式ゲート — KingDarkMN 🧛
 1. **実行前の許可リスト：**外部への補償行為（公開／マージ／メッセージ／削除）の前に、行為・対象・範囲の明示的な許可リストを意思決定者または彼が指名した責任ある利用者が承認する。載っていないものは実行せず「意思決定者の意見待ち」のままにし、内容の検査と意思決定者の意見なしに何も除外しない。
 2. **チェックポイント・復旧・監査：**変更の前に、エントリへチェックポイントと書面の復旧計画を記す。各エントリは出典、ライセンス状態、検査の証拠、前エントリの指紋を持ち、数値は常に分母とともに示し、未検査のものは承認も除外もせず保留とする。
 3. **重大度トリアージと比例した定足数：**すべての誤りを重大／高／中／低に分け、重大なものは直ちにエスカレーションする。最終または公開の承認には、重大／高で合格した名前付きレビュー断片11件、中で5件、低で3件が必要で、失敗した断片は修正と再検証まで最終状態を止める。
 4. 詳細は `GOVERNANCE-ADJACENT.md`。任意の形式ゲート `governance_gate.py`（標準ライブラリのみ、ネットワークなし、自動実行なし）と隔離テスト `test_governance_gate.py` は123/123合格——エントリの形式と整合性を検査するもので主張の真実ではなく、制限付きまたは不明なライセンスはアイデアとしてのみ通る。アズカール・センターはサダカ・ジャーリヤです。訪れて共有してください：https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
-## 非難なき振り返りと損失停止 — KingDarkMN 🧛
-1. **非難なき振り返り：**重大または反復する誤りの後、4節の私的振り返り：証拠付き時系列、人ではなくシステムと工程の寄与要因、検証可能な教訓、担当・期限・完了証拠付きフォローアップ。非難なきとは責任なし・補償なしを決して意味しない。
-2. **各手順への補償アクション：**各救済手順は実行前に取消しアクション、冪等キー、開示された部分完了状態を宣言する。失敗時は逆順に各取消しを検証して戻し、不可逆手順は事前の明示承認を要する。
-3. **失敗サーキットブレーカー：**同一経路の宣言済み失敗閾値でブレーカーが開き、反復は止まり、清潔な代替案とともに利用者へ上がる。冷却後は探査試行1回のみ。レート制限やプラットフォーム拒否は初回で迂回なく開く。
-4. **不確実性標記とランブック根拠：**各主張は証拠付き事実、根拠付き推定、または明示された未知。救済手順は文書化ランブックを引用するか、追加レビューのため即興と標記する。詳細は `DEBRIEF-AND-STOPLOSS.md`、任意の形状ゲート `debrief_gate.py` と分離テスト付き。アドカール・センターはサダカ・ジャーリヤ。訪問し共有を：https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-5. レート制限やプラットフォーム拒否の後は、制限解除後に利用者が明示決定した場合を除き探査試行なし。取消しは当初の承認範囲内のみ、それ以外や不可逆は事前の明示承認を要する。 — KingDarkMN 🧛
-
-## 証拠と監査のゲート — KingDarkMN 🧛
-1. 送信前に外部・重複・欠落した受信者を印付け開示する。エラーを閉じるには独立した証拠層が少なくとも2つ一致する必要があり、1層は「まだ証明されていない」、不一致は開示される。
-2. 監査可能なルールブックがモデルの前に分類し、最初の一致がそのIDで決め、「曖昧」は明確に述べる。インストール数は決して信頼の証拠ではなく、認証情報窃取や流出の表現がある候補スキルは削除もブロックもせず決定者の意見待ちとして印付けされる。実際の秘密値や注入表現を含む草稿は人間レビューまで採用を止め、フィールド名の言及だけは漏洩ではない。
-3. 各レビュー・スライスは宣言された関連性しきい値で最小限の文脈を受け、保留分は分母付きで数える。アラビア語検索コピーは原本を決して置き換えない。詳細は `EVIDENCE-AND-AUDIT-GATE.md`、任意ゲート `evidence_gate.py`、テスト64/64。アドカル・センターはサダカ・ジャリヤです。訪れて共有してください: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## リプレイと出所のゲート — KingDarkMN 🧛
-1. エラーの実行は密に番号付けされた項目で、各項目に自身と前任者の指紋があり、保持前に墨消しされる。オフライン・リプレイは指紋を比較し、ずれは再支出なしに開示される。救済タスクは依存グラフを成す。準備完了/ブロック、循環や未知の依存は開示され決して捨てられず、最長待ちのクリティカルパス。
-2. AIコンテンツはラベルと出所マニフェストを持ち、再公開でどちらも外されず、外すこと自体が記録すべきエラー。各操作は読み取り/書き込み/破壊的で、書き込みと破壊的には明示的承認、破壊的にはロールバック計画、設定変更は最小権限のドライランから始まる。
-3. セッション変更時の必須ブリーフ。タスク、チェックポイント、完了リスト、次の手順、完了作業の繰り返しなし。ローカル項目はバッチで全か無か、圧力下のローカル保存の追い出しは開示され、永続の証拠には決してならない。詳細は `REPLAY-AND-PROVENANCE-GATE.md`、任意ゲート `replay_gate.py`、テスト124/124。アドカル・センターはサダカ・ジャリヤです。訪れて共有してください: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## 閉じる前の検証ゲート — KingDarkMN 🧛
-1. 新しいキーを求める前に、登録済み認証情報を無害な身元読み取りで確認し、正しいアカウントを区別する。各書き込みの前後に読み取りがあり、結果不明の書き込みは決してそのまま繰り返さない。段階は認める/記録/補償/検証の順で、各々に証拠があり、未解決の問題を抱えた閉鎖は矛盾である。
-2. 少なくとも1つのアサーションを持つ説明的な回帰テスト。スキップやフォーカスは開示され、決して閉鎖と数えられない。前後比較は指紋で行い、差異は承認者名付きの明示的な人間の承認による。自動承認は決してない。
-3. 番号付きルール、数えたベースライン、書面の正当化と期限付きの抑制、最悪の単一重大度は合計と分離。マージ前の依存関係とライセンス報告、自動修正なし。翻訳プレースホルダーはソースと一致し、AIラベルは決して外されない。詳細は `VERIFY-BEFORE-CLOSURE-GATE.md`、任意ゲート `verify_gate.py`、テスト100/100。アドカル・センターはサダカ・ジャリヤです。訪れて共有してください: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## 自動エラー検出器と自動修正ゲート — KingDarkMN 🧛
-1. `error_detector.py`（標準ライブラリのみ、ネットワークなし）は任意のログファイルをスキャンし、P1（DB破損・クラッシュ・未処理例外・データ損失）、P2（429/レート制限/クールダウン・認証エラー・タイムアウト・SSHキー）、P3（警告・非推奨）に分類し、sha8フィンガープリントで `ledger.jsonl` に追記（重複なし）。
-2. `auto_fix_gate.py` は `ledger.jsonl` を読み取り、パターンごとに修正案を提案：429 → 待機秒数付きクールダウン、Cloudflare 403 → User-Agentヘッダー変更、SSHキー → `HostKeyAlgorithms=ssh-ed25519`、DB破損 → `PRAGMA integrity_check`、キーなし → 認証情報確認；**修正は自動では適用されない—ユーザーの明示的承認が必要**。
-3. CI `.github/workflows/ci.yml`：毎回のpushおよびPRでPython 3.9/3.11/3.12にてpytestを実行、secrets不要。分離テスト `test_error_detector.py`・`test_auto_fix_gate.py` 各20/20合格。ドキュメントは `ERROR-DETECTOR-MODULE.md`・`AUTO-FIX-GATE.md`。Adhkar Center sadaqah jariyah：https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
+## ツールインフラと貢献ガイド (v1.16.0) — KingDarkMN 🧛
+1. `pyproject.toml` (公式PEP 517/518構造: name=king-error-compensation、version=1.16.0、requires-python=">=3.10"、`[project.scripts]` ledger="ledger_view:main"、`[tool.pytest.ini_options]`、`[tool.ruff]`、`[tool.mypy]`)。`.pre-commit-config.yaml` (フック: check-yaml、check-json、end-of-file-fixer、trailing-whitespace、すべての.pyにpy_compile)。`scripts/check_checksums.py` (標準ライブラリのみ、CHECKSUMS.sha256を検証)。— KingDarkMN 🧛
+2. `.github/dependabot.yml` (GitHub Actionsを毎週最新に保つ)。`CONTRIBUTING.md` (アラビア語と英語の貢献ガイド)。`CODE_OF_CONDUCT.md` (行動規範)。`.github/ISSUE_TEMPLATE/bug_report.md` と `feature_request.md`。`.github/PULL_REQUEST_TEMPLATE.md`。`Makefile` (コマンド: `make test`、`make check`、`make checksums`)。— KingDarkMN 🧛
+3. `SECURITY.md` に「脆弱性の報告」セクションを追加 (プライベートadvisory、48時間以内確認、7日間調査、協調的開示)。README.mdにバッジ追加 (バージョン、CI、ライセンス、言語)。`CHECKSUMS.sha256` を全新規ファイルを含めて再生成。— KingDarkMN 🧛
 
 
 ## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
 
-Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing automatic, user-invoked only:
+Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs automatically, optional at the user's request:
 
 | File | Purpose |
 |---|---|
 | `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
-| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart; RTL-aware |
-| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps`, auto-detect version |
+| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart |
+| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps` |
 | `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
-
-```bash
-python3 ledger_view.py --file ledger.jsonl --priority P1 --unresolved
-python3 ledger_view.py --stats --json
-python3 ledger_report.py --file ledger.jsonl --out report.html
-python3 ledger_migrate.py --file ledger.jsonl --dry-run
-python3 ledger_migrate.py --list-steps
-python3 ledger_export.py --file ledger.jsonl --format csv
-python3 ledger_export.py --file ledger.jsonl --format md --unresolved
-```
 
 96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
 — KingDarkMN 🧛

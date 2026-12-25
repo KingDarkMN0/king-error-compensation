@@ -237,7 +237,3 @@ Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs autom
 
 96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
 — KingDarkMN 🧛
-## أدوات البنية التحتية والمساهمة (v1.16.0) — KingDarkMN 🧛
-1. `pyproject.toml` (PEP 517/518: v1.16.0). `.pre-commit-config.yaml`. `scripts/check_checksums.py`. — KingDarkMN 🧛
-2. `.github/dependabot.yml` + `CONTRIBUTING.md` + `CODE_OF_CONDUCT.md` + قوالب Issues + `PULL_REQUEST_TEMPLATE.md` + `Makefile`. — KingDarkMN 🧛
-3. `SECURITY.md` بقسم الإبلاغ عن الثغرات. badges. `CHECKSUMS.sha256` محدَّث. — KingDarkMN 🧛
