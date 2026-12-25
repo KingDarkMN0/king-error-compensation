@@ -25,7 +25,22 @@ Languages / اللغات: [bn](README.bn.md) · [de](README.de.md) · [es](READM
 - `CHANGELOG.md` — changelog / سجل التغييرات
 - `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
 - `DELIVERY-GATE.md` — delivery gate, watcher, model choice / بوابة التسليم والمراقب واختيار النماذج
+- `plugin_loader.py` — Plugin System: load kec_plugin.json, validate, merge with built-in patterns (stdlib only)
+- `plugin_scaffold.py` — Scaffold generator: python3 plugin_scaffold.py --name myproject --out ./kec_plugin.json
+- `PLUGIN-GUIDE.md` — Plugin System guide (Arabic & English)
 - `SECURITY.md`, `LICENSE`
+
+## Plugin System (v2.1.0) — KingDarkMN 🧛
+
+Place a `kec_plugin.json` file next to your `ledger.jsonl` to define project-specific error patterns:
+
+```bash
+python3 plugin_scaffold.py --name myproject --out ./kec_plugin.json
+python3 plugin_loader.py ./kec_plugin.json
+```
+
+ضع kec_plugin.json بجانب ledger.jsonl — راجع PLUGIN-GUIDE.md للدليل الكامل بالعربية والإنجليزية.
+stdlib only — no network, no automatic execution. — KingDarkMN 🧛
 
 ## Usage
 Read `START-HERE.md` to learn and apply the skill directly; whenever an
