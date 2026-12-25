@@ -1,16 +1,16 @@
 # Acceptance tests, checks and defensive robustness tests — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus ten optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 # اختبارات القبول والفحوص واختبارات المتانة الدفاعية — KingDarkMN 🧛
 
 **Developer / المطوّر: KingDarkMN 🧛** — Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation
-Version / الإصدار: 1.9.0
+Version / الإصدار: 1.15.0
 
 ## Counts / الأعداد
-- **60 acceptance tests** — does the delivered result satisfy the user-king's stated scope and quality bar?
+- **132 acceptance tests** — does the delivered result satisfy the user-king's stated scope and quality bar?
 - **66 checks** — 11 review slices × 6 checks each, before any result is reported.
 - **36 defensive robustness tests** — negative, boundary and misuse-resistance tests of your **own or explicitly authorized** result only.
-- **60 اختبار قبول** — هل النتيجة المسلمة تستوفي نطاق الملك/المستخدم وحد الجودة؟
+- **132 اختبار قبول** — هل النتيجة المسلمة تستوفي نطاق الملك/المستخدم وحد الجودة؟
 - **66 فحصًا** — 11 شريحة مراجعة × 6 فحوص لكل شريحة، قبل إعلان أي نتيجة.
 - **36 اختبار متانة دفاعية** — اختبارات سلبية وحدود ومقاومة إساءة لنتيجتك **المملوكة أو المأذونة صراحة** فقط.
 
@@ -34,7 +34,7 @@ Some models refuse boundary and weakness-check wording even for legitimate quali
 Report success only with evidence: acceptance passed/total, checks passed/total, robustness passed/total, each with date; any moderate/serious failure fails its slice until fixed and re-verified; minor remainders are disclosed, never hidden. Never claim an untested zero.
 لا تُعلن نجاحًا إلا بدليل: قبول ناجح/المجموع، فحوص ناجحة/المجموع، متانة ناجحة/المجموع، كل بتاريخه؛ وأي فشل متوسط/جسيم يُفشل شريحته حتى يُصلح ويُعاد التحقق؛ والبقايا البسيطة تُفصح ولا تُخفى. ولا ادعاء صفر غير مختبر.
 
-## 60 acceptance tests / 60 اختبار قبول
+## 120 acceptance tests / 120 اختبار قبول
 1. Result matches the user's stated scope exactly / النتيجة تطابق نطاق المستخدم بعينه
 2. Every claim has inspectable evidence / كل ادعاء له دليل قابل للفحص
 3. Numbers carry denominators and dates / الأرقام بمقاماتها وتواريخها
@@ -95,6 +95,84 @@ Report success only with evidence: acceptance passed/total, checks passed/total,
 58. [Chain] No delivery to user before third agent PASS / [السلسلة] لا تسليم للمستخدم قبل ناجح الثالث
 59. [Chain] Independence disclosed: separate agents or one assistant in separate passes / [السلسلة] الاستقلال مفصح: وكلاء منفصلون أو مساعد واحد بتمريرات منفصلة
 60. [Chain] Disagreement settled by checkable evidence; unproven marked unproven / [السلسلة] الخلاف حُسم بدليل قابل للفحص؛ وغير المثبت موسوم غير مثبت
+
+61. [Gate] Entry missing error/remedy/prevention denied with reason / [بوابة] قيد ينقصه خطأ/تعويض/منع تكرار رُفض بسبب
+62. [Gate] Duplicate-fingerprint entry denied, not deleted / [بوابة] قيد مكرر البصمة رُفض ولم يُحذف
+63. [Gate] Vague or not-stated-free remedy warned and disclosed / [بوابة] تعويض غامض أو غير مذكور مجاني حُذّر منه وأُفصح
+64. [Hang] Timeout and checkpoint stated before long work / [تعليق] مهلة ونقطة حفظ معلنتان قبل العمل الطويل
+65. [Hang] Past timeout with no progress failed fast and user told at once / [تعليق] تجاوز المهلة بلا تقدم فشل سريعًا وأُخبر المستخدم فورًا
+66. [Hang] Resume from checkpoint without repeating finished work / [تعليق] استئناف من نقطة الحفظ دون تكرار المنجز
+67. [Triage] P1/P2/P3 assigned by severity, recurrence, user waiting / [فرز] P1/P2/P3 أُسندت بالخطورة والتكرار وانتظار المستخدم
+68. [Triage] Repeated category raised one priority level / [فرز] فئة متكررة رُفعت أولويتها درجة
+69. [Memory] Lesson indexed: category, count, priority, prevention, check / [ذاكرة] درس مفهرس: فئة وعدّاد وأولوية ووقاية وفحص
+70. [Memory] Similar lesson retrieved before task; no personal errors public / [ذاكرة] درس مشابه استُرجع قبل المهمة ولا أخطاء شخصية علنًا
+71. [Exclusion] Content read, source/license checked, safe test before any exclusion / [استبعاد] محتوى قُرئ ومصدر/ترخيص فُحص واختبار آمن قبل أي استبعاد
+72. [Exclusion] Results pending user opinion with denominators; unexamined stated / [استبعاد] نتائج بانتظار رأي المستخدم بمقامات وغير المفحوص مذكور
+
+
+73. [Debrief] Four sections present: timeline, contributing factors, lessons, follow-up actions / [مراجعة] الأقسام الأربعة حاضرة: خط زمني، عوامل مساهمة، دروس، إجراءات متابعة
+74. [Debrief] No blame language; factors describe system/process, admission and compensation stay explicit / [مراجعة] لا لغة لوم؛ العوامل تصف النظام والعملية والاعتراف والتعويض صريحان
+75. [Debrief] Every follow-up action has owner, deadline, closing evidence / [مراجعة] كل إجراء متابعة له مالك ومهلة ودليل إغلاق
+76. [Compensating] Every remedy step declares its undo action before execution / [تعويضي] كل خطوة تعويض تعلن فعلها العكسي قبل التنفيذ
+77. [Compensating] Idempotency key per step; duplicate run does not duplicate effect / [تعويضي] مفتاح عدم تكرار لكل خطوة؛ التشغيل المكرر لا يكرر الأثر
+78. [Compensating] Partial completion disclosed; undos run in reverse order, each verified, within original approval only / [تعويضي] الإكمال الجزئي مفصح؛ الأفعال العكسية بترتيب عكسي وكل عكس متحقق وضمن الموافقة الأصلية فقط
+79. [Compensating] Irreversible step marked and approved explicitly before it / [تعويضي] خطوة لا رجعة معلَّمة وموافق عليها صراحة قبلها
+80. [Breaker] Failure threshold and window declared before repetition / [قاطع] عتبة الفشل ونافذتها معلنتان قبل التكرار
+81. [Breaker] Threshold reached: repetition stops, state and reason recorded, escalated with clean alternative / [قاطع] بلوغ العتبة: التكرار يتوقف والحالة وسببها مسجلان ويُصعَّد ببديل نظيف
+82. [Breaker] After cooldown one probe only; rate limit/platform refusal opens at once, no circumvention and no probe except explicit user decision after limit lifts / [قاطع] بعد التهدئة جسّ واحد فقط؛ حد المعدل/رفض المنصة يفتح فورًا بلا التفاف ولا جسّ إلا بقرار صريح بعد زوال الحد
+83. [Uncertainty] Every claim marked fact-with-evidence, estimate-with-basis, or stated unknown / [عدم يقين] كل ادعاء موسوم حقيقة بدليل أو تقدير بأساس أو مجهول معلن
+84. [Runbook] Remedy steps cite documented runbook/source or are marked improvised for extra review / [كتيّب] خطوات التعويض تستشهد بكتيّب/مصدر موثق أو تعلَّم مرتجلة لمراجعة إضافية
+
+85. [Recipients] External/duplicate/missing recipient flagged and disclosed before sending / [مستلمون] مستلم خارجي/مكرر/غائب يُعلَّم ويُفصح عنه قبل الإرسال
+86. [Evidence] Closure needs two agreeing independent layers; one layer is not yet proven / [أدلة] الإغلاق يحتاج طبقتين مستقلتين متفقتين؛ طبقة واحدة غير مثبتة بعد
+87. [Evidence] Disagreeing layers disclosed, never settled by silent majority / [أدلة] اختلاف الطبقات يُفصح عنه ولا يُحسم بأغلبية صامتة
+88. [Pre-triage] Codebook rule decides first with its id; no match stated ambiguous / [فرز] قاعدة دفتر الترميز تحسم أولًا بمعرفها؛ لا مطابقة تُقال غامضة
+89. [Candidate] Install count never trust evidence / [مرشح] عدد التثبيتات ليس دليل ثقة أبدًا
+90. [Candidate] Credential-theft/exfiltration phrasing flagged pending decision maker, no delete/block / [مرشح] صياغة سرقة اعتماد/تسريب تُعلَّم بانتظار صاحب القرار بلا حذف أو حظر
+91. [Draft] Actual secret value stops adoption until human review / [مسودة] قيمة سر فعلية توقف الاعتماد حتى مراجعة بشرية
+92. [Draft] Naming a field alone is not a leak / [مسودة] ذكر اسم حقل وحده ليس تسريبًا
+93. [Draft] Injection phrasing flagged before adoption / [مسودة] صياغة حقن تُعلَّم قبل الاعتماد
+94. [Context] Reviewer slice gets least context; withheld counted with denominator / [سياق] شريحة المراجعة تأخذ أقل سياق؛ المحجوب يُعدّ بمقامه
+95. [Arabic key] Search copy normalized, original displayed unchanged / [مفتاح عربي] نسخة البحث مطبّعة والأصل ظاهر بلا تغيير
+96. [Gate] evidence_gate shape-only, stdlib, no network/write, test 64/64 / [بوابة] evidence_gate شكلية فقط مكتبة قياسية بلا شبكة أو كتابة اختبار 64/64
+
+97. [Replay] Dense seq, chained fingerprints, redacted entries / [إعادة] ترقيم كثيف وبصمات متسلسلة وقيود منقّحة
+98. [Replay] Drift disclosed by fingerprint comparison, no paid rerun / [إعادة] الانحراف يُفصح عنه بمقارنة البصمات بلا إعادة مدفوعة
+99. [Graph] Ready/blocked from declared dependencies / [رسم] جاهز/محجوب من تبعيات معلنة
+100. [Graph] Cycle or unknown dependency disclosed, never dropped / [رسم] دورة أو تبعية مجهولة تُفصح ولا تُسقط
+101. [Provenance] AI label and manifest never stripped / [مصدر] وسم الذكاء الاصطناعي وبيانه لا يُنزعان
+102. [Provenance] Missing manifest disclosed explicitly / [مصدر] غياب البيان يُفصح عنه صراحة
+103. [Action] Write/destructive need approval, destructive a rollback plan / [إجراء] الكتابة والمدمر بموافقة والمدمر بخطة رجوع
+104. [Settings] Dry run and least privilege before applying / [إعدادات] تجربة جافة وأقل صلاحية قبل التطبيق
+105. [Handover] Brief with task/checkpoint/done/next, no repeat / [تسليم] موجز بمهمة ونقطة حفظ ومنجز وتالٍ بلا تكرار
+106. [Batch] Atomic all-or-nothing, invalid row rolls back all / [دفعة] ذرّية كلها أو لا شيء وصف فاسد يرجع بالكل
+107. [Storage] Local eviction risk disclosed, not proof of permanence / [تخزين] خطر الإخلاء المحلي يُفصح عنه وليس دليل دوام
+108. [Gate] replay_gate shape-only, stdlib, no network/write, test 124/124 / [بوابة] replay_gate شكلية فقط مكتبة قياسية بلا شبكة أو كتابة اختبار 124/124
+
+109. [Credential] Registered credential checked before asking for a new key / [اعتماد] فحص الاعتماد المسجل قبل طلب مفتاح جديد
+110. [Write] Read before and after; unknown-outcome write never repeated / [كتابة] قراءة قبل وبعد وكتابة مجهولة النتيجة لا تُعاد
+111. [Stages] Admit/document/compensate/verify in order, evidence each / [مراحل] اعتراف/توثيق/تعويض/تحقق بترتيب وبدليل لكل مرحلة
+112. [Stages] Closing with an open problem is a contradiction / [مراحل] الإغلاق مع مشكلة مفتوحة تناقض
+113. [Regression] Descriptive name and at least one assertion / [انحدار] اسم وصفي وفحص واحد على الأقل
+114. [Regression] Skip or focus disclosed, never closure / [انحدار] التخطي أو التركيز يُفصح ولا يُحتسب إغلاقًا
+115. [BeforeAfter] Difference needs named human approval, never automatic / [قبل/بعد] الفرق باعتماد بشري مسمى لا تلقائي
+116. [Rules] Suppression needs justification and expiry; baseline counted / [قواعد] الكتم بسبب وانتهاء وخط الأساس محسوب
+117. [Rules] Worst single severity shown separate from any total / [قواعد] أقصى خطورة مفردة منفصلة عن المجموع
+118. [Dependencies] License stated or unknown disclosed; no auto-fix / [تبعيات] ترخيص مذكور أو غيابه مفصح ولا إصلاح تلقائي
+119. [I18n] Placeholder parity and AI label never stripped / [ترجمة] تكافؤ العناصر ووسم الذكاء الاصطناعي لا يُنزع
+120. [Gate] verify_gate shape-only, stdlib, no network/write, test 100/100 / [بوابة] verify_gate شكلية فقط مكتبة قياسية بلا شبكة أو كتابة اختبار 100/100
+121. [Detector] error_detector.py classifies P1/P2/P3 correctly from log lines / [كاشف] error_detector.py يصنّف P1/P2/P3 بشكل صحيح من سطور السجل
+122. [Detector] sha8 fingerprint deduplication — same line skipped on second run / [كاشف] بصمة sha8 تُلغي التكرار — نفس السطر يُتجاهل في التشغيل الثاني
+123. [Detector] dry-run mode prints findings without writing ledger.jsonl / [كاشف] وضع dry-run يطبع النتائج دون كتابة ledger.jsonl
+124. [Detector] missing log file returns error key, does not raise / [كاشف] ملف سجل مفقود يُعيد مفتاح خطأ ولا يرفع استثناء
+125. [Detector] non-dry-run writes ledger.jsonl next to the log file / [كاشف] التشغيل الحقيقي يكتب ledger.jsonl بجانب ملف السجل
+126. [Detector] excerpt capped at 200 chars; fingerprint is 8 lowercase hex chars / [كاشف] المقتطف أقصاه 200 حرف والبصمة 8 أحرف سداسية صغيرة
+127. [AutoFix] auto_fix_gate.py reads ledger.jsonl and suggests one fix per pattern / [إصلاح] auto_fix_gate.py يقرأ ledger.jsonl ويقترح إصلاحاً لكل نمط
+128. [AutoFix] 429/rate-limit → cooldown with extracted wait seconds / [إصلاح] 429/rate-limit → cooldown مع استخراج وقت الانتظار
+129. [AutoFix] Cloudflare 403 → User-Agent header fix; generic auth → credential fix / [إصلاح] Cloudflare 403 → User-Agent؛ auth عام → credentials
+130. [AutoFix] all suggestions carry requires_user_approval: true / [إصلاح] كل اقتراح يحمل requires_user_approval: true
+131. [AutoFix] suggestions sorted P1 before P2 before P3 / [إصلاح] الاقتراحات مرتبة P1 ثم P2 ثم P3
+132. [CI] .github/workflows/ci.yml runs pytest on Python 3.9/3.11/3.12, no secrets / [CI] ci.yml يشغّل pytest على Python 3.9/3.11/3.12 بلا secrets
 
 ## 66 checks (11 slices × 6) / 66 فحصًا (11 شريحة × 6)
 
