@@ -1,9 +1,16 @@
 # king-error-compensation — KingDarkMN 🧛
 
+[![Version](https://img.shields.io/badge/version-2.0.0-blue?style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/KingDarkMN0/king-error-compensation/ci.yml?branch=main&label=CI&style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation/actions)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
+[![Languages](https://img.shields.io/badge/Languages-26%2B-green?style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation#languages)
+
+
+
 > **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 2.4.0** — KingDarkMN 🧛
+**Version / الإصدار: 2.5.0** — KingDarkMN 🧛
 
 > **v2.4.0:** `dashboard.py` (live ANSI terminal status dashboard — P1/P2/P3 counters, last 5 unresolved, error rate/hour) · `notifier.py` (network-free P1 alert, writes `/tmp/kec-alerts.log`) · `auto_resolve.py` (auto-marks stale P2/P3 as resolved; P1 never touched) · `DASHBOARD-GUIDE.md` (Arabic/English guide) · 57 isolated tests 57/57 ✓ — KingDarkMN 🧛
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
@@ -15,7 +22,7 @@ Text-only documentation templates for recording an agent error identified by the
 
 Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
-Languages / اللغات: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
+Languages / اللغات: [ar](README.ar.md) · [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [ms](README.ms.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [sw](README.sw.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) · [zh-TW](README.zh-TW.md) — KingDarkMN 🧛
 
 ## Contents
 - `START-HERE.md` — plain-text activation any AI model can learn and apply directly
@@ -31,6 +38,10 @@ Languages / اللغات: [bn](README.bn.md) · [de](README.de.md) · [es](READM
 - `plugin_scaffold.py` — Scaffold generator: `python3 plugin_scaffold.py --name myproject --out ./kec_plugin.json`
 - `PLUGIN-GUIDE.md` — Plugin System guide (Arabic & English)
 - `SECURITY.md`, `LICENSE`
+
+- `AGENT-PROTOCOL.md` — AI Agent Protocol specification / مواصفة بروتوكول الوكيل
+- `agent_protocol.py` — optional stdlib-only agent protocol hooks
+- `agent_examples/` — runnable integration examples
 
 ## Plugin System (v2.1.0) — KingDarkMN 🧛
 
