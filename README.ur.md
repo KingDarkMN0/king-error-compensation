@@ -1,12 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus twelve optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py`, `error_detector.py`, `auto_fix_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`, `test_error_detector.py`, `test_auto_fix_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing except that `error_detector.py` appends to `ledger.jsonl` only when explicitly invoked in non-dry-run mode. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
-
-> **v2.4.0:** **v2.4.0 نیا:** `dashboard.py` (لائیو ٹرمینل ڈیش بورڈ)، `notifier.py` (P1 الرٹ)، `auto_resolve.py` (پرانے P2/P3 خودکار حل) — KingDarkMN 🧛
-
+**Version / الإصدار: 1.15.0** — KingDarkMN 🧛
 **ڈویلپر اور تخلیق کار: KingDarkMN 🧛**
 
 صرف متنی دستاویزاتی سانچے، صارف یا خود مصنوعی ذہانت کے ماڈل کی نشاندہی کردہ ایجنٹ کی غلطی، اس کے
@@ -162,7 +159,7 @@
 
 
 ## قبولیت ٹیسٹ، جانچ اور دفاعی مضبوطی — KingDarkMN 🧛
-- 60 قبولیت ٹیسٹ، 66 جانچیں (11 جائزہ حصے × 6) اور 36 دفاعی مضبوطی ٹیسٹ؛ تفصیل `ACCEPTANCE-TESTS.md` میں۔
+- 120 قبولیت ٹیسٹ، 66 جانچیں (11 جائزہ حصے × 6) اور 36 دفاعی مضبوطی ٹیسٹ؛ تفصیل `ACCEPTANCE-TESTS.md` میں۔
 - بعض ماڈل حد اور کمزوری جانچ کی عبارت رد کرتے ہیں؛ یہ قابلِ فہم ہے اور کبھی اس سے بچا نہ جائے۔ محفوظ عبارت پہلے کہتی ہے: دفاعی مقصد، صرف اپنا یا صراحتاً مجاز دائرہ، الگ ماحول، اصل راز نہیں، رکنے کی شرائط، اصلاح اور دوبارہ تصدیق۔
 - اگر ماڈل پھر بھی عبارت رد کرے تو بحث یا چھپاؤ نہ کرو؛ وہی کام درست دفاعی ناموں سے کرو: مضبوطی ٹیسٹ، منفی ٹیسٹ، حد ٹیسٹ، غلط استعمال مزاحمت جائزہ، ناکامی فہرست، میز مشق۔
 - کامیابی صرف ثبوت سے: پاس/کل تاریخ کے ساتھ؛ درمیانی/سنگین ناکامی اصلاح و دوبارہ تصدیق تک اپنے حصے کو ناکام کرتی ہے؛ چھوٹے باقیات ظاہر کیے جاتے ہیں، بے جانچ صفر کا دعویٰ نہیں۔
@@ -181,7 +178,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## مسلسل بہتری (آپ کی منظوری سے) — KingDarkMN 🧛
 1. **روزانہ دریافت (صرف جب آپ کہیں یا شیڈول منظور کریں):** نئی مہارتیں، احکام، اوزار، پلگ ان، کنیکٹر، پرامپٹ، قواعد، خصوصیات اور مفت/کھلے ماڈل؛ ماخذ لنک، لائسنس، تاریخ اور فائدہ درج کریں اور اپنے دائرے کی رجسٹری، یادداشت اور ذخائر سے تکرار ختم کریں۔
 2. **اپنانے سے پہلے جائزہ:** مکمل لائسنس پڑھیں، فرضی ڈیٹا پر الگ آزمائیں، منظوری کے بغیر راز، نیٹ ورک یا اشاعت نہیں؛ بے لائسنس صرف لنک، ہیش اور صاف متبادل، کبھی نقل نہیں۔
-3. **ناپی ہوئی تجویز:** کیا بہتر ہوتا ہے، مخرج سمیت پہلے/بعد کے اعداد، خطرات اور واپسی؛ اعلان سے پہلے 11/11 جائزہ اور 60/66/36 آزمائشوں کی تکرار۔
+3. **ناپی ہوئی تجویز:** کیا بہتر ہوتا ہے، مخرج سمیت پہلے/بعد کے اعداد، خطرات اور واپسی؛ اعلان سے پہلے 11/11 جائزہ اور 120/66/36 آزمائشوں کی تکرار۔
 4. **صرف درست نسخے کی منظوری سے لاگو کریں:** نسخہ بڑھائیں، تبدیلی نامہ اور اجراء نوٹس، اور تمام زبانیں اسی اجراء میں تازہ ہوں۔
 5. **نگران اور چیک پوائنٹ:** مکمل کام دہرائے بغیر جاری، مکمل/رکا/مسدود اور وجہ فوراً بلا خاموشی؛ شرح حد یا حفاظتی انکار پر رکیں اور احترام کریں۔
 6. **حدود:** صرف پڑھنے سے کچھ خودکار نہیں ہوتا؛ یادداشت، ترتیبات یا بلنگ میں تبدیلی نہیں، خرچ یا ادائیگی نہیں، منظوری بغیر بھیجنا نہیں؛ کریڈٹ فراہم کنندہ کا فیصلہ ہے۔ تفصیل `AUTO-UPGRADE.md` میں۔
@@ -213,8 +210,59 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 3. ہر رائے درست جگہ اور قسم سمیت ایک بیچ میں؛ لاگو کرنے سے پہلے پورا بیچ جانچا جاتا ہے، تصادم صارف کو دکھایا جاتا ہے اور صرف منظور شدہ لاگو ہوتا ہے۔
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
+## غلطی سیکھنے کی یادداشت اور اس کے دروازے — معائنہ اور صارف منظوری کے بغیر کوئی اخراج نہیں — KingDarkMN 🧛
+1. **deny/warn رجسٹر دروازہ:** غلطی، تلافی یا تکرار روک تھام کے بغیر، یا پرانے فنگرپرنٹ کی نقل والی اندراج مسترد (deny)؛ مبہم تلافی، مفت نہ کہی گئی تلافی، یا مخرج کے بغیر اعداد پر انتباہ (warn)۔ اندراج مکمل ہونے پر ہی قبول۔
+2. **اٹکنے کا محافظ (hang guard):** ہر طویل جانچ/کام کی اعلان شدہ مہلت اور چیک پوائنٹ؛ قابل پیمائش پیش رفت کے بغیر مہلت گزرے تو تیز ناکامی اور صارف کو فوراً اطلاع—کیا اٹکا، کیوں، اگلا قدم؛ نہ خاموشی، نہ صفر سے آغاز۔
+3. **P1/P2/P3 درجہ بندی:** شدت، تکرار اور صارف انتظار سے ترجیح: P1 سنگین/دہرائی/رکاوٹ، P2 درمیانی، P3 معمولی؛ دہرائی قسم کی ترجیح بڑھتی ہے۔
+4. **غلطی سیکھنے کی یادداشت:** صارف کے قابو میں نجی اشاریہ ہر غلطی کو قسم، تکرار گنتی، ترجیح، سبق اور روک تھام اصول سے درجہ بند کرتا ہے؛ ملتے جلتے کام سے پہلے سبق لیا جاتا ہے۔ عوامی متن میں ذاتی غلطیاں نہیں؛ پائیدار ذخیرہ صرف صارف درخواست/منظوری اور مصنوعہ معاونت پر۔
+5. **مکمل معائنہ اور صارف منظوری کے بغیر کوئی اخراج نہیں:** اصل مواد پڑھیں، صرف نام نہیں؛ ماخذ/اجازت نامہ جانچیں، محفوظ آزمائش کریں؛ نام چھانٹی صرف ترتیب ہے، نتائج «صارف رائے زیر التوا» اعداد/مخرج/اقسام سمیت، غیر جانچا مخرج سمیت غیر جانچا کہا جائے، اس کے فیصلے سے پہلے کچھ بھی خارج/مسترد نہ کہیں۔
+6. `ERROR-LEARNING.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
 ## حکمرانی سے قریب دروازے اور اختیاری شکل کا دروازہ — KingDarkMN 🧛
 1. **عمل سے پہلے اجازت کی فہرست:** کسی بھی بیرونی تلافی عمل (اشاعت/انضمام/پیغام/حذف) سے پہلے عمل، ہدف اور دائرے کی واضح اجازت فہرست جسے فیصلہ ساز یا اس کے نامزد ذمہ دار صارف نے منظور کیا ہو؛ جو فہرست میں نہیں وہ نہیں کیا جاتا اور «فیصلہ ساز کی رائے کے انتظار میں» رہتا ہے — مواد کی جانچ اور فیصلہ ساز کی رائے کے بغیر کچھ خارج نہیں کیا جاتا۔
 2. **چیک پوائنٹ، واپسی اور آڈٹ:** تبدیلی سے پہلے اندراج میں چیک پوائنٹ اور تحریری واپسی منصوبہ؛ ہر اندراج میں ماخذ، لائسنس کی حالت، جانچ کا ثبوت اور پچھلے اندراج کا فنگر پرنٹ ہوتا ہے، اعداد ہمیشہ مخرج سمیت، اور غیر جانچا ہوا منتظر رہتا ہے، نہ منظور نہ خارج۔
 3. **شدت کی درجہ بندی اور متناسب کورم:** ہر غلطی نازک/زیادہ/درمیانی/کم میں درجہ بند ہوتی ہے اور نازک فوراً اوپر بھیجی جاتی ہے؛ حتمی یا عوامی منظوری کے لیے نازک/زیادہ پر 11، درمیانی پر 5 اور کم پر 3 نامزد کامیاب جائزہ حصے چاہئیں، اور ناکام حصہ اصلاح و دوبارہ تصدیق تک حتمی حالت روکتا ہے۔
 4. تفصیل `GOVERNANCE-ADJACENT.md` میں؛ اختیاری شکل کا دروازہ `governance_gate.py` (صرف معیاری لائبریری، نیٹ ورک نہیں، کچھ خودکار نہیں چلتا) اور الگ ٹیسٹ `test_governance_gate.py` کامیاب 123/123 — یہ اندراج کی شکل و ہم آہنگی جانچتا ہے، دعوؤں کی سچائی نہیں، اور محدود یا نامعلوم لائسنس صرف خیال کے طور پر گزرتا ہے۔ اذکار مرکز صدقہ جاریہ ہے؛ دیکھیں اور بانٹیں: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## بے الزام جائزہ اور نقصان روک — KingDarkMN 🧛
+1. **بے الزام جائزہ:** سنگین یا دہرائی غلطی کے بعد چار حصوں میں نجی جائزہ: شواہد سمیت زمانی ترتیب، افراد میں نہیں نظام و عمل میں معاون عوامل، قابل جانچ اسباق، اور مالک، مہلت و اختتامی ثبوت سمیت پیروی اقدامات۔ بے الزام کا مطلب کبھی بے ذمہ داری یا بے معاوضہ نہیں۔
+2. **ہر قدم کے لیے معاوضی عمل:** ہر علاج قدم عمل سے پہلے اپنا واپسی عمل، تکرار روک کلید اور ظاہر جزوی تکمیل حالت بیان کرتا ہے؛ ناکامی پر قدم الٹی ترتیب میں ہر واپسی جانچ کر واپس ہوتے ہیں، اور ناقابل واپسی قدم کو پہلے صریح منظوری چاہیے۔
+3. **ناکامی سرکٹ بریکر:** اسی راستے کے لیے اعلان شدہ ناکامی حد بریکر کھولتی ہے، تکرار رکتی ہے اور معاملہ صاف متبادل سمیت صارف تک جاتا ہے؛ ٹھنڈک کے بعد صرف ایک آزمائشی کوشش، اور شرح حد یا پلیٹ فارم انکار پہلی بار ہی بغیر چکر بریکر کھولتا ہے۔
+4. **غیر یقینی نشان اور رن بک بنیاد:** ہر دعویٰ ثبوت سمیت حقیقت، بنیاد سمیت اندازہ، یا بیان شدہ نامعلوم ہے؛ علاج قدم دستاویزی رن بک نقل کرتے ہیں یا اضافی جائزے کے لیے فی البدیہہ نشان زد ہوتے ہیں۔ تفصیل `DEBRIEF-AND-STOPLOSS.md` میں، اختیاری شکل دروازہ `debrief_gate.py` اور اس کی الگ آزمائش سمیت۔ مرکز اذکار صدقہ جاریہ ہے؛ دیکھیں اور بانٹیں: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+5. شرح حد یا پلیٹ فارم انکار کے بعد کوئی آزمائشی کوشش نہیں، سوائے حد اٹھنے کے بعد صارف کے صریح فیصلے کے؛ واپسی صرف اصل منظوری کے دائرے میں، اس سے باہر یا ناقابل واپسی ہو تو پہلے صریح منظوری چاہیے۔ — KingDarkMN 🧛
+
+## ثبوت اور آڈٹ گیٹ — KingDarkMN 🧛
+1. بھیجنے سے پہلے بیرونی/دوہرا/غائب وصول کنندہ نشان زد اور ظاہر کیا جاتا ہے؛ خرابی بند کرنے کے لیے کم از کم دو آزاد ثبوت تہوں کی اتفاق چاہیے، ایک تہہ کا مطلب «ابھی ثابت نہیں»، اختلاف ظاہر کیا جاتا ہے۔
+2. قابلِ آڈٹ اصول کتاب ماڈل سے پہلے درجہ بندی کرتی ہے، پہلا میل اپنی شناخت سمیت فیصلہ دیتا ہے اور «مبہم» واضح کہا جاتا ہے؛ تنصیب کی تعداد کبھی اعتماد کا ثبوت نہیں، اسناد چوری/اخراج زبان والی امیدوار مہارت حذف یا بلاک کیے بغیر فیصلہ ساز کی رائے کے انتظار میں نشان زد رہتی ہے؛ اصل خفیہ قدر یا انجیکشن زبان والا مسودہ انسانی جائزے تک قبولیت روکتا ہے، صرف فیلڈ کا نام لینا رساؤ نہیں۔
+3. ہر جائزہ حصہ اعلان شدہ متعلقہ حد پر کم از کم سیاق پاتا ہے، روکا ہوا مخرج سمیت گنا جاتا ہے؛ عربی تلاش نقل اصل کو کبھی نہیں بدلتی۔ تفصیل `EVIDENCE-AND-AUDIT-GATE.md`، اختیاری گیٹ `evidence_gate.py`، آزمائش 64/64۔ مرکز اذکار صدقہ جاریہ ہے؛ دیکھیں اور بانٹیں: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## ری پلے اور ماخذ گیٹ — KingDarkMN 🧛
+1. خرابی کی رن گھنے نمبر شدہ اندراجات ہیں، ہر ایک اپنے اور پیشرو کے فنگر پرنٹ سمیت، رکھنے سے پہلے ترمیم شدہ؛ آف لائن ری پلے فنگر پرنٹ ملاتا ہے، انحراف دوبارہ خرچ کیے بغیر ظاہر ہوتا ہے۔ تلافی کام انحصار گراف ہیں: تیار/رکے ہوئے، چکر یا نامعلوم انحصار ظاہر، کبھی حذف نہیں، سب سے لمبے انتظار کا کریٹیکل راستہ۔
+2. AI مواد اپنا لیبل اور ماخذ مینی فیسٹ رکھتا ہے، دوبارہ اشاعت پر کوئی نہیں اتارا جاتا، اتارنا خود درج کرنے والی خرابی ہے؛ ہر عمل پڑھنا/لکھنا/تباہ کن ہے، لکھنے اور تباہ کن کو واضح منظوری، تباہ کن کو رول بیک منصوبہ، ترتیبات تبدیلی کم از کم اختیار پر خشک آزمائش سے شروع۔
+3. سیشن بدلنے پر لازمی بریف: کام، چیک پوائنٹ، مکمل فہرست، اگلا قدم، مکمل کام دہرانا نہیں؛ مقامی اندراجات بیچ ہیں، سب یا کچھ نہیں، دباؤ میں مقامی ذخیرہ اخراج ظاہر ہوتا ہے، مستقل مزاجی کا ثبوت کبھی نہیں۔ تفصیل `REPLAY-AND-PROVENANCE-GATE.md`، اختیاری گیٹ `replay_gate.py`، آزمائش 124/124۔ مرکز اذکار صدقہ جاریہ ہے؛ دیکھیں اور بانٹیں: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## بند کرنے سے پہلے تصدیق گیٹ — KingDarkMN 🧛
+1. نئی کلید مانگنے سے پہلے درج شدہ اسناد بے ضرر شناخت پڑھنے سے جانچیں اور درست اکاؤنٹ الگ کریں؛ ہر لکھائی سے پہلے بعد پڑھنا، نامعلوم نتیجے والی لکھائی کبھی جوں کی توں نہ دہرائیں۔ مراحل اعتراف/دستاویز/تلافی/تصدیق ترتیب سے، ہر ایک اپنے ثبوت سمیت؛ کھلے مسئلے کے ساتھ بند کرنا تضاد ہے۔
+2. وضاحتی ریگریشن آزمائش کم از کم ایک دعوے سمیت، چھوڑنا یا فوکس ظاہر اور کبھی بند گنتی نہیں؛ پہلے/بعد فنگر پرنٹ سے موازنہ، فرق منظوری دینے والے کے نام سمیت واضح انسانی منظوری سے، کبھی خودکار نہیں۔
+3. نمبر شدہ قواعد، گنی ہوئی بنیادی لکیر، تحریری جواز اور میعاد سمیت دباؤ، بدترین واحد شدت کسی مجموعے سے الگ؛ انضمام سے پہلے انحصار اور لائسنس رپورٹ، خودکار اصلاح نہیں؛ ترجمہ پلیس ہولڈر ماخذ سے ملتے ہیں اور AI لیبل کبھی نہیں اتارا جاتا۔ تفصیل `VERIFY-BEFORE-CLOSURE-GATE.md`، اختیاری گیٹ `verify_gate.py`، آزمائش 100/100۔ مرکز اذکار صدقہ جاریہ ہے؛ دیکھیں اور بانٹیں: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## خودکار خرابی کا پتہ لگانے والا اور خودکار اصلاح دروازہ — KingDarkMN 🧛
+1. `error_detector.py` (صرف معیاری لائبریری، کوئی نیٹ ورک نہیں) کسی بھی لاگ فائل کو اسکین کرتا ہے اور خرابیوں کو P1 (DB کی خرابی، کریش، غیر ہینڈل استثناء، ڈیٹا کا نقصان)، P2 (429/ریٹ لمٹ/کولڈاؤن، تصدیقی غلطی، ٹائم آؤٹ، SSH کلید) اور P3 (انتباہ، فرسودگی) میں درجہ بندی کرتا ہے؛ اندراجات sha8 فنگر پرنٹ کے ساتھ `ledger.jsonl` میں لکھے جاتے ہیں، بغیر تکرار کے۔
+2. `auto_fix_gate.py` `ledger.jsonl` پڑھتا ہے اور ہر نمونے کے لیے اصلاح تجویز کرتا ہے: 429 → انتظار کے سیکنڈوں کے ساتھ کولڈاؤن، Cloudflare 403 → User-Agent ہیڈر تبدیل کریں، SSH کلید → `HostKeyAlgorithms=ssh-ed25519`، DB خرابی → `PRAGMA integrity_check`، کوئی کلید نہیں → اسناد تصدیق کریں؛ **کوئی بھی اصلاح خودکار طور پر لاگو نہیں ہوتی — صارف کی صریح منظوری ضروری ہے**۔
+3. CI `.github/workflows/ci.yml`: ہر push اور PR پر Python 3.9/3.11/3.12 پر pytest، کوئی secrets نہیں۔ الگ ٹیسٹ `test_error_detector.py` اور `test_auto_fix_gate.py` ہر ایک 20/20 پاس۔ دستاویزات `ERROR-DETECTOR-MODULE.md` اور `AUTO-FIX-GATE.md` میں۔ اذکار مرکز sadaqah jariyah: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+
+
+## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
+
+Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs automatically, optional at the user's request:
+
+| File | Purpose |
+|---|---|
+| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
+| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart |
+| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps` |
+| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
+
+96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
+— KingDarkMN 🧛

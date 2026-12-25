@@ -1,0 +1,57 @@
+# .github/workflows/publish.yml — king-error-compensation v3.0.0 — KingDarkMN 🧛
+#
+# Safety note: This workflow runs ONLY on version tags (v*). It has no write
+# access to repository contents. The only permission granted is id-token: write
+# for OIDC-based PyPI publishing (Trusted Publisher — no stored API key needed).
+# No secrets are stored; authentication is via GitHub's OIDC token.
+# — KingDarkMN 🧛
+
+name: Publish to PyPI
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  publish:
+    name: Build and publish to TestPyPI → PyPI
+    runs-on: ubuntu-latest
+    environment: pypi
+    permissions:
+      id-token: write  # Required for OIDC Trusted Publisher
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Install build frontend
+        run: pip install build
+
+      - name: Build source and wheel distributions
+        run: python -m build
+
+      - name: Verify distributions
+        run: |
+          ls -lh dist/
+          python -c "
+          import zipfile, os
+          wheel = [f for f in os.listdir('dist') if f.endswith('.whl')][0]
+          with zipfile.ZipFile(f'dist/{wheel}') as zf:
+              names = zf.namelist()
+          print('Wheel contents:', names[:20])
+          assert any('kec/__init__.py' in n for n in names), 'kec package missing from wheel!'
+          assert any('py.typed' in n for n in names), 'py.typed marker missing!'
+          print('Verification passed.')
+          "
+
+      - name: Publish to TestPyPI (first)
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          repository-url: https://test.pypi.org/legacy/
+          skip-existing: true
