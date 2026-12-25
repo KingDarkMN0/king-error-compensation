@@ -1,4 +1,4 @@
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus ten optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 # بوابات مجاورة للحوكمة في دورة التعويض عن الأخطاء — KingDarkMN 🧛
 
@@ -6,7 +6,7 @@
 > الاستخدام: KingDarkMN 🧛.
 > **المطوّر والمنشئ / Developer and creator: KingDarkMN 🧛**
 > الأصل / Original: https://github.com/KingDarkMN0/king-error-compensation
-> الإصدار / Version: 1.14.0
+> الإصدار / Version: 1.9.0
 > أفكار فقط بصياغة أصلية، لا كود ولا نص منسوخ من أي أصل. اعتمدها صاحب
 > القرار للنشر بعد مراجعة متناسبة مع الخطورة (انظر G5). لا استبعاد أي بند
 > دون فحص محتوى ورأي صاحب القرار؛ ما لم يُفحص أو لم يُحسم يبقى «بانتظار
@@ -217,7 +217,7 @@
 `validate`/`validate_json` لا يرفعان استثناءً أبدًا. اختبارها المعزول
 `test_governance_gate.py` بعيوب مزروعة لكل ضابط:
 **123/123 PASS** (`unshare -n env -i PATH=/usr/bin:/bin HOME=/tmp python3
-test_governance_gate.py`). اعتمدها صاحب القرار في v1.10.0؛ تشغيلها اختياري دائمًا ولا شيء يشغّلها تلقائيًا.
+test_governance_gate.py`). اعتمدها صاحب القرار في v1.9.0؛ تشغيلها اختياري دائمًا ولا شيء يشغّلها تلقائيًا.
 
 ### قيم الحقول المهيكلة
 | الحقل | القيم/الشكل | شرط |
@@ -364,4 +364,3 @@ test_governance_gate.py`). اعتمدها صاحب القرار في v1.10.0؛ �
   "hash": "e8006a3fa4ad5d70975fa1773eb681e69c0d5a9d337da73419b8e749c02d3551"
 }
 ```
-عشرة ملفات بايثون اختيارية بمكتبة قياسية فقط في هذه الحزمة، لا شيء يشغّلها تلقائيًا. / Ten optional standard-library-only Python files in this package, nothing runs them automatically.
