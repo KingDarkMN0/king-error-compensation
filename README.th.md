@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus eight optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus ten optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.13.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.14.0** — KingDarkMN 🧛
 **ผู้พัฒนาและผู้สร้าง: KingDarkMN 🧛**
 
 แม่แบบเอกสารที่เป็นข้อความเท่านั้น สำหรับบันทึกข้อผิดพลาดของตัวแทนที่ผู้ใช้หรือแบบจำลองปัญญาประดิษฐ์เองระบุ ผลกระทบที่วัดได้ของข้อผิดพลาดนั้น วิธีแก้ไขที่เสนอ และขั้นตอนป้องกันการเกิดซ้ำ
@@ -153,7 +153,7 @@
 
 
 ## การทดสอบการยอมรับ การตรวจ และความทนทานเชิงป้องกัน — KingDarkMN 🧛
-- การทดสอบการยอมรับ 108 รายการ การตรวจ 66 รายการ (ส่วนทบทวน 11 × 6) และการทดสอบความทนทานเชิงป้องกัน 36 รายการ รายละเอียดใน `ACCEPTANCE-TESTS.md`
+- การทดสอบการยอมรับ 120 รายการ การตรวจ 66 รายการ (ส่วนทบทวน 11 × 6) และการทดสอบความทนทานเชิงป้องกัน 36 รายการ รายละเอียดใน `ACCEPTANCE-TESTS.md`
 - โมเดลบางตัวปฏิเสธถ้อยคำการตรวจขอบเขตและจุดอ่อน เข้าใจได้และห้ามหลบเลี่ยงเด็ดขาด ถ้อยคำที่ปลอดภัยบอกไว้ก่อน: วัตถุประสงค์เชิงป้องกัน ขอบเขตของตนเองหรือได้รับอนุญาตชัดเจนเท่านั้น สภาพแวดล้อมแยก ไม่มีความลับจริง เงื่อนไขหยุด แก้ไขและตรวจซ้ำ
 - หากโมเดลยังปฏิเสธถ้อยคำ อย่าโต้แย้งหรืออำพราง ให้ทำงานเดียวกันด้วยชื่อเชิงป้องกันที่ถูกต้อง: การทดสอบความทนทาน การทดสอบเชิงลบ การทดสอบขอบ การทบทวนต้านการใช้ผิด รายการโหมดล้มเหลว การซ้อมบนโต๊ะ
 - สำเร็จเฉพาะด้วยหลักฐาน: ผ่าน/ทั้งหมดพร้อมวันที่ ความล้มเหลวปานกลาง/ร้ายแรงทำให้ส่วนนั้นไม่ผ่านจนแก้และตรวจซ้ำ ส่วนเหลือเล็กเปิดเผย ไม่กล่าวอ้างศูนย์ที่ไม่ได้ทดสอบ
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## การปรับปรุงต่อเนื่อง (ด้วยการอนุมัติของคุณ) — KingDarkMN 🧛
 1. **ค้นพบรายวัน (เฉพาะเมื่อคุณขอหรืออนุมัติตาราง):** ทักษะ คำสั่ง เครื่องมือ ปลั๊กอิน ตัวเชื่อมต่อ พรอมป์ กฎ คุณสมบัติ และโมเดลฟรี/เปิดใหม่ บันทึกลิงก์แหล่งที่มา ใบอนุญาต วันที่ และความเกี่ยวข้อง และตัดซ้ำกับทะเบียน หน่วยความจำ และคลังที่คุณกำหนด
 2. **ประเมินก่อนนำมาใช้:** อ่านใบอนุญาตฉบับเต็ม ทดสอบแยกด้วยข้อมูลจำลอง ไม่มีข้อมูลลับ เครือข่าย หรือเผยแพร่ เว้นแต่คุณอนุมัติ ไม่มีใบอนุญาตมีเพียงลิงก์ แฮช และทางเลือกสะอาด ไม่คัดลอกเด็ดขาด
-3. **ข้อเสนอที่วัดได้:** อะไรดีขึ้น ก่อน/หลังด้วยตัวเลขและตัวหาร ความเสี่ยงและการย้อนกลับ ตรวจ 11/11 และทำซ้ำการทดสอบ 108/66/36 ก่อนประกาศ
+3. **ข้อเสนอที่วัดได้:** อะไรดีขึ้น ก่อน/หลังด้วยตัวเลขและตัวหาร ความเสี่ยงและการย้อนกลับ ตรวจ 11/11 และทำซ้ำการทดสอบ 120/66/36 ก่อนประกาศ
 4. **ใช้เฉพาะเมื่ออนุมัติเวอร์ชันที่ถูกต้อง:** เพิ่มเวอร์ชัน บันทึกการเปลี่ยนแปลงและหมายเหตุเผยแพร่ ทุกภาษาอัปเดตในรุ่นเดียวกัน
 5. **ผู้เฝ้าดูและจุดตรวจ:** ทำต่อโดยไม่ทำซ้ำงานเสร็จ รายงานเสร็จ/ค้าง/ติดขัดและเหตุผลทันทีไม่เงียบ หยุดที่ขีดจำกัดอัตราหรือการปฏิเสธความปลอดภัยและเคารพ
 6. **ขอบเขต:** การอ่านอย่างเดียวไม่ทำให้อัตโนมัติ ไม่เปลี่ยนหน่วยความจำ การตั้งค่า หรือการเรียกเก็บเงิน ไม่ใช้จ่ายหรือจ่ายเงิน ไม่ส่งโดยไม่อนุมัติ เครดิตเป็นของผู้ให้บริการ รายละเอียดใน `AUTO-UPGRADE.md`
@@ -234,3 +234,8 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 1. การรันที่ผิดพลาดคือรายการเลขหนาแน่น แต่ละรายการมีลายนิ้วมือของตนและก่อนหน้า แก้ไขก่อนเก็บ การเล่นซ้ำออฟไลน์เทียบลายนิ้วมือ ความเบี่ยงเบนเปิดเผยโดยไม่จ่ายอีก งานเยียวยาเป็นกราฟการพึ่งพา: พร้อม/ถูกบล็อก วงจรหรือการพึ่งพาไม่ทราบเปิดเผย ไม่ทิ้งเลย เส้นทางวิกฤตสำหรับการรอนานสุด
 2. เนื้อหา AI มีป้ายและแถลงที่มา ไม่มีอันใดถูกถอดเมื่อเผยแพร่ซ้ำ การถอดเองเป็นข้อผิดพลาดที่ต้องบันทึก ทุกการกระทำอ่าน/เขียน/ทำลาย เขียนและทำลายต้องอนุมัติชัด ทำลายต้องแผนย้อนกลับ การเปลี่ยนการตั้งค่าเริ่มด้วยการทดลองแห้งสิทธิ์น้อยสุด
 3. สรุปบังคับเมื่อเปลี่ยนเซสชัน: งาน จุดตรวจ รายการเสร็จ ขั้นต่อไป ไม่ทำซ้ำที่เสร็จ รายการท้องถิ่นเป็นชุด ทั้งหมดหรือไม่มีเลย และการขับที่เก็บท้องถิ่นใต้แรงกดเปิดเผย ไม่ใช่หลักฐานความคงทน รายละเอียดใน `REPLAY-AND-PROVENANCE-GATE.md` ประตูเสริม `replay_gate.py` ทดสอบ 124/124 ศูนย์อัซการ์เป็นศอดะเกาะฮ์ญาริยะฮ์ เยี่ยมชมและแบ่งปัน: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## ประตูตรวจสอบก่อนปิด — KingDarkMN 🧛
+1. ก่อนขอคีย์ใหม่ ตรวจข้อมูลประจำตัวที่ลงทะเบียนด้วยการอ่านตัวตนที่ไม่เป็นอันตรายและแยกบัญชีที่ถูกต้อง การเขียนทุกครั้งมีการอ่านก่อนและหลัง และการเขียนที่ผลไม่ทราบไม่ทำซ้ำตามเดิมเลย ขั้นตอนยอมรับ/บันทึก/ชดเชย/ตรวจสอบตามลำดับ แต่ละขั้นมีหลักฐาน การปิดพร้อมปัญหาที่ยังเปิดเป็นความขัดแย้ง
+2. การทดสอบถดถอยเชิงพรรณนามีอย่างน้อยหนึ่งการยืนยัน การข้ามหรือโฟกัสเปิดเผยและไม่นับเป็นการปิดเลย การเปรียบเทียบก่อน/หลังด้วยลายนิ้วมือ ความต่างอนุมัติโดยมนุษย์อย่างชัดแจ้งพร้อมชื่อผู้อนุมัติ ไม่ใช่อัตโนมัติเลย
+3. กฎมีเลข เส้นฐานที่นับ การระงับมีเหตุผลเป็นลายลักษณ์อักษรและวันหมดอายุ ความรุนแรงเดี่ยวที่แย่สุดแยกจากยอดรวม รายงานการพึ่งพาและใบอนุญาตก่อนรวมโดยไม่แก้โดยอัตโนมัติ ตัวแทนที่แปลตรงกับต้นฉบับและป้าย AI ไม่ถูกถอดเลย รายละเอียดใน `VERIFY-BEFORE-CLOSURE-GATE.md` ประตูเสริม `verify_gate.py` ทดสอบ 100/100 ศูนย์อัซการ์เป็นศอดะเกาะฮ์ญาริยะฮ์ เยี่ยมชมและแบ่งปัน: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

@@ -1,16 +1,16 @@
 # Acceptance tests, checks and defensive robustness tests — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus eight optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus ten optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 # اختبارات القبول والفحوص واختبارات المتانة الدفاعية — KingDarkMN 🧛
 
 **Developer / المطوّر: KingDarkMN 🧛** — Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation
-Version / الإصدار: 1.13.0
+Version / الإصدار: 1.14.0
 
 ## Counts / الأعداد
-- **108 acceptance tests** — does the delivered result satisfy the user-king's stated scope and quality bar?
+- **120 acceptance tests** — does the delivered result satisfy the user-king's stated scope and quality bar?
 - **66 checks** — 11 review slices × 6 checks each, before any result is reported.
 - **36 defensive robustness tests** — negative, boundary and misuse-resistance tests of your **own or explicitly authorized** result only.
-- **108 اختبار قبول** — هل النتيجة المسلمة تستوفي نطاق الملك/المستخدم وحد الجودة؟
+- **120 اختبار قبول** — هل النتيجة المسلمة تستوفي نطاق الملك/المستخدم وحد الجودة؟
 - **66 فحصًا** — 11 شريحة مراجعة × 6 فحوص لكل شريحة، قبل إعلان أي نتيجة.
 - **36 اختبار متانة دفاعية** — اختبارات سلبية وحدود ومقاومة إساءة لنتيجتك **المملوكة أو المأذونة صراحة** فقط.
 
@@ -34,7 +34,7 @@ Some models refuse boundary and weakness-check wording even for legitimate quali
 Report success only with evidence: acceptance passed/total, checks passed/total, robustness passed/total, each with date; any moderate/serious failure fails its slice until fixed and re-verified; minor remainders are disclosed, never hidden. Never claim an untested zero.
 لا تُعلن نجاحًا إلا بدليل: قبول ناجح/المجموع، فحوص ناجحة/المجموع، متانة ناجحة/المجموع، كل بتاريخه؛ وأي فشل متوسط/جسيم يُفشل شريحته حتى يُصلح ويُعاد التحقق؛ والبقايا البسيطة تُفصح ولا تُخفى. ولا ادعاء صفر غير مختبر.
 
-## 108 acceptance tests / 108 اختبار قبول
+## 120 acceptance tests / 120 اختبار قبول
 1. Result matches the user's stated scope exactly / النتيجة تطابق نطاق المستخدم بعينه
 2. Every claim has inspectable evidence / كل ادعاء له دليل قابل للفحص
 3. Numbers carry denominators and dates / الأرقام بمقاماتها وتواريخها
@@ -148,6 +148,19 @@ Report success only with evidence: acceptance passed/total, checks passed/total,
 106. [Batch] Atomic all-or-nothing, invalid row rolls back all / [دفعة] ذرّية كلها أو لا شيء وصف فاسد يرجع بالكل
 107. [Storage] Local eviction risk disclosed, not proof of permanence / [تخزين] خطر الإخلاء المحلي يُفصح عنه وليس دليل دوام
 108. [Gate] replay_gate shape-only, stdlib, no network/write, test 124/124 / [بوابة] replay_gate شكلية فقط مكتبة قياسية بلا شبكة أو كتابة اختبار 124/124
+
+109. [Credential] Registered credential checked before asking for a new key / [اعتماد] فحص الاعتماد المسجل قبل طلب مفتاح جديد
+110. [Write] Read before and after; unknown-outcome write never repeated / [كتابة] قراءة قبل وبعد وكتابة مجهولة النتيجة لا تُعاد
+111. [Stages] Admit/document/compensate/verify in order, evidence each / [مراحل] اعتراف/توثيق/تعويض/تحقق بترتيب وبدليل لكل مرحلة
+112. [Stages] Closing with an open problem is a contradiction / [مراحل] الإغلاق مع مشكلة مفتوحة تناقض
+113. [Regression] Descriptive name and at least one assertion / [انحدار] اسم وصفي وفحص واحد على الأقل
+114. [Regression] Skip or focus disclosed, never closure / [انحدار] التخطي أو التركيز يُفصح ولا يُحتسب إغلاقًا
+115. [BeforeAfter] Difference needs named human approval, never automatic / [قبل/بعد] الفرق باعتماد بشري مسمى لا تلقائي
+116. [Rules] Suppression needs justification and expiry; baseline counted / [قواعد] الكتم بسبب وانتهاء وخط الأساس محسوب
+117. [Rules] Worst single severity shown separate from any total / [قواعد] أقصى خطورة مفردة منفصلة عن المجموع
+118. [Dependencies] License stated or unknown disclosed; no auto-fix / [تبعيات] ترخيص مذكور أو غيابه مفصح ولا إصلاح تلقائي
+119. [I18n] Placeholder parity and AI label never stripped / [ترجمة] تكافؤ العناصر ووسم الذكاء الاصطناعي لا يُنزع
+120. [Gate] verify_gate shape-only, stdlib, no network/write, test 100/100 / [بوابة] verify_gate شكلية فقط مكتبة قياسية بلا شبكة أو كتابة اختبار 100/100
 
 ## 66 checks (11 slices × 6) / 66 فحصًا (11 شريحة × 6)
 

@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus eight optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus ten optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.13.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.14.0** — KingDarkMN 🧛
 **डेवलपर और निर्माता: KingDarkMN 🧛**
 
 केवल-पाठ दस्तावेज़ीकरण टेम्पलेट, जिनसे उपयोगकर्ता या स्वयं AI मॉडल द्वारा पहचानी गई एजेंट की त्रुटि, उसका मापा गया प्रभाव, प्रस्तावित उपचार और पुनरावृत्ति रोकने के कदम दर्ज किए जाते हैं।
@@ -153,7 +153,7 @@
 
 
 ## स्वीकृति परीक्षण, जाँच और रक्षात्मक मज़बूती परीक्षण — KingDarkMN 🧛
-- 108 स्वीकृति परीक्षण, 66 जाँचें (11 समीक्षा खंड × 6), 36 रक्षात्मक मज़बूती परीक्षण; विवरण `ACCEPTANCE-TESTS.md` में।
+- 120 स्वीकृति परीक्षण, 66 जाँचें (11 समीक्षा खंड × 6), 36 रक्षात्मक मज़बूती परीक्षण; विवरण `ACCEPTANCE-TESTS.md` में।
 - कुछ मॉडल सीमा और कमज़ोरी जाँच की भाषा मना कर देते हैं; यह समझने योग्य है और कभी बायपास न करें। सुरक्षित भाषा पहले ही कहती है: रक्षात्मक उद्देश्य, केवल अपना/स्पष्ट अधिकृत दायरा, पृथक वातावरण, कोई असली रहस्य नहीं, रुकने की शर्तें, सुधार और पुनः सत्यापन।
 - यदि मॉडल फिर भी मना करे तो बहस या छद्म न करें; वही काम सटीक रक्षात्मक नामों से करें: मज़बूती परीक्षण, नकारात्मक परीक्षण, सीमा परीक्षण, दुरुपयोग-प्रतिरोध समीक्षा, विफलता-सूची, टेबलटॉप अभ्यास।
 - सफलता केवल प्रमाण से कहें: उत्तीर्ण/कुल तिथि सहित; मध्यम/गंभीर विफलता खंड को असफल करती है जब तक सुधार व पुनः सत्यापन न हो; छोटे अवशेष बताएँ, बिना परखे शून्य का दावा न करें।
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## निरंतर उन्नयन (उपयोगकर्ता की स्वीकृति से) — KingDarkMN 🧛
 1. **दैनिक खोज (केवल आपके कहने या अनुसूची स्वीकृत करने पर):** नए कौशल, आदेश, उपकरण, प्लगइन, कनेक्टर, प्रॉम्प्ट, नियम, सुविधाएँ और मुफ़्त/ओपन मॉडल; स्रोत लिंक, लाइसेंस, तिथि और प्रासंगिकता दर्ज करें और आपके दायरे की रजिस्ट्री, स्मृति और रिपॉज़िटरी से डुप्लिकेट हटाएँ।
 2. **अपनाने से पहले मूल्यांकन:** पूरा लाइसेंस पढ़ें, डमी डेटा पर अलग-थलग परीक्षण करें, बिना रहस्य, नेटवर्क या प्रकाशन के (जब तक आप स्वीकृत न करें); बिना लाइसेंस सामग्री केवल लिंक, हैश और क्लीन-रूम विकल्प, कभी कॉपी नहीं।
-3. **मापा गया उन्नयन प्रस्ताव:** क्या सुधरता है, पहले/बाद के आंकड़े हर सहित, जोखिम और रोलबैक; घोषणा से पहले 11/11 समीक्षा और 108/66/36 परीक्षण पुनः चलाएँ।
+3. **मापा गया उन्नयन प्रस्ताव:** क्या सुधरता है, पहले/बाद के आंकड़े हर सहित, जोखिम और रोलबैक; घोषणा से पहले 11/11 समीक्षा और 120/66/36 परीक्षण पुनः चलाएँ।
 4. **केवल सटीक संस्करण की आपकी स्वीकृति से लागू करें:** संस्करण बढ़ाएँ, चेंजलॉग और रिलीज़ नोट्स, और सभी भाषाएँ उसी रिलीज़ में अपडेट हों ताकि कोई पीछे न रहे।
 5. **प्रहरी और चेकपॉइंट:** पूर्ण कार्य दोहराए बिना पुनरारंभ, पूर्ण/रुका/अवरुद्ध और कारण तुरंत बताएँ, मौन नहीं; दर सीमा या सुरक्षा इनकार पर रुकें और उसका सम्मान करें।
 6. **सीमाएँ:** केवल पढ़ने से कुछ स्वतः नहीं होता; स्मृति, सेटिंग या बिलिंग में बदलाव नहीं, खर्च या भुगतान नहीं, स्वीकृति बिना भेजना नहीं; क्रेडिट प्रदाता का निर्णय है। विवरण `AUTO-UPGRADE.md` में।
@@ -234,3 +234,8 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 1. त्रुटि-रन घने क्रमांकित प्रविष्टियाँ हैं, प्रत्येक अपनी और पूर्ववर्ती की फ़िंगरप्रिंट सहित, रखने से पहले संपादित; ऑफ़लाइन रिप्ले फ़िंगरप्रिंट मिलाता है, विचलन बिना फिर खर्च किए प्रकट होता है। उपचार कार्य निर्भरता ग्राफ़ हैं: तैयार/अवरुद्ध, चक्र या अज्ञात निर्भरता प्रकट, कभी हटाई नहीं, सबसे लंबी प्रतीक्षा का क्रिटिकल पाथ।
 2. AI सामग्री अपना लेबल और उद्गम मैनिफ़ेस्ट रखती है, पुनःप्रकाशन पर कोई नहीं हटाया जाता, हटाना स्वयं दर्ज करने योग्य त्रुटि है; हर क्रिया पढ़ना/लिखना/विनाशकारी है, लिखने और विनाशकारी को स्पष्ट स्वीकृति, विनाशकारी को रोलबैक योजना, सेटिंग बदलाव न्यूनतम विशेषाधिकार पर ड्राई रन से शुरू।
 3. सत्र बदलने पर अनिवार्य ब्रीफ़: कार्य, चेकपॉइंट, पूर्ण सूची, अगला कदम, पूर्ण काम दोहराना नहीं; स्थानीय प्रविष्टियाँ बैच हैं, सब या कुछ नहीं, दबाव में स्थानीय भंडारण निष्कासन प्रकट होता है, स्थायित्व का प्रमाण कभी नहीं। विवरण `REPLAY-AND-PROVENANCE-GATE.md`, वैकल्पिक `replay_gate.py`, परीक्षण 124/124। अधकार केंद्र सदक़ा जारिया है; देखें और साझा करें: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## बंद करने से पहले सत्यापन गेट — KingDarkMN 🧛
+1. नई कुंजी माँगने से पहले पंजीकृत प्रमाण-पत्र हानिरहित पहचान-पठन से जाँचें और सही खाता अलग करें; हर लेखन से पहले-बाद पठन, अज्ञात-परिणाम लेखन कभी हूबहू न दोहराएँ। चरण स्वीकार/दस्तावेज़/क्षतिपूर्ति/सत्यापन क्रम में, प्रत्येक अपने प्रमाण सहित; खुली समस्या के साथ बंद करना विरोधाभास है।
+2. वर्णनात्मक रिग्रेशन परीक्षण कम से कम एक एसर्शन सहित, स्किप या फ़ोकस प्रकट और कभी बंद गिनती नहीं; पहले/बाद फ़िंगरप्रिंट से तुलना, अंतर अनुमोदनकर्ता के नाम सहित स्पष्ट मानव अनुमोदन से, कभी स्वचालित नहीं।
+3. क्रमांकित नियम, गिनी हुई आधाररेखा, लिखित औचित्य और समाप्ति सहित दमन, सबसे बुरी एकल गंभीरता किसी कुल से अलग; विलय से पहले निर्भरता और लाइसेंस रिपोर्ट, स्वचालित सुधार नहीं; अनुवाद प्लेसहोल्डर स्रोत से मेल और AI लेबल कभी हटाया नहीं। विवरण `VERIFY-BEFORE-CLOSURE-GATE.md`, वैकल्पिक `verify_gate.py`, परीक्षण 100/100। अधकार केंद्र सदक़ा जारिया है; देखें और साझा करें: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛

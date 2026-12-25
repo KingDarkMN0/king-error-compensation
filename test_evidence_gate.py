@@ -1,5 +1,5 @@
 # test_evidence_gate.py — isolated test, KingDarkMN 🧛
-# Standard library only, dummy data, no network, no writes. Version: 1.13.0
+# Standard library only, dummy data, no network, no writes. Version: 1.14.0
 from evidence_gate import (
     VERSION, audit_recipients, evidence_agreement, pretriage,
     audit_candidate_skill, scan_draft, arabic_search_key, gated_context,
@@ -19,7 +19,7 @@ def check(cond):
         print("FAIL", total)
 
 
-check(VERSION == "1.13.0")
+check(VERSION == "1.14.0")
 # recipients
 check(audit_recipients(["a@example.com"], ["a@example.com"]) == [])
 check("external_recipient:b@example.com" in audit_recipients(["b@example.com"], ["a@example.com"]))
