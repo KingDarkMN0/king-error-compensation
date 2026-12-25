@@ -177,7 +177,7 @@ p, applied = g.check_atomic_batch([{"id": "a"}, {"name": "x"}], eviction_disclos
 check("batch invalid rolls back all", applied == 0 and p != [])
 check("batch not list", g.check_atomic_batch("x") == (["batch_not_a_list"], 0))
 check("batch row not object", g.check_atomic_batch([7], eviction_disclosed=True)[1] == 0)
-check("version", g.VERSION == "1.13.0")
+check("version", g.VERSION == "1.14.0")
 
 # Hardening after review slice 2: strict bools, caps, no raised exceptions.
 check("surrogate hash empty", g.entry_hash({"a": "\ud800"}) == "")
