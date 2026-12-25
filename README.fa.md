@@ -4,6 +4,9 @@
 
 
 **Version / الإصدار: 1.9.0** — KingDarkMN 🧛
+
+> **v2.4.0:** **v2.4.0 جدید:** `dashboard.py` (داشبورد ترمینال زنده)، `notifier.py` (هشدار P1)، `auto_resolve.py` (رفع خودکار P2/P3 قدیمی) — KingDarkMN 🧛
+
 **توسعه‌دهنده و سازنده: KingDarkMN 🧛**
 
 قالب‌های مستندسازی فقط متنی برای ثبت خطایی که کاربر یا خود مدل هوش مصنوعی مشخص می‌کند، اثر اندازه‌گیری‌شدهٔ آن، جبران پیشنهادی و گام‌های پیشگیری از تکرار.
@@ -209,23 +212,3 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 2. **نقطه حفظ، بازگشت و حسابرسی:** پیش از تغییر، نقطه حفظ و برنامه بازگشت مکتوب در مدخل؛ هر مدخل منبع، وضعیت مجوز، شاهد بررسی و اثر انگشت مدخل پیشین را دارد، اعداد همیشه با مخرج‌هایشان، و بررسی‌نشده در انتظار می‌ماند، نه تأییدشده و نه کنارگذاشته.
 3. **دسته‌بندی شدت و نصاب متناسب:** هر خطا بحرانی/بالا/متوسط/پایین دسته‌بندی می‌شود و بحرانی فوراً ارجاع می‌شود؛ تأیید نهایی یا عمومی برای بحرانی/بالا 11 بخش بازبینی نام‌دار موفق، برای متوسط 5 و برای پایین 3 می‌خواهد، و هر بخش ناموفق تا اصلاح و بازبینی دوباره وضعیت نهایی را متوقف می‌کند.
 4. جزئیات در `GOVERNANCE-ADJACENT.md`؛ دروازه شکل اختیاری `governance_gate.py` (فقط کتابخانه استاندارد، بدون شبکه، هیچ چیز خودکار اجرا نمی‌شود) با آزمون جدا `test_governance_gate.py` موفق 123/123 — شکل و سازگاری مدخل را می‌سنجد نه درستی ادعاهایش را، و مجوز محدود یا ناشناخته فقط به‌صورت ایده می‌گذرد. مرکز اذکار صدقه جاریه است؛ ببینید و به اشتراک بگذارید: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## زیرساخت ابزار و مشارکت (v1.16.0) — KingDarkMN 🧛
-1. `pyproject.toml` (ساختار رسمی PEP 517/518: name=king-error-compensation، version=1.16.0، requires-python=">=3.10"، `[project.scripts]` ledger="ledger_view:main"، `[tool.pytest.ini_options]`، `[tool.ruff]`، `[tool.mypy]`). `.pre-commit-config.yaml` (هوک‌ها: check-yaml، check-json، end-of-file-fixer، trailing-whitespace، py_compile برای تمام فایل‌های .py). `scripts/check_checksums.py` (فقط کتابخانه استاندارد، CHECKSUMS.sha256 را بررسی می‌کند). — KingDarkMN 🧛
-2. `.github/dependabot.yml` (GitHub Actions را هفتگی به‌روز نگه می‌دارد). `CONTRIBUTING.md` (راهنمای مشارکت به عربی و انگلیسی). `CODE_OF_CONDUCT.md` (آیین‌نامه رفتاری). `.github/ISSUE_TEMPLATE/bug_report.md` و `feature_request.md`. `.github/PULL_REQUEST_TEMPLATE.md`. `Makefile` (دستورات: `make test`، `make check`، `make checksums`). — KingDarkMN 🧛
-3. `SECURITY.md` با بخش "گزارش آسیب‌پذیری" به‌روز شد (مشاوره خصوصی، تأیید ۴۸ ساعته، تحقیق ۷ روزه، افشاسازی هماهنگ‌شده). نشان‌های README.md (نسخه، CI، مجوز، زبان‌ها). `CHECKSUMS.sha256` بازتولید شد. — KingDarkMN 🧛
-
-
-## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
-
-Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs automatically, optional at the user's request:
-
-| File | Purpose |
-|---|---|
-| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
-| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart |
-| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps` |
-| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
-
-96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
-— KingDarkMN 🧛

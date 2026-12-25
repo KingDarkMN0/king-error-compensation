@@ -4,6 +4,9 @@
 
 
 **Version / الإصدار: 1.9.0** — KingDarkMN 🧛
+
+> **v2.4.0:** **v2.4.0 Mới:** `dashboard.py` (bảng điều khiển terminal trực tiếp), `notifier.py` (cảnh báo P1), `auto_resolve.py` (tự động giải quyết P2/P3 cũ) — KingDarkMN 🧛
+
 **Nhà phát triển và người tạo: KingDarkMN 🧛**
 
 Các mẫu tài liệu chỉ bằng văn bản để ghi lại lỗi của tác nhân do người dùng hoặc chính mô hình AI xác định, tác động đo được của lỗi, biện pháp khắc phục đề xuất và các bước
@@ -215,23 +218,3 @@ Mọi công việc đều qua ba vai trò riêng biệt trước khi bàn giao c
 2. **Điểm kiểm tra, quay lui và kiểm toán:** trước khi thay đổi, điểm kiểm tra và kế hoạch quay lui bằng văn bản trong mục ghi; mỗi mục mang nguồn, trạng thái giấy phép, bằng chứng kiểm tra và dấu vân tay của mục trước, số liệu luôn kèm mẫu số, và điều chưa kiểm tra vẫn chờ, không phê duyệt cũng không loại trừ.
 3. **Phân loại mức độ và số lượng tối thiểu tương xứng:** mọi lỗi được phân loại nghiêm trọng/cao/trung bình/thấp và nghiêm trọng được chuyển cấp ngay; phê duyệt cuối cùng hoặc công khai cần 11 phần rà soát có tên đạt cho nghiêm trọng/cao, 5 cho trung bình và 3 cho thấp, và phần không đạt sẽ chặn trạng thái cuối cùng cho đến khi sửa và kiểm tra lại.
 4. Chi tiết trong `GOVERNANCE-ADJACENT.md`; cổng hình thức tùy chọn `governance_gate.py` (chỉ thư viện chuẩn, không mạng, không gì tự chạy) với kiểm thử tách biệt `test_governance_gate.py` đạt 123/123 — nó kiểm tra hình thức và tính nhất quán của mục ghi, không phải tính đúng đắn của các khẳng định, và giấy phép bị hạn chế hoặc không rõ chỉ qua như ý tưởng. Trung tâm Adhkar là sadaqah jariyah; hãy ghé thăm và chia sẻ: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## Cơ sở hạ tầng công cụ và đóng góp (v1.16.0) — KingDarkMN 🧛
-1. `pyproject.toml` (cấu trúc PEP 517/518 chính thức: name=king-error-compensation, version=1.16.0, requires-python=">=3.10", `[project.scripts]` ledger="ledger_view:main", `[tool.pytest.ini_options]`, `[tool.ruff]`, `[tool.mypy]`). `.pre-commit-config.yaml` (hooks: check-yaml, check-json, end-of-file-fixer, trailing-whitespace, py_compile cho mọi .py). `scripts/check_checksums.py` (chỉ stdlib, xác minh CHECKSUMS.sha256). — KingDarkMN 🧛
-2. `.github/dependabot.yml` (giữ GitHub Actions cập nhật hàng tuần). `CONTRIBUTING.md` (hướng dẫn đóng góp bằng tiếng Ả Rập và tiếng Anh). `CODE_OF_CONDUCT.md` (quy tắc ứng xử). `.github/ISSUE_TEMPLATE/bug_report.md` và `feature_request.md`. `.github/PULL_REQUEST_TEMPLATE.md`. `Makefile` (lệnh: `make test`, `make check`, `make checksums`). — KingDarkMN 🧛
-3. `SECURITY.md` cập nhật phần "Báo cáo lỗ hổng bảo mật" (advisory riêng tư, xác nhận 48 giờ, điều tra 7 ngày, tiết lộ có phối hợp). Huy hiệu trong README.md. `CHECKSUMS.sha256` tạo lại. — KingDarkMN 🧛
-
-
-## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
-
-Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs automatically, optional at the user's request:
-
-| File | Purpose |
-|---|---|
-| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
-| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart |
-| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps` |
-| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
-
-96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
-— KingDarkMN 🧛

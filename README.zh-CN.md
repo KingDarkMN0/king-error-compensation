@@ -4,6 +4,9 @@
 
 
 **Version / الإصدار: 1.9.0** — KingDarkMN 🧛
+
+> **v2.4.0:** **v2.4.0 新功能：** `dashboard.py`（实时终端仪表板）、`notifier.py`（P1 警报）、`auto_resolve.py`（自动解决旧 P2/P3）— KingDarkMN 🧛
+
 **开发者与创建者：KingDarkMN 🧛**
 
 仅文本的文档模板，用于记录用户或人工智能模型本身指出的智能体错误、其可测量的影响、
@@ -214,23 +217,3 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 2. **检查点、回滚与审计：**变更前在条目中写明检查点和书面回滚计划；每条记录带有来源、许可状态、检查证据和上一条记录的指纹，数字始终带分母，未检查的事项保持等待，既不批准也不排除。
 3. **严重程度分诊与比例定额：**每个错误按危急/高/中/低分诊，危急的立即升级；最终或公开批准对危急/高需要 11 个通过的具名审查片，中需要 5 个，低需要 3 个，未通过的审查片在修复并复核前阻止最终状态。
 4. 详情见 `GOVERNANCE-ADJACENT.md`；可选形式门 `governance_gate.py`（仅标准库、无网络、不会自动运行任何东西）及其隔离测试 `test_governance_gate.py` 通过 123/123——它检查条目的形式与一致性，而非其主张的真实性，受限或未知许可只能作为想法通过。阿兹卡尔中心是持续的施舍（sadaqah jariyah）；请访问并分享：https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## 工具基础设施与贡献指南 (v1.16.0) — KingDarkMN 🧛
-1. `pyproject.toml`（官方 PEP 517/518 结构：name=king-error-compensation，version=1.16.0，requires-python=">=3.10"，`[project.scripts]` ledger="ledger_view:main"，`[tool.pytest.ini_options]`，`[tool.ruff]`，`[tool.mypy]`）。`.pre-commit-config.yaml`（钩子：check-yaml、check-json、end-of-file-fixer、trailing-whitespace、对所有 .py 执行 py_compile）。`scripts/check_checksums.py`（仅标准库，验证 CHECKSUMS.sha256）。— KingDarkMN 🧛
-2. `.github/dependabot.yml`（每周保持 GitHub Actions 最新）。`CONTRIBUTING.md`（阿拉伯语和英语贡献指南）。`CODE_OF_CONDUCT.md`（行为准则）。`.github/ISSUE_TEMPLATE/bug_report.md` 和 `feature_request.md`。`.github/PULL_REQUEST_TEMPLATE.md`。`Makefile`（命令：`make test`、`make check`、`make checksums`）。— KingDarkMN 🧛
-3. `SECURITY.md` 新增"漏洞报告"章节（私密 advisory，48 小时确认，7 天调查，协调披露）。README.md 添加徽章（版本、CI、许可证、语言）。`CHECKSUMS.sha256` 包含所有新文件重新生成。— KingDarkMN 🧛
-
-
-## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
-
-Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs automatically, optional at the user's request:
-
-| File | Purpose |
-|---|---|
-| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
-| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart |
-| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps` |
-| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
-
-96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
-— KingDarkMN 🧛

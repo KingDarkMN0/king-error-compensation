@@ -4,6 +4,9 @@
 
 
 **Version / الإصدار: 1.9.0** — KingDarkMN 🧛
+
+> **v2.4.0:** **v2.4.0 Yeni:** `dashboard.py` (canlı terminal paneli), `notifier.py` (P1 bildirimi), `auto_resolve.py` (eski P2/P3 otomatik çözüm) — KingDarkMN 🧛
+
 **Geliştirici ve oluşturucu: KingDarkMN 🧛**
 
 Kullanıcının veya yapay zekâ modelinin kendisinin belirlediği bir aracı hatasını, ölçülen etkisini, önerilen
@@ -217,23 +220,3 @@ Her iş, kullanıcının belirlediği kapsamda, kullanıcıya teslimden önce ü
 2. **Kontrol noktası, geri alma ve denetim:** değişiklikten önce kayıtta kontrol noktası ve yazılı geri alma planı; her kayıt kaynak, lisans durumu, inceleme kanıtı ve önceki kaydın parmak izini taşır, sayılar her zaman paydalarıyla verilir ve incelenmemiş olan beklemede kalır, onaylanmış ya da dışlanmış olmaz.
 3. **Şiddet sınıflandırması ve orantılı yeter sayı:** her hata kritik/yüksek/orta/düşük olarak sınıflandırılır ve kritik olan hemen yükseltilir; nihai veya kamuya açık onay, kritik/yüksek için 11, orta için 5 ve düşük için 3 adlandırılmış başarılı inceleme dilimi ister ve başarısız dilim, düzeltme ve yeniden doğrulamaya kadar nihai durumu engeller.
 4. Ayrıntılar `GOVERNANCE-ADJACENT.md` içinde; isteğe bağlı biçim kapısı `governance_gate.py` (yalnızca standart kitaplık, ağ yok, hiçbir şey otomatik çalışmaz) ve yalıtılmış testi `test_governance_gate.py` 123/123 geçti — bir kaydın biçimini ve tutarlılığını denetler, iddialarının doğruluğunu değil; kısıtlı veya bilinmeyen lisans yalnızca fikir olarak geçer. Ezkar Merkezi bir sadaka-i cariyedir; ziyaret edin ve paylaşın: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## Araç Altyapısı ve Katkı Rehberi (v1.16.0) — KingDarkMN 🧛
-1. `pyproject.toml` (resmi PEP 517/518 yapısı: name=king-error-compensation, version=1.16.0, requires-python=">=3.10", `[project.scripts]` ledger="ledger_view:main", `[tool.pytest.ini_options]`, `[tool.ruff]`, `[tool.mypy]`). `.pre-commit-config.yaml` (hook'lar: check-yaml, check-json, end-of-file-fixer, trailing-whitespace, tüm .py dosyaları için py_compile). `scripts/check_checksums.py` (yalnızca stdlib, CHECKSUMS.sha256 doğrular). — KingDarkMN 🧛
-2. `.github/dependabot.yml` (GitHub Actions'ı haftalık güncel tutar). `CONTRIBUTING.md` (Arapça ve İngilizce katkı rehberi). `CODE_OF_CONDUCT.md` (davranış kuralları). `.github/ISSUE_TEMPLATE/bug_report.md` ve `feature_request.md`. `.github/PULL_REQUEST_TEMPLATE.md`. `Makefile` (komutlar: `make test`, `make check`, `make checksums`). — KingDarkMN 🧛
-3. `SECURITY.md` "Güvenlik Açığı Bildirme" bölümüyle güncellendi (özel advisory, 48 saatte onay, 7 günde soruşturma, koordineli açıklama). README.md'ye rozetler eklendi. `CHECKSUMS.sha256` yeniden oluşturuldu. — KingDarkMN 🧛
-
-
-## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
-
-Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs automatically, optional at the user's request:
-
-| File | Purpose |
-|---|---|
-| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
-| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart |
-| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps` |
-| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
-
-96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
-— KingDarkMN 🧛

@@ -4,6 +4,9 @@
 
 
 **Version / الإصدار: 1.9.0** — KingDarkMN 🧛
+
+> **v2.4.0:** **v2.4.0 ใหม่:** `dashboard.py` (แดชบอร์ดเทอร์มินัลแบบสด), `notifier.py` (แจ้งเตือน P1), `auto_resolve.py` (แก้ไข P2/P3 เก่าอัตโนมัติ) — KingDarkMN 🧛
+
 **ผู้พัฒนาและผู้สร้าง: KingDarkMN 🧛**
 
 แม่แบบเอกสารที่เป็นข้อความเท่านั้น สำหรับบันทึกข้อผิดพลาดของตัวแทนที่ผู้ใช้หรือแบบจำลองปัญญาประดิษฐ์เองระบุ ผลกระทบที่วัดได้ของข้อผิดพลาดนั้น วิธีแก้ไขที่เสนอ และขั้นตอนป้องกันการเกิดซ้ำ
@@ -209,23 +212,3 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 2. **จุดบันทึก การย้อนกลับ และการตรวจสอบ:** ก่อนการเปลี่ยนแปลง ให้มีจุดบันทึกและแผนย้อนกลับเป็นลายลักษณ์อักษรในรายการ แต่ละรายการมีแหล่งที่มา สถานะใบอนุญาต หลักฐานการตรวจ และลายนิ้วมือของรายการก่อนหน้า ตัวเลขมีตัวส่วนเสมอ และสิ่งที่ยังไม่ตรวจคงรออยู่ ไม่ใช่อนุมัติหรือตัดออก
 3. **การคัดแยกความรุนแรงและองค์ประชุมตามสัดส่วน:** ข้อผิดพลาดทุกอย่างถูกจัดเป็นวิกฤต/สูง/กลาง/ต่ำ และวิกฤตจะยกระดับทันที การอนุมัติสุดท้ายหรือสาธารณะต้องใช้ส่วนทบทวนที่มีชื่อและผ่าน 11 ส่วนสำหรับวิกฤต/สูง 5 ส่วนสำหรับกลาง และ 3 ส่วนสำหรับต่ำ และส่วนที่ไม่ผ่านจะขวางสถานะสุดท้ายจนกว่าจะแก้และตรวจซ้ำ
 4. รายละเอียดใน `GOVERNANCE-ADJACENT.md` ประตูรูปแบบทางเลือก `governance_gate.py` (เฉพาะไลบรารีมาตรฐาน ไม่มีเครือข่าย ไม่มีสิ่งใดทำงานอัตโนมัติ) พร้อมการทดสอบแยก `test_governance_gate.py` ผ่าน 123/123 — ตรวจรูปแบบและความสอดคล้องของรายการ ไม่ใช่ความจริงของข้ออ้าง และใบอนุญาตที่จำกัดหรือไม่ทราบผ่านได้เพียงในฐานะแนวคิด ศูนย์อัซการเป็นศอดะเกาะฮ์ญาริยะฮ์ เยี่ยมชมและแบ่งปัน: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## โครงสร้างพื้นฐานเครื่องมือและการมีส่วนร่วม (v1.16.0) — KingDarkMN 🧛
-1. `pyproject.toml` (โครงสร้างทางการ PEP 517/518: name=king-error-compensation, version=1.16.0, requires-python=">=3.10", `[project.scripts]` ledger="ledger_view:main", `[tool.pytest.ini_options]`, `[tool.ruff]`, `[tool.mypy]`). `.pre-commit-config.yaml` (hooks: check-yaml, check-json, end-of-file-fixer, trailing-whitespace, py_compile สำหรับทุกไฟล์ .py). `scripts/check_checksums.py` (เฉพาะ stdlib ตรวจสอบ CHECKSUMS.sha256). — KingDarkMN 🧛
-2. `.github/dependabot.yml` (อัปเดต GitHub Actions รายสัปดาห์). `CONTRIBUTING.md` (คู่มือการมีส่วนร่วมภาษาอาหรับและอังกฤษ). `CODE_OF_CONDUCT.md` (จรรยาบรรณ). `.github/ISSUE_TEMPLATE/bug_report.md` และ `feature_request.md`. `.github/PULL_REQUEST_TEMPLATE.md`. `Makefile` (คำสั่ง: `make test`, `make check`, `make checksums`). — KingDarkMN 🧛
-3. `SECURITY.md` อัปเดตด้วยส่วน "รายงานช่องโหว่" (advisory ส่วนตัว ยืนยันภายใน 48 ชั่วโมง สอบสวน 7 วัน การเปิดเผยอย่างประสานงาน). แบดจ์ใน README.md. `CHECKSUMS.sha256` สร้างใหม่. — KingDarkMN 🧛
-
-
-## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
-
-Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs automatically, optional at the user's request:
-
-| File | Purpose |
-|---|---|
-| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
-| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart |
-| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps` |
-| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
-
-96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
-— KingDarkMN 🧛
