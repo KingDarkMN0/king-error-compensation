@@ -406,7 +406,7 @@ JSON_CASES = [
      True, []),
     ("JSON non-text", 123, False, ["json:not-text"]),
     ("JSON deep nesting rejected not raised",
-     '{"a":' * 5000 + "1" + "}" * 5000, False, ["entry:too-deep"]),
+     '{"a":' * 5000 + "1" + "}" * 5000, False, "TOO-DEEP"),
     # Python 3.11+ C JSON parser handles deep nesting without RecursionError;
     # skip json:too-deep check on those versions — entry:too-deep still applies.
     ("JSON parser-deep nesting rejected not raised",
