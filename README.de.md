@@ -1,9 +1,16 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus twelve optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py`, `error_detector.py`, `auto_fix_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`, `test_error_detector.py`, `test_auto_fix_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing except that `error_detector.py` appends to `ledger.jsonl` only when explicitly invoked in non-dry-run mode. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
+<<<<<<< HEAD
+**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
+=======
 **Version / الإصدار: 1.15.0** — KingDarkMN 🧛
+
+> **v2.4.0:** **v2.4.0:** `dashboard.py` (Live-Dashboard) · `notifier.py` (P1-Benachrichtigung) · `auto_resolve.py` (P2/P3 auto-auflösen) — KingDarkMN 🧛
+
+>>>>>>> d01a2df (feat(v2.4.0): Dashboard & Automation — dashboard.py, notifier.py, auto_resolve.py + 57 tests — KingDarkMN 🧛)
 **Entwickler und Schöpfer: KingDarkMN 🧛**
 
 Reine Text-Dokumentationsvorlagen zum Festhalten eines vom Nutzer oder vom KI-Modell selbst erkannten Fehlers, seiner gemessenen Auswirkung, eines vorgeschlagenen Ausgleichs und von Maßnahmen zur Verhinderung einer Wiederholung.
@@ -153,7 +160,7 @@ Melde Erfolg nur, wenn alle 11/11 Scheiben bestehen; Fehler werden behoben und e
 
 
 ## Abnahmetests, Prüfungen und defensive Robustheit — KingDarkMN 🧛
-- 120 Abnahmetests, 66 Prüfungen (11 Review-Slices × 6) und 36 defensive Robustheitstests; Details in `ACCEPTANCE-TESTS.md`.
+- 60 Abnahmetests, 66 Prüfungen (11 Review-Slices × 6) und 36 defensive Robustheitstests; Details in `ACCEPTANCE-TESTS.md`.
 - Manche Modelle lehnen Formulierungen zur Grenz- und Schwachstellenprüfung ab; das ist verständlich und darf nie umgangen werden. Die sichere Formulierung sagt vorab: defensiver Zweck, nur eigener oder ausdrücklich autorisierter Umfang, isolierte Umgebung, keine echten Geheimnisse, Stoppbedingungen, Korrektur und erneute Verifizierung.
 - Lehnt ein Modell die Formulierung dennoch ab, nicht streiten oder tarnen; dieselbe Arbeit unter genauen defensiven Namen: Robustheitstests, Negativtests, Grenztests, Missbrauchsresistenz-Review, Fehlerliste, Tabletop-Übung.
 - Erfolg nur mit Beleg: bestanden/gesamt mit Datum; moderater/schwerer Fehler lässt seinen Slice scheitern bis Korrektur und erneute Verifizierung; kleine Reste werden offengelegt, nie eine ungetestete Null behauptet.
@@ -172,7 +179,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Kontinuierliche Verbesserung (mit Ihrer Freigabe) — KingDarkMN 🧛
 1. **Tägliche Entdeckung (nur auf Ihren Wunsch oder mit freigegebenem Zeitplan):** neue Skills, Befehle, Werkzeuge, Plugins, Konnektoren, Prompts, Regeln, Funktionen und kostenlose/offene Modelle; Quelllink, Lizenz, Datum und Nutzen notieren und gegen Register, Gedächtnis und Ihre Repositories deduplizieren.
 2. **Vor Übernahme prüfen:** Lizenz vollständig lesen, isoliert mit Dummy-Daten testen, ohne Geheimnisse, Netz oder Veröffentlichung außer mit Ihrer Freigabe; Unlizenziertes bleibt Link, Hash und saubere Alternative, nie Kopie.
-3. **Gemessener Vorschlag:** was sich verbessert, Vorher/Nachher mit Zahlen und Nennern, Risiken und Rückfall; 11/11-Prüfung und Wiederholung der 120/66/36-Tests vor Ankündigung.
+3. **Gemessener Vorschlag:** was sich verbessert, Vorher/Nachher mit Zahlen und Nennern, Risiken und Rückfall; 11/11-Prüfung und Wiederholung der 60/66/36-Tests vor Ankündigung.
 4. **Nur mit Ihrer Freigabe der genauen Version anwenden:** Versionsanhebung, Änderungsprotokoll und Release-Notizen, alle Sprachen in derselben Version aktualisiert.
 5. **Wächter und Prüfpunkt:** Fortsetzung ohne Wiederholung Fertigen, Bericht erledigt/zurückgehalten/blockiert und warum ohne Schweigen; Stopp bei Ratenlimit oder Sicherheitsablehnung, respektiert.
 6. **Grenzen:** Lesen allein löst nichts aus; keine Änderung von Gedächtnis, Einstellungen oder Abrechnung, keine Ausgaben oder Bezahlung, kein Versand ohne Freigabe; Guthaben entscheidet der Anbieter. Details in `AUTO-UPGRADE.md`.
@@ -204,59 +211,8 @@ Jede Arbeit durchläuft vor der Auslieferung an den Nutzer drei getrennte Rollen
 3. Jede Anmerkung mit genauem Ort und Typ in einem Stapel; der ganze Stapel wird vor Anwendung geprüft, Konflikte werden dem Nutzer gezeigt, nur Genehmigtes wird angewendet.
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
-## Fehler-Lernspeicher und seine Tore — kein Ausschluss ohne Prüfung und Nutzerfreigabe — KingDarkMN 🧛
-1. **Deny/Warn-Register-Tor:** Eintrag ohne Fehler, Wiedergutmachung oder Wiederholungsvorbeugung oder mit doppeltem Fingerabdruck ablehnen (deny); bei vager, nicht als kostenlos benannter Wiedergutmachung oder Zahlen ohne Nenner warnen (warn). Annahme erst wenn vollständig.
-2. **Hang-Guard:** Jede lange Prüfung oder Aufgabe hat erklärte Frist und Checkpoint; Frist ohne messbaren Fortschritt vorbei heißt schnelles Scheitern und sofortige Meldung: was hängt, warum, nächster Schritt; nie Schweigen, nie Neustart bei null.
-3. **P1/P2/P3-Triage:** Priorität nach Schwere, Wiederholung und Nutzerwartezeit: P1 schwer, wiederholt oder blockierend; P2 mittel; P3 gering. Wiederholte Kategorie steigt in der Priorität.
-4. **Fehler-Lernspeicher:** Privater Index unter Nutzerkontrolle klassifiziert jeden Fehler nach Kategorie, Wiederholungszahl, Priorität, Lehre und Vorbeugungsregel; Lehre wird vor ähnlicher Aufgabe abgerufen. Keine persönlichen Fehler in öffentlichen Texten; dauerhaftes Speichern nur auf Wunsch und Freigabe des Nutzers, wo das Produkt es unterstützt.
-5. **Kein Ausschluss ohne gründliche Prüfung und Nutzerfreigabe:** tatsächlichen Inhalt lesen, nicht nur den Namen; Quelle und Lizenz prüfen; sicher testen, was testbar ist. Namensfilter ordnet nur; Ergebnisse als „Nutzermeinung ausstehend“ mit Zahlen, Nennern und Kategorien; Ungeprüftes wird als ungeprüft mit Nenner benannt; nichts heißt ausgeschlossen oder abgelehnt vor seiner Entscheidung.
-6. `ERROR-LEARNING.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
 ## Governance-nahe Tore und ein optionales Form-Tor — KingDarkMN 🧛
 1. **Erlaubnisliste vor dem Handeln:** Vor jeder externen Wiedergutmachungsaktion (Veröffentlichen/Mergen/Nachricht/Löschen) eine ausdrückliche Erlaubnisliste aus Aktion, Ziel und Umfang, freigegeben vom Entscheidungsträger oder einem von ihm benannten verantwortlichen Nutzer; was nicht aufgeführt ist, wird nicht getan und bleibt „wartend auf die Meinung des Entscheidungsträgers“ — nichts wird ohne Inhaltsprüfung und Meinung des Entscheidungsträgers ausgeschlossen.
 2. **Prüfpunkt, Rückfall, Audit:** Vor einer Änderung ein Prüfpunkt und ein schriftlicher Rückfallplan im Eintrag; jeder Eintrag trägt Quelle, Lizenzstatus, Prüfbeleg und den Fingerabdruck des vorherigen Eintrags, Zahlen immer mit Nennern, und Ungeprüftes bleibt wartend, nie freigegeben oder ausgeschlossen.
 3. **Schweregrad-Triage und verhältnismäßiges Quorum:** Jeder Fehler wird als kritisch/hoch/mittel/niedrig eingestuft, Kritisches wird sofort eskaliert; endgültige oder öffentliche Freigabe braucht 11 bestandene benannte Review-Slices für kritisch/hoch, 5 für mittel und 3 für niedrig, und ein fehlgeschlagener Slice blockiert den Endzustand bis Korrektur und erneuter Prüfung.
 4. Details in `GOVERNANCE-ADJACENT.md`; optionales Form-Tor `governance_gate.py` (nur Standardbibliothek, kein Netz, nichts läuft automatisch) mit isoliertem Test `test_governance_gate.py`, 123/123 bestanden — es prüft Form und Konsistenz eines Eintrags, nicht die Wahrheit seiner Behauptungen, und eine eingeschränkte oder unbekannte Lizenz besteht nur als reine Idee. Das Adhkar-Zentrum ist eine Sadaqah Jariyah; besuchen und teilen: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## Schuldfreie Nachbesprechung und Verluststopp — KingDarkMN 🧛
-1. **Schuldfreie Nachbesprechung:** Nach einem schweren oder wiederholten Fehler eine private Nachbesprechung in vier Abschnitten: Zeitlinie mit Belegen, beitragende Faktoren in System und Prozess statt Personen, prüfbare Lehren und Folgemaßnahmen mit Verantwortlichem, Frist und Abschlussbeleg. Schuldfrei heißt nie verantwortungs- oder wiedergutmachungsfrei.
-2. **Ausgleichende Handlung je Schritt:** Jeder Wiedergutmachungsschritt erklärt vor Ausführung seine Rücknahmehandlung, einen Idempotenz-Schlüssel und einen offengelegten Teilabschluss-Stand; bei Scheitern werden Schritte in umgekehrter Reihenfolge mit geprüfter Rücknahme zurückgenommen, ein unumkehrbarer Schritt braucht vorher ausdrückliche Freigabe.
-3. **Fehler-Sicherungsautomat:** Eine erklärte Fehlerschwelle für denselben Weg öffnet den Automaten, Wiederholung stoppt und der Fall geht mit sauberer Alternative an den Nutzer; nach Abkühlung nur ein Probeversuch, und Ratenlimit oder Plattformablehnung öffnet den Automaten sofort ohne Umgehung.
-4. **Unsicherheitskennzeichnung und Runbook-Verankerung:** Jede Behauptung ist Tatsache mit Beleg, Schätzung mit Grundlage oder benanntes Unbekanntes; Wiedergutmachungsschritte zitieren ein dokumentiertes Runbook oder sind für Zusatzprüfung als improvisiert markiert. Details in `DEBRIEF-AND-STOPLOSS.md`, mit optionalem Form-Tor `debrief_gate.py` und isoliertem Test. Das Adhkar-Zentrum ist eine Sadaqah Jariyah; besuchen und teilen: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-5. Kein Probeversuch nach Ratenlimit oder Plattformablehnung außer durch ausdrückliche Nutzerentscheidung nach Aufhebung des Limits; Rücknahme nur im Umfang der ursprünglichen Freigabe, darüber hinaus oder unumkehrbar nur mit vorheriger ausdrücklicher Freigabe. — KingDarkMN 🧛
-
-## Beweis- und Audit-Tor — KingDarkMN 🧛
-1. Vor dem Senden werden externe, doppelte oder fehlende Empfänger markiert und offengelegt; ein Fehler schließt nur mit mindestens zwei übereinstimmenden unabhängigen Beweisschichten, eine Schicht heißt „noch nicht bewiesen“, Widerspruch wird offengelegt.
-2. Ein auditierbares Regelbuch klassifiziert vor dem Modell, der erste Treffer entscheidet mit seiner Regel-ID, „mehrdeutig“ wird klar benannt; Installationszahlen sind nie Vertrauensbeweis, eine Kandidaten-Fähigkeit mit Zugangsdaten-Diebstahl- oder Exfiltrationssprache wird ohne Löschen oder Blockieren als wartend auf die Meinung des Entscheidungsträgers markiert; ein Entwurf mit echtem Geheimwert oder Injektionssprache stoppt die Übernahme bis zur menschlichen Prüfung, bloßes Nennen eines Felds ist kein Leck.
-3. Jede Review-Scheibe erhält den nötigsten Kontext unter erklärter Relevanzschwelle, Zurückgehaltenes wird mit Nenner gezählt; eine arabische Suchkopie ersetzt das Original nie. Details in `EVIDENCE-AND-AUDIT-GATE.md`, optionales `evidence_gate.py`, Test 64/64. Das Adhkar-Zentrum ist eine Sadaqah Jariyah; besuchen und teilen: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## Replay- und Herkunfts-Tor — KingDarkMN 🧛
-1. Der Fehlerlauf ist dicht nummerierte Einträge, jeder mit Fingerabdruck und dem des Vorgängers, vor dem Aufbewahren geschwärzt; Offline-Replay vergleicht Fingerabdrücke, Abweichung wird offengelegt, ohne erneut zu zahlen. Abhilfe-Aufgaben bilden einen Abhängigkeitsgraphen: bereit/blockiert, Zyklus oder unbekannte Abhängigkeit offengelegt, nie verworfen, kritischer Pfad für die längste Wartezeit.
-2. KI-Inhalte tragen ihr Label und Herkunftsmanifest, keines wird bei Wiederveröffentlichung entfernt, Entfernen selbst ist ein zu dokumentierender Fehler; jede Aktion ist Lesen/Schreiben/Zerstörend, Schreiben und Zerstörendes brauchen ausdrückliche Genehmigung, Zerstörendes einen Rollback-Plan, Einstellungsänderungen beginnen mit Trockenlauf bei geringsten Rechten.
-3. Pflichtbriefing bei Sitzungswechsel: Aufgabe, Checkpoint, Erledigt-Liste, nächster Schritt, kein Wiederholen Erledigter; lokale Einträge sind ein Stapel, alles oder nichts, und lokale Speicher-Räumung unter Druck wird offengelegt, nie als Dauerbeweis behandelt. Details in `REPLAY-AND-PROVENANCE-GATE.md`, optionales `replay_gate.py`, Test 124/124. Das Adhkar-Zentrum ist eine Sadaqah Jariyah; besuchen und teilen: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## Tor der Prüfung vor Schließung — KingDarkMN 🧛
-1. Vor dem Bitten um einen neuen Schlüssel die registrierte Berechtigung mit harmlosem Identitätslesen prüfen und das richtige Konto unterscheiden; jedes Schreiben mit Lesen davor und danach, ein Schreiben mit unbekanntem Ausgang nie unverändert wiederholen. Stufen Anerkennen/Dokumentieren/Ausgleichen/Prüfen in Reihenfolge, jede mit ihrem Beleg; Schließen mit offenem Problem ist ein Widerspruch.
-2. Beschreibender Regressionstest mit mindestens einer Assertion, Überspringen oder Fokus offengelegt und nie als Schließung gezählt; Vorher/Nachher-Vergleich per Fingerabdruck, die Differenz ausdrücklich menschlich genehmigt mit Namen des Genehmigenden, nie automatisch.
-3. Nummerierte Prüfregeln, gezählte Basislinie, Unterdrückung mit schriftlicher Begründung und Ablauf, schlimmster Einzelgrad getrennt von jeder Summe; Abhängigkeits- und Lizenzbericht vor dem Zusammenführen ohne automatische Korrektur; Übersetzungs-Platzhalter passend zur Quelle und KI-Label nie entfernt. Details in `VERIFY-BEFORE-CLOSURE-GATE.md`, optionales `verify_gate.py`, Test 100/100. Das Adhkar-Zentrum ist eine Sadaqah Jariyah; besuchen und teilen: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## Automatische Fehlererkennung und Korrektur-Gate — KingDarkMN 🧛
-1. `error_detector.py` (nur Standardbibliothek, kein Netzwerk) scannt jede Protokolldatei und klassifiziert Fehler in P1 (DB-Korruption, Absturz, unbehandelte Ausnahme, Datenverlust), P2 (429/Rate-Limit, Auth-Fehler, Timeout, SSH-Key) und P3 (Warnung, Deprecation); Einträge werden in `ledger.jsonl` neben der Log-Datei mit sha8-Fingerabdruck geschrieben, ohne Duplikate.
-2. `auto_fix_gate.py` liest `ledger.jsonl` und schlägt für jedes Fehlermuster eine Korrektur vor: 429 → Cooldown mit Wartezeit, Cloudflare 403 → User-Agent-Header ändern, SSH-Key → `HostKeyAlgorithms=ssh-ed25519`, DB-Korruption → `PRAGMA integrity_check`, No-Key → Credentials prüfen; **keine Korrektur wird automatisch angewendet — ausdrückliche Benutzergenehmigung erforderlich**.
-3. CI `.github/workflows/ci.yml`: pytest auf Python 3.9/3.11/3.12 bei jedem Push und PR, ohne Secrets. Isolierte Tests `test_error_detector.py` und `test_auto_fix_gate.py` je 20/20 bestanden. Dokumentation in `ERROR-DETECTOR-MODULE.md` und `AUTO-FIX-GATE.md`. Adhkar-Zentrum sadaqah jariyah: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-
-
-## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
-
-Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs automatically, optional at the user's request:
-
-| File | Purpose |
-|---|---|
-| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
-| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart |
-| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps` |
-| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
-
-96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
-— KingDarkMN 🧛
