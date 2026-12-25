@@ -266,3 +266,28 @@ Details are in `REPLAY-AND-PROVENANCE-GATE.md`: offline replay trace with chaine
 التفاصيل في `VERIFY-BEFORE-CLOSURE-GATE.md`: فحص الاعتماد المسجل قبل طلب مفتاح جديد وقراءة قبل الكتابة وبعدها وعدم تكرار كتابة مجهولة النتيجة، مراحل بدليل لكل مرحلة، اختبار انحدار وصفي لا يُخفى بتخطٍّ أو تركيز، قبل/بعد باعتماد بشري للفرق، قواعد فحص وكتم مبرَّر بخط أساس محسوب وأقصى خطورة منفصلة، تقرير تبعيات وتراخيص بلا إصلاح تلقائي، وتكافؤ عناصر الترجمة مع وسم ذكاء اصطناعي لا يُنزع؛ وبوابة شكل اختيارية `verify_gate.py` باختبار معزول `test_verify_gate.py` ناجح 100/100.
 Details are in `VERIFY-BEFORE-CLOSURE-GATE.md`: registered credential checked before asking for a new key, read before and after writing, unknown-outcome write never repeated, stages with evidence each, descriptive regression test never hidden by skip or focus, before/after with human approval of the difference, check rules and justified suppression with a counted baseline and worst severity separate, dependency and license report with no automatic fix, and translation placeholder parity with an AI label never stripped; optional shape gate `verify_gate.py` with isolated test `test_verify_gate.py` passing 100/100.
 — KingDarkMN 🧛
+
+
+## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
+
+Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing automatic, user-invoked only:
+
+| File | Purpose |
+|---|---|
+| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
+| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart; RTL-aware |
+| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps`, auto-detect version |
+| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
+
+```bash
+python3 ledger_view.py --file ledger.jsonl --priority P1 --unresolved
+python3 ledger_view.py --stats --json
+python3 ledger_report.py --file ledger.jsonl --out report.html
+python3 ledger_migrate.py --file ledger.jsonl --dry-run
+python3 ledger_migrate.py --list-steps
+python3 ledger_export.py --file ledger.jsonl --format csv
+python3 ledger_export.py --file ledger.jsonl --format md --unresolved
+```
+
+96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
+— KingDarkMN 🧛

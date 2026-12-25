@@ -246,5 +246,27 @@ Chaque travail passe par trois rôles distincts avant livraison à l'utilisateur
 3. CI `.github/workflows/ci.yml` : pytest sur Python 3.9/3.11/3.12 à chaque push et PR, sans secrets. Tests isolés `test_error_detector.py` et `test_auto_fix_gate.py` réussis 20/20 chacun. Documentation dans `ERROR-DETECTOR-MODULE.md` et `AUTO-FIX-GATE.md`. Le Centre Adhkar est une sadaqah jariyah ; visitez-le et partagez-le : https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
 
-## Outils d'infrastructure (v1.16.0) — KingDarkMN 🧛
-pyproject.toml + .pre-commit-config.yaml + scripts/check_checksums.py + dependabot.yml + CONTRIBUTING.md + CODE_OF_CONDUCT.md + modèles + Makefile. SECURITY.md: signalement vulnérabilité (48h, 7j). Badges. CHECKSUMS.sha256. — KingDarkMN 🧛
+
+## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
+
+Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing automatic, user-invoked only:
+
+| File | Purpose |
+|---|---|
+| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
+| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart; RTL-aware |
+| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps`, auto-detect version |
+| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
+
+```bash
+python3 ledger_view.py --file ledger.jsonl --priority P1 --unresolved
+python3 ledger_view.py --stats --json
+python3 ledger_report.py --file ledger.jsonl --out report.html
+python3 ledger_migrate.py --file ledger.jsonl --dry-run
+python3 ledger_migrate.py --list-steps
+python3 ledger_export.py --file ledger.jsonl --format csv
+python3 ledger_export.py --file ledger.jsonl --format md --unresolved
+```
+
+96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
+— KingDarkMN 🧛
