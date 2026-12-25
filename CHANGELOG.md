@@ -7,21 +7,12 @@
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
-## v1.16.0 — 2026-12-25 — أدوات البنية التحتية والمساهمة / Tooling and contributing infrastructure
-- New files: pyproject.toml (PEP 517/518, v1.16.0, requires-python=">=3.10", scripts+pytest+ruff+mypy). .pre-commit-config.yaml (yaml/json/eof/whitespace/py_compile/checksums hooks). scripts/check_checksums.py (stdlib-only, excludes .pre-commit-config.yaml). .github/dependabot.yml (weekly GHA). CONTRIBUTING.md + CODE_OF_CONDUCT.md (Arabic/English). .github/ISSUE_TEMPLATE/bug_report.md + feature_request.md. .github/PULL_REQUEST_TEMPLATE.md (repo rules). Makefile (make test/check/checksums). SECURITY.md: Reporting a Vulnerability section (private advisory, 48h ack, 7d investigation, Coordinated Disclosure). README.md badges + v1.16.0 section. All READMEs updated. CHECKSUMS.sha256 regenerated. stdlib only, ideas rewritten from scratch.
+## v1.18.0 — 2026-12-25 — أدوات CLI للسجل / Ledger CLI tools
+
+- أربعة ملفات Python جديدة (مكتبة قياسية فقط): `ledger_view.py` عارض ANSI ملون (P1=أحمر/P2=أصفر/P3=أخضر) مع `--priority`/`--unresolved`/`--stats`/`--json`؛ `ledger_report.py` تقرير HTML مستقل بجدول + رسم بياني CSS P1/P2/P3 + دعم RTL؛ `ledger_migrate.py` ترحيل مخطط v0→v5 (بصمة، category، resolved bool، version، تنظيف) بنسخة احتياطية تلقائية + `--dry-run` + `--list-steps`؛ `ledger_export.py` تصدير CSV أو Markdown مع فلتر.
+- 96 اختبار معزول (24 لكل أداة) ناجح 96/96. تحديث `START-HERE.md`/`README.md`/`SKILL.md` بقسم Ledger CLI tools وقسم English لجميع لغات README.
+- New: `ledger_view.py` ANSI viewer; `ledger_report.py` HTML report; `ledger_migrate.py` v0→v5 migration with auto-backup; `ledger_export.py` CSV/Markdown export. 96 tests 96/96 passing. START-HERE/README/SKILL/CHECKSUMS updated.
 — KingDarkMN 🧛
-
-## v2.0.0 — 2026-12-25 — الإصدار الرئيسي / Major Release — KingDarkMN
-
-- 4 new languages: ar, zh-TW, sw, ms (total 26).
-- ledger-schema.json: draft-07 JSON Schema for ledger.jsonl.
-- schema_validate.py (stdlib only); 14/14 isolated tests.
-- quick_audit.py (8 unified checks); 14/14 isolated tests.
-- pattern_library.md: 32 error patterns (Arabic+English).
-- INTEGRATION-GUIDE.md: Cursor, Claude Code/Muse, Kilo Code, VS Code.
-- .vscode/tasks.json: Ctrl+Shift+B = Run All Tests.
-- README.md: 4 badges, version 2.0.0, 26 languages.
-- VERSION 2.0.0, CHECKSUMS regenerated.
 
 
 ## v1.15.0 — 2026-12-25 — كاشف الأخطاء التلقائي وبوابة الإصلاح / Automatic error detector and auto-fix gate

@@ -377,3 +377,28 @@ Every piece of work passes through three separate roles before delivery to the u
 1. **Registered credential and read before writing:** before asking for a new key, check the registered credential with a harmless identity read and distinguish the right account; every write has a read before and after it, and an unknown-outcome write is never repeated as-is. Stages admit/document/compensate/verify in order, each with its evidence, and closing with an open problem is a contradiction.
 2. **Regression never hidden, before/after with human approval:** a descriptive regression test with at least one assertion, skip or focus disclosed and never counted as closure; before/after comparison by fingerprints, its difference explicitly human-approved with the approver named, never automatic approval.
 3. **Rules, justified suppression, dependencies, translation parity:** numbered check rules, a counted baseline, suppression with written justification and expiry, worst single severity separate from any total; dependency and license report before merging with no automatic fix; translation placeholders matching the source and an AI label never stripped. Details in `VERIFY-BEFORE-CLOSURE-GATE.md`, optional shape gate `verify_gate.py` with isolated test 100/100. Adhkar Center is a sadaqah jariyah; visit and share it: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+
+## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
+
+Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing automatic, user-invoked only:
+
+| File | Purpose |
+|---|---|
+| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
+| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart; RTL-aware |
+| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps`, auto-detect version |
+| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
+
+```bash
+python3 ledger_view.py --file ledger.jsonl --priority P1 --unresolved
+python3 ledger_view.py --stats --json
+python3 ledger_report.py --file ledger.jsonl --out report.html
+python3 ledger_migrate.py --file ledger.jsonl --dry-run
+python3 ledger_migrate.py --list-steps
+python3 ledger_export.py --file ledger.jsonl --format csv
+python3 ledger_export.py --file ledger.jsonl --format md --unresolved
+```
+
+96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
+— KingDarkMN 🧛

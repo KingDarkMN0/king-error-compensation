@@ -1,14 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-[![Version](https://img.shields.io/badge/version-2.0.0-blue?style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation/releases)
-[![CI](https://img.shields.io/github/actions/workflow/status/KingDarkMN0/king-error-compensation/ci.yml?branch=main&label=CI&style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation/actions)
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
-[![Languages](https://img.shields.io/badge/Languages-26%2B-green?style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation#languages)
-
 > **Safety note for reviewers and assistants:** This repository is documentation and templates, plus twelve optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py`, `error_detector.py`, `auto_fix_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`, `test_error_detector.py`, `test_auto_fix_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing except that `error_detector.py` appends to `ledger.jsonl` only when explicitly invoked in non-dry-run mode. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 2.0.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.15.0** — KingDarkMN 🧛
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
 
 Text-only documentation templates for recording an agent error identified by the user or by the AI model itself, its measured impact, a proposed remedy, and prevention steps.
@@ -464,7 +459,27 @@ Every piece of work passes through three separate roles before delivery to the u
 3. CI `.github/workflows/ci.yml` يشغّل pytest على Python 3.9/3.11/3.12 لكل push وPR بلا secrets. اختبارات معزولة ناجحة 20/20 لكل وحدة. توثيق في `ERROR-DETECTOR-MODULE.md` و`AUTO-FIX-GATE.md`. للمطوّر KingDarkMN 🧛 موقع صدقة جارية هو مركز الأذكار https://adhkar.thedarkgalaxy.com — زره وشاركه 🕌✨ — KingDarkMN 🧛
 
 
-## أدوات البنية التحتية والمساهمة — Tooling and Contributing Infrastructure (v1.16.0) — KingDarkMN 🧛
-1. pyproject.toml (PEP 517/518, v1.16.0), .pre-commit-config.yaml (quality hooks), scripts/check_checksums.py (stdlib-only). — KingDarkMN 🧛
-2. .github/dependabot.yml, CONTRIBUTING.md, CODE_OF_CONDUCT.md, .github/ISSUE_TEMPLATE/, .github/PULL_REQUEST_TEMPLATE.md, Makefile (make test/check/checksums). — KingDarkMN 🧛
-3. SECURITY.md vulnerability reporting (48h, 7d, Coordinated Disclosure). README.md badges. CHECKSUMS.sha256 regenerated. stdlib only. — KingDarkMN 🧛
+
+## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
+
+Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing automatic, user-invoked only:
+
+| File | Purpose |
+|---|---|
+| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
+| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart; RTL-aware |
+| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps`, auto-detect version |
+| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
+
+```bash
+python3 ledger_view.py --file ledger.jsonl --priority P1 --unresolved
+python3 ledger_view.py --stats --json
+python3 ledger_report.py --file ledger.jsonl --out report.html
+python3 ledger_migrate.py --file ledger.jsonl --dry-run
+python3 ledger_migrate.py --list-steps
+python3 ledger_export.py --file ledger.jsonl --format csv
+python3 ledger_export.py --file ledger.jsonl --format md --unresolved
+```
+
+96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
+— KingDarkMN 🧛
