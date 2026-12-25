@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus sixteen optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py`, `error_detector.py`, `auto_fix_gate.py`, `project_registry.py`, `multi_report.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`, `test_error_detector.py`, `test_auto_fix_gate.py`, `test_project_registry.py`, `test_multi_report.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing except that `error_detector.py` appends to `ledger.jsonl` and `project_registry.py` writes to `~/.kec/registry.json` only when explicitly invoked. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
+**Version / الإصدار: 2.3.0** — KingDarkMN 🧛
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
 
 Text-only documentation templates for recording an agent error identified by the user or by the AI model itself, its measured impact, a proposed remedy, and prevention steps.
@@ -25,24 +25,10 @@ Languages / اللغات: [bn](README.bn.md) · [de](README.de.md) · [es](READM
 - `CHANGELOG.md` — changelog / سجل التغييرات
 - `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
 - `DELIVERY-GATE.md` — delivery gate, watcher, model choice / بوابة التسليم والمراقب واختيار النماذج
-- `plugin_loader.py` — Plugin System: load kec_plugin.json, validate, merge with built-in patterns (stdlib only)
-- `plugin_scaffold.py` — Scaffold generator: python3 plugin_scaffold.py --name myproject --out ./kec_plugin.json
-- `PLUGIN-GUIDE.md` — Plugin System guide (Arabic & English)
 - `SECURITY.md`, `LICENSE`
-
-## Plugin System (v2.1.0) — KingDarkMN 🧛
-
-Place a `kec_plugin.json` file next to your `ledger.jsonl` to define project-specific error patterns:
-
-```bash
-python3 plugin_scaffold.py --name myproject --out ./kec_plugin.json
-python3 plugin_loader.py ./kec_plugin.json
-```
-
-ضع kec_plugin.json بجانب ledger.jsonl — راجع PLUGIN-GUIDE.md للدليل الكامل بالعربية والإنجليزية.
-stdlib only — no network, no automatic execution. — KingDarkMN 🧛
-
-## Usage
+- `MULTI-PROJECT-GUIDE.md` — multi-project registry and HTML report / دليل المشاريع المتعددة (v2.3.0)
+- `project_registry.py` — register/list/remove/audit multiple projects via `~/.kec/registry.json`
+- `multi_report.py` — unified HTML report with cross-project P1/P2/P3 comparison
 Read `START-HERE.md` to learn and apply the skill directly; whenever an
 error occurs, acknowledge, record it in the ledger, and compensate free
 with the user's explicit approval.
@@ -409,54 +395,3 @@ Every piece of work passes through three separate roles before delivery to the u
 2. **Checkpoint, rollback, audit:** before a change, a checkpoint and a written rollback plan in the entry; every entry carries source, license state, inspection evidence and the previous entry's fingerprint, numbers always with their denominators, and an uninspected item stays pending, never approved or excluded.
 3. **Severity triage and proportional quorum:** every error is triaged critical/high/medium/low and critical cases escalate at once; final or public approval needs 11 passing named review slices for critical/high, 5 for medium and 3 for low, and any failing slice blocks the final state until fixed and re-verified.
 4. Details in `GOVERNANCE-ADJACENT.md`; optional shape gate `governance_gate.py` (standard library only, no network, nothing runs automatically) with isolated test `test_governance_gate.py` passing 123/123 — it checks an entry's shape and consistency, not the truth of its claims, and a restricted or unknown license passes only as idea-only. Adhkar Center is a sadaqah jariyah; visit and share it: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## أدوات CLI للسجل / Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
-
-أربعة أدوات بمكتبة قياسية فقط، بلا شبكة، لا تعمل تلقائيًا — اختيارية بطلب المستخدم. تعمل مع أي ملف `.jsonl` وليس فقط مركز الأذكار.
-
-| الملف | الغرض |
-|---|---|
-| `ledger_view.py` | عرض ملون (P1=أحمر، P2=أصفر، P3=أخضر) لأي `ledger.jsonl` مع فلتر أولوية / غير محلول / `--stats` / `--json` |
-| `ledger_report.py` | توليد تقرير HTML بجدول مُلوَّن ورسم بياني P1/P2/P3 — ملف واحد مستقل بلا تبعيات |
-| `ledger_migrate.py` | ترحيل مخطط السجل (v0→v5): بصمة، إعادة تسمية pattern→category، تطبيع resolved، حقل version، تنظيف مفاتيح داخلية — نسخة احتياطية تلقائية |
-| `ledger_export.py` | تصدير إلى CSV أو Markdown مع فلتر أولوية / غير محلول |
-
-```bash
-python3 ledger_view.py --file ledger.jsonl --priority P1 --unresolved
-python3 ledger_view.py --stats --json
-python3 ledger_report.py --file ledger.jsonl --out report.html
-python3 ledger_migrate.py --file ledger.jsonl --out ledger.v5.jsonl --dry-run
-python3 ledger_export.py --file ledger.jsonl --format csv
-python3 ledger_export.py --file ledger.jsonl --format md --unresolved
-```
-
-96 اختبار معزول (24 لكل أداة) ناجح 96/96. مكتبة قياسية فقط — لا تثبيت خارجي.
-
-## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
-
-Four stdlib-only tools, no network, nothing runs automatically — optional at the user's explicit request. Work with any `.jsonl` ledger file, not only Adhkar Center.
-
-| File | Purpose |
-|---|---|
-| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green) for any `ledger.jsonl`; `--priority`, `--unresolved`, `--stats`, `--json` |
-| `ledger_report.py` | Generates a self-contained HTML report with a colour-coded table and a P1/P2/P3 bar chart; no external deps |
-| `ledger_migrate.py` | Schema migration v0→v5 (add fingerprint, rename pattern→category, normalise resolved, add version field, strip helper keys); auto-backup before writing |
-| `ledger_export.py` | Export to CSV or Markdown with optional priority / unresolved filters |
-
-```bash
-python3 ledger_view.py --file ledger.jsonl --priority P1 --unresolved
-python3 ledger_view.py --stats --json
-python3 ledger_report.py --file ledger.jsonl --out report.html
-python3 ledger_migrate.py --file ledger.jsonl --out ledger.v5.jsonl --dry-run
-python3 ledger_migrate.py --list-steps
-python3 ledger_export.py --file ledger.jsonl --format csv
-python3 ledger_export.py --file ledger.jsonl --format md --unresolved
-```
-
-96 isolated tests (24 per tool), 96/96 passing. stdlib only — no install beyond Python 3.9+.
-— KingDarkMN 🧛
-
-## أدوات البنية التحتية والمساهمة — Tooling and Contributing Infrastructure (v1.16.0) — KingDarkMN 🧛
-1. `pyproject.toml` (بنية رسمية PEP 517/518: name=king-error-compensation، version=1.16.0، requires-python=">=3.10"، `[project.scripts]` ledger="ledger_view:main"، `[tool.pytest.ini_options]` + `[tool.ruff]` + `[tool.mypy]`). `.pre-commit-config.yaml` (hooks: check-yaml، check-json، end-of-file-fixer، trailing-whitespace، py_compile لكل .py). `scripts/check_checksums.py` (مكتبة قياسية فقط، يتحقق من CHECKSUMS.sha256، يتجاهل .pre-commit-config.yaml عمداً لتجنب التعارض). / `pyproject.toml` (official PEP 517/518 structure), `.pre-commit-config.yaml` (quality hooks), `scripts/check_checksums.py` (stdlib-only CHECKSUMS verifier). — KingDarkMN 🧛
-2. `.github/dependabot.yml` (يحافظ على GitHub Actions محدثة أسبوعياً). `CONTRIBUTING.md` (دليل المساهمة بالعربية والإنجليزية: stdlib فقط، لافتة الأمان، خطوات PR). `CODE_OF_CONDUCT.md` (ميثاق السلوك بالعربية والإنجليزية). `.github/ISSUE_TEMPLATE/bug_report.md` و`feature_request.md`. `.github/PULL_REQUEST_TEMPLATE.md` (يذكر قواعد المستودع: stdlib، لافتة الأمان، CHECKSUMS). `Makefile` (أوامر: `make test`، `make check`، `make checksums`). / `.github/dependabot.yml`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, issue templates, PR template, `Makefile`. — KingDarkMN 🧛
-3. تحديث `SECURITY.md` بقسم جديد "الإبلاغ عن الثغرات الأمنية" (private advisory، 48 ساعة إقرار، 7 أيام تحقيق، Coordinated Disclosure). badges في README.md (إصدار + CI + License + Languages). بصمات `CHECKSUMS.sha256` أُعيد توليدها شاملة جميع الملفات الجديدة. أفكار أُعيدت صياغتها من الصفر بلا نسخ كود أو نص. / Updated `SECURITY.md` with vulnerability reporting section, README badges (version, CI, license, languages), `CHECKSUMS.sha256` regenerated. — KingDarkMN 🧛
