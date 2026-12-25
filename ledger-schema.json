@@ -1,0 +1,106 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://github.com/KingDarkMN0/king-error-compensation/ledger-schema.json",
+  "title": "king-error-compensation Ledger Entry",
+  "description": "Formal JSON Schema for each line of ledger.jsonl — KingDarkMN 🧛. Every entry must satisfy all required fields before being written. schema_validate.py checks any ledger.jsonl against this schema using stdlib only.",
+  "type": "object",
+  "required": [
+    "ts",
+    "priority",
+    "category",
+    "description",
+    "fingerprint",
+    "resolved"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "ts": {
+      "type": "string",
+      "description": "ISO 8601 timestamp of when the error was recorded (e.g. 2026-12-25T10:00:00Z).",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}"
+    },
+    "priority": {
+      "type": "string",
+      "description": "Severity classification: P1 = critical (blocks delivery), P2 = moderate (may recur), P3 = minor.",
+      "enum": [
+        "P1",
+        "P2",
+        "P3"
+      ]
+    },
+    "category": {
+      "type": "string",
+      "description": "Error category slug. Well-known values: rate-limit, cloudflare, ssh-key, db-error, no-key, timeout, circular, git-push, lang-mismatch, malformed-json, auth-token-expired, auth-rejected, oom, missing-file, permission-denied, daily-quota, git-conflict, bad-args, encoding-error, missing-dep, network-down, context-overflow, schema-error, race-condition, db-deadlock, scope-creep, hallucination, unauthorized-send, data-loss, duplicate-work, webhook-fail, api-bad-params, other.",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "description": {
+      "type": "string",
+      "description": "Plain-language description of the error. No personal data, no secrets.",
+      "minLength": 1,
+      "maxLength": 2048
+    },
+    "fingerprint": {
+      "type": "string",
+      "description": "8-character lowercase hex SHA-256 fingerprint of the entry for deduplication.",
+      "pattern": "^[0-9a-f]{8}$"
+    },
+    "resolved": {
+      "type": "boolean",
+      "description": "Whether the error has been resolved. false = open, true = closed with evidence."
+    },
+    "fix": {
+      "type": "string",
+      "description": "Optional: description of the fix applied.",
+      "maxLength": 2048
+    },
+    "prevention": {
+      "type": "string",
+      "description": "Optional: concrete prevention step.",
+      "maxLength": 1024
+    },
+    "impact": {
+      "type": "string",
+      "description": "Optional: measured impact with denominator and date.",
+      "maxLength": 512
+    },
+    "source": {
+      "type": "string",
+      "description": "Optional: origin of the error.",
+      "maxLength": 256
+    },
+    "count": {
+      "type": "integer",
+      "description": "Optional: number of times this fingerprint has been seen.",
+      "minimum": 1
+    },
+    "auto_fix_suggested": {
+      "type": "string",
+      "description": "Optional: auto-fix suggestion. User approval required before applying.",
+      "maxLength": 4096
+    }
+  },
+  "examples": [
+    {
+      "ts": "2026-12-25T10:00:00Z",
+      "priority": "P2",
+      "category": "rate-limit",
+      "description": "Provider returned HTTP 429 three times in 10 minutes during batch translation.",
+      "fix": "Increased cooldown to 90 seconds.",
+      "prevention": "Never retry the same provider more than 3 times without exponential backoff.",
+      "fingerprint": "a1b2c3d4",
+      "resolved": true,
+      "count": 3
+    },
+    {
+      "ts": "2026-12-25T12:30:00Z",
+      "priority": "P1",
+      "category": "git-push",
+      "description": "git push timed out 3 times in a row on main branch.",
+      "fix": "Switched to SSH remote URL.",
+      "prevention": "Always use SSH remote; check connectivity before long batches.",
+      "fingerprint": "e5f6a7b8",
+      "resolved": false
+    }
+  ]
+}

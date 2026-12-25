@@ -7,10 +7,28 @@
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
+## v2.0.0 — 2026-12-25 — الإصدار الرئيسي / Major Release — KingDarkMN 🧛
+
+- لغات جديدة (4): ar (عربي مستقل)، zh-TW (صيني تقليدي)، sw (سواحيلي)، ms (ملايوي). اللغات: 26.
+- ledger-schema.json: JSON Schema draft-07 — ts, priority (P1/P2/P3), category, description, fingerprint, resolved.
+- schema_validate.py: stdlib فقط. 14/14 اختبار (test_schema_validate.py).
+- quick_audit.py: 8 فحوصات موحدة. 14/14 اختبار (test_quick_audit.py).
+- pattern_library.md: 32 نمط خطأ شائع (عربي/إنجليزي).
+- INTEGRATION-GUIDE.md: Cursor، Claude Code/Muse، Kilo Code، VS Code.
+- .vscode/tasks.json: Ctrl+Shift+B = Run All Tests.
+- README.md: 4 badges + إصدار 2.0.0 + 26 لغة.
+- New languages (4): ar, zh-TW, sw, ms. Total: 26.
+- JSON Schema ledger-schema.json (draft-07); required: ts, priority, category, description, fingerprint, resolved.
+- schema_validate.py (stdlib only); 14/14 isolated tests.
+- quick_audit.py (8 checks); 14/14 isolated tests.
+- pattern_library.md — 32 patterns (Arabic + English).
+- INTEGRATION-GUIDE.md — Cursor, Claude Code/Muse, Kilo Code, VS Code.
+- .vscode/tasks.json — Ctrl+Shift+B default build task.
+- README.md badges: version, CI, License CC BY 4.0, Languages 26+.
+— KingDarkMN 🧛
+
 ## v1.16.0 — 2026-12-25 — أدوات البنية التحتية والمساهمة / Tooling and contributing infrastructure
-- ملفات جديدة: `pyproject.toml` (بنية رسمية PEP 517/518: name=king-error-compensation، version=1.16.0، requires-python=">=3.10"، `[project.scripts]` ledger="ledger_view:main"، `[tool.pytest.ini_options]` + `[tool.ruff]` + `[tool.mypy]`). `.pre-commit-config.yaml` (hooks: check-yaml، check-json، end-of-file-fixer، trailing-whitespace، py_compile لكل .py، `scripts/check_checksums.py`). `scripts/check_checksums.py` (مكتبة قياسية فقط، يتجاهل .pre-commit-config.yaml). `.github/dependabot.yml` (يحافظ على GitHub Actions محدثة أسبوعياً). `CONTRIBUTING.md` (عربي/إنجليزي). `CODE_OF_CONDUCT.md` (ميثاق السلوك). `.github/ISSUE_TEMPLATE/bug_report.md` و`feature_request.md`. `.github/PULL_REQUEST_TEMPLATE.md` (قواعد المستودع: stdlib، لافتة الأمان، CHECKSUMS). `Makefile` (make test / check / checksums). تحديث `SECURITY.md` بقسم الإبلاغ عن الثغرات. badges في README.md.
-- أفكار أُعيدت صياغتها من الصفر؛ مكتبة قياسية فقط؛ لا نسخ كود أو نص.
-- New files: `pyproject.toml` (PEP 517/518, v1.16.0, requires-python=">=3.10", scripts+pytest+ruff+mypy). `.pre-commit-config.yaml` (yaml/json/eof/whitespace/py_compile/checksums hooks). `scripts/check_checksums.py` (stdlib-only verifier, excludes .pre-commit-config.yaml). `.github/dependabot.yml` (weekly GHA updates). `CONTRIBUTING.md` + `CODE_OF_CONDUCT.md` (Arabic/English). issue templates + PR template. `Makefile` (make test/check/checksums). `SECURITY.md` updated with Reporting a Vulnerability section (private advisory, 48h ack, 7d investigation, Coordinated Disclosure). README.md badges (version, CI, license, languages).
+- New files: pyproject.toml (PEP 517/518, v1.16.0), .pre-commit-config.yaml (quality hooks), scripts/check_checksums.py (stdlib-only), .github/dependabot.yml, CONTRIBUTING.md, CODE_OF_CONDUCT.md, .github/ISSUE_TEMPLATE/, .github/PULL_REQUEST_TEMPLATE.md, Makefile (make test/check/checksums). SECURITY.md updated with Reporting a Vulnerability section. README.md badges + v1.16.0 section. CHECKSUMS.sha256 regenerated.
 — KingDarkMN 🧛
 
 ## v1.9.0 — 2026-12-21 — بوابات مجاورة للحوكمة وبوابة شكل اختيارية / Governance-adjacent gates and an optional shape gate

@@ -1,9 +1,11 @@
 # king-error-compensation — KingDarkMN 🧛
 
+[![Version](https://img.shields.io/badge/version-1.16.0-blue?style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation/blob/main/CHANGELOG.md) [![CI](https://img.shields.io/github/actions/workflow/status/KingDarkMN0/king-error-compensation/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/KingDarkMN0/king-error-compensation/actions) [![License](https://img.shields.io/badge/license-Apache--2.0%20%2B%20CC%20BY%204.0-green?style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation/blob/main/LICENSE) [![Languages](https://img.shields.io/badge/languages-24-orange?style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation)
+
 > **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
+**Version / الإصدار: 2.0.0** — KingDarkMN 🧛
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
 
 Text-only documentation templates for recording an agent error identified by the user or by the AI model itself, its measured impact, a proposed remedy, and prevention steps.
@@ -13,7 +15,7 @@ Text-only documentation templates for recording an agent error identified by the
 
 Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation — KingDarkMN 🧛
 
-Languages / اللغات: [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) — KingDarkMN 🧛
+Languages / اللغات: [ar](README.ar.md) · [bn](README.bn.md) · [de](README.de.md) · [es](README.es.md) · [fa](README.fa.md) · [fr](README.fr.md) · [hi](README.hi.md) · [id](README.id.md) · [it](README.it.md) · [ja](README.ja.md) · [ko](README.ko.md) · [ms](README.ms.md) · [nl](README.nl.md) · [pl](README.pl.md) · [pt](README.pt.md) · [ru](README.ru.md) · [sw](README.sw.md) · [th](README.th.md) · [tr](README.tr.md) · [uk](README.uk.md) · [ur](README.ur.md) · [vi](README.vi.md) · [zh-CN](README.zh-CN.md) · [zh-TW](README.zh-TW.md) — KingDarkMN 🧛
 
 ## Contents
 - `START-HERE.md` — plain-text activation any AI model can learn and apply directly
@@ -25,22 +27,7 @@ Languages / اللغات: [bn](README.bn.md) · [de](README.de.md) · [es](READM
 - `CHANGELOG.md` — changelog / سجل التغييرات
 - `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
 - `DELIVERY-GATE.md` — delivery gate, watcher, model choice / بوابة التسليم والمراقب واختيار النماذج
-- `plugin_loader.py` — Plugin System: load kec_plugin.json, validate, merge with built-in patterns (stdlib only)
-- `plugin_scaffold.py` — Scaffold generator: python3 plugin_scaffold.py --name myproject --out ./kec_plugin.json
-- `PLUGIN-GUIDE.md` — Plugin System guide (Arabic & English)
 - `SECURITY.md`, `LICENSE`
-
-## Plugin System (v2.1.0) — KingDarkMN 🧛
-
-Place a `kec_plugin.json` file next to your `ledger.jsonl` to define project-specific error patterns:
-
-```bash
-python3 plugin_scaffold.py --name myproject --out ./kec_plugin.json
-python3 plugin_loader.py ./kec_plugin.json
-```
-
-ضع kec_plugin.json بجانب ledger.jsonl — راجع PLUGIN-GUIDE.md للدليل الكامل بالعربية والإنجليزية.
-stdlib only — no network, no automatic execution. — KingDarkMN 🧛
 
 ## Usage
 Read `START-HERE.md` to learn and apply the skill directly; whenever an
@@ -409,3 +396,8 @@ Every piece of work passes through three separate roles before delivery to the u
 2. **Checkpoint, rollback, audit:** before a change, a checkpoint and a written rollback plan in the entry; every entry carries source, license state, inspection evidence and the previous entry's fingerprint, numbers always with their denominators, and an uninspected item stays pending, never approved or excluded.
 3. **Severity triage and proportional quorum:** every error is triaged critical/high/medium/low and critical cases escalate at once; final or public approval needs 11 passing named review slices for critical/high, 5 for medium and 3 for low, and any failing slice blocks the final state until fixed and re-verified.
 4. Details in `GOVERNANCE-ADJACENT.md`; optional shape gate `governance_gate.py` (standard library only, no network, nothing runs automatically) with isolated test `test_governance_gate.py` passing 123/123 — it checks an entry's shape and consistency, not the truth of its claims, and a restricted or unknown license passes only as idea-only. Adhkar Center is a sadaqah jariyah; visit and share it: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## أدوات البنية التحتية والمساهمة — Tooling and Contributing Infrastructure (v1.16.0) — KingDarkMN 🧛
+1. `pyproject.toml` (PEP 517/518: name=king-error-compensation، version=1.16.0، requires-python=">=3.10"، scripts+pytest+ruff+mypy). `.pre-commit-config.yaml` (yaml/json/eof/whitespace/py_compile/checksums hooks). `scripts/check_checksums.py` (stdlib-only، يتجاهل .pre-commit-config.yaml). / pyproject.toml (PEP 517/518, v1.16.0), pre-commit hooks, stdlib-only checksums verifier. — KingDarkMN 🧛
+2. `.github/dependabot.yml` (weekly GHA updates). `CONTRIBUTING.md` + `CODE_OF_CONDUCT.md` (Arabic/English). `.github/ISSUE_TEMPLATE/bug_report.md` + `feature_request.md`. `.github/PULL_REQUEST_TEMPLATE.md` (repo rules: stdlib، safety banner، CHECKSUMS). `Makefile` (make test / check / checksums). للمطوّر KingDarkMN 🧛 موقع صدقة جارية هو مركز الأذكار https://adhkar.thedarkgalaxy.com — زره وشاركه 🕌✨ — KingDarkMN 🧛
+3. `SECURITY.md` بقسم "الإبلاغ عن الثغرات الأمنية" (private advisory، 48h إقرار، 7 أيام، Coordinated Disclosure). badges (version + CI + License + Languages). `CHECKSUMS.sha256` أُعيد توليده. مكتبة قياسية فقط. / SECURITY.md vulnerability reporting, README badges, CHECKSUMS.sha256 regenerated. — KingDarkMN 🧛
