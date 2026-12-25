@@ -1,12 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus twelve optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py`, `error_detector.py`, `auto_fix_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`, `test_error_detector.py`, `test_auto_fix_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing except that `error_detector.py` appends to `ledger.jsonl` only when explicitly invoked in non-dry-run mode. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
-
-> **v2.4.0:** **v2.4.0 Nieuw:** `dashboard.py` (live terminaldashboard), `notifier.py` (P1-waarschuwing), `auto_resolve.py` (oude P2/P3 automatisch oplossen) — KingDarkMN 🧛
-
+**Version / الإصدار: 1.15.0** — KingDarkMN 🧛
 **Ontwikkelaar en maker: KingDarkMN 🧛**
 
 Sjablonen voor documentatie, uitsluitend als tekst, om een fout van een agent vast te leggen die de gebruiker of het AI-model zelf aanwijst, de gemeten impact ervan, een voorgestelde oplossing en stappen om herhaling te voorkomen.
@@ -156,7 +153,7 @@ Meld succes alleen als alle 11/11 delen slagen; mislukkingen worden hersteld en 
 
 
 ## Acceptatietests, controles en defensieve robuustheid — KingDarkMN 🧛
-- 60 acceptatietests, 66 controles (11 reviewslices × 6) en 36 defensieve robuustheidstests; detail in `ACCEPTANCE-TESTS.md`.
+- 120 acceptatietests, 66 controles (11 reviewslices × 6) en 36 defensieve robuustheidstests; detail in `ACCEPTANCE-TESTS.md`.
 - Sommige modellen weigeren formuleringen over grens- en zwaktecontrole; dat is begrijpelijk en mag nooit worden omzeild. De veilige formulering zegt vooraf: defensief doel, alleen eigen of expliciet geautoriseerde scope, geïsoleerde omgeving, geen echte geheimen, stopvoorwaarden, correctie en herverificatie.
 - Weigert een model de formulering toch, ga niet discussiëren of vermommen; doe hetzelfde werk onder exacte defensieve namen: robuustheidstests, negatieve tests, grenstests, misbruikbestendigheidsreview, faalmodi-lijst, tabletop-oefening.
 - Succes alleen met bewijs: geslaagd/totaal met datum; matige/ernstige fout laat zijn slice falen tot correctie en herverificatie; kleine resten worden vermeld, nooit een ongeteste nul beweerd.
@@ -175,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Voortdurende verbetering (met uw goedkeuring) — KingDarkMN 🧛
 1. **Dagelijkse ontdekking (alleen als u erom vraagt of een schema goedkeurt):** nieuwe vaardigheden, opdrachten, hulpmiddelen, plugins, connectoren, prompts, regels, functies en gratis/open modellen; noteer bronlink, licentie, datum en relevantie en dedupliceer tegen register, geheugen en repositories die u bepaalt.
 2. **Beoordeel vóór overname:** lees de volledige licentie, test geïsoleerd met dummygegevens zonder geheimen, netwerk of publicatie tenzij u goedkeurt; ongelicenseerd blijft link, hash en schoon alternatief, nooit kopie.
-3. **Gemeten voorstel:** wat verbetert, voor/na met cijfers en noemers, risico's en terugval; 11/11-controle en herhaling van 60/66/36-tests vóór aankondiging.
+3. **Gemeten voorstel:** wat verbetert, voor/na met cijfers en noemers, risico's en terugval; 11/11-controle en herhaling van 120/66/36-tests vóór aankondiging.
 4. **Pas alleen toe met goedkeuring van de exacte versie:** versie verhogen, wijzigingslog en releasenotities, alle talen in dezelfde release bijgewerkt.
 5. **Wachter en controlepunt:** hervat zonder voltooid werk te herhalen, meld klaar/vastgehouden/geblokkeerd en waarom zonder stilte; stop bij snelheidslimiet of veiligheidsweigering en respecteer die.
 6. **Grenzen:** lezen alleen start niets; geen wijziging van geheugen, instellingen of facturering, geen uitgave of betaling, geen verzending zonder goedkeuring; tegoed beslist de aanbieder. Detail in `AUTO-UPGRADE.md`.
@@ -207,8 +204,59 @@ Elk werk doorloopt vóór levering aan de gebruiker drie afzonderlijke rollen, b
 3. Elke opmerking met exacte plaats en type in één batch; de hele batch wordt vóór toepassing gecontroleerd, conflicten worden aan de gebruiker getoond en alleen het goedgekeurde wordt toegepast.
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
+## Fouten-leergeheugen en zijn poorten — geen uitsluiting zonder grondige inspectie en gebruikersgoedkeuring — KingDarkMN 🧛
+1. **Deny/warn-registerpoort:** weiger (deny) elke invoer zonder fout, herstel of herhalingspreventie, of die een eerdere vingerafdruk dupliceert; waarschuw (warn) bij vaag herstel, niet als gratis benoemd herstel, of cijfers zonder noemer. Invoer pas aanvaard als volledig.
+2. **Hang-guard:** elke lange controle/taak heeft verklaarde termijn en checkpoint; termijn voorbij zonder meetbare voortgang betekent snel falen en de gebruiker meteen melden wat hangt, waarom, volgende stap; nooit stilte, nooit opnieuw vanaf nul.
+3. **P1/P2/P3-triage:** prioriteit naar ernst, herhaling en gebruikerswachten: P1 ernstig, herhaald of blokkerend; P2 matig; P3 klein. Herhaalde categorie stijgt in prioriteit.
+4. **Fouten-leergeheugen:** privé-index onder gebruikerscontrole classificeert elke fout naar categorie, herhalingstelling, prioriteit, les en preventieregel; les wordt vóór vergelijkbare taak opgehaald. Geen persoonlijke fouten in openbare tekst; duurzaam opslaan alleen op verzoek en goedkeuring van gebruiker waar product het ondersteunt.
+5. **Geen uitsluiting zonder grondige inspectie en gebruikersgoedkeuring:** lees werkelijke inhoud, niet alleen naam; controleer bron en licentie; test veilig wat testbaar is. Naamfilter ordent alleen; resultaten als “wacht op gebruikersmening” met cijfers, noemers en categorieën; ononderzocht wordt als ononderzocht met noemer benoemd; niets heet uitgesloten/afgewezen vóór zijn beslissing.
+6. `ERROR-LEARNING.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
 ## Governance-nabije poorten en een optionele vormpoort — KingDarkMN 🧛
 1. **Toestemmingslijst vóór handelen:** vóór elke externe compensatieactie (publiceren/samenvoegen/bericht/verwijderen) een expliciete lijst van actie, doel en reikwijdte, goedgekeurd door de beslisser of een door hem aangewezen verantwoordelijke gebruiker; wat niet vermeld staat, gebeurt niet en blijft „wachtend op de mening van de beslisser“ — niets wordt uitgesloten zonder inhoudsinspectie en diens mening.
 2. **Controlepunt, terugval en audit:** vóór een wijziging een controlepunt en een schriftelijk terugvalplan in de invoer; elke invoer draagt bron, licentiestatus, inspectiebewijs en de vingerafdruk van de vorige invoer, cijfers altijd met noemers, en het niet-geïnspecteerde blijft wachtend, nooit goedgekeurd of uitgesloten.
 3. **Ernsttriage en evenredig quorum:** elke fout wordt als kritiek/hoog/gemiddeld/laag ingedeeld en kritiek wordt meteen geëscaleerd; definitieve of openbare goedkeuring vereist 11 geslaagde benoemde beoordelingsdelen voor kritiek/hoog, 5 voor gemiddeld en 3 voor laag, en een gefaald deel blokkeert de eindtoestand tot herstel en herverificatie.
 4. Details in `GOVERNANCE-ADJACENT.md`; optionele vormpoort `governance_gate.py` (alleen standaardbibliotheek, geen netwerk, niets draait automatisch) met geïsoleerde test `test_governance_gate.py` geslaagd 123/123 — zij controleert vorm en samenhang van een invoer, niet de waarheid van haar beweringen, en een beperkte of onbekende licentie slaagt alleen als idee. Het Adhkar-centrum is een sadaqah jariyah; bezoek en deel het: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Schuldvrije nabespreking en verliesstop — KingDarkMN 🧛
+1. **Schuldvrije nabespreking:** na een ernstige of herhaalde fout een private nabespreking in vier delen: tijdlijn met bewijs, bijdragende factoren in systeem en proces, niet personen, controleerbare lessen en vervolgacties met eigenaar, deadline en afsluitbewijs. Schuldvrij betekent nooit verantwoordelijkheids- of compensatievrij.
+2. **Compenserende actie per stap:** elke herstelstap verklaart vóór uitvoering zijn ongedaanmaakactie, een idempotentiesleutel en een bekendgemaakte gedeeltelijke voltooiingsstatus; bij falen worden stappen in omgekeerde volgorde met geverifieerde ongedaanmaking teruggedraaid, en een onomkeerbare stap vereist vooraf expliciete goedkeuring.
+3. **Faalstroomonderbreker:** een verklaarde faaldrempel voor dezelfde route opent de onderbreker, herhaling stopt en de zaak gaat met een schoon alternatief naar de gebruiker; na afkoeling slechts één proefpoging, en een snelheidslimiet of platformweigering opent de onderbreker meteen zonder omzeiling.
+4. **Onzekerheidsmarkering en runbook-verankering:** elke bewering is feit met bewijs, schatting met basis of benoemd onbekend; herstelstappen citeren een gedocumenteerd runbook of zijn gemarkeerd geïmproviseerd voor extra controle. Details in `DEBRIEF-AND-STOPLOSS.md`, met optionele vormpoort `debrief_gate.py` en geïsoleerde test. Het Adhkar Center is een sadaqah jariyah; bezoek en deel: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+5. Geen proefpoging na snelheidslimiet of platformweigering behalve bij expliciete gebruikersbeslissing na opheffing van de limiet; ongedaanmaking alleen binnen de oorspronkelijke goedkeuring, daarbuiten of onomkeerbaar vereist vooraf expliciete goedkeuring. — KingDarkMN 🧛
+
+## Bewijs- en auditpoort — KingDarkMN 🧛
+1. Vóór verzending wordt een externe, dubbele of ontbrekende ontvanger gemarkeerd en openbaar gemaakt; een fout sluiten vereist minstens twee overeenstemmende onafhankelijke bewijslagen, één laag betekent «nog niet bewezen», onenigheid wordt openbaar gemaakt.
+2. Een auditeerbaar regelboek classificeert vóór het model, de eerste match beslist met zijn regel-id en «ambigu» wordt duidelijk gezegd; installatieaantallen zijn nooit vertrouwensbewijs, een kandidaat-vaardigheid met taal van credentialdiefstal of exfiltratie blijft gemarkeerd in afwachting van de mening van de beslisser, zonder verwijderen of blokkeren; een concept met een echte geheime waarde of injectietaal stopt adoptie tot menselijke review, een veldnaam noemen is geen lek.
+3. Elke reviewslice krijgt de minimale context onder een verklaarde relevantiedrempel, het achtergehoudene geteld met noemer; een Arabische zoekkopie vervangt het origineel nooit. Detail in `EVIDENCE-AND-AUDIT-GATE.md`, optionele poort `evidence_gate.py`, test 64/64. Het Adhkar-centrum is sadaqah jariyah; bezoek en deel het: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Replay- en herkomstpoort — KingDarkMN 🧛
+1. De foutrun is dicht genummerde items, elk met zijn vingerafdruk en die van zijn voorganger, geredigeerd vóór bewaring; offline replay vergelijkt vingerafdrukken en afwijking wordt openbaar gemaakt zonder opnieuw te betalen. Hersteltaken vormen een afhankelijkhedengraaf: klaar/geblokkeerd, cyclus of onbekende afhankelijkheid openbaar, nooit weggegooid, kritiek pad voor de langste wachttijd.
+2. AI-inhoud draagt zijn label en herkomstmanifest, geen van beide wordt bij herpublicatie verwijderd, verwijderen zelf is een te documenteren fout; elke actie is lezen/schrijven/destructief, schrijven en destructief eisen uitdrukkelijke goedkeuring, destructief een rollbackplan, instellingswijzigingen beginnen met een droge run met minste privilege.
+3. Verplichte briefing bij sessiewissel: taak, checkpoint, gedaan-lijst, volgende stap, geen herhalen van gedane; lokale items zijn een batch, alles of niets, en lokale opslaguitzetting onder druk wordt openbaar gemaakt, nooit bewijs van permanentie. Detail in `REPLAY-AND-PROVENANCE-GATE.md`, optionele poort `replay_gate.py`, test 124/124. Het Adhkar-centrum is sadaqah jariyah; bezoek en deel het: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Poort van verificatie vóór sluiting — KingDarkMN 🧛
+1. Controleer vóór het vragen om een nieuwe sleutel de geregistreerde inloggegevens met een onschadelijke identiteitslezing en onderscheid het juiste account; elk schrijven met lezen ervoor en erna, en een schrijven met onbekende uitkomst wordt nooit ongewijzigd herhaald. Fasen erkennen/documenteren/compenseren/verifiëren in volgorde, elk met zijn bewijs; sluiten met een open probleem is een tegenspraak.
+2. Beschrijvende regressietest met minstens één assertie, overslaan of focus openbaar gemaakt en nooit als sluiting geteld; voor/na-vergelijking per vingerafdruk, het verschil uitdrukkelijk menselijk goedgekeurd met naam van de goedkeurder, nooit automatisch.
+3. Genummerde regels, getelde basislijn, onderdrukking met schriftelijke rechtvaardiging en vervaldatum, ergste enkele ernst gescheiden van elk totaal; afhankelijkheden- en licentierapport vóór samenvoegen zonder automatische correctie; vertaalplaatshouders passend bij de bron en AI-label nooit verwijderd. Detail in `VERIFY-BEFORE-CLOSURE-GATE.md`, optionele poort `verify_gate.py`, test 100/100. Het Adhkar-centrum is sadaqah jariyah; bezoek en deel het: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Automatische foutdetector en automatische herstelpoort — KingDarkMN 🧛
+1. `error_detector.py` (alleen standaardbibliotheek, geen netwerk) scant elk logbestand en classificeert fouten in P1 (DB-corruptie, crash, onverwerkte uitzondering, gegevensverlies), P2 (429/snelheidslimiet/afkoeling, authenticatiefout, time-out, SSH-sleutel) en P3 (waarschuwing, veroudering); vermeldingen worden geschreven in `ledger.jsonl` naast het logbestand met sha8-vingerafdruk, zonder duplicaten.
+2. `auto_fix_gate.py` leest `ledger.jsonl` en stelt voor elk patroon een correctie voor: 429 → cooldown met wachtseconden, Cloudflare 403 → User-Agent-header wijzigen, SSH-sleutel → `HostKeyAlgorithms=ssh-ed25519`, DB-corruptie → `PRAGMA integrity_check`, geen sleutel → referenties verifiëren; **geen correctie wordt automatisch toegepast — expliciete goedkeuring van de gebruiker vereist**.
+3. CI `.github/workflows/ci.yml`: pytest op Python 3.9/3.11/3.12 bij elke push en PR, geen secrets. Geïsoleerde tests `test_error_detector.py` en `test_auto_fix_gate.py` elk 20/20 geslaagd. Documentatie in `ERROR-DETECTOR-MODULE.md` en `AUTO-FIX-GATE.md`. Adhkar Centrum sadaqah jariyah: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+
+
+## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
+
+Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs automatically, optional at the user's request:
+
+| File | Purpose |
+|---|---|
+| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
+| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart |
+| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps` |
+| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
+
+96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
+— KingDarkMN 🧛

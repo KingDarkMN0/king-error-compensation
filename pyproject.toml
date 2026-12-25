@@ -1,4 +1,4 @@
-# pyproject.toml — king-error-compensation v1.16.0 — KingDarkMN 🧛
+# pyproject.toml — king-error-compensation v3.0.0 — KingDarkMN 🧛
 #
 # Safety note: This project is documentation and templates, plus twelve optional
 # standard-library-only Python files that nothing installs or runs automatically.
@@ -8,16 +8,18 @@
 
 [build-system]
 requires = ["setuptools>=68", "wheel"]
-build-backend = "setuptools.backends.legacy:build"
+build-backend = "setuptools.build_meta"
 
 [project]
 name = "king-error-compensation"
-version = "1.16.0"
-description = "Error-compensation framework: stdlib-only Python gates, ledger, and templates — KingDarkMN 🧛"
+version = "3.0.0"
+description = "AI agent error ledger, detection, and auto-fix gates — KingDarkMN"
 readme = "README.md"
-license = { text = "Apache-2.0" }
+authors = [{name = "KingDarkMN"}]
+license = {text = "CC-BY-4.0"}
 requires-python = ">=3.10"
-keywords = ["error-compensation", "governance", "audit", "stdlib"]
+dependencies = []  # stdlib only!
+keywords = ["error-compensation", "governance", "audit", "stdlib", "ai-agent", "ledger"]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Developers",
@@ -28,6 +30,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Topic :: Software Development :: Quality Assurance",
+    "Typing :: Typed",
 ]
 
 [project.urls]
@@ -36,7 +39,16 @@ Repository = "https://github.com/KingDarkMN0/king-error-compensation"
 Changelog = "https://github.com/KingDarkMN0/king-error-compensation/blob/main/CHANGELOG.md"
 
 [project.scripts]
-ledger = "ledger_view:main"
+kec = "kec._viewer:main"
+kec-detect = "kec._detector:main"
+kec-fix = "kec._fixer:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["kec*"]
+
+[tool.setuptools.package-data]
+kec = ["py.typed"]
 
 # ─── pytest ───────────────────────────────────────────────────────────────────
 [tool.pytest.ini_options]
@@ -48,7 +60,7 @@ python_files = ["test_*.py"]
 target-version = "py310"
 line-length = 100
 select = ["E", "F", "W", "I", "UP"]
-ignore = ["E501"]
+ignore = ["E501"]  # long lines tolerated in docstrings / safety banners
 
 [tool.ruff.per-file-ignores]
 "test_*.py" = ["E402"]
@@ -61,3 +73,4 @@ ignore_missing_imports = true
 no_implicit_optional = true
 warn_unused_ignores = true
 warn_return_any = false
+# No third-party stubs needed — project is stdlib-only

@@ -1,12 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus twelve optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py`, `error_detector.py`, `auto_fix_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`, `test_error_detector.py`, `test_auto_fix_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing except that `error_detector.py` appends to `ledger.jsonl` only when explicitly invoked in non-dry-run mode. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
-
-> **v2.4.0:** **v2.4.0 Baru:** `dashboard.py` (dasbor terminal langsung), `notifier.py` (peringatan P1), `auto_resolve.py` (penyelesaian otomatis P2/P3 lama) — KingDarkMN 🧛
-
+**Version / الإصدار: 1.15.0** — KingDarkMN 🧛
 **Pengembang dan pencipta: KingDarkMN 🧛**
 
 Templat dokumentasi teks-saja untuk mencatat kesalahan agen yang diidentifikasi pengguna atau model AI itu sendiri, dampak terukurnya, usulan perbaikan, dan langkah pencegahan agar tidak terulang.
@@ -156,7 +153,7 @@ Laporkan keberhasilan hanya jika 11/11 irisan lulus; kegagalan diperbaiki dan di
 
 
 ## Tes penerimaan, pemeriksaan, dan ketahanan defensif — KingDarkMN 🧛
-- 60 tes penerimaan, 66 pemeriksaan (11 irisan tinjauan × 6), dan 36 tes ketahanan defensif; detail di `ACCEPTANCE-TESTS.md`.
+- 120 tes penerimaan, 66 pemeriksaan (11 irisan tinjauan × 6), dan 36 tes ketahanan defensif; detail di `ACCEPTANCE-TESTS.md`.
 - Sebagian model menolak rumusan peninjauan batas dan titik lemah; itu dapat dipahami dan tidak boleh diakali. Rumusan aman menyatakannya di muka: tujuan defensif, hanya ruang lingkup milik sendiri atau diizinkan eksplisit, lingkungan terisolasi, tanpa rahasia nyata, syarat berhenti, perbaikan dan verifikasi ulang.
 - Jika model tetap menolak rumusan, jangan berdebat atau menyamarkan; lakukan pekerjaan yang sama dengan nama defensif yang tepat: tes ketahanan, tes negatif, tes batas, tinjauan anti-penyalahgunaan, daftar mode gagal, latihan meja.
 - Keberhasilan hanya dengan bukti: lulus/total beserta tanggal; kegagalan sedang/serius menggagalkan irisannya hingga diperbaiki dan diverifikasi ulang; sisa kecil diungkap, jangan klaim nol yang belum diuji.
@@ -175,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Peningkatan berkelanjutan (dengan persetujuan Anda) — KingDarkMN 🧛
 1. **Penemuan harian (hanya jika Anda meminta atau menyetujui jadwal):** keterampilan, perintah, alat, plugin, konektor, prompt, aturan, fitur, dan model gratis/terbuka baru; catat tautan sumber, lisensi, tanggal, dan relevansi, lalu hapus duplikat terhadap registri, memori, dan repositori yang Anda tentukan.
 2. **Nilai sebelum mengadopsi:** baca lisensi lengkap, uji terisolasi dengan data dummy tanpa rahasia, jaringan, atau publikasi kecuali Anda setujui; tanpa lisensi hanya tautan, hash, dan alternatif bersih, tidak pernah disalin.
-3. **Usulan terukur:** apa yang membaik, sebelum/sesudah dengan angka dan penyebut, risiko dan rollback; tinjauan 11/11 dan ulangi tes 60/66/36 sebelum pengumuman.
+3. **Usulan terukur:** apa yang membaik, sebelum/sesudah dengan angka dan penyebut, risiko dan rollback; tinjauan 11/11 dan ulangi tes 120/66/36 sebelum pengumuman.
 4. **Terapkan hanya dengan persetujuan versi tepat:** naikkan versi, changelog, dan catatan rilis, semua bahasa diperbarui dalam rilis yang sama.
 5. **Pengawas dan checkpoint:** lanjutkan tanpa mengulang yang selesai, laporkan selesai/tertahan/terblokir dan alasannya tanpa diam; berhenti pada batas laju atau penolakan keamanan dan hormati.
 6. **Batasan:** membaca saja tidak memicu apa pun; tanpa perubahan memori, pengaturan, atau penagihan, tanpa belanja atau berbayar, tanpa kirim tanpa persetujuan; kredit keputusan penyedia. Detail di `AUTO-UPGRADE.md`.
@@ -207,8 +204,59 @@ Setiap pekerjaan melewati tiga peran terpisah sebelum diserahkan kepada pengguna
 3. Setiap catatan dengan tempat tepat dan jenisnya dalam satu batch; seluruh batch diperiksa sebelum diterapkan, konflik ditunjukkan kepada pengguna, dan hanya yang disetujui yang diterapkan.
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
+## Memori belajar dari kesalahan dan gerbangnya — tanpa pengecualian tanpa inspeksi dan persetujuan pengguna — KingDarkMN 🧛
+1. **Gerbang deny/warn catatan:** tolak (deny) entri tanpa kesalahan, pemulihan, atau pencegahan kekambuhan, atau yang menduplikasi sidik jari sebelumnya; peringatkan (warn) pemulihan samar, tidak dinyatakan gratis, atau angka tanpa penyebut. Entri diterima hanya bila lengkap.
+2. **Penjaga macet (hang guard):** setiap pemeriksaan/tugas panjang punya batas waktu dan titik simpan yang dinyatakan; lewat tanpa kemajuan terukur berarti gagal cepat dan pengguna segera diberi tahu apa yang macet, mengapa, langkah berikutnya; tidak pernah diam, tidak mulai dari nol.
+3. **Triase P1/P2/P3:** prioritas menurut keparahan, kekambuhan, dan penantian pengguna: P1 serius, berulang, atau menghalangi; P2 sedang; P3 ringan. Kategori berulang naik prioritasnya.
+4. **Memori belajar dari kesalahan:** indeks pribadi dalam kendali pengguna mengklasifikasi tiap kesalahan menurut kategori, jumlah kambuh, prioritas, pelajaran, dan aturan pencegahan; pelajaran diambil sebelum tugas serupa. Tanpa kesalahan pribadi di teks publik; penyimpanan tahan lama hanya atas permintaan dan persetujuan pengguna bila produk mendukung.
+5. **Tanpa pengecualian tanpa inspeksi menyeluruh dan persetujuan pengguna:** baca isi sebenarnya, bukan hanya nama; periksa sumber dan lisensi; uji dengan aman yang dapat diuji. Saringan nama hanya mengurutkan; hasil ditampilkan «menunggu pendapat pengguna» dengan angka, penyebut, kategori; yang belum diperiksa dinyatakan belum diperiksa beserta penyebutnya; tidak ada yang disebut dikecualikan/ditolak sebelum keputusannya.
+6. `ERROR-LEARNING.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
 ## Gerbang dekat tata kelola dan gerbang bentuk opsional — KingDarkMN 🧛
 1. **Daftar izin sebelum bertindak:** sebelum tindakan kompensasi eksternal apa pun (terbit/gabung/pesan/hapus), daftar izin eksplisit berisi tindakan, target, dan cakupan yang disetujui pengambil keputusan atau pengguna bertanggung jawab yang ia tunjuk; yang tidak terdaftar tidak dilakukan dan tetap «menunggu pendapat pengambil keputusan» — tidak ada yang dikecualikan tanpa pemeriksaan isi dan pendapat pengambil keputusan.
 2. **Titik simpan, pengembalian, audit:** sebelum perubahan, titik simpan dan rencana pengembalian tertulis dalam entri; setiap entri membawa sumber, status lisensi, bukti pemeriksaan, dan sidik jari entri sebelumnya, angka selalu dengan penyebutnya, dan yang belum diperiksa tetap menunggu, tidak disetujui dan tidak dikecualikan.
 3. **Triage tingkat keparahan dan kuorum proporsional:** setiap kesalahan ditriage kritis/tinggi/sedang/rendah dan yang kritis segera dieskalasi; persetujuan akhir atau publik membutuhkan 11 irisan tinjauan bernama yang lulus untuk kritis/tinggi, 5 untuk sedang, dan 3 untuk rendah, dan irisan yang gagal menghalangi keadaan akhir sampai diperbaiki dan diverifikasi ulang.
 4. Rincian di `GOVERNANCE-ADJACENT.md`; gerbang bentuk opsional `governance_gate.py` (hanya pustaka standar, tanpa jaringan, tidak ada yang berjalan otomatis) dengan uji terisolasi `test_governance_gate.py` lulus 123/123 — ia memeriksa bentuk dan konsistensi entri, bukan kebenaran klaimnya, dan lisensi terbatas atau tidak dikenal hanya lulus sebagai ide. Pusat Adhkar adalah sadaqah jariyah; kunjungi dan bagikan: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Debrief tanpa menyalahkan dan penghenti kerugian — KingDarkMN 🧛
+1. **Debrief tanpa menyalahkan:** setelah kesalahan serius atau berulang, debrief pribadi dalam empat bagian: linimasa dengan bukti, faktor penyumbang pada sistem dan proses bukan orang, pelajaran yang dapat diperiksa, dan tindak lanjut dengan pemilik, tenggat dan bukti penutupan. Tanpa menyalahkan tidak pernah berarti tanpa tanggung jawab atau tanpa kompensasi.
+2. **Tindakan kompensasi per langkah:** setiap langkah pemulihan menyatakan sebelum eksekusi tindakan pembatalannya, kunci idempotensi dan status penyelesaian sebagian yang diungkap; saat gagal, langkah dibatalkan dalam urutan terbalik dengan tiap pembatalan diverifikasi, dan langkah tak dapat dibatalkan butuh persetujuan eksplisit sebelumnya.
+3. **Pemutus kegagalan:** ambang kegagalan yang dinyatakan untuk jalur yang sama membuka pemutus, pengulangan berhenti dan kasus naik ke pengguna dengan alternatif bersih; setelah jeda hanya satu percobaan uji, dan batas laju atau penolakan platform membuka pemutus seketika tanpa pengelakan.
+4. **Penandaan ketidakpastian dan pijakan runbook:** setiap klaim adalah fakta dengan bukti, perkiraan dengan dasar, atau tidak diketahui yang dinyatakan; langkah pemulihan mengutip runbook terdokumentasi atau ditandai improvisasi untuk tinjauan ekstra. Detail di `DEBRIEF-AND-STOPLOSS.md`, dengan gerbang bentuk opsional `debrief_gate.py` dan uji terisolasinya. Pusat Adhkar adalah sadaqah jariyah; kunjungi dan bagikan: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+5. Tidak ada percobaan uji setelah batas laju atau penolakan platform kecuali keputusan eksplisit pengguna setelah batas terangkat; pembatalan hanya dalam persetujuan awal, di luarnya atau tak dapat dibatalkan butuh persetujuan eksplisit sebelumnya. — KingDarkMN 🧛
+
+## Gerbang bukti dan audit — KingDarkMN 🧛
+1. Sebelum dikirim, penerima eksternal/ganda/hilang ditandai dan diungkapkan; menutup kesalahan butuh minimal dua lapisan bukti independen yang sepakat, satu lapisan berarti «belum terbukti», ketidaksepakatan diungkapkan.
+2. Buku aturan yang dapat diaudit mengklasifikasi sebelum model, kecocokan pertama memutuskan dengan id-nya dan «ambigu» dinyatakan jelas; jumlah instalasi bukan bukti kepercayaan, keterampilan kandidat berbahasa pencurian kredensial/eksfiltrasi ditandai menunggu pendapat pengambil keputusan tanpa dihapus atau diblokir; draf berisi nilai rahasia nyata atau bahasa injeksi menghentikan adopsi sampai tinjauan manusia, menyebut nama bidang bukan kebocoran.
+3. Setiap irisan tinjauan menerima konteks minimum dengan ambang relevansi dinyatakan, yang ditahan dihitung dengan penyebutnya; salinan pencarian Arab tidak pernah mengganti aslinya. Detail di `EVIDENCE-AND-AUDIT-GATE.md`, gerbang opsional `evidence_gate.py`, tes 64/64. Pusat Adhkar adalah sadaqah jariyah; kunjungi dan bagikan: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Gerbang putar ulang dan asal — KingDarkMN 🧛
+1. Jalannya kesalahan adalah entri bernomor rapat, masing-masing dengan sidik jarinya dan pendahulunya, disunting sebelum disimpan; putar ulang luring membandingkan sidik jari dan penyimpangan diungkapkan tanpa belanja lagi. Tugas perbaikan membentuk graf ketergantungan: siap/terhalang, siklus atau ketergantungan tak dikenal diungkapkan, tak pernah dibuang, jalur kritis untuk penantian terpanjang.
+2. Konten AI membawa label dan manifes asalnya, tak satu pun dilepas saat diterbitkan ulang, melepasnya sendiri kesalahan yang didokumentasikan; setiap tindakan baca/tulis/merusak, tulis dan merusak butuh persetujuan eksplisit, merusak butuh rencana rollback, perubahan pengaturan mulai dengan uji kering hak minimum.
+3. Brief wajib saat sesi berganti: tugas, titik periksa, daftar selesai, langkah berikut, tanpa mengulang yang selesai; entri lokal adalah batch, semua atau tidak sama sekali, dan pengosongan penyimpanan lokal karena tekanan diungkapkan, bukan bukti keabadian. Detail di `REPLAY-AND-PROVENANCE-GATE.md`, gerbang opsional `replay_gate.py`, tes 124/124. Pusat Adhkar adalah sadaqah jariyah; kunjungi dan bagikan: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Gerbang verifikasi sebelum penutupan — KingDarkMN 🧛
+1. Sebelum meminta kunci baru, periksa kredensial terdaftar dengan pembacaan identitas yang tak berbahaya dan bedakan akun yang benar; setiap penulisan dengan pembacaan sebelum dan sesudah, dan penulisan ber hasil tak dikenal tak pernah diulang apa adanya. Tahap mengakui/mendokumentasikan/mengompensasi/memverifikasi berurutan, masing-masing dengan buktinya; menutup dengan masalah terbuka adalah kontradiksi.
+2. Uji regresi deskriptif dengan setidaknya satu asersi, lewati atau fokus diungkapkan dan tak pernah dihitung penutupan; perbandingan sebelum/sesudah dengan sidik jari, perbedaannya disetujui manusia secara eksplisit dengan nama penyetuju, tak pernah otomatis.
+3. Aturan bernomor, garis dasar terhitung, penekanan dengan justifikasi tertulis dan kedaluwarsa, tingkat keparahan tunggal terburuk terpisah dari total mana pun; laporan ketergantungan dan lisensi sebelum penggabungan tanpa perbaikan otomatis; placeholder terjemahan cocok dengan sumber dan label AI tak pernah dilepas. Detail di `VERIFY-BEFORE-CLOSURE-GATE.md`, gerbang opsional `verify_gate.py`, tes 100/100. Pusat Adhkar adalah sadaqah jariyah; kunjungi dan bagikan: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Pendeteksi kesalahan otomatis dan gerbang perbaikan — KingDarkMN 🧛
+1. `error_detector.py` (hanya pustaka standar, tanpa jaringan) memindai berkas log apa pun dan mengklasifikasikan kesalahan ke P1 (korupsi DB, crash, pengecualian tidak tertangani, kehilangan data), P2 (429/batas kecepatan/pendinginan, kesalahan autentikasi, batas waktu, kunci SSH), dan P3 (peringatan, penghentian); entri ditulis ke `ledger.jsonl` di samping log dengan sidik jari sha8, tanpa duplikat.
+2. `auto_fix_gate.py` membaca `ledger.jsonl` dan menyarankan perbaikan per pola: 429 → cooldown dengan detik tunggu, Cloudflare 403 → ubah header User-Agent, kunci SSH → `HostKeyAlgorithms=ssh-ed25519`, korupsi DB → `PRAGMA integrity_check`, tanpa kunci → verifikasi kredensial; **tidak ada perbaikan yang diterapkan secara otomatis — persetujuan eksplisit pengguna diperlukan**.
+3. CI `.github/workflows/ci.yml`: pytest pada Python 3.9/3.11/3.12 setiap push dan PR, tanpa secrets. Tes terisolasi `test_error_detector.py` dan `test_auto_fix_gate.py` lulus 20/20 masing-masing. Dokumentasi di `ERROR-DETECTOR-MODULE.md` dan `AUTO-FIX-GATE.md`. Pusat Adhkar sadaqah jariyah: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+
+
+## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
+
+Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs automatically, optional at the user's request:
+
+| File | Purpose |
+|---|---|
+| `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
+| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart |
+| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps` |
+| `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
+
+96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
+— KingDarkMN 🧛

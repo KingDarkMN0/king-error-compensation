@@ -299,24 +299,14 @@ Each tool ships with 24 isolated tests (96 total, 96/96 passing). stdlib only �
 
 ## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
 
-Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing automatic, user-invoked only:
+Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs automatically, optional at the user's request:
 
 | File | Purpose |
 |---|---|
 | `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
-| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart; RTL-aware |
-| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps`, auto-detect version |
+| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart |
+| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps` |
 | `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
-
-```bash
-python3 ledger_view.py --file ledger.jsonl --priority P1 --unresolved
-python3 ledger_view.py --stats --json
-python3 ledger_report.py --file ledger.jsonl --out report.html
-python3 ledger_migrate.py --file ledger.jsonl --dry-run
-python3 ledger_migrate.py --list-steps
-python3 ledger_export.py --file ledger.jsonl --format csv
-python3 ledger_export.py --file ledger.jsonl --format md --unresolved
-```
 
 96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
 — KingDarkMN 🧛
