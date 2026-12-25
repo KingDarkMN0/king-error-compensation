@@ -4,13 +4,13 @@
 # اختبارات القبول والفحوص واختبارات المتانة الدفاعية — KingDarkMN 🧛
 
 **Developer / المطوّر: KingDarkMN 🧛** — Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation
-Version / الإصدار: 1.14.0
+Version / الإصدار: 1.15.0
 
 ## Counts / الأعداد
-- **120 acceptance tests** — does the delivered result satisfy the user-king's stated scope and quality bar?
+- **132 acceptance tests** — does the delivered result satisfy the user-king's stated scope and quality bar?
 - **66 checks** — 11 review slices × 6 checks each, before any result is reported.
 - **36 defensive robustness tests** — negative, boundary and misuse-resistance tests of your **own or explicitly authorized** result only.
-- **120 اختبار قبول** — هل النتيجة المسلمة تستوفي نطاق الملك/المستخدم وحد الجودة؟
+- **132 اختبار قبول** — هل النتيجة المسلمة تستوفي نطاق الملك/المستخدم وحد الجودة؟
 - **66 فحصًا** — 11 شريحة مراجعة × 6 فحوص لكل شريحة، قبل إعلان أي نتيجة.
 - **36 اختبار متانة دفاعية** — اختبارات سلبية وحدود ومقاومة إساءة لنتيجتك **المملوكة أو المأذونة صراحة** فقط.
 
@@ -161,6 +161,18 @@ Report success only with evidence: acceptance passed/total, checks passed/total,
 118. [Dependencies] License stated or unknown disclosed; no auto-fix / [تبعيات] ترخيص مذكور أو غيابه مفصح ولا إصلاح تلقائي
 119. [I18n] Placeholder parity and AI label never stripped / [ترجمة] تكافؤ العناصر ووسم الذكاء الاصطناعي لا يُنزع
 120. [Gate] verify_gate shape-only, stdlib, no network/write, test 100/100 / [بوابة] verify_gate شكلية فقط مكتبة قياسية بلا شبكة أو كتابة اختبار 100/100
+121. [Detector] error_detector.py classifies P1/P2/P3 correctly from log lines / [كاشف] error_detector.py يصنّف P1/P2/P3 بشكل صحيح من سطور السجل
+122. [Detector] sha8 fingerprint deduplication — same line skipped on second run / [كاشف] بصمة sha8 تُلغي التكرار — نفس السطر يُتجاهل في التشغيل الثاني
+123. [Detector] dry-run mode prints findings without writing ledger.jsonl / [كاشف] وضع dry-run يطبع النتائج دون كتابة ledger.jsonl
+124. [Detector] missing log file returns error key, does not raise / [كاشف] ملف سجل مفقود يُعيد مفتاح خطأ ولا يرفع استثناء
+125. [Detector] non-dry-run writes ledger.jsonl next to the log file / [كاشف] التشغيل الحقيقي يكتب ledger.jsonl بجانب ملف السجل
+126. [Detector] excerpt capped at 200 chars; fingerprint is 8 lowercase hex chars / [كاشف] المقتطف أقصاه 200 حرف والبصمة 8 أحرف سداسية صغيرة
+127. [AutoFix] auto_fix_gate.py reads ledger.jsonl and suggests one fix per pattern / [إصلاح] auto_fix_gate.py يقرأ ledger.jsonl ويقترح إصلاحاً لكل نمط
+128. [AutoFix] 429/rate-limit → cooldown with extracted wait seconds / [إصلاح] 429/rate-limit → cooldown مع استخراج وقت الانتظار
+129. [AutoFix] Cloudflare 403 → User-Agent header fix; generic auth → credential fix / [إصلاح] Cloudflare 403 → User-Agent؛ auth عام → credentials
+130. [AutoFix] all suggestions carry requires_user_approval: true / [إصلاح] كل اقتراح يحمل requires_user_approval: true
+131. [AutoFix] suggestions sorted P1 before P2 before P3 / [إصلاح] الاقتراحات مرتبة P1 ثم P2 ثم P3
+132. [CI] .github/workflows/ci.yml runs pytest on Python 3.9/3.11/3.12, no secrets / [CI] ci.yml يشغّل pytest على Python 3.9/3.11/3.12 بلا secrets
 
 ## 66 checks (11 slices × 6) / 66 فحصًا (11 شريحة × 6)
 

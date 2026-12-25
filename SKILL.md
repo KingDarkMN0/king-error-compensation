@@ -3,11 +3,11 @@ name: compensation-audit-kingdarkmn
 description: A documentation template for recording an agent error identified by the user or by the AI model itself, its impact, a proposed remedy, and prevention steps. (error ledger, incident notes)
 metadata:
   author: "KingDarkMN 🧛"
-  version: "1.14.0"
+  version: "1.15.0"
   keywords: "AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders"
 ---
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus ten optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus twelve optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py`, `error_detector.py`, `auto_fix_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`, `test_error_detector.py`, `test_auto_fix_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing except that `error_detector.py` appends to `ledger.jsonl` only when explicitly invoked in non-dry-run mode. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 # Error Ledger Template — KingDarkMN 🧛
 
@@ -99,6 +99,27 @@ Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah ja
 - Classify the error: minor (fix now), moderate (fix + verify), serious (stop, disclose, practical compensation plan, and a claim draft the user reviews).
 - Verify with numbers and denominators: fixed/checked, what remains and why, and no completeness claim without evidence.
 - Prevent recurrence: one root cause, one checkable prevention rule, and a post-fix review.
+
+## كاشف الأخطاء التلقائي وبوابة الإصلاح — Automatic Error Detector and Auto-Fix Gate (v1.15.0) — KingDarkMN 🧛
+
+### error_detector.py
+- مكتبة قياسية Python فقط (`os`, `re`, `json`, `hashlib`, `datetime`) — بلا شبكة
+- يصنّف أي سجل إلى P1 (تلف DB، انهيار، استثناء غير معالج، فقدان بيانات) / P2 (429، auth، timeout، SSH) / P3 (تحذير، إهلاك)
+- يكتب `ledger.jsonl` بجانب السجل بصمة sha8 بلا تكرار — `--dry-run` يطبع فقط
+- `python3 error_detector.py /path/to/app.log [--dry-run]`
+
+### auto_fix_gate.py
+- يقرأ `ledger.jsonl` ويقترح إصلاحاً لكل نمط: 429→cooldown+wait، Cloudflare 403→User-Agent، SSH key→HostKeyAlgorithms، DB→PRAGMA، no-key→credentials
+- يطبع تقرير JSON فقط — **لا يُطبّق تلقائياً — موافقة المستخدم شرط**
+- `python3 auto_fix_gate.py /path/to/ledger.jsonl [--unresolved-only]`
+
+### Error Detector & Auto-Fix (English)
+- `error_detector.py`: stdlib-only, classifies log lines P1/P2/P3, writes `ledger.jsonl` with sha8 dedup, no network; `--dry-run` prints without writing.
+- `auto_fix_gate.py`: reads `ledger.jsonl`, suggests fix per pattern (429→cooldown, Cloudflare 403→User-Agent, SSH→HostKeyAlgorithms, DB→PRAGMA, no-key→credentials); prints JSON only — **never applies automatically — user approval required**.
+- Tests: `test_error_detector.py` 20/20, `test_auto_fix_gate.py` 20/20.
+- Docs: `ERROR-DETECTOR-MODULE.md`, `AUTO-FIX-GATE.md` (Arabic/English).
+
+— KingDarkMN 🧛
 
 ## رابط المستودع والتحقق الاختياري من التحديثات
 
