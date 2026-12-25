@@ -1,0 +1,50 @@
+# .github/workflows/ci.yml — KingDarkMN 🧛
+# GitHub Actions CI for king-error-compensation
+# Runs all test_*.py files on every push and pull request.
+# Python stdlib only — no third-party packages installed.
+# No secrets required.
+#
+# Attribution: KingDarkMN 🧛 — https://github.com/KingDarkMN0/king-error-compensation
+# Safety note: runs read-only tests with no network calls and no writes
+# outside temporary directories. Nothing is installed or run automatically
+# outside this workflow; test execution is the user's explicit choice via CI.
+# — KingDarkMN 🧛
+
+name: CI — test_*.py
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+    branches: ["**"]
+
+jobs:
+  test:
+    name: "Python ${{ matrix.python-version }}"
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Syntax check all .py files
+        run: |
+          for f in *.py; do
+            python -m py_compile "$f" && echo "OK: $f" || exit 1
+          done
+
+      - name: Run all test_*.py (stdlib-only runner)
+        run: |
+          for f in test_*.py; do
+            echo "--- Running $f ---"
+            python "$f" || exit 1
+          done

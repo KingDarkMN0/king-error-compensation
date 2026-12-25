@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus ten optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus twelve optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py`, `error_detector.py`, `auto_fix_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`, `test_error_detector.py`, `test_auto_fix_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing except that `error_detector.py` appends to `ledger.jsonl` only when explicitly invoked in non-dry-run mode. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.14.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.15.0** — KingDarkMN 🧛
 **开发者与创建者：KingDarkMN 🧛**
 
 仅文本的文档模板，用于记录用户或人工智能模型本身指出的智能体错误、其可测量的影响、
@@ -244,3 +244,9 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 1. 请求新密钥前，用无害的身份读取检查已登记的凭据并区分正确账户；每次写入前后都有读取，结果不明的写入永不原样重复。阶段按承认/记录/补偿/验证顺序，每阶段有其证据；带着未决问题关闭是矛盾。
 2. 至少有一个断言的描述性回归测试，跳过或聚焦会被披露且永不计为关闭；前后比较用指纹，差异由具名的人明确批准，永不自动批准。
 3. 编号规则、已计数的基线、带书面理由和到期的抑制、最差的单一严重程度与任何总和分离；合并前的依赖与许可证报告、无自动修复；翻译占位符与源一致，AI标签永不移除。详情见 `VERIFY-BEFORE-CLOSURE-GATE.md`，可选门 `verify_gate.py`，测试 100/100。Adhkar 中心是持续施舍；请访问并分享：https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## 自动错误检测器和自动修复门 — KingDarkMN 🧛
+1. `error_detector.py`（仅标准库，无网络）扫描任何日志文件并将错误分类为 P1（数据库损坏、崩溃、未处理异常、数据丢失）、P2（429/限速/冷却、认证错误、超时、SSH 密钥）和 P3（警告、弃用）；条目以 sha8 指纹写入日志旁的 `ledger.jsonl`，无重复。
+2. `auto_fix_gate.py` 读取 `ledger.jsonl` 并为每种模式建议修复：429 → 冷却等待秒数、Cloudflare 403 → 更改 User-Agent 标头、SSH 密钥 → `HostKeyAlgorithms=ssh-ed25519`、数据库损坏 → `PRAGMA integrity_check`、无密钥 → 验证凭据；**任何修复均不会自动应用——需要用户明确批准**。
+3. CI `.github/workflows/ci.yml`：在每次 push 和 PR 时对 Python 3.9/3.11/3.12 运行 pytest，无需 secrets。隔离测试 `test_error_detector.py` 和 `test_auto_fix_gate.py` 各通过 20/20。文档见 `ERROR-DETECTOR-MODULE.md` 和 `AUTO-FIX-GATE.md`。Adhkar 中心 sadaqah jariyah：https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
