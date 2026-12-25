@@ -1,0 +1,12 @@
+# .github/dependabot.yml — king-error-compensation v1.16.0 — KingDarkMN 🧛
+#
+# Dependabot configuration: keeps GitHub Actions up-to-date automatically.
+# Attribution: KingDarkMN 🧛 — https://github.com/KingDarkMN0/king-error-compensation
+# — KingDarkMN 🧛
+
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

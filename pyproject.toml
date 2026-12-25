@@ -1,0 +1,63 @@
+# pyproject.toml — king-error-compensation v1.16.0 — KingDarkMN 🧛
+#
+# Safety note: This project is documentation and templates, plus twelve optional
+# standard-library-only Python files that nothing installs or runs automatically.
+# No third-party runtime dependencies. Running any gate is the user's explicit
+# choice only. Attribution: KingDarkMN 🧛 — https://github.com/KingDarkMN0/king-error-compensation
+# — KingDarkMN 🧛
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "king-error-compensation"
+version = "1.16.0"
+description = "Error-compensation framework: stdlib-only Python gates, ledger, and templates — KingDarkMN 🧛"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+keywords = ["error-compensation", "governance", "audit", "stdlib"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.urls]
+Homepage = "https://github.com/KingDarkMN0/king-error-compensation"
+Repository = "https://github.com/KingDarkMN0/king-error-compensation"
+Changelog = "https://github.com/KingDarkMN0/king-error-compensation/blob/main/CHANGELOG.md"
+
+[project.scripts]
+ledger = "ledger_view:main"
+
+# ─── pytest ───────────────────────────────────────────────────────────────────
+[tool.pytest.ini_options]
+testpaths = ["."]
+python_files = ["test_*.py"]
+
+# ─── ruff (linter/formatter — stdlib-compatible checks only) ──────────────────
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+select = ["E", "F", "W", "I", "UP"]
+ignore = ["E501"]
+
+[tool.ruff.per-file-ignores]
+"test_*.py" = ["E402"]
+
+# ─── mypy (type-checking — stdlib only, no stubs required) ───────────────────
+[tool.mypy]
+python_version = "3.10"
+strict = false
+ignore_missing_imports = true
+no_implicit_optional = true
+warn_unused_ignores = true
+warn_return_any = false

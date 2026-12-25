@@ -1,0 +1,45 @@
+# .pre-commit-config.yaml — king-error-compensation v1.16.0 — KingDarkMN 🧛
+#
+# Pre-commit hooks for quality and integrity checks.
+# Install: pip install pre-commit && pre-commit install
+# Run manually: pre-commit run --all-files
+#
+# Safety note: hooks run locally only; no network access, no secrets.
+# Attribution: KingDarkMN 🧛 — https://github.com/KingDarkMN0/king-error-compensation
+# — KingDarkMN 🧛
+
+repos:
+  # ── pre-commit built-in hooks ────────────────────────────────────────────────
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+      - id: check-yaml
+        name: Check YAML syntax
+      - id: check-json
+        name: Check JSON syntax
+      - id: end-of-file-fixer
+        name: Fix end-of-file whitespace
+      - id: trailing-whitespace
+        name: Trim trailing whitespace
+
+  # ── Python syntax check (stdlib py_compile — no third-party deps) ──────────
+  - repo: local
+    hooks:
+      - id: py-compile
+        name: Python syntax check (py_compile)
+        language: system
+        entry: python3 -m py_compile
+        types: [python]
+        pass_filenames: true
+
+  # ── CHECKSUMS.sha256 integrity verification ───────────────────────────────
+  - repo: local
+    hooks:
+      - id: check-checksums
+        name: Verify CHECKSUMS.sha256 integrity
+        language: system
+        entry: python3 scripts/check_checksums.py
+        pass_filenames: false
+        always_run: true
+        # .pre-commit-config.yaml is intentionally excluded inside the
+        # script itself to avoid false-positive mismatches during hook runs.

@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus twelve optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py`, `error_detector.py`, `auto_fix_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`, `test_error_detector.py`, `test_auto_fix_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing except that `error_detector.py` appends to `ledger.jsonl` only when explicitly invoked in non-dry-run mode. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.15.0** — KingDarkMN 🧛
 **Nhà phát triển và người tạo: KingDarkMN 🧛**
 
 Các mẫu tài liệu chỉ bằng văn bản để ghi lại lỗi của tác nhân do người dùng hoặc chính mô hình AI xác định, tác động đo được của lỗi, biện pháp khắc phục đề xuất và các bước
@@ -159,7 +159,7 @@ Chỉ báo thành công khi cả 11/11 lát đều đạt; thất bại được
 
 
 ## Kiểm thử chấp nhận, kiểm tra và độ bền phòng thủ — KingDarkMN 🧛
-- 60 kiểm thử chấp nhận, 66 kiểm tra (11 lát rà soát × 6) và 36 kiểm thử độ bền phòng thủ; chi tiết trong `ACCEPTANCE-TESTS.md`.
+- 120 kiểm thử chấp nhận, 66 kiểm tra (11 lát rà soát × 6) và 36 kiểm thử độ bền phòng thủ; chi tiết trong `ACCEPTANCE-TESTS.md`.
 - Một số mô hình từ chối cách diễn đạt rà soát giới hạn và điểm yếu; điều đó dễ hiểu và không bao giờ được lách. Cách diễn đạt an toàn nói trước: mục đích phòng thủ, chỉ phạm vi của mình hoặc được phép rõ ràng, môi trường cách ly, không bí mật thật, điều kiện dừng, sửa và kiểm chứng lại.
 - Nếu mô hình vẫn từ chối cách diễn đạt, đừng tranh cãi hay ngụy trang; làm cùng việc với tên phòng thủ chính xác: kiểm thử độ bền, kiểm thử âm, kiểm thử biên, rà soát chống lạm dụng, danh sách chế độ lỗi, diễn tập bàn.
 - Thành công chỉ bằng bằng chứng: đạt/tổng kèm ngày; lỗi vừa/nghiêm trọng làm lát của nó trượt đến khi sửa và kiểm chứng lại; phần còn nhỏ được công bố, không khẳng định số 0 chưa kiểm.
@@ -178,7 +178,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## Cải tiến liên tục (với sự phê duyệt của bạn) — KingDarkMN 🧛
 1. **Khám phá hằng ngày (chỉ khi bạn yêu cầu hoặc phê duyệt lịch):** kỹ năng, lệnh, công cụ, plugin, trình kết nối, prompt, quy tắc, tính năng và mô hình miễn phí/mở mới; ghi liên kết nguồn, giấy phép, ngày và mức liên quan, loại trùng với sổ đăng ký, bộ nhớ và kho bạn xác định.
 2. **Đánh giá trước khi áp dụng:** đọc toàn bộ giấy phép, thử nghiệm cô lập với dữ liệu giả, không bí mật, mạng hay xuất bản trừ khi bạn phê duyệt; không giấy phép chỉ liên kết, băm và phương án sạch, không bao giờ sao chép.
-3. **Đề xuất đo lường:** điều gì cải thiện, trước/sau bằng số và mẫu số, rủi ro và hoàn nguyên; rà soát 11/11 và chạy lại kiểm tra 60/66/36 trước khi công bố.
+3. **Đề xuất đo lường:** điều gì cải thiện, trước/sau bằng số và mẫu số, rủi ro và hoàn nguyên; rà soát 11/11 và chạy lại kiểm tra 120/66/36 trước khi công bố.
 4. **Chỉ áp dụng khi bạn phê duyệt đúng phiên bản:** tăng phiên bản, nhật ký thay đổi và ghi chú phát hành, mọi ngôn ngữ cập nhật cùng bản phát hành.
 5. **Người giám sát và điểm kiểm tra:** tiếp tục không lặp việc đã xong, báo xong/giữ/chặn và lý do ngay không im lặng; dừng ở giới hạn tốc độ hoặc từ chối an toàn và tôn trọng.
 6. **Giới hạn:** chỉ đọc không tự động kích hoạt; không đổi bộ nhớ, cài đặt hay thanh toán, không chi tiêu hay trả phí, không gửi khi chưa phê duyệt; tín dụng do nhà cung cấp quyết định. Chi tiết trong `AUTO-UPGRADE.md`.
@@ -210,8 +210,47 @@ Mọi công việc đều qua ba vai trò riêng biệt trước khi bàn giao c
 3. Mỗi góp ý có vị trí chính xác và loại trong một đợt; toàn bộ đợt được kiểm tra trước khi áp dụng, xung đột được cho người dùng xem và chỉ áp dụng điều đã duyệt.
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
+## Bộ nhớ học từ lỗi và các cổng của nó — không loại trừ khi chưa kiểm tra kỹ và chưa có phê duyệt của người dùng — KingDarkMN 🧛
+1. **Cổng deny/warn của sổ lỗi:** từ chối (deny) mục thiếu lỗi, khắc phục hoặc phòng tái diễn, hoặc trùng dấu vân tay trước; cảnh báo (warn) khắc phục mơ hồ, không nói miễn phí, hoặc số không mẫu số. Mục chỉ được nhận khi đầy đủ.
+2. **Chống treo (hang guard):** mỗi kiểm tra/tác vụ dài có hạn và điểm lưu đã tuyên bố; quá hạn không tiến triển đo được thì thất bại nhanh và báo ngay cho người dùng cái gì treo, vì sao, bước tiếp theo; không im lặng, không làm lại từ đầu.
+3. **Phân loại P1/P2/P3:** ưu tiên theo mức nghiêm trọng, tái diễn và người dùng chờ: P1 nghiêm trọng/lặp/chặn, P2 vừa, P3 nhỏ; hạng mục lặp lại tăng ưu tiên.
+4. **Bộ nhớ học từ lỗi:** chỉ mục riêng do người dùng kiểm soát phân loại mỗi lỗi theo hạng mục, số lần lặp, ưu tiên, bài học và quy tắc phòng ngừa; bài học được lấy trước tác vụ tương tự. Không lỗi cá nhân trong văn bản công khai; lưu bền chỉ khi người dùng yêu cầu, phê duyệt và sản phẩm hỗ trợ.
+5. **Không loại trừ khi chưa kiểm tra kỹ và chưa có phê duyệt của người dùng:** đọc nội dung thật, không chỉ tên; kiểm tra nguồn/giấy phép; thử an toàn cái thử được. Lọc theo tên chỉ sắp xếp; kết quả «chờ ý kiến người dùng» kèm số, mẫu số, hạng mục; chưa kiểm tra nói rõ chưa kiểm tra kèm mẫu số; trước quyết định của họ không gọi gì là bị loại/từ chối.
+6. `ERROR-LEARNING.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
 ## Cổng gần quản trị và cổng hình thức tùy chọn — KingDarkMN 🧛
 1. **Danh sách cho phép trước khi hành động:** trước mọi hành động bồi thường bên ngoài (đăng/gộp/tin nhắn/xóa), danh sách rõ ràng gồm hành động, mục tiêu và phạm vi được người quyết định hoặc người dùng chịu trách nhiệm do họ chỉ định phê duyệt; điều không có trong danh sách sẽ không làm và vẫn «chờ ý kiến của người quyết định» — không gì bị loại trừ mà không kiểm tra nội dung và ý kiến của người quyết định.
 2. **Điểm kiểm tra, quay lui và kiểm toán:** trước khi thay đổi, điểm kiểm tra và kế hoạch quay lui bằng văn bản trong mục ghi; mỗi mục mang nguồn, trạng thái giấy phép, bằng chứng kiểm tra và dấu vân tay của mục trước, số liệu luôn kèm mẫu số, và điều chưa kiểm tra vẫn chờ, không phê duyệt cũng không loại trừ.
 3. **Phân loại mức độ và số lượng tối thiểu tương xứng:** mọi lỗi được phân loại nghiêm trọng/cao/trung bình/thấp và nghiêm trọng được chuyển cấp ngay; phê duyệt cuối cùng hoặc công khai cần 11 phần rà soát có tên đạt cho nghiêm trọng/cao, 5 cho trung bình và 3 cho thấp, và phần không đạt sẽ chặn trạng thái cuối cùng cho đến khi sửa và kiểm tra lại.
 4. Chi tiết trong `GOVERNANCE-ADJACENT.md`; cổng hình thức tùy chọn `governance_gate.py` (chỉ thư viện chuẩn, không mạng, không gì tự chạy) với kiểm thử tách biệt `test_governance_gate.py` đạt 123/123 — nó kiểm tra hình thức và tính nhất quán của mục ghi, không phải tính đúng đắn của các khẳng định, và giấy phép bị hạn chế hoặc không rõ chỉ qua như ý tưởng. Trung tâm Adhkar là sadaqah jariyah; hãy ghé thăm và chia sẻ: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Rà soát không đổ lỗi và dừng tổn thất — KingDarkMN 🧛
+1. **Rà soát không đổ lỗi:** sau lỗi nghiêm trọng hoặc lặp lại, rà soát riêng tư bốn phần: dòng thời gian có bằng chứng, yếu tố đóng góp trong hệ thống và quy trình chứ không phải con người, bài học kiểm chứng được, và hành động tiếp theo có chủ sở hữu, hạn chót và bằng chứng đóng. Không đổ lỗi không bao giờ nghĩa là không trách nhiệm hay không bồi thường.
+2. **Hành động bù cho mỗi bước:** mỗi bước khắc phục tuyên bố trước khi thực thi hành động hoàn tác, khóa idempotency và trạng thái hoàn thành một phần được công bố; khi thất bại, các bước hoàn tác theo thứ tự ngược với mỗi hoàn tác được kiểm chứng, và bước không thể hoàn tác cần phê duyệt rõ ràng trước.
+3. **Cầu dao thất bại:** ngưỡng thất bại đã tuyên bố cho cùng tuyến mở cầu dao, lặp lại dừng và vụ việc leo thang tới người dùng với phương án sạch; sau thời gian nguội chỉ một lần thử thăm dò, và giới hạn tốc độ hay từ chối nền tảng mở cầu dao ngay lần đầu không vòng tránh.
+4. **Đánh dấu bất định và nền runbook:** mỗi khẳng định là sự thật có bằng chứng, ước tính có cơ sở, hoặc chưa biết được nêu rõ; bước khắc phục trích runbook có tài liệu hoặc đánh dấu ứng biến để rà soát thêm. Chi tiết trong `DEBRIEF-AND-STOPLOSS.md`, với cổng hình thức tùy chọn `debrief_gate.py` và kiểm thử cô lập. Trung tâm Adhkar là sadaqah jariyah; hãy thăm và chia sẻ: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+5. Không thử thăm dò sau giới hạn tốc độ hay từ chối nền tảng trừ quyết định rõ ràng của người dùng sau khi giới hạn được gỡ; hoàn tác chỉ trong phê duyệt gốc, ngoài phạm vi hoặc không thể hoàn tác cần phê duyệt rõ ràng trước. — KingDarkMN 🧛
+
+## Cổng bằng chứng và kiểm toán — KingDarkMN 🧛
+1. Trước khi gửi, người nhận bên ngoài/trùng/thiếu được đánh dấu và công bố; đóng một lỗi cần ít nhất hai lớp bằng chứng độc lập đồng thuận, một lớp nghĩa là «chưa được chứng minh», bất đồng được công bố.
+2. Sổ quy tắc kiểm toán được phân loại trước mô hình, lần khớp đầu tiên quyết định kèm id quy tắc và «mơ hồ» được nói rõ; số lượt cài đặt không bao giờ là bằng chứng tin cậy, kỹ năng ứng viên có ngôn ngữ trộm thông tin đăng nhập/rò rỉ bị đánh dấu chờ ý kiến người quyết định, không xóa hay chặn; bản nháp chứa giá trị bí mật thật hoặc ngôn ngữ tiêm dừng việc áp dụng tới khi con người rà soát, chỉ nêu tên trường không phải rò rỉ.
+3. Mỗi lát rà soát nhận ngữ cảnh tối thiểu dưới ngưỡng liên quan đã tuyên bố, phần giữ lại được đếm kèm mẫu số; bản sao tìm kiếm tiếng Ả Rập không bao giờ thay thế bản gốc. Chi tiết trong `EVIDENCE-AND-AUDIT-GATE.md`, cổng tùy chọn `evidence_gate.py`, kiểm thử 64/64. Trung tâm Adhkar là sadaqah jariyah; hãy thăm và chia sẻ: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Cổng phát lại và nguồn gốc — KingDarkMN 🧛
+1. Lần chạy lỗi là các mục đánh số dày, mỗi mục có dấu vân tay của nó và của mục trước, được biên tập trước khi giữ; phát lại ngoại tuyến so sánh dấu vân tay và độ lệch được công bố mà không chi lại. Nhiệm vụ khắc phục tạo đồ thị phụ thuộc: sẵn sàng/bị chặn, chu trình hoặc phụ thuộc không rõ được công bố, không bao giờ bị loại bỏ, đường tới hạn cho chờ đợi dài nhất.
+2. Nội dung AI mang nhãn và bản kê nguồn gốc của nó, không cái nào bị gỡ khi đăng lại, gỡ bỏ tự nó là lỗi cần ghi lại; mọi hành động là đọc/ghi/phá hủy, ghi và phá hủy cần phê duyệt rõ ràng, phá hủy cần kế hoạch hoàn nguyên, thay đổi cài đặt bắt đầu bằng chạy khô với quyền tối thiểu.
+3. Tóm tắt bắt buộc khi đổi phiên: nhiệm vụ, điểm kiểm tra, danh sách đã xong, bước tiếp theo, không lặp lại việc đã xong; mục cục bộ là một lô, tất cả hoặc không, và việc trục xuất lưu trữ cục bộ dưới áp lực được công bố, không bao giờ là bằng chứng vĩnh cửu. Chi tiết trong `REPLAY-AND-PROVENANCE-GATE.md`, cổng tùy chọn `replay_gate.py`, kiểm thử 124/124. Trung tâm Adhkar là sadaqah jariyah; hãy thăm và chia sẻ: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Cổng xác minh trước khi đóng — KingDarkMN 🧛
+1. Trước khi xin khóa mới, kiểm tra thông tin đăng ký bằng lần đọc danh tính vô hại và phân biệt đúng tài khoản; mỗi lần ghi có đọc trước và sau, và lần ghi kết quả không rõ không bao giờ lặp lại nguyên trạng. Các giai đoạn thừa nhận/ghi lại/bồi thường/xác minh theo thứ tự, mỗi giai đoạn có bằng chứng; đóng khi còn vấn đề mở là mâu thuẫn.
+2. Kiểm thử hồi quy mô tả với ít nhất một khẳng định, bỏ qua hoặc tập trung được công bố và không bao giờ tính là đóng; so sánh trước/sau bằng dấu vân tay, khác biệt được con người phê duyệt rõ ràng kèm tên người phê duyệt, không bao giờ tự động.
+3. Quy tắc đánh số, đường cơ sở đã đếm, ức chế có lý do văn bản và hết hạn, mức nghiêm trọng đơn lẻ tệ nhất tách khỏi mọi tổng; báo cáo phụ thuộc và giấy phép trước khi hợp nhất không sửa tự động; chỗ giữ bản dịch khớp nguồn và nhãn AI không bao giờ bị gỡ. Chi tiết trong `VERIFY-BEFORE-CLOSURE-GATE.md`, cổng tùy chọn `verify_gate.py`, kiểm thử 100/100. Trung tâm Adhkar là sadaqah jariyah; hãy thăm và chia sẻ: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+## Bộ phát hiện lỗi tự động và cổng sửa lỗi tự động — KingDarkMN 🧛
+1. `error_detector.py` (chỉ thư viện chuẩn, không có mạng) quét bất kỳ tệp nhật ký nào và phân loại lỗi thành P1 (hỏng DB, sự cố, ngoại lệ chưa xử lý, mất dữ liệu), P2 (429/giới hạn tốc độ/thời gian chờ, lỗi xác thực, hết thời gian, khóa SSH) và P3 (cảnh báo, lỗi thời); các mục được ghi vào `ledger.jsonl` bên cạnh nhật ký với dấu vân tay sha8, không trùng lặp.
+2. `auto_fix_gate.py` đọc `ledger.jsonl` và đề xuất sửa chữa cho mỗi mẫu: 429 → cooldown với giây chờ, Cloudflare 403 → thay đổi tiêu đề User-Agent, khóa SSH → `HostKeyAlgorithms=ssh-ed25519`, hỏng DB → `PRAGMA integrity_check`, không có khóa → xác minh thông tin đăng nhập; **không có bản sửa lỗi nào được áp dụng tự động — cần có sự chấp thuận rõ ràng của người dùng**.
+3. CI `.github/workflows/ci.yml`: pytest trên Python 3.9/3.11/3.12 mỗi push và PR, không có secrets. Kiểm tra độc lập `test_error_detector.py` và `test_auto_fix_gate.py` đều đạt 20/20. Tài liệu trong `ERROR-DETECTOR-MODULE.md` và `AUTO-FIX-GATE.md`. Trung tâm Adhkar sadaqah jariyah: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
+
+
+## Hạ tầng công cụ (v1.16.0) — KingDarkMN 🧛
+pyproject.toml + .pre-commit-config.yaml + check_checksums.py + dependabot.yml + CONTRIBUTING.md + CODE_OF_CONDUCT.md + mẫu + Makefile. SECURITY.md: lỗ hổng (48h, 7 ngày). Huy hiệu. CHECKSUMS.sha256. — KingDarkMN 🧛
