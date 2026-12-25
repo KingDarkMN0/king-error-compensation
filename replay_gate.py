@@ -4,13 +4,13 @@
 # provenance labels, action classes, handover briefs and atomic batches.
 # It never checks the truth of claims. Malformed input is reported as a
 # problem, never raised.
-# Version: 1.13.0
+# Version: 1.14.0
 # Original: https://github.com/KingDarkMN0/king-error-compensation
 import hashlib
 import json
 import unicodedata
 
-VERSION = "1.13.0"
+VERSION = "1.14.0"
 _MAX_ITEMS = 10000
 _MAX_SUB = 1000
 _MAX_TEXT = 2000
