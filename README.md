@@ -3,7 +3,7 @@
 > **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 2.2.0** — KingDarkMN 🧛
+**Version / الإصدار: 2.1.0** — KingDarkMN 🧛
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
 
 Text-only documentation templates for recording an agent error identified by the user or by the AI model itself, its measured impact, a proposed remedy, and prevention steps.
@@ -25,7 +25,27 @@ Languages / اللغات: [bn](README.bn.md) · [de](README.de.md) · [es](READM
 - `CHANGELOG.md` — changelog / سجل التغييرات
 - `REVIEW-AGENT.md` — 11/11 review and audit agent / وكيل المراجعة والتدقيق 11/11
 - `DELIVERY-GATE.md` — delivery gate, watcher, model choice / بوابة التسليم والمراقب واختيار النماذج
+- `plugin_loader.py` — Plugin System: load `kec_plugin.json`, validate, merge with built-in patterns (stdlib only)
+- `plugin_scaffold.py` — Scaffold generator: `python3 plugin_scaffold.py --name myproject --out ./kec_plugin.json`
+- `PLUGIN-GUIDE.md` — Plugin System guide (Arabic & English)
 - `SECURITY.md`, `LICENSE`
+
+## Plugin System (v2.1.0) — KingDarkMN 🧛
+
+Place a `kec_plugin.json` file next to your `ledger.jsonl` to define project-specific error patterns:
+
+```bash
+# Generate a ready-to-edit plugin file
+python3 plugin_scaffold.py --name myproject --out ./kec_plugin.json
+
+# Inspect the plugin (shows merged pattern count)
+python3 plugin_loader.py ./kec_plugin.json
+```
+
+ضع ملف `kec_plugin.json` بجانب `ledger.jsonl` لتعريف أنماط خطأ خاصة بمشروعك.
+راجع `PLUGIN-GUIDE.md` للدليل الكامل بالعربية والإنجليزية.
+See `PLUGIN-GUIDE.md` for the full guide (Arabic & English).
+stdlib only — no network, no automatic execution. — KingDarkMN 🧛
 
 ## Usage
 Read `START-HERE.md` to learn and apply the skill directly; whenever an
