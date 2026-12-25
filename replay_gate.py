@@ -10,6 +10,8 @@ import hashlib
 import json
 import unicodedata
 
+import validators
+
 VERSION = "1.14.0"
 _MAX_ITEMS = 10000
 _MAX_SUB = 1000
@@ -19,18 +21,7 @@ _HEX = set("0123456789abcdef")
 
 
 def _flag(record, key, problems, danger=False):
-    """Strict boolean flag, exact types only, never calls bool() on input.
-
-    A non-bool is flagged; for a danger flag it counts as present, for an
-    approval flag it counts as absent. Either way it is never trusted.
-    """
-    value = record.get(key)
-    if value is None or value is False:
-        return False
-    if value is True:
-        return True
-    problems.append(f"{key}_not_bool")
-    return danger
+    return validators.flag(record, key, problems, danger=danger, report_missing=False)
 
 
 def _is_list(value):
@@ -38,9 +29,7 @@ def _is_list(value):
 
 
 def _cap(problems):
-    if len(problems) <= 100:
-        return problems
-    return problems[:100] + [f"problems_truncated_total_{len(problems)}"]
+    return validators.cap_problems(problems)
 
 
 def _short(value):
@@ -92,12 +81,7 @@ def _valid_json(value, depth=0, budget=None):
 
 
 def _is_hash(value):
-    return (
-        type(value) is str
-        and len(value) == 64
-        and all(c in _HEX for c in value.lower())
-        and value == value.lower()
-    )
+    return validators.is_hash(value)
 
 
 def entry_hash(entry):

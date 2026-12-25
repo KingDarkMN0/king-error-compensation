@@ -10,6 +10,8 @@
 import datetime
 import unicodedata
 
+import validators
+
 VERSION = "1.14.0"
 _MAX_ITEMS = 10000
 _MAX_TEXT = 2000
@@ -18,9 +20,7 @@ STAGES = ("admit", "document", "compensate", "verify")
 
 
 def _cap(problems):
-    if len(problems) <= 100:
-        return problems
-    return problems[:100] + [f"problems_truncated_total_{len(problems)}"]
+    return validators.cap_problems(problems)
 
 
 def _text(value):
@@ -41,36 +41,15 @@ def _text(value):
 
 
 def _flag(record, key, problems, danger=False):
-    """Strict boolean flag, exact types only, never calls bool() on input.
-
-    A non-bool is flagged; for a danger flag it counts as present, for an
-    approval flag it counts as absent. Either way it is never trusted.
-    """
-    value = record.get(key)
-    if value is None:
-        if danger:
-            problems.append(f"{key}_missing")
-            return True
-        return False
-    if value is False:
-        return False
-    if value is True:
-        return True
-    problems.append(f"{key}_not_bool")
-    return danger
+    return validators.flag(record, key, problems, danger=danger, report_missing=True)
 
 
 def _count(record, key, problems):
-    value = record.get(key)
-    if type(value) is not int or not 0 <= value <= 1000000:
-        problems.append(f"{key}_not_a_count")
-        return None
-    return value
+    return validators.count_field(record, key, problems)
 
 
 def _is_hash(value):
-    return (type(value) is str and len(value) == 64
-            and all(c in _HEX for c in value))
+    return validators.is_hash(value)
 
 
 def check_credential_and_write(record):
