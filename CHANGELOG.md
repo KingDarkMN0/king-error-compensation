@@ -7,12 +7,17 @@
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 
-## v1.18.0 — 2026-12-25 — أدوات CLI للسجل / Ledger CLI tools
+## v2.0.0 — 2026-12-25 — الإصدار الرئيسي / Major Release — KingDarkMN
 
-- أربعة ملفات Python جديدة (مكتبة قياسية فقط): `ledger_view.py` عارض ANSI ملون (P1=أحمر/P2=أصفر/P3=أخضر) مع `--priority`/`--unresolved`/`--stats`/`--json`؛ `ledger_report.py` تقرير HTML مستقل بجدول + رسم بياني CSS P1/P2/P3 + دعم RTL؛ `ledger_migrate.py` ترحيل مخطط v0→v5 (بصمة، category، resolved bool، version، تنظيف) بنسخة احتياطية تلقائية + `--dry-run` + `--list-steps`؛ `ledger_export.py` تصدير CSV أو Markdown مع فلتر.
-- 96 اختبار معزول (24 لكل أداة) ناجح 96/96. تحديث `START-HERE.md`/`README.md`/`SKILL.md` بقسم Ledger CLI tools وقسم English لجميع لغات README.
-- New: `ledger_view.py` ANSI viewer; `ledger_report.py` HTML report; `ledger_migrate.py` v0→v5 migration with auto-backup; `ledger_export.py` CSV/Markdown export. 96 tests 96/96 passing. START-HERE/README/SKILL/CHECKSUMS updated.
-— KingDarkMN 🧛
+- 4 new languages: ar, zh-TW, sw, ms (total 26).
+- ledger-schema.json: draft-07 JSON Schema for ledger.jsonl.
+- schema_validate.py (stdlib only); 14/14 isolated tests.
+- quick_audit.py (8 unified checks); 14/14 isolated tests.
+- pattern_library.md: 32 error patterns (Arabic+English).
+- INTEGRATION-GUIDE.md: Cursor, Claude Code/Muse, Kilo Code, VS Code.
+- .vscode/tasks.json: Ctrl+Shift+B = Run All Tests.
+- README.md: 4 badges, version 2.0.0, 26 languages.
+- VERSION 2.0.0, CHECKSUMS regenerated.
 
 
 ## v1.15.0 — 2026-12-25 — كاشف الأخطاء التلقائي وبوابة الإصلاح / Automatic error detector and auto-fix gate
