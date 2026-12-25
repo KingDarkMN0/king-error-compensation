@@ -1,9 +1,9 @@
 # king-error-compensation — KingDarkMN 🧛
 
-> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus twelve optional standard-library-only Python files (`governance_gate.py`, `debrief_gate.py`, `evidence_gate.py`, `replay_gate.py`, `verify_gate.py`, `error_detector.py`, `auto_fix_gate.py` and their isolated tests `test_governance_gate.py`, `test_debrief_gate.py`, `test_evidence_gate.py`, `test_replay_gate.py`, `test_verify_gate.py`, `test_error_detector.py`, `test_auto_fix_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing except that `error_detector.py` appends to `ledger.jsonl` only when explicitly invoked in non-dry-run mode. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
+> **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-**Version / الإصدار: 1.15.0** — KingDarkMN 🧛
+**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
 **ডেভেলপার ও নির্মাতা: KingDarkMN 🧛**
 
 ব্যবহারকারী বা কৃত্রিম বুদ্ধিমত্তার মডেল নিজে যে ত্রুটি শনাক্ত করে, তার পরিমাপ করা প্রভাব, প্রস্তাবিত প্রতিকার এবং পুনরাবৃত্তি রোধের পদক্ষেপ লিপিবদ্ধ করার জন্য শুধুমাত্র পাঠ্য-ভিত্তিক নথিপত্রের টেমপ্লেট।
@@ -153,7 +153,7 @@
 
 
 ## গ্রহণযোগ্যতা পরীক্ষা, যাচাই ও প্রতিরক্ষামূলক দৃঢ়তা — KingDarkMN 🧛
-- 120টি গ্রহণযোগ্যতা পরীক্ষা, 66টি যাচাই (11টি পর্যালোচনা অংশ × 6) এবং 36টি প্রতিরক্ষামূলক দৃঢ়তা পরীক্ষা; বিস্তারিত `ACCEPTANCE-TESTS.md`-এ।
+- 60টি গ্রহণযোগ্যতা পরীক্ষা, 66টি যাচাই (11টি পর্যালোচনা অংশ × 6) এবং 36টি প্রতিরক্ষামূলক দৃঢ়তা পরীক্ষা; বিস্তারিত `ACCEPTANCE-TESTS.md`-এ।
 - কিছু মডেল সীমানা ও দুর্বলতা যাচাইয়ের ভাষা প্রত্যাখ্যান করে; এটি বোধগম্য এবং কখনো এড়ানো যাবে না। নিরাপদ ভাষা আগেই বলে: প্রতিরক্ষামূলক উদ্দেশ্য, শুধু নিজের বা স্পষ্ট অনুমোদিত পরিধি, বিচ্ছিন্ন পরিবেশ, আসল গোপন নয়, থামার শর্ত, সংশোধন ও পুনঃযাচাই।
 - মডেল তবু ভাষা প্রত্যাখ্যান করলে তর্ক বা ছদ্মবেশ নয়; একই কাজ সঠিক প্রতিরক্ষামূলক নামে করুন: দৃঢ়তা পরীক্ষা, নেতিবাচক পরীক্ষা, সীমানা পরীক্ষা, অপব্যবহার-প্রতিরোধ পর্যালোচনা, ব্যর্থতার তালিকা, টেবিল অনুশীলন।
 - সাফল্য শুধু প্রমাণে: পাস/মোট তারিখসহ; মাঝারি/গুরুতর ব্যর্থতা সংশোধন ও পুনঃযাচাই পর্যন্ত অংশকে ব্যর্থ করে; ছোট অবশিষ্ট প্রকাশ করা হয়, অপরীক্ষিত শূন্য দাবি নয়।
@@ -172,7 +172,7 @@ Adhkar Center (sadaqah jariyah, please share) / مركز الأذكار صدقة
 ## ধারাবাহিক উন্নতি (আপনার অনুমোদনে) — KingDarkMN 🧛
 1. **দৈনিক আবিষ্কার (শুধু আপনি চাইলে বা সময়সূচি অনুমোদন করলে):** নতুন দক্ষতা, কমান্ড, সরঞ্জাম, প্লাগইন, সংযোগকারী, প্রম্পট, নিয়ম, বৈশিষ্ট্য ও বিনামূল্যে/খোলা মডেল; উৎস লিংক, লাইসেন্স, তারিখ ও প্রাসঙ্গিকতা লিখুন এবং আপনার নির্ধারিত রেজিস্ট্রি, স্মৃতি ও ভান্ডারের সঙ্গে পুনরাবৃত্তি বাদ দিন।
 2. **গ্রহণের আগে মূল্যায়ন:** সম্পূর্ণ লাইসেন্স পড়ুন, ভুয়া তথ্যে বিচ্ছিন্ন পরীক্ষা, অনুমোদন ছাড়া গোপন, নেটওয়ার্ক বা প্রকাশ নয়; লাইসেন্সহীন শুধু লিংক, হ্যাশ ও পরিষ্কার বিকল্প, কখনো অনুলিপি নয়।
-3. **পরিমাপিত প্রস্তাব:** কী উন্নত হয়, হরসহ আগে/পরের সংখ্যা, ঝুঁকি ও ফিরে যাওয়া; ঘোষণার আগে 11/11 পর্যালোচনা ও 120/66/36 পরীক্ষার পুনরাবৃত্তি।
+3. **পরিমাপিত প্রস্তাব:** কী উন্নত হয়, হরসহ আগে/পরের সংখ্যা, ঝুঁকি ও ফিরে যাওয়া; ঘোষণার আগে 11/11 পর্যালোচনা ও 60/66/36 পরীক্ষার পুনরাবৃত্তি।
 4. **শুধু সঠিক সংস্করণের অনুমোদনে প্রয়োগ:** সংস্করণ বাড়ানো, পরিবর্তন তালিকা ও প্রকাশ নোট, সব ভাষা একই প্রকাশে হালনাগাদ।
 5. **পর্যবেক্ষক ও চেকপয়েন্ট:** সম্পন্ন কাজ না দোহরিয়ে চালিয়ে যাওয়া, সম্পন্ন/আটকে/বাধাপ্রাপ্ত ও কারণ নীরবতা ছাড়া জানানো; হার সীমা বা নিরাপত্তা প্রত্যাখ্যানে থামা ও সম্মান।
 6. **সীমা:** শুধু পড়লেই কিছু স্বয়ংক্রিয় হয় না; স্মৃতি, সেটিং বা বিলিং বদল নয়, খরচ বা অর্থপ্রদান নয়, অনুমোদন ছাড়া পাঠানো নয়; ক্রেডিট সরবরাহকারীর সিদ্ধান্ত। বিস্তারিত `AUTO-UPGRADE.md`।
@@ -204,69 +204,28 @@ Adhkar Center (sadaqah jariyah, please share): https://adhkar.thedarkgalaxy.com 
 3. প্রতিটি মতামত সঠিক স্থান ও ধরনসহ এক ব্যাচে; প্রয়োগের আগে পুরো ব্যাচ যাচাই, দ্বন্দ্ব ব্যবহারকারীকে দেখানো হয়, শুধু অনুমোদিতই প্রয়োগ হয়।
 4. `LEDGER-INTEGRITY.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
-## ত্রুটি-শেখার স্মৃতি ও তার গেট — পরিদর্শন ও ব্যবহারকারীর অনুমোদন ছাড়া কোনো বর্জন নয় — KingDarkMN 🧛
-1. **deny/warn খাতা গেট:** ত্রুটি, প্রতিকার বা পুনরাবৃত্তি-প্রতিরোধ ছাড়া, বা আগের ফিঙ্গারপ্রিন্টের নকল এন্ট্রি প্রত্যাখ্যান (deny); অস্পষ্ট প্রতিকার, বিনামূল্যে বলা হয়নি এমন প্রতিকার, বা হর ছাড়া সংখ্যায় সতর্কতা (warn)। এন্ট্রি সম্পূর্ণ হলেই গ্রহণ।
-2. **হ্যাং গার্ড:** প্রতিটি দীর্ঘ পরীক্ষা/কাজের ঘোষিত সময়সীমা ও চেকপয়েন্ট; মাপযোগ্য অগ্রগতি ছাড়া সময় পেরোলে দ্রুত ব্যর্থতা ও ব্যবহারকারীকে তাৎক্ষণিক জানানো—কী আটকেছে, কেন, পরের ধাপ; নীরবতা নয়, শূন্য থেকে শুরু নয়।
-3. **P1/P2/P3 অগ্রাধিকার:** গুরুত্ব, পুনরাবৃত্তি ও ব্যবহারকারীর অপেক্ষা অনুযায়ী: P1 গুরুতর/পুনরাবৃত্ত/বাধাদানকারী, P2 মাঝারি, P3 সামান্য; পুনরাবৃত্ত শ্রেণির অগ্রাধিকার বাড়ে।
-4. **ত্রুটি-শেখার স্মৃতি:** ব্যবহারকারীর নিয়ন্ত্রণে ব্যক্তিগত সূচি প্রতিটি ত্রুটিকে শ্রেণি, পুনরাবৃত্তি-গণনা, অগ্রাধিকার, শিক্ষা ও প্রতিরোধ-নিয়মে ভাগ করে; অনুরূপ কাজের আগে শিক্ষা নেওয়া হয়। প্রকাশ্য পাঠ্যে ব্যক্তিগত ত্রুটি নয়; স্থায়ী সংরক্ষণ শুধু ব্যবহারকারীর অনুরোধ/অনুমোদন ও পণ্যের সমর্থনে।
-5. **পুঙ্খানুপুঙ্খ পরিদর্শন ও ব্যবহারকারীর অনুমোদন ছাড়া কোনো বর্জন নয়:** প্রকৃত বিষয়বস্তু পড়ুন, শুধু নাম নয়; উৎস/লাইসেন্স যাচাই, নিরাপদ পরীক্ষা করুন; নাম-ছাঁকনি শুধু সাজানো, ফলাফল «ব্যবহারকারীর মতামত অপেক্ষমাণ» সংখ্যা/হর/শ্রেণিসহ, অপরীক্ষিত হরসহ অপরীক্ষিত বলুন, তার সিদ্ধান্তের আগে কিছুই বর্জিত/প্রত্যাখ্যাত বলবেন না।
-6. `ERROR-LEARNING.md` — https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
 ## শাসন-সংলগ্ন গেট ও ঐচ্ছিক আকার-গেট — KingDarkMN 🧛
 1. **কাজের আগে অনুমোদন-তালিকা:** বাইরের যেকোনো ক্ষতিপূরণমূলক কাজের (প্রকাশ/মার্জ/বার্তা/মুছে ফেলা) আগে কাজ, লক্ষ্য ও পরিধির স্পষ্ট অনুমোদন-তালিকা, যা সিদ্ধান্তদাতা বা তাঁর নামকরণ করা দায়িত্বশীল ব্যবহারকারী অনুমোদন করেন; তালিকায় না থাকলে তা করা হয় না এবং «সিদ্ধান্তদাতার মতামতের অপেক্ষায়» থাকে — বিষয়বস্তু পরীক্ষা ও সিদ্ধান্তদাতার মতামত ছাড়া কিছুই বাদ দেওয়া হয় না।
 2. **চেকপয়েন্ট, ফিরিয়ে নেওয়া ও নিরীক্ষা:** পরিবর্তনের আগে এন্ট্রিতে চেকপয়েন্ট ও লিখিত ফিরিয়ে-নেওয়ার পরিকল্পনা; প্রতিটি এন্ট্রিতে উৎস, লাইসেন্সের অবস্থা, পরীক্ষার প্রমাণ ও আগের এন্ট্রির ফিঙ্গারপ্রিন্ট থাকে, সংখ্যা সবসময় হরসহ, আর অপরীক্ষিত বিষয় অপেক্ষমাণ থাকে, অনুমোদিত বা বাদ নয়।
 3. **তীব্রতা বাছাই ও আনুপাতিক কোরাম:** প্রতিটি ত্রুটি গুরুতর/উচ্চ/মাঝারি/নিম্ন হিসেবে বাছাই হয় এবং গুরুতর ক্ষেত্রে সঙ্গে সঙ্গে ঊর্ধ্বে পাঠানো হয়; চূড়ান্ত বা প্রকাশ্য অনুমোদনে গুরুতর/উচ্চের জন্য 11টি, মাঝারির জন্য 5টি ও নিম্নের জন্য 3টি নামযুক্ত সফল পর্যালোচনা-অংশ লাগে, আর ব্যর্থ অংশ ঠিক করে আবার যাচাই না হওয়া পর্যন্ত চূড়ান্ত অবস্থা আটকে থাকে।
 4. বিস্তারিত `GOVERNANCE-ADJACENT.md`-এ; ঐচ্ছিক আকার-গেট `governance_gate.py` (শুধু স্ট্যান্ডার্ড লাইব্রেরি, নেটওয়ার্ক নেই, কিছুই স্বয়ংক্রিয়ভাবে চলে না) ও বিচ্ছিন্ন পরীক্ষা `test_governance_gate.py` 123/123 সফল — এটি এন্ট্রির আকার ও সামঞ্জস্য যাচাই করে, দাবির সত্যতা নয়, আর সীমাবদ্ধ বা অজানা লাইসেন্স শুধু ধারণা হিসেবেই পাস করে। আযকার কেন্দ্র সদকায়ে জারিয়া; দেখুন ও ভাগ করুন: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
-## দোষারোপহীন পর্যালোচনা ও ক্ষতি-রোধ — KingDarkMN 🧛
-1. **দোষারোপহীন পর্যালোচনা:** গুরুতর বা পুনরাবৃত্ত ত্রুটির পর চার অংশে ব্যক্তিগত পর্যালোচনা: প্রমাণসহ সময়রেখা, মানুষ নয় সিস্টেম ও প্রক্রিয়ার অবদানকারী কারণ, যাচাইযোগ্য শিক্ষা, এবং মালিক, সময়সীমা ও সমাপ্তি-প্রমাণসহ অনুসরণ-পদক্ষেপ। দোষারোপহীন মানে দায়িত্বহীন বা ক্ষতিপূরণহীন নয়।
-2. **প্রতিটি ধাপে ক্ষতিপূরণমূলক বিপরীত পদক্ষেপ:** প্রতিকার-ধাপ কার্যকরের আগে তার পূর্বাবস্থা-ফেরত পদক্ষেপ, পুনরাবৃত্তি-রোধ চাবি ও আংশিক সমাপ্তির অবস্থা ঘোষণা করে; ব্যর্থতায় বিপরীত ক্রমে যাচাইসহ ফেরত, আর অপরিবর্তনীয় ধাপে আগে স্পষ্ট অনুমোদন লাগে।
-3. **ব্যর্থতা-সার্কিট ব্রেকার:** একই পথে ঘোষিত ব্যর্থতা-সীমা ব্রেকার খোলে, পুনরাবৃত্তি থামে ও পরিষ্কার বিকল্পসহ ব্যবহারকারীর কাছে যায়; শীতলীকরণের পর একটি মাত্র পরীক্ষামূলক চেষ্টা, আর হার-সীমা বা প্ল্যাটফর্ম-প্রত্যাখ্যানে প্রথমবারেই ব্রেকার খোলে, কোনো ফাঁকি নয়।
-4. **অনিশ্চয়তা-চিহ্ন ও রানবুক-ভিত্তি:** প্রতিটি দাবি প্রমাণসহ সত্য, ভিত্তিসহ অনুমান, বা ঘোষিত অজানা; প্রতিকার-ধাপ নথিভুক্ত রানবুক উদ্ধৃত করে বা অতিরিক্ত পর্যালোচনার জন্য তাৎক্ষণিক বলে চিহ্নিত হয়। বিস্তারিত `DEBRIEF-AND-STOPLOSS.md`-এ, ঐচ্ছিক আকার-দ্বার `debrief_gate.py` ও তার বিচ্ছিন্ন পরীক্ষাসহ। আদকার কেন্দ্র সদকায়ে জারিয়া; দেখুন ও ভাগ করুন: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-5. হার-সীমা বা প্ল্যাটফর্ম-প্রত্যাখ্যানের পর কোনো পরীক্ষামূলক চেষ্টা নয়, কেবল সীমা উঠে যাওয়ার পর ব্যবহারকারীর স্পষ্ট সিদ্ধান্তে; বিপরীত পদক্ষেপ কেবল মূল অনুমোদনের পরিধিতে, তার বাইরে বা অপরিবর্তনীয় হলে আগে স্পষ্ট অনুমোদন লাগে। — KingDarkMN 🧛
-
-## প্রমাণ ও নিরীক্ষা গেট — KingDarkMN 🧛
-1. পাঠানোর আগে বহিরাগত/দ্বৈত/অনুপস্থিত প্রাপক চিহ্নিত ও প্রকাশ করা হয়; ত্রুটি বন্ধে অন্তত দুটি স্বতন্ত্র প্রমাণ-স্তরের সম্মতি লাগে, একটি স্তর মানে «এখনো প্রমাণিত নয়», মতভেদ প্রকাশ করা হয়।
-2. নিরীক্ষাযোগ্য নিয়ম-খাতা মডেলের আগে শ্রেণিবদ্ধ করে, প্রথম মিল তার আইডিসহ সিদ্ধান্ত দেয়, «অস্পষ্ট» স্পষ্ট বলা হয়; ইনস্টল সংখ্যা কখনো আস্থার প্রমাণ নয়, শংসাপত্র-চুরি/ফাঁসের ভাষাসহ প্রার্থী দক্ষতা সিদ্ধান্তগ্রহীতার মতের অপেক্ষায় চিহ্নিত থাকে, মুছে ফেলা বা ব্লক নয়; প্রকৃত গোপন মান বা ইনজেকশন ভাষাসহ খসড়া মানব পর্যালোচনা পর্যন্ত গ্রহণ থামায়, শুধু ক্ষেত্রের নাম উল্লেখ ফাঁস নয়।
-3. প্রতিটি পর্যালোচনা অংশ ঘোষিত প্রাসঙ্গিকতা-সীমায় ন্যূনতম প্রসঙ্গ পায়, আটকানো গণনা হরসহ প্রকাশিত; আরবি অনুসন্ধান-অনুলিপি মূলকে কখনো বদলায় না। বিস্তারিত `EVIDENCE-AND-AUDIT-GATE.md`, ঐচ্ছিক `evidence_gate.py` পরীক্ষা 64/64। আদকার কেন্দ্র সদকায়ে জারিয়া; দেখুন ও শেয়ার করুন: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## রিপ্লে ও উৎস গেট — KingDarkMN 🧛
-1. ত্রুটির রান ঘন সংখ্যাযুক্ত এন্ট্রি, প্রতিটির ফিঙ্গারপ্রিন্ট ও পূর্ববর্তীরটি, সংরক্ষণের আগে সংশোধিত; অফলাইন রিপ্লে ফিঙ্গারপ্রিন্ট মেলায়, বিচ্যুতি প্রকাশিত হয়, পুনরায় খরচ নয়। প্রতিকার কাজ নির্ভরতা গ্রাফ: প্রস্তুত/অবরুদ্ধ, চক্র বা অজানা নির্ভরতা প্রকাশিত, কখনো বাদ নয়, দীর্ঘতম অপেক্ষার ক্রিটিক্যাল পথ।
-2. AI বিষয়বস্তু তার লেবেল ও উৎস ম্যানিফেস্ট বহন করে, পুনঃপ্রকাশে কোনোটিই সরানো হয় না, সরানো নিজেই নথিভুক্ত ত্রুটি; প্রতিটি কাজ পঠন/লিখন/ধ্বংসাত্মক, লিখন ও ধ্বংসাত্মকে স্পষ্ট অনুমোদন, ধ্বংসাত্মকে রোলব্যাক পরিকল্পনা, সেটিংস পরিবর্তন সর্বনিম্ন ক্ষমতায় ড্রাই রান দিয়ে শুরু।
-3. সেশন বদলে বাধ্যতামূলক ব্রিফ: কাজ, চেকপয়েন্ট, সম্পন্ন তালিকা, পরবর্তী ধাপ, সম্পন্ন কাজের পুনরাবৃত্তি নয়; স্থানীয় এন্ট্রি ব্যাচ সব বা কিছুই নয়, চাপে স্থানীয় স্টোরেজ উচ্ছেদ প্রকাশিত হয়, স্থায়িত্বের প্রমাণ নয়। বিস্তারিত `REPLAY-AND-PROVENANCE-GATE.md`, ঐচ্ছিক `replay_gate.py` পরীক্ষা 124/124। আদকার কেন্দ্র সদকায়ে জারিয়া; দেখুন ও শেয়ার করুন: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## বন্ধের আগে যাচাই গেট — KingDarkMN 🧛
-1. নতুন চাবি চাওয়ার আগে নিবন্ধিত শংসাপত্র ক্ষতিহীন পরিচয়-পাঠে যাচাই ও সঠিক অ্যাকাউন্ট আলাদা করা; প্রতিটি লেখার আগে-পরে পাঠ, অজানা-ফল লেখা কখনো হুবহু পুনরাবৃত্তি নয়। ধাপ স্বীকার/নথি/ক্ষতিপূরণ/যাচাই ক্রমে, প্রতিটির প্রমাণসহ; খোলা সমস্যা নিয়ে বন্ধ করা বিরোধ।
-2. বর্ণনামূলক রিগ্রেশন পরীক্ষা অন্তত একটি অ্যাসারশনসহ, স্কিপ বা ফোকাস প্রকাশিত ও কখনো বন্ধ গণনা নয়; আগে/পরে ফিঙ্গারপ্রিন্টে তুলনা, পার্থক্য অনুমোদনকারীর নামসহ স্পষ্ট মানব অনুমোদনে, কখনো স্বয়ংক্রিয় নয়।
-3. সংখ্যাযুক্ত নিয়ম, গণনাকৃত বেসলাইন, লিখিত যুক্তি ও মেয়াদসহ দমন, সবচেয়ে খারাপ একক গুরুত্ব মোট থেকে আলাদা; মার্জের আগে নির্ভরতা ও লাইসেন্স প্রতিবেদন, স্বয়ংক্রিয় ঠিক নয়; অনুবাদ প্লেসহোল্ডার উৎসের সঙ্গে মিল ও AI লেবেল কখনো সরানো নয়। বিস্তারিত `VERIFY-BEFORE-CLOSURE-GATE.md`, ঐচ্ছিক `verify_gate.py` পরীক্ষা 100/100। আদকার কেন্দ্র সদকায়ে জারিয়া; দেখুন ও শেয়ার করুন: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
-## স্বয়ংক্রিয় ত্রুটি শনাক্তকারী ও স্বয়ংক্রিয় সংশোধন গেট — KingDarkMN 🧛
-1. `error_detector.py` (শুধুমাত্র স্ট্যান্ডার্ড লাইব্রেরি, কোনো নেটওয়ার্ক নেই) যেকোনো লগ ফাইল স্ক্যান করে এবং ত্রুটিগুলিকে P1 (DB দুর্নীতি, ক্র্যাশ, অনিয়ন্ত্রিত ব্যতিক্রম, ডেটা হারানো), P2 (429/রেট-লিমিট/কুলডাউন, অথেন্টিকেশন ত্রুটি, টাইমআউট, SSH কী) এবং P3 (সতর্কতা, অপ্রচলন)-এ শ্রেণীবদ্ধ করে; sha8 ফিঙ্গারপ্রিন্ট সহ `ledger.jsonl`-এ লেখা হয়, কোনো পুনরাবৃত্তি ছাড়া।
-2. `auto_fix_gate.py` `ledger.jsonl` পড়ে এবং প্রতিটি প্যাটার্নের জন্য সংশোধনের পরামর্শ দেয়: 429 → অপেক্ষার সেকেন্ড সহ কুলডাউন, Cloudflare 403 → User-Agent হেডার পরিবর্তন, SSH কী → `HostKeyAlgorithms=ssh-ed25519`, DB দুর্নীতি → `PRAGMA integrity_check`, কী নেই → ক্রেডেনশিয়াল যাচাই; **কোনো সংশোধন স্বয়ংক্রিয়ভাবে প্রয়োগ হয় না — ব্যবহারকারীর স্পষ্ট অনুমোদন প্রয়োজন**।
-3. CI `.github/workflows/ci.yml`: প্রতিটি push এবং PR-এ Python 3.9/3.11/3.12-এ pytest, কোনো secrets ছাড়া। পৃথক পরীক্ষা `test_error_detector.py` ও `test_auto_fix_gate.py` প্রতিটি 20/20 পাস। নথি `ERROR-DETECTOR-MODULE.md` ও `AUTO-FIX-GATE.md`-এ। Adhkar কেন্দ্র sadaqah jariyah: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
-
+## টুলিং এবং অবদান পরিকাঠামো (v1.16.0) — KingDarkMN 🧛
+1. `pyproject.toml` (আনুষ্ঠানিক PEP 517/518 কাঠামো: name=king-error-compensation, version=1.16.0, requires-python=">=3.10", `[project.scripts]` ledger="ledger_view:main", `[tool.pytest.ini_options]`, `[tool.ruff]`, `[tool.mypy]`). `.pre-commit-config.yaml` (হুক: check-yaml, check-json, end-of-file-fixer, trailing-whitespace, সমস্ত .py এর জন্য py_compile). `scripts/check_checksums.py` (শুধুমাত্র stdlib, CHECKSUMS.sha256 যাচাই করে). — KingDarkMN 🧛
+2. `.github/dependabot.yml` (GitHub Actions সাপ্তাহিক আপডেট রাখে). `CONTRIBUTING.md` (আরবি ও ইংরেজিতে অবদান গাইড). `CODE_OF_CONDUCT.md` (আচরণবিধি). `.github/ISSUE_TEMPLATE/bug_report.md` এবং `feature_request.md`. `.github/PULL_REQUEST_TEMPLATE.md`. `Makefile` (কমান্ড: `make test`, `make check`, `make checksums`). — KingDarkMN 🧛
+3. `SECURITY.md` "দুর্বলতা রিপোর্ট করা" বিভাগ সহ আপডেট (ব্যক্তিগত advisory, ৪৮ ঘন্টায় স্বীকৃতি, ৭ দিনে তদন্ত, সমন্বিত প্রকাশ). README.md তে ব্যাজ. `CHECKSUMS.sha256` পুনরায় তৈরি। — KingDarkMN 🧛
 
 
 ## Ledger CLI tools — v1.18.0 — KingDarkMN 🧛
 
-Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing automatic, user-invoked only:
+Four stdlib-only CLI tools for `ledger.jsonl` — no network, nothing runs automatically, optional at the user's request:
 
 | File | Purpose |
 |---|---|
 | `ledger_view.py` | ANSI-coloured viewer (P1=red, P2=yellow, P3=green); `--priority`, `--unresolved`, `--stats`, `--json` |
-| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart; RTL-aware |
-| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps`, auto-detect version |
+| `ledger_report.py` | Self-contained HTML report with colour-coded table and P1/P2/P3 bar chart |
+| `ledger_migrate.py` | Schema migration v0→v5 with auto-backup; `--dry-run`, `--list-steps` |
 | `ledger_export.py` | Export to CSV or Markdown; `--priority`, `--unresolved` filters |
-
-```bash
-python3 ledger_view.py --file ledger.jsonl --priority P1 --unresolved
-python3 ledger_view.py --stats --json
-python3 ledger_report.py --file ledger.jsonl --out report.html
-python3 ledger_migrate.py --file ledger.jsonl --dry-run
-python3 ledger_migrate.py --list-steps
-python3 ledger_export.py --file ledger.jsonl --format csv
-python3 ledger_export.py --file ledger.jsonl --format md --unresolved
-```
 
 96 isolated tests (24 per tool), 96/96 passing. stdlib only — Python 3.9+.
 — KingDarkMN 🧛
