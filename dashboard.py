@@ -64,8 +64,9 @@ def render(stats,ledger_path,uc=True):
     c=stats["counts"]; l5=stats["last5"]; rh=stats["rate_hour"]
     rr=stats["res_rate"]; ao=stats["as_of"]; tot=c["total"]; W=60
     sep=_c("\u2500"*W,_DIM,uc)
+    _brand="KingDarkMN \U0001f9db"
     lines=[sep,_c(f"{'KEC Dashboard':^{W}}",_BOLD+_WHITE,uc),
-           _c(f"{'KingDarkMN \U0001f9db':^{W}}",_DIM,uc),sep,
+           _c(f"{_brand:^{W}}",_DIM,uc),sep,
            _c(f" Ledger : {ledger_path}",_DIM,uc),_c(f" As of  : {ao}",_DIM,uc),sep,
            _c(" PRIORITY COUNTS",_BOLD,uc)]
     for p,pc,lbl in [("P1",_RED,"P1 (Critical)"),("P2",_YELLOW,"P2 (Moderate)"),("P3",_GREEN,"P3 (Minor)   ")]:

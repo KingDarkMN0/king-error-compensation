@@ -34,13 +34,13 @@ def pattern_functional_api() -> None:
 
     entry = ap.after_action(None, ctx, error_text=err_text)
     if entry:
-        print(f"  after_action: priority={entry[\'priority\']}, pattern={entry[\'pattern\']}")
+        print(f"  after_action: priority={entry['priority']}, pattern={entry['pattern']}")
 
     decision = ap.should_retry(err_text, attempt=1)
-    print(f"  should_retry: retry={decision[\'retry\']}, wait={decision[\'suggested_wait_s\']}s")
+    print(f"  should_retry: retry={decision['retry']}, wait={decision['suggested_wait_s']}s")
 
     rth = ap.report_to_human(err_text)
-    print(f"  report_to_human: report={rth[\'report\']}, reason={rth[\'reason\']}")
+    print(f"  report_to_human: report={rth['report']}, reason={rth['reason']}")
 
 
 def pattern_class_api() -> None:
@@ -70,9 +70,9 @@ def pattern_class_api() -> None:
         entry = proto.after_action(None, ctx, error_text=err)
         if entry:
             rth = proto.report_to_human(err)
-            print(f"  Action {i}: priority={entry[\'priority\']}, "
-                  f"pattern={entry[\'pattern\']}, "
-                  f"escalate={rth[\'report\']}")
+            print(f"  Action {i}: priority={entry['priority']}, "
+                  f"pattern={entry['pattern']}, "
+                  f"escalate={rth['report']}")
         else:
             print(f"  Action {i}: SUCCESS (no error detected)")
 
@@ -113,13 +113,13 @@ def pattern_batch_loop() -> None:
                 break
 
             decision = proto.should_retry(error_text, attempt=attempt)
-            print(f"    attempt {attempt}: {entry[\'priority\']}/{entry[\'pattern\']} "
-                  f"→ retry={decision[\'retry\']}")
+            print(f"    attempt {attempt}: {entry['priority']}/{entry['pattern']} "
+                  f"→ retry={decision['retry']}")
 
             if not decision["retry"]:
                 rth = proto.report_to_human(error_text)
                 if rth["report"]:
-                    print(f"    ⚠️  P1 — escalating to human: {rth[\'reason\']}")
+                    print(f"    ⚠️  P1 — escalating to human: {rth['reason']}")
                 break
 
     print(f"\n  Batch complete. Actions: {ctx.action_count}/{ctx.action_limit}")

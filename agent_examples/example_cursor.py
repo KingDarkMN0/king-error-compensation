@@ -52,14 +52,14 @@ def run_cursor_agent_example() -> None:
     entry = proto.after_action(result, ctx)
 
     if entry:
-        print(f"  [ERROR] priority={entry[\'priority\']}, pattern={entry[\'pattern\']}")
-        print(f"  [FIX]   {entry[\'fix_suggestion\']}")
+        print(f"  [ERROR] priority={entry['priority']}, pattern={entry['pattern']}")
+        print(f"  [FIX]   {entry['fix_suggestion']}")
 
         decision = proto.should_retry(result, attempt=1)
-        print(f"  [RETRY?] retry={decision[\'retry\']}, reason={decision[\'reason\']}")
+        print(f"  [RETRY?] retry={decision['retry']}, reason={decision['reason']}")
 
         rth = proto.report_to_human(result)
-        print(f"  [ESCALATE?] report={rth[\'report\']}, reason={rth[\'reason\']}")
+        print(f"  [ESCALATE?] report={rth['report']}, reason={rth['reason']}")
 
         if rth["report"]:
             print("  ⚠️  Cursor: opening inline error report for human review")
