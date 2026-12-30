@@ -62,18 +62,18 @@ def run_hermes_agent_example() -> None:
             print(f"  [SUCCESS] {result}")
             break
 
-        print(f"  [ERROR] priority={entry[\'priority\']}, pattern={entry[\'pattern\']}")
-        print(f"  [FIX]   {entry[\'fix_suggestion\']}")
+        print(f"  [ERROR] priority={entry['priority']}, pattern={entry['pattern']}")
+        print(f"  [FIX]   {entry['fix_suggestion']}")
 
         decision = proto.should_retry(result, attempt=attempt)
-        print(f"  [RETRY?] retry={decision[\'retry\']}, reason={decision[\'reason\']}")
+        print(f"  [RETRY?] retry={decision['retry']}, reason={decision['reason']}")
 
         if not decision["retry"]:
             rth = proto.report_to_human(result)
             if rth["report"]:
-                print(f"  [ESCALATE] Reporting P1 error to human: {rth[\'reason\']}")
+                print(f"  [ESCALATE] Reporting P1 error to human: {rth['reason']}")
             else:
-                print(f"  [NO ESCALATE] {rth[\'reason\']}")
+                print(f"  [NO ESCALATE] {rth['reason']}")
             break
 
         wait_s = decision["suggested_wait_s"]
