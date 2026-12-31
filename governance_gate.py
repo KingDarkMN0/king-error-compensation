@@ -60,6 +60,8 @@ import math
 import re
 from urllib.parse import urlparse
 
+VERSION = "3.0.0"
+
 GENESIS_PREV_HASH = "0" * 64
 MAX_DEPTH = 64
 MAX_NODES = 20000
