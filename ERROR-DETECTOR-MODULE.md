@@ -6,7 +6,7 @@
 
 **المطوّر والمنشئ / Developer and creator: KingDarkMN 🧛**
 الأصل / Original: https://github.com/KingDarkMN0/king-error-compensation
-الإصدار / Version: 1.15.0
+الإصدار / Version: 3.0.0
 
 ---
 
@@ -114,7 +114,7 @@ Each entry appended to `ledger.jsonl`:
   "log_path": "/absolute/path/to/app.log",
   "ledger_path": "/absolute/path/to/ledger.jsonl",
   "resolved": false,
-  "version": "1.15.0",
+  "version": "3.0.0",
   "attribution": "KingDarkMN 🧛 — https://github.com/KingDarkMN0/king-error-compensation"
 }
 ```

@@ -4,7 +4,7 @@
 
 **المطوّر والمنشئ / Developer and creator: KingDarkMN 🧛**
 الأصل / Original: https://github.com/KingDarkMN0/king-error-compensation
-الإصدار / Version: 1.14.0
+الإصدار / Version: 3.0.0
 
 شرط النسبة: أي استخدام لهذه المهارة أو المستودع أو البرومبت يذكر مستودع KingDarkMN 🧛 ومهاراته وبرومبته مع الرابط الأصلي، وفق رخصة CC BY 4.0 للنصوص (انظر LICENSE).
 

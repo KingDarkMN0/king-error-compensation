@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Optional shape gate for a blameless-debrief entry — KingDarkMN 🧛
-Version: 1.14.0
+Version: 3.0.0
 
 Standard library only, no network, no writes; nothing runs this
 automatically. It checks the shape and consistency of a debrief entry
@@ -9,6 +9,8 @@ License: Apache-2.0 (code). Attribution: KingDarkMN 🧛
 https://github.com/KingDarkMN0/king-error-compensation
 """
 import re
+
+VERSION = "3.0.0"
 BLAME_PATTERNS = (r"\bblame\b", r"\bfault of\b", r"\bincompetent\b",
                   r"\bnegligent\b", r"(?<!\S)المقصر(?!\S)",
                   r"(?<!\S)لوم(?!\S)", r"(?<!\S)إهمال فلان(?!\S)")

@@ -6,7 +6,7 @@
 
 **المطوّر والمنشئ / Developer and creator: KingDarkMN 🧛**
 الأصل / Original: https://github.com/KingDarkMN0/king-error-compensation
-الإصدار / Version: 1.15.0
+الإصدار / Version: 3.0.0
 
 ---
 
@@ -127,7 +127,7 @@ python3 auto_fix_gate.py /var/log/ledger.jsonl
     }
   ],
   "note": "SUGGESTIONS ONLY — no fix is applied automatically. Review each suggestion and approve before acting. — KingDarkMN 🧛",
-  "version": "1.15.0",
+  "version": "3.0.0",
   "attribution": "KingDarkMN 🧛 — https://github.com/KingDarkMN0/king-error-compensation"
 }
 ```

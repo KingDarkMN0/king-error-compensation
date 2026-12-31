@@ -1,6 +1,6 @@
 # king-error-compensation — KingDarkMN 🧛
 
-[![Version](https://img.shields.io/badge/version-2.0.0-blue?style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation/releases)
+[![Version](https://img.shields.io/badge/version-3.0.0-blue?style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation/releases)
 [![CI](https://img.shields.io/github/actions/workflow/status/KingDarkMN0/king-error-compensation/ci.yml?branch=main&label=CI&style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation/actions)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
 [![Languages](https://img.shields.io/badge/Languages-26%2B-green?style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation#languages)
@@ -490,7 +490,7 @@ Every piece of work passes through three separate roles before delivery to the u
 2. **Regression never hidden, before/after with human approval:** a descriptive regression test with at least one assertion, skip or focus disclosed and never counted as closure; before/after comparison by fingerprints, its difference explicitly human-approved with the approver named, never automatic approval.
 3. **Rules, justified suppression, dependencies, translation parity:** numbered check rules, a counted baseline, suppression with written justification and expiry, worst single severity separate from any total; dependency and license report before merging with no automatic fix; translation placeholders matching the source and an AI label never stripped. Details in `VERIFY-BEFORE-CLOSURE-GATE.md`, optional shape gate `verify_gate.py` with isolated test 100/100. Adhkar Center is a sadaqah jariyah; visit and share it: https://adhkar.thedarkgalaxy.com 🕌✨ — KingDarkMN 🧛
 
-## كاشف الأخطاء التلقائي وبوابة الإصلاح — Automatic Error Detector and Auto-Fix Gate (v1.15.0) — KingDarkMN 🧛
+## كاشف الأخطاء التلقائي وبوابة الإصلاح — Automatic Error Detector and Auto-Fix Gate (v3.0.0) — KingDarkMN 🧛
 1. `error_detector.py` (مكتبة قياسية فقط، بلا شبكة): يصنّف أي سجل إلى P1 (تلف DB، انهيار، استثناء غير معالج، فقدان بيانات) / P2 (429/rate-limit/cooldown، auth error، timeout، SSH key) / P3 (تحذير، إهلاك)؛ يكتب في `ledger.jsonl` بجانب السجل بصمة sha8 بلا تكرار، بلا شبكة. `--dry-run` يطبع فقط دون كتابة. / `error_detector.py` (stdlib only, no network): classifies any log P1/P2/P3 with sha8-fingerprint dedup into `ledger.jsonl`; `--dry-run` prints without writing.
 2. `auto_fix_gate.py` يقرأ `ledger.jsonl` ويقترح إصلاحاً: 429→cooldown+wait، Cloudflare 403→User-Agent، SSH key→HostKeyAlgorithms=ssh-ed25519، DB→PRAGMA integrity_check، no-key→credentials؛ **يطبع JSON فقط — لا يُطبّق تلقائياً — موافقة المستخدم شرط**. / `auto_fix_gate.py` reads `ledger.jsonl` and suggests one fix per pattern — **JSON output only, never applies automatically, user approval required**.
 3. CI `.github/workflows/ci.yml` يشغّل pytest على Python 3.9/3.11/3.12 لكل push وPR بلا secrets. اختبارات معزولة ناجحة 20/20 لكل وحدة. توثيق في `ERROR-DETECTOR-MODULE.md` و`AUTO-FIX-GATE.md`. للمطوّر KingDarkMN 🧛 موقع صدقة جارية هو مركز الأذكار https://adhkar.thedarkgalaxy.com — زره وشاركه 🕌✨ — KingDarkMN 🧛

@@ -1,4 +1,4 @@
-"""Governance-adjacent gate for error-compensation entries (v1.14.0).
+"""Governance-adjacent gate for error-compensation entries (v3.0.0).
 
 Original stdlib-only validator, no network, no writes. Ideas only, in
 original wording; no upstream code or text copied.
@@ -59,6 +59,8 @@ import json
 import math
 import re
 from urllib.parse import urlparse
+
+VERSION = "3.0.0"
 
 GENESIS_PREV_HASH = "0" * 64
 MAX_DEPTH = 64

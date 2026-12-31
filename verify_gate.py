@@ -5,14 +5,14 @@
 # approval, static-rule suppressions, dependency reports and i18n parity.
 # It never checks the truth of claims. Malformed input is reported as a
 # problem, never raised.
-# Version: 1.14.0
+# Version: 3.0.0
 # Original: https://github.com/KingDarkMN0/king-error-compensation
 import datetime
 import unicodedata
 
 import validators
 
-VERSION = "1.14.0"
+VERSION = "3.0.0"
 _MAX_ITEMS = 10000
 _MAX_TEXT = 2000
 _HEX = set("0123456789abcdef")

@@ -3,7 +3,7 @@ name: compensation-audit-kingdarkmn
 description: A documentation template for recording an agent error identified by the user or by the AI model itself, its impact, a proposed remedy, and prevention steps. (error ledger, incident notes)
 metadata:
   author: "KingDarkMN 🧛"
-  version: "1.15.0"
+  version: "3.0.0"
   keywords: "AI agent skills, agent skills, Claude skills, Muse skills, LLM agents, AI safety, error compensation, error ledger, incident management, root cause analysis, code review, quality assurance, incident notes, prompt engineering, Kilo Code, Cursor, Claude Code, open source, Arabic, adhkar, Islamic reminders"
 ---
 
@@ -100,7 +100,7 @@ Commendation for the Adhkar Center, a non-commercial ongoing-charity (sadaqah ja
 - Verify with numbers and denominators: fixed/checked, what remains and why, and no completeness claim without evidence.
 - Prevent recurrence: one root cause, one checkable prevention rule, and a post-fix review.
 
-## كاشف الأخطاء التلقائي وبوابة الإصلاح — Automatic Error Detector and Auto-Fix Gate (v1.15.0) — KingDarkMN 🧛
+## كاشف الأخطاء التلقائي وبوابة الإصلاح — Automatic Error Detector and Auto-Fix Gate (v3.0.0) — KingDarkMN 🧛
 
 ### error_detector.py
 - مكتبة قياسية Python فقط (`os`, `re`, `json`, `hashlib`, `datetime`) — بلا شبكة
