@@ -6,7 +6,7 @@
 <<<<<<< HEAD
 **Version / الإصدار: 1.9.0** — KingDarkMN 🧛
 =======
-**Version / الإصدار: 1.15.0** — KingDarkMN 🧛
+**Version / الإصدار: 3.0.0** — KingDarkMN 🧛
 
 > **v2.4.0:** **v2.4.0:** `dashboard.py` (bảng điều khiển trực tiếp) · `notifier.py` (cảnh báo P1) · `auto_resolve.py` (P2/P3 tự động) — KingDarkMN 🧛
 
