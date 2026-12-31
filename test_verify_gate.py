@@ -186,7 +186,7 @@ open_problems = g.check_closure(bad)
 check("open with problems no closure flag",
       open_problems != []
       and not has(open_problems, "closed_with_open_problems"))
-check("version", g.VERSION == "1.14.0")
+check("version", g.VERSION == "3.0.0")
 capped = g.check_stages([{}] * 500)
 check("problems capped", len(capped) == 101
       and capped[-1].startswith("problems_truncated_total_"))
