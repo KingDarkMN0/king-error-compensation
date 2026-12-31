@@ -9,7 +9,7 @@
 
 ## v3.0.0 — 2026-12-31 — توحيد الإصدار المرجعي / Reference version unification — KingDarkMN 🧛
 
-- بقرار king الصريح في دردشة الاتصال بهرمس (2026-12-31 07:55 +03): «اعتمد 3.0.0 إصدارًا مرجعيًا موحدًا في كل الملفات» — حُسم بند الإصدار المرجعي الذي كان محالًا إليه، ووُحّدت كل إعلانات الإصدار في المستودع إلى 3.0.0 (VERSION وSKILL.md وAUTO-UPGRADE.md وكل الملفات)، وبقيت عناوين إصدارات هذا السجل التاريخية وبيانات الاختبار التي تذكر أرقامًا قديمة كبيانات كما هي، موثقة في PR التوحيد.
+- بقرار king الصريح في دردشة الاتصال بهرمس (2026-12-31 07:55 +03): «اعتمد 3.0.0 إصدارًا مرجعيًا موحدًا في كل الملفات» — حُسم بند الإصدار المرجعي الذي كان محالًا إليه، ووُحّدت كل إعلانات الإصدار في المستودع إلى 3.0.0 (VERSION وSKILL.md وAUTO-UPGRADE.md وكل الملفات)، والبقايا الموثقة بدقة: 10 وقائع لأرقام قديمة في 5 ملفات فقط، كلها سجلّات تاريخية أو بيانات اختبار لا إعلانات إصدار (عنوانا v1.15.0/v1.14.0 التاريخيان في هذا السجل، وسطر حالة في UPGRADE-QUEUE-2026-12-31.md، وبيانات اختبار في test_queue_gates.py وtest_ledger_migrate.py وtest_auto_fix_gate.py) — تصحيحًا لرقم «6 ملفات» الذي ورد خطأً في متن PR #62.
 - By king's explicit decision in the Hermes connection chat (2026-12-31 07:55 +03): 3.0.0 is adopted as the single unified reference version in all files. Every version declaration in the repository now reads 3.0.0; historical changelog headings and test fixture data that cite older numbers as data are unchanged and documented in the unification PR.
 
 ## Unreleased — 2026-12-31 — تنفيذ طابور الترقية المتراكم / Accumulated queue execution — KingDarkMN 🧛
