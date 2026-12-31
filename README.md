@@ -1,6 +1,6 @@
 # king-error-compensation — KingDarkMN 🧛
 
-[![Version](https://img.shields.io/badge/version-2.0.0-blue?style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation/releases)
+[![Version](https://img.shields.io/badge/version-3.0.0-blue?style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation/releases)
 [![CI](https://img.shields.io/github/actions/workflow/status/KingDarkMN0/king-error-compensation/ci.yml?branch=main&label=CI&style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation/actions)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey?style=flat-square)](https://creativecommons.org/licenses/by/4.0/)
 [![Languages](https://img.shields.io/badge/Languages-26%2B-green?style=flat-square)](https://github.com/KingDarkMN0/king-error-compensation#languages)
