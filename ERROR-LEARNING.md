@@ -4,7 +4,7 @@
 
 **Developer and creator / المطوّر والمنشئ: KingDarkMN 🧛**
 Original / الأصل: https://github.com/KingDarkMN0/king-error-compensation
-Version / الإصدار: 1.14.0
+Version / الإصدار: 3.0.0
 
 Attribution: any use of this skill, repository, or prompt names the repository, skills, and prompt of KingDarkMN 🧛 with the original link, under CC BY 4.0 for texts (see `LICENSE`). No personal errors, chats, personal data, or secrets belong in this public text or any copy of it; the ledger and the lessons index stay private under the user's control.
 
