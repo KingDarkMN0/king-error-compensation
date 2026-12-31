@@ -1,4 +1,4 @@
-"""auto_fix_gate.py — automatic fix suggestions from ledger.jsonl (v1.15.0).
+"""auto_fix_gate.py — automatic fix suggestions from ledger.jsonl (v3.0.0).
 
 Original stdlib-only implementation, no network, no writes; ideas in
 original wording, no upstream code or text copied.
@@ -50,7 +50,7 @@ SAFETY_BANNER = (
 )
 
 ATTRIBUTION = "KingDarkMN \U0001f9db — https://github.com/KingDarkMN0/king-error-compensation"
-VERSION = "1.15.0"
+VERSION = "3.0.0"
 
 # ---------------------------------------------------------------------------
 # Fix rules — pattern → suggestion
