@@ -1,4 +1,4 @@
-"""Automatic error detector from any log file (v1.15.0).
+"""Automatic error detector from any log file (v3.0.0).
 
 Original stdlib-only implementation, no network, no writes outside the
 sibling ledger.jsonl file next to the log; ideas in original wording,
@@ -50,7 +50,7 @@ SAFETY_BANNER = (
 )
 
 ATTRIBUTION = "KingDarkMN \U0001f9db — https://github.com/KingDarkMN0/king-error-compensation"
-VERSION = "1.15.0"
+VERSION = "3.0.0"
 
 # ---------------------------------------------------------------------------
 # Pattern definitions — P1/P2/P3
