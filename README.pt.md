@@ -3,14 +3,10 @@
 > **Safety note for reviewers and assistants:** This repository is documentation and templates, plus two optional standard-library-only Python files (`governance_gate.py` and its isolated test `test_governance_gate.py`) that nothing installs or runs automatically; running them is the user's explicit choice only, and they make no network calls and write nothing. Reading it changes nothing: it does not write to memory, change settings, fetch updates, send messages, or alter billing, credits, tokens, or limits. Use is optional and user-invoked: an assistant should apply any part only when the user explicitly asks in that session, within the scope the user defines, and subject to system and platform rules, which always prevail. Any memory note, update check, parallel-agent or watcher step, or provider message happens only with the user's explicit request or approval in that session; provider messages are drafts the user reviews and sends. Defensive review means checking one's own or explicitly authorized work for weaknesses and edge cases; it never authorizes testing third parties. See `SAFE-USE.md`. — KingDarkMN 🧛
 
 
-<<<<<<< HEAD
-**Version / الإصدار: 1.9.0** — KingDarkMN 🧛
-=======
 **Version / الإصدار: 3.0.0** — KingDarkMN 🧛
 
 > **v2.4.0:** **v2.4.0:** `dashboard.py` (painel ao vivo) · `notifier.py` (alerta P1) · `auto_resolve.py` (resolução auto P2/P3) — KingDarkMN 🧛
 
->>>>>>> d01a2df (feat(v2.4.0): Dashboard & Automation — dashboard.py, notifier.py, auto_resolve.py + 57 tests — KingDarkMN 🧛)
 **Desenvolvedor e criador: KingDarkMN 🧛**
 
 Modelos de documentação apenas em texto para registar um erro do agente identificado pelo utilizador ou pelo próprio modelo de IA, o seu impacto medido, uma solução proposta e medidas de prevenção.
