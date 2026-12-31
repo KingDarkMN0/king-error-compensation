@@ -9,6 +9,8 @@ License: Apache-2.0 (code). Attribution: KingDarkMN 🧛
 https://github.com/KingDarkMN0/king-error-compensation
 """
 import re
+
+VERSION = "3.0.0"
 BLAME_PATTERNS = (r"\bblame\b", r"\bfault of\b", r"\bincompetent\b",
                   r"\bnegligent\b", r"(?<!\S)المقصر(?!\S)",
                   r"(?<!\S)لوم(?!\S)", r"(?<!\S)إهمال فلان(?!\S)")
